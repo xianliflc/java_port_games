@@ -6,11 +6,9 @@ Ceci est un portage non officiel. Il n'a aucun lien avec le développeur ou l'é
 
 Le titre et les noms français sont des traductions. Le texte du jeu est uniquement en chinois.
 
-Version : 0.1.14
+Version : 0.2.0
 
 État du portage : aperçu, portage en cours.
-
-Le paquet de cette version sert uniquement à des tests locaux. Ne le distribuez pas.
 
 ## Commandes
 
@@ -36,6 +34,7 @@ Le paquet de cette version sert uniquement à des tests locaux. Ne le distribuez
 - Dans le menu du jeu, gauche et droite changent de page : état, sac, amélioration, quêtes, système.
 - Au démarrage, le jeu demande si vous voulez la musique. La touche de validation signifie oui, la touche retour signifie non.
 - Sur les écrans de logo, d'histoire et de pause, une touche quelconque fait continuer.
+- « 更多游戏 » (autres jeux), au menu titre, affiche l'adresse du site de ce projet de portage. Validez pour l'ouvrir.
 - Vous pouvez changer les touches, les boutons et les deux gâchettes sur la page de réglage des touches. Le tableau donne les valeurs par défaut.
 
 ## Page des réglages du portage
@@ -73,6 +72,14 @@ Appuyez sur F10.
 - Personne n'a écouté le lecteur d'écran. Sa qualité n'est pas confirmée.
 
 ## Historique des versions
+
+### 0.2.0 (2026-12-26)
+- « Autres jeux » revient au menu titre et ouvre le site de ce projet de portage.
+- Quand le stockage est plein, les sauvegardes et les réglages existants restent intacts.
+- Les boutons sont plus grands dans la version web sur téléphone.
+- Sur certains écrans de téléphone, les flèches n'atteignaient pas le bouton « par défaut » de la page des touches. C'est corrigé.
+- Nouveau paquet pour Linux ARM64.
+- Compatibilité des sauvegardes : non confirmée
 
 ### 0.1.14 (2026-12-25)
 - Nouveaux réglages : contraste élevé, marche par simple appui et lecteur d'écran. Désactivés par défaut.

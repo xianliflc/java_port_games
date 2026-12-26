@@ -6,7 +6,7 @@ Ceci est un portage non officiel. Il n'a aucun lien avec le développeur ou l'é
 
 Le titre et les noms français sont des traductions. Tout le texte du jeu est en chinois.
 
-Version : 0.1.18
+Version : 0.1.19
 
 État du portage : aperçu, portage en cours.
 
@@ -56,12 +56,21 @@ Pendant les scènes de l'histoire, l'écran large et la HD montrent aussi l'imag
 
 - Version web : si vous tournez le téléphone ou changez la taille de la fenêtre pendant le jeu, certains boutons tactiles peuvent sortir de l'écran. Sauvegardez d'abord. Puis rechargez la page. Ce problème n'a été vu qu'en simulation sur ordinateur.
 - Navigateur de téléphone : il est possible que le clavier du système ne s'affiche pas quand vous nommez le héros. Vous pouvez garder le nom par défaut. Cela n'a pas été essayé sur un vrai téléphone.
-- Version Android : après une pression sur une touche de volume ou sur la touche retour, la page des réglages peut montrer un bouton « 按键设置…… » (Réglage des touches) en plus. La version Android reste en mode portrait.
+- Version Android : après une pression sur certaines touches multimédias d'un casque, la page des réglages peut encore montrer un bouton « 按键设置…… » (Réglage des touches) en plus.
+- Version Android : les boutons tactiles ne vibrent pas. L'interrupteur de vibration n'a aucun effet.
+- Téléphones : une encoche ou la barre de gestes peut couvrir le haut et le bas des pages des réglages, des touches, des sauvegardes et « À propos ».
+- Version web sur iPad : après avoir mis « 触屏操作 » (Commandes tactiles) sur « 关 » (Désactivé), il est possible que vous ne puissiez plus ouvrir la page des réglages.
+- Les quatre problèmes ci-dessus n'ont pas été essayés sur un vrai appareil.
+- La version Android reste en mode portrait.
 - Au chapitre 30, vous devez porter trois objets de collection et le sac peut être trop petit. Agrandissez d'abord le sac dans le menu payant (gratuit dans cette version).
 - Une sortie, vers la fin du jeu, mène à une carte que l'on ne peut pas quitter. L'original fait de même. Après l'entrée, la sauvegarde automatique est sur cette carte. Chargez un emplacement manuel. Sauvegardez souvent dans un emplacement manuel.
 - Dans certaines scènes, l'image se fige si un monstre barre le chemin. L'original fait de même. Activez « 过场卡住时放行 » (Laisser passer une scène bloquée) sur la page des réglages.
 
 ## Historique des versions
+
+### 0.1.19 (2026-12-25)
+- Corrigé : dans la version Android, une touche de volume, de sourdine, de lecture du casque ou la touche retour faisait apparaître le bouton « 按键设置…… » (Réglage des touches) sur la page des réglages.
+- Compatibilité des sauvegardes : non confirmée
 
 ### 0.1.18 (2026-12-25)
 - Nouvelles images : écran large et HD.

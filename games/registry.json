@@ -63,7 +63,7 @@
       "game_languages": ["zh-Hans"],
       "genre_en": "Action RPG",
       "status": "porting",
-      "progress": {"version": "0.1.18", "done": 53, "total": 86, "required_open": 15},
+      "progress": {"version": "0.1.19", "done": 55, "total": 86, "required_open": 13},
       "categories": ["rpg", "action", "fantasy", "hd", "fixes", "qol"],
       "publish": "intro",
       "releases": [
@@ -84,7 +84,7 @@
       "game_languages": ["zh-Hans"],
       "genre_en": "Action RPG",
       "status": "porting",
-      "progress": {"version": "0.1.14", "done": 50, "total": 85, "required_open": 17},
+      "progress": {"version": "0.2.0", "done": 49, "total": 85, "required_open": 18},
       "categories": ["rpg", "action", "fantasy", "hd", "fixes", "qol"],
       "publish": "intro",
       "releases": [
@@ -105,7 +105,7 @@
       "game_languages": ["zh-Hans"],
       "genre_en": "Side-scrolling action",
       "status": "porting",
-      "progress": {"version": "0.13.33", "done": 16, "total": 87, "required_open": 45},
+      "progress": {"version": "0.13.34", "done": 16, "total": 87, "required_open": 45},
       "categories": ["action", "side-scrolling", "time-travel", "history", "qol"],
       "publish": "intro",
       "releases": [

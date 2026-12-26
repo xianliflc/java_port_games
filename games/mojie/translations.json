@@ -9,18 +9,18 @@
   },
   "INTRO.fr.md": {
     "from": "INTRO.en.md",
-    "sha256": "8dc922aa1ee7ccf9649730e298df6287c951f4095f59c1d99858ecd1726c47f4"
+    "sha256": "5a94d4c1eeaaeb8cef37ac8e25dd4ed1236c242bda922db60454b632979addd6"
   },
   "INTRO.zh-Hant.md": {
     "from": "INTRO.md",
-    "sha256": "aa0bbca6e1587daa270fba1dc61fa30e8ab925ab034fd44b4119e83c92be8cad"
+    "sha256": "b6bae9c14336d2d49198b30401c26b16a6fb3f16407da46d79f366a824d3cbc2"
   },
   "README.fr.md": {
     "from": "README.en.md",
-    "sha256": "8366c926e8fae858d07a2cbbbc1cbe76b176c86badaba562f018a97909807199"
+    "sha256": "2ee907b1e79630f8df21b37a0e71391766fe195f2e9038ac5a3f811a824efd8b"
   },
   "README.zh-Hant.md": {
     "from": "README.md",
-    "sha256": "9c604f852dc95a0c7abae2c224e49a55a328743c8fe057f024f772fcdc1df6dd"
+    "sha256": "89592897922eee58f7d9832614178bf5fda5e5d9d8a002d0ef2fc9428487d4aa"
   }
 }

@@ -6,7 +6,7 @@ This is an unofficial port. It has no connection with the original developer or 
 
 The English title and names are translations. All text in the game is Chinese.
 
-Version: 0.1.18
+Version: 0.1.19
 
 Port status: preview, porting in progress.
 
@@ -56,12 +56,21 @@ In story scenes, widescreen and HD also show only the original picture size, wit
 
 - Web version: if you turn the phone or change the window size while the game runs, some touch buttons can go off the screen. Save first. Then reload the page. This problem was seen only in a simulation on a computer.
 - Phone browser: it is possible that the system keyboard does not show when you name the hero. You can keep the default name. This was not tried on a real phone.
-- Android version: after you press a volume key or the back key, the settings page can show an extra "按键设置……" (Key settings) button. The Android version stays in portrait.
+- Android version: after you press some media keys on a headset, the settings page can still show an extra "按键设置……" (Key settings) button.
+- Android version: the touch buttons do not vibrate. The vibration switch has no effect.
+- Phones: a notch or the gesture bar can cover the top and bottom of the settings, key, save, and about pages.
+- Web version on iPad: after you set "触屏操作" (Touch controls) to "关" (Off), it is possible that you cannot open the settings page.
+- The four problems above were not tried on a real device.
+- The Android version stays in portrait.
 - In chapter 30 you must carry three collection items, and the bag can be too small. First make the bag larger in the paid menu (free in this version).
 - One late exit leads to a map that you cannot leave. The original does this too. After you go in, the autosave is on that map. Load a manual slot. Save to a manual slot often.
 - In some story scenes, the picture stops if a monster blocks the way. The original does this too. Set "过场卡住时放行" (Let a blocked scene continue) to on in the settings page.
 
 ## Changelog
+
+### 0.1.19 (2026-12-25)
+- Fixed: in the Android version, a volume, mute, headset play, or back key made the "按键设置……" (Key settings) button show on the settings page.
+- Saves are compatible: not confirmed
 
 ### 0.1.18 (2026-12-25)
 - New widescreen and HD picture.

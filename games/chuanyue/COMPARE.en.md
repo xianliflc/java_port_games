@@ -8,7 +8,7 @@ This is an unofficial port, with no connection to the original developer or publ
 
 | Aspect | Original | Port | Change |
 |---|---|---|---|
-| Platforms | Java phones | Web, Windows, Linux, macOS. Only the web version was run. The Android package is not playable | New |
+| Platforms | Java phones | Web, Windows, Linux (x64, ARM64), macOS. Only the web version was run. The Android package is not playable | New |
 | Picture | 240×320 | The same resolution, enlarged by whole numbers | Same |
 | Text | Phone system font | Pixel font with different letter shapes | Changed |
 | Smoothness | Fixed steps, about 15 frames per second | The same steps | Same |
@@ -34,4 +34,4 @@ This version adds no levels, monsters, or equipment. It adds these functions.
 - You use one key to confirm and to attack.
 - A new game starts at chapter 2 (第二章). The original has two levels before it.
 - The opening scene has no snow, and the colors of the soldiers differ from the original.
-- Some attacks do not have all the effects of the original. One example is the dash scene of number key 1.
+- Some moves do not have all the effects of the original. For example, the ultimate attack has no black and red flash and no large picture.

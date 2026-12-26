@@ -11,7 +11,7 @@ Le titre et les noms français sont des traductions. Le titre original est 时�
 | Genre | Action à défilement horizontal |
 | Original | Jeu Java pour téléphone, écran 240×320, éditeur indiqué comme BJWX |
 | Langue du jeu | Chinois simplifié |
-| Version décrite | 0.13.33 |
+| Version décrite | 0.13.34 |
 | État d'avancement | **Version incomplète.** Vous pouvez jouer les 3 premiers niveaux d'une partie. La suite n'est pas encore là. Il n'y a pas de son. |
 
 Dans ce texte, « niveau 1 » désigne le premier niveau joué après le début d'une partie. Le jeu l'affiche comme le chapitre 2 (第二章).
@@ -24,6 +24,7 @@ Un accident avec un canon à ions à la vitesse de la lumière envoie Yunwu du X
 
 - Combats d'action en temps réel, vue de côté.
 - Ruée, enchaînements et attaques qui utilisent la jauge de rage.
+- Quand la jauge de renfort est pleine, la touche 1 appelle un clone qui combat.
 - Quand un général ennemi est étourdi, répondez avec les touches numériques pour un coup final.
 - Les niveaux ont des dialogues, des interrupteurs, des portails et des arènes.
 
@@ -42,7 +43,7 @@ L'original propose deux héros, plus de niveaux, des chemins multiples et plusie
 
 ## Plateformes
 
-Web, Windows, Linux et macOS. Utilisez un clavier.
+Web, Windows, Linux (x64 et ARM64) et macOS. Utilisez un clavier.
 Pour ce texte, nous n'avons exécuté que la version web. Les versions Windows, Linux et macOS ne sont pas testées sur du matériel réel.
 Le paquet contient aussi une version Android, mais vous ne pouvez pas vraiment y jouer pour l'instant.
 Il n'y a pas de version iOS.
