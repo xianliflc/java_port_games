@@ -1,0 +1,114 @@
+# Le Marteau du dieu de la guerre : le réveil des ténèbres
+
+[中文](README.md) · [Présentation](INTRO.fr.md) · [Original et portage](COMPARE.fr.md)
+
+Ceci est un portage non officiel. Il n'a aucun lien avec le développeur ou l'éditeur d'origine. Les droits sur l'original appartiennent à leurs détenteurs.
+
+Le titre et les noms français sont des traductions. Le texte du jeu est uniquement en chinois.
+
+Version : 0.1.13
+
+État du portage : aperçu, portage en cours.
+
+Le paquet de cette version sert uniquement à des tests locaux. Ne le distribuez pas.
+
+## Commandes
+
+| Action | Clavier | Manette | Tactile |
+|---|---|---|---|
+| Se déplacer | Flèches, W A S D, 2 4 6 8 | Croix, stick gauche | Croix directionnelle |
+| Attaquer, parler, valider | Espace, Z, J, Entrée, 5 | A (bouton du bas) | « 攻击 » (attaque) |
+| Ouvrir le menu du jeu | M | Start | « 菜单 » (menu) |
+| Retour, ouvrir ou fermer le menu, passer un dialogue | Échap, X, Retour arrière | B | « 返回 » (retour) |
+| Changer d'arme | L, 1 | X (bouton de gauche) | « 武器 » (arme) |
+| Utiliser la compétence | K, 3 | Y (bouton du haut) | « 技能 » (compétence) |
+| Objet rapide 7 | 7 | Gâchette haute gauche | « 7 » |
+| Objet rapide * | Q, * | Gâchette haute droite | « * » |
+| Objet rapide 0 | 0 | Clic du stick gauche | « 0 » |
+| Objet rapide 9 | 9 | Clic du stick droit | « 9 » |
+| Objet rapide # | E, # | Back / Select | « # » |
+| Vitesse (1× à 4×) | Tab | Gâchette droite | Bouton d'avance rapide |
+| Réglages du portage | F10 | Gâchette gauche | Icône en haut à droite |
+| Réglage des touches | F2 | Depuis les réglages | Depuis les réglages |
+| Liste des sauvegardes | F6 | Depuis les réglages | Depuis les réglages |
+| Plein écran | F11 | Aucune | Aucune |
+
+- Dans le menu du jeu, gauche et droite changent de page : état, sac, amélioration, quêtes, système.
+- Au démarrage, le jeu demande si vous voulez la musique. La touche de validation signifie oui, la touche retour signifie non.
+- Sur les écrans de logo, d'histoire et de pause, une touche quelconque fait continuer.
+- Vous pouvez changer les touches et les boutons sur la page de réglage des touches. Les deux gâchettes ne sont pas modifiables.
+
+## Page des réglages du portage
+
+Appuyez sur F10.
+
+| Élément | Contenu |
+|---|---|
+| Taille du texte | Texte des pages du portage : standard, grand, très grand |
+| Commandes tactiles | Automatique, activé, désactivé. Activé, la page propose aussi les touches virtuelles |
+| Vitesse de jeu | 1× à 4× |
+| Répétition des touches dans les menus | Désactivée par défaut |
+| Correctif du blocage au changement de carte | Activé par défaut |
+| Sauvegarde auto au changement de carte, sauvegarde auto périodique | Désactivées par défaut |
+| Son | Muet, volume de la musique |
+| Affichage | Mise à l'échelle, plein écran, écran large, texte net, textures haute définition |
+| Sauvegardes | Charger une partie. En jeu, sauvegarder. Importer une sauvegarde d'origine |
+| Réglage des touches | Clavier et manette |
+
+## Sauvegardes
+
+- Le point de sauvegarde de l'original fonctionne toujours. Allez à la statue du premier village et appuyez sur attaque. Le jeu sauvegarde dans l'emplacement 1 et remplace l'ancienne progression sans demander.
+- Le portage permet de sauvegarder à tout moment : F6, puis choisissez un emplacement. Pour remplacer une sauvegarde, appuyez une deuxième fois. Utilisez les emplacements 2 ou 3 pour les sauvegardes manuelles.
+- Vous ne pouvez pas sauvegarder pendant le prologue ni avant certains événements. La page indique la raison.
+- Pour charger, appuyez sur F6 et choisissez un emplacement.
+- Pour importer une sauvegarde d'origine, choisissez « 导入原版存档 » (importer une sauvegarde d'origine) sur la page des sauvegardes. Choisissez un emplacement, puis les trois fichiers en même temps. Leurs noms commencent par cat2, HeroBag et fast.
+
+## Problèmes connus
+
+- **Ne sauvegardez pas manuellement dans une scène avec un boss.** En chargeant cette sauvegarde, des portes fermées par l'histoire sont ouvertes. Vous pouvez alors manquer le boss et entrer dans une carte sans sortie.
+- **À un endroit vers la fin du jeu, vous ne pouvez pas sortir.** Sans jamais charger, les deux sorties d'une carte sont fermées (l'original aussi). Sauvegardez au point de sauvegarde de cette carte, chargez et continuez.
+- Web : si vous fermez ou rechargez la page juste après une sauvegarde, elle peut être perdue. Attendez quelques secondes avant de fermer la page.
+- Avec la sauvegarde automatique, après le chargement d'une sauvegarde manuelle, l'emplacement automatique peut être remplacé.
+- Après un chargement depuis « 存档…… » (sauvegardes) dans les réglages, la page reste ouverte. Appuyez sur F10 pour la fermer.
+- Sur la page des touches, le bouton « par défaut » d'une action peut retirer la dernière touche d'une autre. Utilisez « tout rétablir ».
+- Tactile : un bouton de la page des réglages ne réagit parfois pas. Touchez-le de nouveau.
+- Dans un navigateur de téléphone, ne désactivez pas les commandes tactiles. Les touches virtuelles et l'icône disparaissent. Sans clavier, vous ne pouvez plus revenir aux réglages.
+
+## Historique des versions
+
+### 0.1.13 (2026-12-25)
+- Nouveau réglage : textures haute définition, désactivé par défaut.
+- La position des touches tactiles de la version web est corrigée.
+- Compatibilité des sauvegardes : non confirmée
+
+### 0.1.12 (2026-12-24)
+- Nouvel affichage écran large et texte net.
+
+### 0.1.11 (2026-12-24)
+- Une touche quelconque ferme la pause, l'animation du logo et les pages d'histoire.
+- La version web se met en pause quand sa fenêtre perd le focus.
+
+### 0.1.8 à 0.1.10 (2026-12-24)
+- Les pages de menu tiennent à l'écran et fonctionnent avec une manette.
+- Nouvelle secousse d'écran.
+- La page des sauvegardes indique pourquoi la sauvegarde est impossible.
+- La touche qui reprend le jeu n'agit plus aussi dans le jeu.
+
+### 0.1.6 à 0.1.7 (2026-12-23 à 2026-12-24)
+- Nouveau rendu de la musique. Volumes séparés pour la musique et les effets.
+- Combats, dialogues, boutique et écrans ont passé les vérifications du portage.
+- Touches modifiables au clavier, à la manette et au tactile.
+- Import d'une sauvegarde du jeu d'origine.
+- L'ordre des fenêtres de la boutique est corrigé.
+
+### 0.1.5 (2026-12-22)
+- Un test automatique a joué de l'écran titre à la fin.
+- Des différences d'image avec l'original sont corrigées.
+- Les paquets contiennent le texte complet des licences tierces.
+
+### 0.1.0 à 0.1.4 (2026-12-21)
+- Premiers paquets. La version web d'abord, puis les autres plateformes et l'icône.
+
+## Licences tierces
+
+Godot (MIT), les polices Fusion Pixel et LXGW WenKai (SIL Open Font License 1.1) et la musique rendue avec la banque de sons GeneralUser GS. Les textes complets sont dans le paquet.

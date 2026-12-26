@@ -1,0 +1,215 @@
+// The header menus. A chosen language is remembered for the entry pages (lang.js).
+(function () {
+  var menus = Array.prototype.slice.call(document.querySelectorAll(".menu"));
+  document.querySelector(".lang-menu").addEventListener("click", function (event) {
+    var link = event.target.closest("a[data-lang]");
+    if (!link) return;
+    try { localStorage.setItem("ported-games-lang", link.getAttribute("data-lang")); } catch (error) { /* storage is off */ }
+  });
+  document.addEventListener("click", function (event) {
+    menus.forEach(function (menu) {
+      if (!menu.contains(event.target)) menu.open = false;
+    });
+  });
+  document.addEventListener("keydown", function (event) {
+    if (event.key !== "Escape") return;
+    menus.forEach(function (menu) {
+      if (!menu.open) return;
+      menu.open = false;
+      menu.querySelector("summary").focus();
+    });
+  });
+})();
+
+// Light or dark, and the accent colour. lang.js keeps and applies the choice.
+(function () {
+  var buttons = Array.prototype.slice.call(document.querySelectorAll("button[data-theme-key]"));
+  function mark() {
+    var theme = window.siteTheme.get();
+    buttons.forEach(function (button) {
+      var on = theme[button.getAttribute("data-theme-key")] === button.getAttribute("data-value");
+      button.setAttribute("aria-pressed", on ? "true" : "false");
+      button.classList.toggle("active", on);
+    });
+  }
+  buttons.forEach(function (button) {
+    button.addEventListener("click", function () {
+      window.siteTheme.set(button.getAttribute("data-theme-key"), button.getAttribute("data-value"));
+      mark();
+    });
+  });
+  window.addEventListener("pageshow", mark);
+  mark();
+})();
+
+// A long intro on a card is cut to some lines. The button shows the rest.
+(function () {
+  if (!window.ResizeObserver) {
+    Array.prototype.forEach.call(document.querySelectorAll(".clamp"), function (intro) {
+      intro.classList.remove("clamp");
+    });
+    return;
+  }
+  // The observer also runs when a filtered card becomes visible and when the width changes.
+  var observer = new ResizeObserver(function (entries) {
+    entries.forEach(function (entry) {
+      var intro = entry.target;
+      if (!intro.classList.contains("clamp") || !intro.clientHeight) return;
+      intro.nextElementSibling.hidden = intro.scrollHeight <= intro.clientHeight + 1;
+    });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll(".clamp"), function (intro) {
+    var button = intro.nextElementSibling;
+    button.addEventListener("click", function () {
+      var open = !intro.classList.toggle("clamp");
+      button.setAttribute("aria-expanded", open ? "true" : "false");
+      button.textContent = button.getAttribute(open ? "data-less" : "data-more");
+    });
+    observer.observe(intro);
+  });
+})();
+
+// "Back" returns to the list the reader came from, with its filters and scroll position.
+(function () {
+  var back = document.querySelector("a.back");
+  if (!back) return;
+  function path(address) {
+    return new URL(address, location.href).pathname.replace(/\/$/, "/index.html");
+  }
+  // Each jump to a section adds a history entry. The depth counts them.
+  var depth = (history.state && history.state.depth) || 0;
+  window.addEventListener("hashchange", function () {
+    if (history.state && history.state.depth !== undefined) depth = history.state.depth;
+    else history.replaceState({ depth: ++depth }, "");
+  });
+  history.replaceState({ depth: depth }, "");
+  back.addEventListener("click", function (event) {
+    if (event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    if (!document.referrer || path(document.referrer) !== path(back.href) || history.length <= depth + 1) return;
+    event.preventDefault();
+    history.go(-depth - 1);
+  });
+})();
+
+// Search and categories on the home page. Without JavaScript all games are listed.
+(function () {
+  var finder = document.querySelector(".finder");
+  if (!finder) return;
+
+  var input = finder.querySelector("input");
+  var chips = Array.prototype.slice.call(finder.querySelectorAll("button[data-group]"));
+  var cards = Array.prototype.slice.call(document.querySelectorAll(".cards > li"));
+  var count = finder.querySelector(".result span");
+  var clear = finder.querySelector(".clear");
+  var empty = finder.querySelector(".no-result");
+  var languages = Array.prototype.slice.call(document.querySelectorAll("a[data-lang]")).map(function (link) {
+    return { link: link, page: link.getAttribute("href") };
+  });
+  var chosen = {};
+
+  // The address holds the search, so a link or the other language keeps it.
+  var params = new URLSearchParams(location.search);
+  input.value = params.get("q") || "";
+  chips.forEach(function (chip) {
+    var group = chip.getAttribute("data-group");
+    if (params.get(group) === chip.getAttribute("data-value")) chosen[group] = params.get(group);
+  });
+
+  function apply() {
+    var words = input.value.toLowerCase().split(/\s+/).filter(Boolean);
+    var shown = 0;
+    cards.forEach(function (card) {
+      var text = card.getAttribute("data-search");
+      var visible = words.every(function (word) { return text.indexOf(word) !== -1; }) &&
+        Object.keys(chosen).every(function (group) {
+          return (card.getAttribute("data-" + group) || "").split(" ").indexOf(chosen[group]) !== -1;
+        });
+      card.hidden = !visible;
+      if (visible) shown += 1;
+    });
+
+    chips.forEach(function (chip) {
+      var on = chosen[chip.getAttribute("data-group")] === chip.getAttribute("data-value");
+      chip.setAttribute("aria-pressed", on ? "true" : "false");
+      chip.classList.toggle("active", on);
+    });
+
+    var next = new URLSearchParams();
+    if (input.value.trim()) next.set("q", input.value.trim());
+    Object.keys(chosen).forEach(function (group) { next.set(group, chosen[group]); });
+    var query = next.toString() ? "?" + next.toString() : "";
+    history.replaceState(null, "", location.pathname + query + location.hash);
+    languages.forEach(function (other) { other.link.setAttribute("href", other.page + query); });
+
+    count.textContent = finder.getAttribute("data-count").replace("{n}", shown);
+    clear.hidden = !query;
+    empty.hidden = shown > 0;
+  }
+
+  chips.forEach(function (chip) {
+    chip.addEventListener("click", function () {
+      var group = chip.getAttribute("data-group");
+      var value = chip.getAttribute("data-value");
+      if (chosen[group] === value) delete chosen[group];
+      else chosen[group] = value;
+      apply();
+    });
+  });
+
+  input.addEventListener("input", apply);
+  clear.addEventListener("click", function () {
+    input.value = "";
+    chosen = {};
+    apply();
+    input.focus();
+  });
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "/" && document.activeElement !== input) {
+      event.preventDefault();
+      input.focus();
+    }
+  });
+
+  finder.hidden = false;
+  apply();
+})();
+
+// Open a screenshot in a large view. Without JavaScript the link opens the picture file.
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll(".shots a"));
+  if (!links.length || !window.HTMLDialogElement) return;
+
+  var dialog = document.createElement("dialog");
+  dialog.className = "viewer";
+  dialog.innerHTML =
+    '<img alt=""><div><button data-step="-1">&#8249;</button>' +
+    '<button data-close>&#10005;</button><button data-step="1">&#8250;</button></div>';
+  document.body.appendChild(dialog);
+  var image = dialog.querySelector("img");
+  var current = 0;
+
+  function show(index) {
+    current = (index + links.length) % links.length;
+    image.src = links[current].href;
+    image.alt = links[current].querySelector("img").alt;
+  }
+
+  links.forEach(function (link, index) {
+    link.addEventListener("click", function (event) {
+      event.preventDefault();
+      show(index);
+      dialog.showModal();
+    });
+  });
+
+  dialog.addEventListener("click", function (event) {
+    var step = event.target.getAttribute("data-step");
+    if (step) show(current + Number(step));
+    else if (event.target === dialog || event.target.hasAttribute("data-close")) dialog.close();
+  });
+
+  dialog.addEventListener("keydown", function (event) {
+    if (event.key === "ArrowLeft") show(current - 1);
+    if (event.key === "ArrowRight") show(current + 1);
+  });
+})();

@@ -1,0 +1,41 @@
+# Le Marteau du dieu de la guerre : le réveil des ténèbres : présentation et caractéristiques
+
+[中文](INTRO.md) · [Commandes et notes](README.fr.md) · [Original et portage](COMPARE.fr.md)
+
+Ceci est un portage non officiel. Il n'a aucun lien avec le développeur ou l'éditeur d'origine.
+
+Le titre et les noms français sont des traductions. Le titre original est 战神之锤-黑暗复苏.
+
+| Élément | Contenu |
+|---|---|
+| Genre | Action-RPG |
+| Original | Jeu Java pour téléphone, écran 240×320, Dalian Sphinx Software (大连斯芬克斯), distribué par Sohu comme agent, 2009 |
+| Langue du jeu | Chinois simplifié |
+| Version décrite | 0.1.13 |
+| État d'avancement | Version en développement. Des tests automatiques ont joué de l'écran titre à la fin. Les essais dans une vraie fenêtre n'ont pas atteint la fin. |
+
+## À propos du jeu
+
+Sur le continent d'Aolun, les humains vivent à la surface et le peuple Yaxin vit sous terre. Le conflit commence quand les Yaxin montent à la surface. Leur corps est toxique, et le roi de Tana refuse de leur donner des terres. Le héros Kruze mène l'Ordre de la Lumière sacrée pour chasser les Yaxin.
+
+## Caractéristiques
+
+- Combats d'action en temps réel, vus de dessus.
+- Des appuis répétés sur la touche d'attaque enchaînent trois coups.
+- Vous pouvez changer d'arme et utiliser la compétence spéciale d'une arme.
+- 5 touches d'objets rapides.
+- Quêtes, sac, boutiques et amélioration de l'équipement.
+
+## Limites de cette version
+
+- Le jeu est encore en développement.
+- Deux situations vous empêchent de continuer. Pour les contourner, voir [Problèmes connus](README.fr.md#problèmes-connus).
+
+## Plateformes
+
+Web, Windows, Linux, macOS et Android.
+Les versions Windows et Linux ne sont pas testées sur du matériel réel.
+La version Android n'est testée que sur un émulateur, pas sur un vrai téléphone.
+Il n'y a pas de version iOS.
+
+Le paquet de cette version sert uniquement à des tests locaux. Aucune licence n'est déclarée pour les ressources d'origine.

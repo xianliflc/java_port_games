@@ -1,0 +1,112 @@
+{
+  "work_repo": "xianliflc/java_port_games",
+  "site": {"repo": "xianliflc/java_port_games", "branch": "master", "build": "actions"},
+  "donate": [],
+  "category_groups": {
+    "type": {"zh": "类型", "zh-Hant": "類型", "en": "Type", "fr": "Genre"},
+    "theme": {"zh": "题材", "zh-Hant": "題材", "en": "Theme", "fr": "Thème"},
+    "port": {"zh": "移植方式", "zh-Hant": "移植方式", "en": "Port type", "fr": "Type de portage"},
+    "language": {"zh": "游戏语言", "zh-Hant": "遊戲語言", "en": "Game language", "fr": "Langue du jeu"},
+    "status": {"zh": "移植状态", "zh-Hant": "移植狀態", "en": "Port status", "fr": "État du portage"}
+  },
+  "categories": {
+    "rpg": {"group": "type", "zh": "角色扮演", "zh-Hant": "角色扮演", "en": "RPG", "fr": "RPG"},
+    "action": {"group": "type", "zh": "动作", "zh-Hant": "動作", "en": "Action", "fr": "Action"},
+    "turn-based": {"group": "type", "zh": "回合制", "zh-Hant": "回合制", "en": "Turn-based", "fr": "Tour par tour"},
+    "side-scrolling": {"group": "type", "zh": "横版", "zh-Hant": "橫版", "en": "Side-scrolling", "fr": "Défilement horizontal"},
+    "time-travel": {"group": "theme", "zh": "穿越", "zh-Hant": "穿越", "en": "Time travel", "fr": "Voyage dans le temps"},
+    "history": {"group": "theme", "zh": "历史", "zh-Hant": "歷史", "en": "History", "fr": "Histoire"},
+    "fantasy": {"group": "theme", "zh": "奇幻", "zh-Hant": "奇幻", "en": "Fantasy", "fr": "Fantasy"},
+    "port-only": {"group": "port", "zh": "仅移植", "zh-Hant": "僅移植", "en": "Port only", "fr": "Portage seul"},
+    "hd": {"group": "port", "zh": "高清画面", "zh-Hant": "高清畫面", "en": "HD graphics", "fr": "Graphismes HD"},
+    "fixes": {"group": "port", "zh": "缺陷修复", "zh-Hant": "缺陷修復", "en": "Bug fixes", "fr": "Corrections"},
+    "qol": {"group": "port", "zh": "体验增强", "zh-Hant": "體驗增強", "en": "Quality of life", "fr": "Confort de jeu"},
+    "content": {"group": "port", "zh": "内容增加", "zh-Hant": "內容增加", "en": "Added content", "fr": "Contenu ajouté"}
+  },
+  "languages": {
+    "zh-Hans": {"zh": "简体中文", "zh-Hant": "簡體中文", "en": "Simplified Chinese", "fr": "Chinois simplifié"},
+    "en": {"zh": "English", "zh-Hant": "English", "en": "English", "fr": "Anglais"}
+  },
+  "games": [
+    {
+      "slug": "chutang",
+      "project": "project_1",
+      "title": "初唐风云录",
+      "title_hant": "初唐風雲錄",
+      "title_fr": "Chroniques du début des Tang",
+      "title_en": "Chronicles of the Early Tang",
+      "genre": "回合制 RPG",
+      "genre_hant": "回合制 RPG",
+      "genre_fr": "RPG au tour par tour",
+      "game_languages": ["zh-Hans", "en"],
+      "genre_en": "Turn-based RPG",
+      "status": "done",
+      "progress": {"version": "0.20.69", "done": 73, "total": 88, "required_open": 0},
+      "categories": ["rpg", "turn-based", "time-travel", "history", "hd", "fixes", "qol", "content"],
+      "publish": "intro",
+      "releases": [
+        {"version": "0.20.69", "build": 70, "source_hash": "8ad1742de89645ca", "tag": null, "repo": null, "date": "2026-12-25", "assets": {}, "withdrawn": null}
+      ]
+    },
+    {
+      "slug": "mojie",
+      "project": "project_2",
+      "title": "魔界战纪-魔女奇缘",
+      "title_hant": "魔界戰紀-魔女奇緣",
+      "title_fr": "Chronique du royaume démoniaque : le destin de la sorcière",
+      "title_en": "Demon Realm Chronicle: The Witch's Fate",
+      "genre": "动作 RPG",
+      "genre_hant": "動作 RPG",
+      "genre_fr": "Action-RPG",
+      "game_languages": ["zh-Hans"],
+      "genre_en": "Action RPG",
+      "status": "porting",
+      "progress": {"version": "0.1.17", "done": 35, "total": 88, "required_open": 28},
+      "categories": ["rpg", "action", "fantasy", "qol"],
+      "publish": "intro",
+      "releases": [
+        {"version": "0.1.17", "build": 18, "source_hash": "a398cdd460ffc304", "tag": null, "repo": null, "date": "2026-12-25", "assets": {}, "withdrawn": null}
+      ]
+    },
+    {
+      "slug": "zhanshen",
+      "project": "project_3",
+      "title": "战神之锤-黑暗复苏",
+      "title_hant": "戰神之錘-黑暗復甦",
+      "title_fr": "Le Marteau du dieu de la guerre : le réveil des ténèbres",
+      "title_en": "Hammer of the War God: Darkness Revived",
+      "genre": "动作 RPG",
+      "genre_hant": "動作 RPG",
+      "genre_fr": "Action-RPG",
+      "game_languages": ["zh-Hans"],
+      "genre_en": "Action RPG",
+      "status": "porting",
+      "progress": {"version": "0.1.13", "done": 43, "total": 85, "required_open": 21},
+      "categories": ["rpg", "action", "fantasy", "hd", "fixes", "qol"],
+      "publish": "intro",
+      "releases": [
+        {"version": "0.1.13", "build": 14, "source_hash": "ca2fe13ee444e366", "tag": null, "repo": null, "date": "2026-12-25", "assets": {}, "withdrawn": null}
+      ]
+    },
+    {
+      "slug": "chuanyue",
+      "project": "project_4",
+      "title": "时空英雄之穿越侠女传",
+      "title_hant": "時空英雄之穿越俠女傳",
+      "title_fr": "Héros du temps et de l'espace : la guerrière venue du futur",
+      "title_en": "Heroes of Time and Space: The Time-Traveling Swordswoman",
+      "genre": "横版动作",
+      "genre_hant": "橫版動作",
+      "genre_fr": "Action à défilement horizontal",
+      "game_languages": ["zh-Hans"],
+      "genre_en": "Side-scrolling action",
+      "status": "porting",
+      "progress": {"version": "0.13.31", "done": 15, "total": 87, "required_open": 46},
+      "categories": ["action", "side-scrolling", "time-travel", "history", "qol"],
+      "publish": "intro",
+      "releases": [
+        {"version": "0.13.31", "build": 61, "source_hash": "265493507b6caad4", "tag": null, "repo": null, "date": "2026-12-25", "assets": {}, "withdrawn": null}
+      ]
+    }
+  ]
+}

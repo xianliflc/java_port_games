@@ -1,0 +1,732 @@
+#!/usr/bin/env python3
+"""Render the game website from the templates/ folder next to this file. No network. Same input gives the same files.
+
+Usage:
+  build_site.py            write staging/site/ from approved content only
+  build_site.py --preview  write staging/site-preview/ from drafts; never push this folder
+
+Real mode takes the games at level "intro" or "public" that have a release that is not
+withdrawn. Text and pictures come from games/<slug>/published/. A "public" game also needs
+the web zip of that release in staging/<slug>/<version>/assets/. The release of an "intro" game
+has no assets.
+
+Category names, port status, game languages and donation channels come from games/registry.json.
+The site has four languages. A translated document must agree with its source (translations.py).
+
+Preview mode takes every registered game. Text comes from games/<slug>/, pictures from
+staging/<slug>/<version>/preview/, the browser version from staging/<slug>/<version>/raw/web/.
+"""
+
+from __future__ import annotations
+
+import argparse
+import hashlib
+import html
+import json
+import re
+import shutil
+import sys
+import urllib.parse
+import zipfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+TEMPLATES = Path(__file__).resolve().parent / "templates"
+LANGS = ("zh", "zh-Hant", "en", "fr")  # "zh" is Simplified Chinese
+FIELDS = {"zh": ("title", "genre"), "zh-Hant": ("title_hant", "genre_hant"),
+          "en": ("title_en", "genre_en"), "fr": ("title_fr", "genre_fr")}  # registry fields by language
+SOURCES = {"zh-Hant": "", "fr": ".en"}  # translated language: suffix of the source documents
+STATUSES = ("done", "porting")  # registry field "status", also the CSS class of the badge
+MODES = ("auto", "light", "dark")  # theme menu, read by lang.js
+COLORS = ("red", "blue", "green", "purple")  # accent colours, defined in style.css
+CHANGES = ("added", "improved", "fixed", "changed", "removed", "same", "missing")  # comparison of original and port
+PLATFORMS = {"windows": "Windows", "macos": "macOS", "linux": "Linux", "android": "Android APK"}
+
+
+def stop(message: str) -> None:
+    sys.exit(f"STOP: {message}")
+
+
+def fill(name: str, values: dict[str, str]) -> str:
+    def value(match: re.Match[str]) -> str:
+        key = match.group(1)
+        if key not in values:
+            stop(f"{name}: placeholder has no value: {key}")
+        return values[key]
+
+    return re.sub(r"\{\{([a-z_]+)\}\}", value, (TEMPLATES / name).read_text(encoding="utf-8"))
+
+
+def anchor(text: str) -> str:
+    """The id of a heading, as GitHub makes it."""
+    return re.sub(r"[^\w\- ]", "", text.lower()).strip().replace(" ", "-")
+
+
+def inline(text: str) -> str:
+    """Bold, code and links. A link to a section of the README stays on the page."""
+    out = html.escape(text, quote=False)
+    out = re.sub(r"`([^`]+)`", r"<code>\1</code>", out)
+    out = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", out)
+
+    def link(match: re.Match[str]) -> str:
+        label, target = match.group(1), match.group(2)
+        if target.startswith(("https://", "http://")):
+            return f'<a href="{target.replace(chr(34), "%22")}">{label}</a>'
+        section = re.match(r"(?:(?:README|INTRO|COMPARE)(?:\.(?:en|fr|zh-Hant))?\.md)?#(.+)", target)
+        if section:
+            return f'<a href="#{html.escape(anchor(urllib.parse.unquote(section.group(1))))}">{label}</a>'
+        return label
+
+    return re.sub(r"(?<!!)\[([^\]]+)\]\(([^)\s]+)\)", link, out)
+
+
+def plain(text: str) -> str:
+    return re.sub(r"\[([^\]]+)\]\([^)]*\)|\*\*|`", lambda m: m.group(1) or "", text)
+
+
+def blocks(text: str, source: Path) -> tuple[str, list[tuple]]:
+    """Read the Markdown that the game templates use. Return (title, blocks)."""
+    title, found = "", []
+    lines = text.splitlines()
+    index = 0
+    local_links = re.compile(r"(\[[^\]]+\]\([^):]+\.md\)(\s*·\s*)?)+")
+    special = re.compile(r"(#{1,3} |\||- |\d+\. |!\[)")
+    while index < len(lines):
+        line = lines[index].rstrip()
+        if not line or local_links.fullmatch(line):
+            index += 1
+            continue
+        if line.startswith(("```", "<", ">", "    ", "\t", "  - ")):
+            stop(f"{source.name} line {index + 1}: this Markdown is not supported: {line[:40]}")
+        heading = re.match(r"(#{1,3}) (.+)", line)
+        if heading:
+            level = len(heading.group(1))
+            if level == 1 and not title:
+                title = heading.group(2)
+            else:
+                found.append(("h", level, heading.group(2)))
+            index += 1
+        elif line.startswith("!["):
+            found.append(("image",))  # the gallery shows the pictures
+            index += 1
+        elif line.startswith("|"):
+            rows = []
+            while index < len(lines) and lines[index].startswith("|"):
+                cells = [c.strip() for c in lines[index].strip().strip("|").split("|")]
+                if not all(re.fullmatch(r":?-+:?", c) for c in cells):
+                    rows.append(cells)
+                index += 1
+            found.append(("table", rows))
+        elif re.match(r"(- |\d+\. )", line):
+            tag = "ul" if line.startswith("- ") else "ol"
+            marker = r"- " if tag == "ul" else r"\d+\. "
+            items = []
+            while index < len(lines) and re.match(marker, lines[index]):
+                items.append(re.sub("^" + marker, "", lines[index]))
+                index += 1
+            found.append((tag, items))
+        else:
+            paragraph = []
+            while index < len(lines) and lines[index].strip() and not special.match(lines[index]):
+                paragraph.append(lines[index].strip())
+                index += 1
+            found.append(("p", paragraph))
+    return title, found
+
+
+def page_body(documents: list[list[tuple]], words: dict) -> tuple[str, str, str]:
+    """Join the documents of one game. Return (body, table of contents, intro paragraphs).
+
+    The "about" section is the intro. The card and the top of the game page show it in full,
+    so the body and the table of contents do not repeat it.
+    """
+    body, contents, used, intro = [], [], set(), []
+    for number, document in enumerate(documents):
+        heading_now, skip = "", False  # the lines before the first section of each document
+        for block in document:
+            kind = block[0]
+            if kind == "h" and block[1] == 2:
+                heading_now, skip = block[2], block[2] == words["screenshots_section"]
+            if skip or kind == "image":
+                continue
+            if heading_now == words["about"]:
+                if kind == "p":
+                    intro.append(block[1])
+                elif not (kind == "h" and block[1] == 2):
+                    stop(f"the section \"{heading_now}\" must have paragraphs only")
+                continue
+            if kind == "h":
+                key = base = anchor(block[2])
+                count = 1
+                while key in used:
+                    count += 1
+                    key = f"{base}-{count}"
+                used.add(key)
+                body.append(f'<h{block[1]} id="{html.escape(key)}">{inline(block[2])}</h{block[1]}>')
+                if block[1] == 2:
+                    contents.append(f'<li class="nav-item"><a class="nav-link py-1 px-2" href="#{html.escape(key)}">'
+                                    f'{inline(block[2])}</a></li>')
+            elif kind == "p":
+                first = block[1][0]
+                # The top of the page already shows these two lines.
+                if not heading_now and (first.startswith((words["version_line"], words["status_line"], words["unofficial_prefix"]))):
+                    continue
+                body.append("<p>" + "<br>\n".join(inline(t) for t in block[1]) + "</p>")
+            elif kind == "table":
+                head, *rows = block[1]
+                if head == words["facts_header"] and number == 0:
+                    facts = [
+                        f'<div class="list-group-item"><div class="row gx-3"><dt class="col-sm-4 col-xl-3 fw-normal '
+                        f'text-body-secondary">{inline(r[0])}</dt><dd class="col-sm-8 col-xl-9 mb-0">{inline(r[1])}</dd>'
+                        f'</div></div>'
+                        for r in rows
+                    ]
+                    body.append('<dl class="facts list-group mb-3">\n' + "\n".join(facts) + "\n</dl>")
+                else:
+                    table = ["<thead><tr>" + "".join(f"<th>{inline(c)}</th>" for c in head) + "</tr></thead>"]
+                    table += ["<tr>" + "".join(f"<td>{inline(c)}</td>" for c in r) + "</tr>" for r in rows]
+                    body.append('<div class="table-responsive border rounded-3 mb-3">'
+                                '<table class="table table-hover align-top small mb-0">\n'
+                                + "\n".join(table) + "\n</table></div>")
+            else:
+                items = "\n".join(f"<li>{inline(item)}</li>" for item in block[1])
+                body.append(f"<{kind}>\n{items}\n</{kind}>")
+    return "\n".join(body), "\n".join(contents), intro
+
+
+def first_sentence(text: str) -> str:
+    match = re.match(r".+?(。|[.!?](?=\s|$))", text)
+    return match.group(0) if match else text
+
+
+def comparison(found: list[tuple], words: dict, source: Path) -> tuple[str, str, list[tuple]]:
+    """Take the first section of a comparison document. Return (card, contents entry, other blocks).
+
+    That section holds the table "original against port". Its last column is one of the change words.
+    """
+    starts = [i for i, block in enumerate(found) if block[0] == "h" and block[1] == 2]
+    if not starts:
+        stop(f"{source.name} has no section")
+    end = starts[1] if len(starts) > 1 else len(found)
+    heading, section, rest = found[starts[0]][2], found[starts[0] + 1:end], found[end:]
+    tables = [block[1] for block in section if block[0] == "table"]
+    if len(tables) != 1 or tables[0][0] != words["compare_header"] or any(b[0] not in ("p", "table") for b in section):
+        stop(f"{source.name}: the first section needs one table with the header {words['compare_header']}")
+    kinds = {words[f"change_{kind}"]: kind for kind in CHANGES}
+    rows, counts = [], dict.fromkeys(CHANGES, 0)
+    for row in tables[0][1:]:
+        if len(row) != 4 or row[3] not in kinds:
+            stop(f"{source.name}: the last column must be one of {', '.join(kinds)}: {row}")
+        kind = kinds[row[3]]
+        counts[kind] += 1
+        rows.append(f'<tr><th scope="row">{inline(row[0])}</th>'
+                    f'<td data-label="{html.escape(words["compare_header"][1])}">{inline(row[1])}</td>'
+                    f'<td data-label="{html.escape(words["compare_header"][2])}">{inline(row[2])}</td>'
+                    f'<td class="change-cell"><span class="change kind-{kind}">{html.escape(row[3])}</span></td></tr>')
+    total = len(rows)
+    bar = "".join(
+        f'<div class="progress" role="progressbar" aria-label="{html.escape(words[f"change_{k}"])}" aria-valuenow="{n}" '
+        f'aria-valuemin="0" aria-valuemax="{total}" style="width: {100 * n / total:.2f}%">'
+        f'<div class="progress-bar kind-{k}"></div></div>' for k, n in counts.items() if n)
+    legend = "".join(
+        f'<li class="list-inline-item"><span class="key kind-{k}"></span> {html.escape(words[f"change_{k}"])} '
+        f'<strong>{n}</strong></li>' for k, n in counts.items() if n)
+    head = "".join(f'<th scope="col">{html.escape(c)}</th>' for c in words["compare_header"])
+    notes = "".join("<p class=\"small text-body-secondary mt-3 mb-0\">" + "<br>\n".join(inline(t) for t in block[1])
+                    + "</p>" for block in section if block[0] == "p")
+    key = html.escape(anchor(heading))
+    card = (f'<section class="compare card border-0 shadow-sm mt-4" aria-labelledby="{key}">\n'
+            f'<div class="card-body p-3 p-md-4">\n<h2 class="h4" id="{key}">{inline(heading)}</h2>\n'
+            f'<div class="progress-stacked my-3">{bar}</div>\n<ul class="list-inline small">{legend}</ul>\n'
+            f'<table class="table align-top small mb-0">\n<thead><tr>{head}</tr></thead>\n<tbody>\n'
+            + "\n".join(rows) + f"\n</tbody>\n</table>\n{notes}\n</div>\n</section>")
+    entry = f'<li class="nav-item"><a class="nav-link py-1 px-2" href="#{key}">{inline(heading)}</a></li>'
+    return card, entry, rest
+
+
+def progress_of(game: dict, version: str) -> tuple[int, int, int]:
+    """(done, total, required open) of the shown version. It must agree with the port status."""
+    found = game.get("progress") or {}
+    done, total, required = (found.get(key) for key in ("done", "total", "required_open"))
+    if not (all(isinstance(n, int) for n in (done, total, required)) and 0 <= done <= total and total
+            and 0 <= required <= total - done):
+        stop(f"{game['slug']}: registry field \"progress\" needs done, total and required_open; see scan.py")
+    if found.get("version") != version:
+        stop(f"{game['slug']}: registry \"progress\" is for version {found.get('version')}, the page shows {version}")
+    if (game["status"] == "done") != (required == 0):
+        stop(f"{game['slug']}: registry \"status\" {game['status']} does not agree with {required} required items open")
+    return done, total, required
+
+
+def progress_bar(done: int, total: int, required: int, name: str) -> str:
+    kind = "bg-success" if required == 0 else "bg-warning"
+    return (f'<div class="progress" role="progressbar" aria-label="{html.escape(name)}" aria-valuenow="{done}" '
+            f'aria-valuemin="0" aria-valuemax="{total}"><div class="progress-bar {kind}" '
+            f'style="width: {100 * done / total:.2f}%"></div></div>')
+
+
+def tags(keys: dict, config: dict, strings: dict, lang: str, href: str | None) -> str:
+    """The category tags of one game: links to the filtered list, or plain tags for a card."""
+    out = []
+    for group, values in keys.items():
+        if group in ("language", "status"):
+            continue
+        extra = " tag-port" if group == "port" else ""
+        for key in values:
+            text = html.escape(label(config, strings, group, key, lang))
+            if href:
+                out.append(f'<a class="badge rounded-pill border text-body fw-normal text-decoration-none{extra}" '
+                           f'href="{href}?{group}={key}">{text}</a>')
+            else:
+                out.append(f'<span class="badge rounded-pill border text-body-secondary fw-normal{extra}">{text}</span>')
+    return "\n".join(out)
+
+
+def required_text(required: int, words: dict) -> str:
+    return words["required_done"] if required == 0 else words["required_open"].replace("{count}", str(required))
+
+
+def dashboard(entries: list[dict], words: dict) -> str:
+    """The state of all shown ports: totals, then one progress bar per game."""
+    if not entries:
+        return ""
+    totals = [
+        (words["stat_games"], len(entries)),
+        (words["status_done"], sum(e["status"] == "done" for e in entries)),
+        (words["stat_porting"], sum(e["status"] == "porting" for e in entries)),
+        (words["stat_content"], sum(e["content"] for e in entries)),
+    ]
+    stats = "\n".join(f'<div class="col"><div class="stat"><dt>{html.escape(name)}</dt><dd>{number}</dd></div></div>'
+                      for name, number in totals)
+    rows = "\n".join(
+        f'<li class="col"><div class="d-flex justify-content-between align-items-baseline gap-2 small">'
+        f'<a class="fw-semibold" href="{e["href"]}">{html.escape(e["name"])}</a>'
+        f'<span class="text-nowrap text-body-secondary">{e["done"]} / {e["total"]}</span></div>\n'
+        f'{progress_bar(e["done"], e["total"], e["required"], e["name"])}'
+        f'<div class="small text-body-secondary mt-1">{required_text(e["required"], words)}</div></li>' for e in entries)
+    return fill("dashboard.html", {
+        "heading": words["dashboard_heading"], "stats": stats, "rows": rows,
+        "note": words["progress_note"],
+    })
+
+
+def latest_release(game: dict) -> dict | None:
+    live = [r for r in game["releases"] if not r.get("withdrawn")]
+    return live[-1] if live else None
+
+
+def preview_version(slug: str) -> str:
+    base = ROOT / "staging" / slug
+    found = [p.parent.name for p in base.glob("*/snapshot.json")]
+    if not found:
+        stop(f"{slug}: no snapshot; run snapshot.py {slug}")
+    return max(found, key=lambda v: [int(n) for n in re.findall(r"\d+", v)])
+
+
+def unpack(archive: Path, expected: str, target: Path) -> None:
+    if not archive.is_file():
+        stop(f"missing {archive.relative_to(ROOT)}; get it with gh release download")
+    if hashlib.sha256(archive.read_bytes()).hexdigest() != expected:
+        stop(f"sha256 of {archive.name} differs from the registry")
+    with zipfile.ZipFile(archive) as zipped:
+        zipped.extractall(target)
+    if not (target / "index.html").is_file():
+        stop(f"{archive.name} has no index.html at its top level")
+
+
+def pictures(source: Path, target: Path, languages: list[str], slug: str) -> tuple[list[str], dict[str, str]]:
+    """Copy the screenshots. Return the file names and the folder of each game language.
+
+    The folder of the first game language is the root. Each other language has a sub-folder with the
+    same file names: the same name means the same scene.
+    """
+    names = sorted(p.name for p in source.glob("*.png")) if source.is_dir() else []
+    folders = {code: "" if code == languages[0] else f"{code}/" for code in languages}
+    for code, folder in folders.items():
+        found = sorted(p.name for p in (source / folder).glob("*.png"))
+        if found != names:
+            stop(f"{slug}: the screenshots for {code} must have the same file names as the others: {names}")
+        if names:
+            (target / folder).mkdir(parents=True, exist_ok=True)
+            for name in names:
+                shutil.copyfile(source / folder / name, target / folder / name)
+    return names, folders
+
+
+def picture_language(languages: list[str], site_lang: str) -> str:
+    """The game language of the screenshots on a page in one site language."""
+    if site_lang.startswith("zh"):
+        choices = ["zh-Hant" if site_lang == "zh-Hant" else "zh-Hans", "zh-Hans", "zh-Hant"]
+    else:
+        choices = [site_lang, "en"]
+    return next((code for code in choices if code in languages), languages[0])
+
+
+def actions(game: dict, release: dict | None, assets: list[str], preview: bool, has_play: bool, words: dict) -> str:
+    items = []
+    if has_play:
+        items.append(f'<a class="btn btn-primary" href="play/index.html">&#9654; {words["play"]}</a>')
+    offered = []
+    for name in assets:
+        platform = name.rsplit("-", 1)[-1].split(".")[0]
+        if platform in PLATFORMS:
+            offered.append((list(PLATFORMS).index(platform), PLATFORMS[platform], name))
+    if preview and offered:
+        items.append(f'<small class="w-100 text-body-secondary">{words["download_note"]}</small>')
+        items += [f'<span class="btn btn-outline-secondary disabled">{label}</span>' for _, label, _ in sorted(offered)]
+    elif not preview and game["publish"] == "public" and release and offered:
+        base = f'https://github.com/{release["repo"]}/releases/download/{release["tag"]}'
+        items += [f'<a class="btn btn-outline-secondary" href="{base}/{name}">{label}</a>' for _, label, name in sorted(offered)]
+        if "SHA256SUMS.txt" in release["assets"]:
+            items.append(f'<small class="w-100"><a href="{base}/SHA256SUMS.txt">{words["checksums"]}</a></small>')
+    if not items:
+        return f'<p class="alert alert-secondary d-inline-block py-2 px-3 mb-0">{words["no_download"]}</p>'
+    return '<div class="d-flex flex-wrap align-items-center gap-2">\n' + "\n".join(items) + "\n</div>"
+
+
+def game_keys(game: dict, config: dict) -> dict[str, list[str]]:
+    """The categories of one game by group, in the order of the registry."""
+    chosen = game.get("categories") or []
+    unknown = [key for key in chosen if key not in config["categories"]]
+    if unknown or not chosen:
+        stop(f"{game['slug']}: registry field \"categories\" is empty or has unknown keys {unknown}")
+    keys: dict[str, list[str]] = {group: [] for group in config["groups"]}
+    for key, category in config["categories"].items():
+        if key in chosen:
+            keys[category["group"]].append(key)
+    spoken = game.get("game_languages") or []
+    if not spoken or any(code not in config["languages"] for code in spoken):
+        stop(f"{game['slug']}: registry field \"game_languages\" is empty or has unknown codes {spoken}")
+    keys["language"] = spoken
+    keys["status"] = [game["status"]]
+    return keys
+
+
+def category_config(registry: dict) -> dict:
+    """Category, group and game language names. Each one needs a name in every site language."""
+    config = {"groups": registry["category_groups"], "categories": registry["categories"],
+              "languages": registry["languages"]}
+    for kind, entries in config.items():
+        for key, entry in entries.items():
+            missing = [lang for lang in LANGS if not entry.get(lang)]
+            if missing:
+                stop(f"registry {kind} \"{key}\" has no name for: {', '.join(missing)}")
+    for group in ("language", "status"):
+        if group not in config["groups"]:
+            stop(f"registry category_groups has no \"{group}\" group")
+    return config
+
+
+def label(config: dict, strings: dict, group: str, key: str, lang: str) -> str:
+    """The name of one filter value in one site language."""
+    if group == "status":
+        return strings[lang][f"status_{key}"]
+    return config["languages" if group == "language" else "categories"][key][lang]
+
+
+def search_text(game: dict, keys: dict, config: dict, strings: dict, documents: list[str]) -> str:
+    """Titles and names in every language, so a Chinese title also works on the French page."""
+    words = [game["slug"]] + [game[FIELDS[lang][0]] for lang in LANGS]
+    for group, values in keys.items():
+        words += [label(config, strings, group, key, lang) for key in values for lang in LANGS]
+    words += [plain(line) for text in documents for line in text.splitlines()
+              if line and not line.startswith(("[", "<", "#"))]
+    return " ".join(" ".join(words).replace("|", " ").replace("---", " ").split()).lower()
+
+
+def finder(shown: list[dict], config: dict, strings: dict, lang: str) -> str:
+    """The search box and one row of buttons for each group that the shown games use."""
+    words = strings[lang]
+    rows = []
+    for group, names in config["groups"].items():
+        if group == "status":
+            keys_of_group = list(STATUSES)
+        elif group == "language":
+            keys_of_group = list(config["languages"])
+        else:
+            keys_of_group = [key for key, c in config["categories"].items() if c["group"] == group]
+        buttons = []
+        for key in keys_of_group:
+            total = sum(key in keys[group] for keys in shown)
+            if total:
+                buttons.append(f'<button type="button" class="btn btn-sm btn-outline-secondary rounded-pill" '
+                               f'data-group="{group}" data-value="{key}" aria-pressed="false">'
+                               f'{html.escape(label(config, strings, group, key, lang))}'
+                               f'<span class="ms-1 opacity-75">{total}</span></button>')
+        if buttons:
+            rows.append(f'<fieldset class="filter">\n<legend>{names[lang]}</legend>\n'
+                        f'<div class="d-flex flex-wrap gap-2">\n' + "\n".join(buttons) + "\n</div>\n</fieldset>")
+    return fill("finder.html", {
+        "search_label": words["search_label"], "search_hint": words["search_hint"],
+        "count_text": words["count_text"], "clear_label": words["clear_label"],
+        "no_result": words["no_result"], "filters": "\n".join(rows),
+    })
+
+
+def check_translation(docs: Path, name: str, lang: str) -> None:
+    """Stop if the source of a translated document changed after the translation."""
+    target, source = f"{name}.{lang}.md", f"{name}{SOURCES[lang]}.md"
+    record = docs / "translations.json"
+    noted = json.loads(record.read_text(encoding="utf-8")).get(target, {}) if record.is_file() else {}
+    if noted.get("sha256") != hashlib.sha256((docs / source).read_bytes()).hexdigest():
+        how = "run translations.py hant" if lang == "zh-Hant" else "update the text, then run translations.py stamp"
+        stop(f"{(docs / target).relative_to(ROOT)} does not agree with {source}: {how}")
+
+
+def write(path: Path, text: str) -> None:
+    if str(Path.home()) in text:
+        stop(f"{path.name} would contain a local path")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(text, encoding="utf-8")
+
+
+def asset_version() -> str:
+    """Part of each asset address. A browser must not use a cached old stylesheet with a new page."""
+    files = [TEMPLATES / "style.css", TEMPLATES / "lang.js", TEMPLATES / "site.js",
+             TEMPLATES / "vendor" / "bootstrap" / "bootstrap.min.css"]
+    return hashlib.sha256(b"".join(f.read_bytes() for f in files)).hexdigest()[:10]
+
+
+def page(strings: dict, lang: str, preview: bool, *, root: str, base: str, title: str, description: str,
+         page_class: str, content: str) -> str:
+    """One page. "base" is the file name without the language: the other languages are its neighbours."""
+    words = strings[lang]
+    files = {code: f'{base}{strings[code]["suffix"]}.html' for code in LANGS}
+    return fill("page.html", {
+        "lang": words["html_lang"], "title": html.escape(title), "description": html.escape(description),
+        # The pages without a language suffix are the entry pages: they follow the reader's language.
+        "auto": "true" if not words["suffix"] else "false",
+        "alternates": "\n".join(f'<link rel="alternate" hreflang="{strings[c]["html_lang"]}" href="{files[c]}">'
+                                for c in LANGS),
+        "languages": "\n".join(
+            f'<li><a class="dropdown-item{" active" if c == lang else ""}" href="{files[c]}" '
+            f'data-lang="{strings[c]["html_lang"]}" lang="{strings[c]["html_lang"]}">{strings[c]["lang_name"]}</a></li>'
+            for c in LANGS),
+        "lang_name": words["lang_name"], "language_label": words["language_label"],
+        "root": root, "page_class": page_class, "content": content, "asset_version": asset_version(),
+        "banner": f'<div class="preview">{words["preview_banner"]}</div>\n' if preview else "",
+        "home_file": f'index{words["suffix"]}.html', "site_name": words["site_name"],
+        "donate_file": f'donate{words["suffix"]}.html', "donate_label": words["donate_label"],
+        "footer": words["footer"],
+        "theme_label": words["theme_label"], "mode_label": words["mode_label"], "color_label": words["color_label"],
+        "modes": "\n".join(
+            f'<li><button type="button" class="dropdown-item" data-theme-key="mode" data-value="{key}" '
+            f'aria-pressed="false">{words[f"mode_{key}"]}</button></li>' for key in MODES),
+        "colors": "\n".join(
+            f'<button type="button" class="swatch" data-theme-key="color" data-value="{key}" aria-pressed="false" '
+            f'title="{words[f"color_{key}"]}" aria-label="{words[f"color_{key}"]}"></button>' for key in COLORS),
+    })
+
+
+def donation(channels: list[dict], words: dict, lang: str, out: Path) -> str:
+    """The channels of the donation page. Only what the registry names; pictures from donate/."""
+    items = []
+    for channel in channels:
+        name, url, image = channel.get(lang), channel.get("url"), channel.get("image")
+        if not all(channel.get(code) for code in LANGS) or not (url or image):
+            stop(f"each donate channel needs a name for {', '.join(LANGS)}, and \"url\" or \"image\"")
+        parts = [f'<h2 class="h5">{html.escape(name)}</h2>']
+        if image:
+            source = (ROOT / image).resolve()
+            if source.parent != (ROOT / "donate").resolve() or not source.is_file():
+                stop(f"donate image must be a file in donate/: {image}")
+            (out / "donate").mkdir(exist_ok=True)
+            shutil.copyfile(source, out / "donate" / source.name)
+            parts.append(f'<img class="img-fluid rounded" src="donate/{html.escape(source.name)}" alt="{html.escape(name)}">')
+        if url:
+            if not url.startswith("https://"):
+                stop(f"donate url must start with https://: {url}")
+            parts.append(f'<a class="btn btn-primary" href="{html.escape(url)}" rel="noopener">'
+                         f'{html.escape(words["donate_open"])}</a>')
+        items.append('<div class="col"><div class="card h-100 shadow-sm border-0"><div class="card-body">'
+                     + "\n".join(parts) + "</div></div></div>")
+    if not items:
+        return f'<p class="alert alert-secondary">{words["donate_none"]}</p>'
+    return '<div class="row row-cols-1 row-cols-md-3 g-3 mb-4">\n' + "\n".join(items) + "\n</div>"
+
+
+def build(preview: bool) -> None:
+    registry = json.loads((ROOT / "games" / "registry.json").read_text(encoding="utf-8"))
+    strings = json.loads((TEMPLATES / "strings.json").read_text(encoding="utf-8"))
+    config = category_config(registry)
+    shown: list[dict] = []
+    out = ROOT / "staging" / ("site-preview" if preview else "site")
+    out.mkdir(parents=True, exist_ok=True)
+
+    # Only folders of registered games are removed, so .git and other files stay.
+    for game in registry["games"]:
+        shutil.rmtree(out / game["slug"], ignore_errors=True)
+    shutil.rmtree(out / "donate", ignore_errors=True)
+
+    cards: dict[str, list[str]] = {lang: [] for lang in LANGS}
+    overview: dict[str, list[dict]] = {lang: [] for lang in LANGS}
+    for game in registry["games"]:
+        slug = game["slug"]
+        release = latest_release(game)
+        if not preview and (game["publish"] not in ("intro", "public") or not release):
+            continue
+        if game.get("status") not in STATUSES:
+            stop(f"{slug}: registry field \"status\" must be one of {', '.join(STATUSES)}")
+        version = preview_version(slug) if preview else release["version"]
+        docs = ROOT / "games" / slug / ("" if preview else "published")
+        snapshot = ROOT / "staging" / slug / version
+        target = out / slug
+
+        keys = game_keys(game, config)
+        shown.append(keys)
+        done, total, required = progress_of(game, version)
+        shots, shot_folders = pictures(snapshot / "preview" if preview else docs / "screenshots",
+                                       target / "screenshots", game["game_languages"], slug)
+        has_play = False
+        if preview:
+            shutil.copytree(snapshot / "raw" / "web", target / "play")
+            has_play = True
+            assets = sorted(p.name for p in (snapshot / "assets").iterdir())
+        else:
+            assets = sorted(release["assets"])
+            if game["publish"] == "public":
+                name = f"{slug}-{version}-web.zip"
+                if name in release["assets"]:
+                    unpack(snapshot / "assets" / name, release["assets"][name], target / "play")
+                    has_play = True
+
+        for lang in LANGS:
+            words = strings[lang]
+            suffix = words["suffix"]
+            compared = (docs / "COMPARE.md").is_file()
+            if lang in SOURCES:
+                for document in ("INTRO", "README") + (("COMPARE",) if compared else ()):
+                    check_translation(docs, document, lang)
+            source = docs / f"INTRO{suffix}.md"
+            intro_name = source.name
+            if not source.is_file():
+                stop(f"{slug}: missing {source.relative_to(ROOT)}")
+            documents = [blocks(source.read_text(encoding="utf-8"), source)[1]]
+            compare_card, compare_entry = "", ""
+            if compared:
+                against = docs / f"COMPARE{suffix}.md"
+                if not against.is_file():
+                    stop(f"{slug}: missing {against.relative_to(ROOT)}")
+                compare_card, compare_entry, others = comparison(
+                    blocks(against.read_text(encoding="utf-8"), against)[1], words, against)
+                documents.append(others)
+            readme = docs / f"README{suffix}.md"
+            if readme.is_file():
+                documents.append(blocks(readme.read_text(encoding="utf-8"), readme)[1])
+            if game["status"] == "porting" and ("h", 2, words["changelog_section"]) not in documents[-1]:
+                stop(f"{slug}: a porting game needs the section \"{words['changelog_section']}\" in README{suffix}.md")
+            body, contents, intro = page_body(documents, words)
+            if not intro:
+                stop(f"{slug}: {intro_name} needs the section \"{words['about']}\"")
+            summary = first_sentence(plain(intro[0][0]))
+
+            title_field, genre_field = FIELDS[lang]
+            name = game[title_field]
+            # Simplified Chinese too: the names in the game are Chinese.
+            searchable = [(docs / f"INTRO{s}.md").read_text(encoding="utf-8") for s in sorted({"", suffix})]
+            found = search_text(game, keys, config, strings, searchable)
+            spoken = " · ".join(f'<span class="text-nowrap">{html.escape(config["languages"][code][lang])}</span>'
+                                for code in game["game_languages"])
+            badge = "text-bg-success" if game["status"] == "done" else "text-bg-warning"
+            values = {
+                "name": html.escape(name),
+                "genre": html.escape(game[genre_field]),
+                "game_languages": spoken,
+                "game_languages_label": words["game_languages_label"],
+                "version": html.escape(version),
+                "badge_class": badge,
+                "status_label": words[f"status_{game['status']}"],
+                "home_query": f"index{suffix}.html?status={game['status']}",
+                "intro": "\n".join("<p>" + " ".join(inline(t) for t in lines) + "</p>" for lines in intro),
+                "intro_text": html.escape(" ".join(plain(t) for lines in intro for t in lines)),
+                "more_label": words["more_label"],
+                "less_label": words["less_label"],
+                "search_text": html.escape(found),
+                "filter_data": " ".join(f'data-{group}="{" ".join(values)}"' for group, values in keys.items()),
+                "category_links": tags(keys, config, strings, lang, f"../index{suffix}.html"),
+                "category_tags": tags(keys, config, strings, lang, None),
+                "progress_label": words["progress_label"],
+                "progress_count": f"{done} / {total}",
+                "progress_bar": progress_bar(done, total, required, words["progress_label"]),
+                "progress_required": required_text(required, words),
+            }
+            overview[lang].append({
+                "name": name, "href": f"{slug}/index{suffix}.html", "status": game["status"],
+                "content": "content" in keys.get("port", []), "done": done, "total": total, "required": required,
+            })
+            pictured = "screenshots/" + shot_folders[picture_language(game["game_languages"], lang)]
+            gallery = ""
+            if shots:
+                figures = "\n".join(
+                    f'<li><a href="{pictured}{n}"><img src="{pictured}{n}" '
+                    f'alt="{html.escape(name)} {i}" loading="lazy"></a></li>'
+                    for i, n in enumerate(shots, 1)
+                )
+                gallery = f'<ul class="shots" aria-label="{words["screenshots_section"]}">\n{figures}\n</ul>'
+            backdrop = f'<img class="backdrop" src="{pictured}{shots[0]}" alt="">\n' if shots else ""
+            cover = f'<img class="cover" src="{pictured}{shots[0]}" alt="">' if shots else ""
+            content = fill("game.html", values | {
+                "backdrop": backdrop, "cover": cover, "gallery": gallery, "body": body,
+                "compare": compare_card, "toc": "\n".join(filter(None, (compare_entry, contents))),
+                "toc_label": words["toc"], "unofficial": words["unofficial"],
+                "language_note": (f'<p class="small text-body-secondary mb-0">{words["language_note"]}</p>'
+                                  if words["language_note"] else ""),
+                "actions": actions(game, release, assets, preview, has_play, words),
+                "back_href": f"../index{suffix}.html", "back_label": words["back_label"],
+            })
+            write(target / f"index{suffix}.html", page(
+                strings, lang, preview, root="../", base="index", title=name,
+                description=summary, page_class="game", content=content))
+            card_cover = f'<img src="{slug}/{pictured}{shots[0]}" alt="">' if shots else ""
+            cards[lang].append(fill("card.html", values | {"href": f"{slug}/index{suffix}.html", "cover": card_cover}))
+
+    for lang in LANGS:
+        words = strings[lang]
+        suffix = words["suffix"]
+        listing = ('<ul class="cards row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3 g-lg-4 list-unstyled">\n'
+                   + "".join(cards[lang]) + "</ul>" if cards[lang]
+                   else f'<p class="alert alert-secondary">{words["empty"]}</p>')
+        content = fill("home.html", {
+            "kicker": words["kicker"], "heading": words["home_heading"],
+            "intro": words["home_intro"], "listing": listing,
+            "dashboard": dashboard(overview[lang], words),
+            "finder": finder(shown, config, strings, lang) if shown else "",
+        })
+        write(out / f"index{suffix}.html", page(
+            strings, lang, preview, root="", base="index", title=words["site_name"],
+            description=words["home_intro"], page_class="home", content=content))
+        issues = f'https://github.com/{registry["site"]["repo"]}/issues'
+        content = fill("donate.html", {
+            "heading": words["donate_heading"], "intro": words["donate_intro"],
+            "back_href": f"index{suffix}.html", "back_label": words["back_label"],
+            "channels_heading": words["donate_channels_heading"],
+            "channels": donation(registry.get("donate", []), words, lang, out),
+            "work_heading": words["donate_work_heading"], "work": words["donate_work"],
+            "help_heading": words["donate_help_heading"], "help": words["donate_help"],
+            "issues_url": issues, "issues_label": words["donate_issues_label"],
+            "faq_heading": words["donate_faq_heading"],
+            "faq": "\n".join(f'<details class="faq">\n<summary>{q}</summary>\n<p>{a}</p>\n</details>'
+                             for q, a in words["donate_faq"]),
+            "unofficial": words["donate_unofficial"],
+        })
+        write(out / f"donate{suffix}.html", page(
+            strings, lang, preview, root="", base="donate",
+            title=words["donate_heading"], description=words["donate_intro"],
+            page_class="donate", content=content))
+
+    (out / "assets").mkdir(exist_ok=True)
+    for name in ("style.css", "site.js", "lang.js"):
+        shutil.copyfile(TEMPLATES / name, out / "assets" / name)
+    bootstrap = TEMPLATES / "vendor" / "bootstrap"
+    shutil.copyfile(bootstrap / "bootstrap.min.css", out / "assets" / "bootstrap.min.css")
+    shutil.copyfile(bootstrap / "LICENSE", out / "assets" / "bootstrap-LICENSE.txt")
+    for name in ("README.md", "README.en.md"):
+        shutil.copyfile(TEMPLATES / name, out / name)
+    (out / ".nojekyll").write_bytes(b"")
+    print(f"written: {out.relative_to(ROOT)} ({len(cards['zh'])} games)")
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("--preview", action="store_true")
+    build(parser.parse_args().preview)

@@ -1,0 +1,26 @@
+{
+  "COMPARE.fr.md": {
+    "from": "COMPARE.en.md",
+    "sha256": "97a5dcfca8d292fcbc0b651993a1cb7889bbb94fb2fa2f6ac89e9bd9c78bf127"
+  },
+  "COMPARE.zh-Hant.md": {
+    "from": "COMPARE.md",
+    "sha256": "641d01d5a923ab898adc68a7bb172effc6bb4fe7af32522dd324929d75a936fc"
+  },
+  "INTRO.fr.md": {
+    "from": "INTRO.en.md",
+    "sha256": "8dfc125014c80ea25be50a01672e9ea2648e5a86c2cd41e005ac7cc9711d2574"
+  },
+  "INTRO.zh-Hant.md": {
+    "from": "INTRO.md",
+    "sha256": "6126b7708a4183d31346d9c28c35385257504dde808b1daaf2de804e282fe637"
+  },
+  "README.fr.md": {
+    "from": "README.en.md",
+    "sha256": "4455b85bbd98dfdc06bcf241854f52b6e497d7de8f69ab8f4e492fdd312321dc"
+  },
+  "README.zh-Hant.md": {
+    "from": "README.md",
+    "sha256": "90d835d4dc9d72180d53b2e67153563b19660939cc44a36eccf181e4cbe6fcb5"
+  }
+}

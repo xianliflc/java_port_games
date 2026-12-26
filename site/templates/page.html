@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="{{lang}}" data-auto="{{auto}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23a8332a'/%3E%3Cpath d='M8 12h5V8h6v4h5v6h-5v6h-6v-6H8z' fill='%23fff'/%3E%3C/svg%3E">
+{{alternates}}
+<script src="{{root}}assets/lang.js?v={{asset_version}}"></script>
+<link rel="stylesheet" href="{{root}}assets/bootstrap.min.css?v={{asset_version}}">
+<link rel="stylesheet" href="{{root}}assets/style.css?v={{asset_version}}">
+<script src="{{root}}assets/site.js?v={{asset_version}}" defer></script>
+</head>
+<body class="{{page_class}} d-flex flex-column min-vh-100">
+{{banner}}<header class="site-nav navbar sticky-top border-bottom">
+<div class="container flex-nowrap gap-2 gap-sm-3">
+<a class="navbar-brand d-flex align-items-center gap-2 me-auto text-truncate" href="{{root}}{{home_file}}"><span class="mark" aria-hidden="true"></span>{{site_name}}</a>
+<a class="nav-link small text-nowrap" href="{{root}}{{donate_file}}">{{donate_label}}</a>
+<details class="menu theme-menu dropdown">
+<summary class="btn btn-sm btn-outline-secondary rounded-pill" aria-label="{{theme_label}}" title="{{theme_label}}"><span class="dot" aria-hidden="true"></span></summary>
+<div class="dropdown-menu shadow">
+<h2 class="dropdown-header">{{mode_label}}</h2>
+<ul class="list-unstyled mb-0">
+{{modes}}
+</ul>
+<h2 class="dropdown-header">{{color_label}}</h2>
+<div class="d-flex gap-2 px-3 pb-1">
+{{colors}}
+</div>
+</div>
+</details>
+<details class="menu lang-menu dropdown">
+<summary class="btn btn-sm btn-outline-secondary rounded-pill dropdown-toggle" aria-label="{{language_label}}">{{lang_name}}</summary>
+<ul class="dropdown-menu shadow">
+{{languages}}
+</ul>
+</details>
+</div>
+</header>
+<main class="container flex-grow-1 pb-5">
+{{content}}
+</main>
+<footer class="border-top py-4 small text-body-secondary">
+<div class="container">{{footer}}</div>
+</footer>
+</body>
+</html>

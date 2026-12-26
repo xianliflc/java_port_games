@@ -1,0 +1,14 @@
+<li class="col" {{filter_data}} data-search="{{search_text}}">
+<div class="card game-card h-100">
+<div class="ratio cover-ratio">{{cover}}</div>
+<div class="card-body">
+<span class="badge rounded-pill {{badge_class}}">{{status_label}}</span>
+<h2 class="card-title h5 mt-2 mb-1"><a class="stretched-link text-reset text-decoration-none" href="{{href}}">{{name}}</a></h2>
+<p class="small text-body-secondary mb-2">{{version}}</p>
+<p class="small mb-2"><span class="d-block text-body-secondary">{{game_languages_label}}</span> <span class="fw-semibold">{{game_languages}}</span></p>
+<div class="d-flex flex-wrap gap-1 mb-2">{{category_tags}}</div>
+<p class="intro clamp small mb-0">{{intro_text}}</p>
+<button type="button" class="more btn btn-link btn-sm p-0" aria-expanded="false" data-more="{{more_label}}" data-less="{{less_label}}" hidden>{{more_label}}</button>
+</div>
+</div>
+</li>
