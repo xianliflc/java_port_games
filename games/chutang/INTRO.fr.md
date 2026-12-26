@@ -11,8 +11,8 @@ Le titre original est 初唐风云录. Le titre français est une traduction.
 | Genre | RPG au tour par tour |
 | Original | Jeu Java pour téléphone, écran 240×320, publié par 家天下 (Jiatianxia) |
 | Langue du jeu | Chinois simplifié, anglais |
-| Version décrite | 0.20.70 |
-| État d'avancement | Le portage est terminé. Des tests automatiques ont joué de l'écran titre à la fin, mais avec une version plus ancienne et des valeurs d'équipe augmentées. Les tests complets n'ont pas été relancés pour la version 0.20.70. Aucun test sur un appareil réel n'est consigné. |
+| Version décrite | 0.20.71 |
+| État d'avancement | Le portage est terminé. Des tests automatiques ont joué de l'écran titre à la fin, mais avec une version plus ancienne et des valeurs d'équipe augmentées. La version 0.20.71 n'a pas de partie complète enregistrée. Aucun test sur un appareil réel n'est consigné. |
 
 ## À propos du jeu
 
@@ -26,9 +26,10 @@ Luo Fan et Li Yan voyagent du XXIe siècle à la dynastie Tang. L'armée Tang du
 
 ## Plateformes
 
-Web, Windows, Linux, macOS et Android.
+Web, Windows, Linux (x64 et ARM64), macOS et Android.
 
-- Les versions Windows et Linux n'ont jamais été lancées sur ces systèmes.
+- La version Windows n'a jamais été lancée sous Windows.
+- Personne n'a joué à la version Linux sur un bureau Linux.
 - La version Android n'est pas testée sur un appareil réel.
 - La version web a été vérifiée seulement dans Chrome sur un ordinateur. L'écran de téléphone et le tactile étaient simulés. Elle n'est pas testée sur un vrai téléphone, ni dans Safari ou Firefox.
 - Il n'y a pas de paquet iOS.

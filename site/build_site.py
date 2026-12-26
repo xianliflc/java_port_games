@@ -40,7 +40,8 @@ STATUSES = ("done", "porting")  # registry field "status", also the CSS class of
 MODES = ("auto", "light", "dark")  # theme menu, read by lang.js
 COLORS = ("red", "blue", "green", "purple")  # accent colours, defined in style.css
 CHANGES = ("added", "improved", "fixed", "changed", "removed", "same", "missing")  # comparison of original and port
-PLATFORMS = {"windows": "Windows", "macos": "macOS", "linux": "Linux", "android": "Android"}
+PLATFORMS = {"windows": "Windows", "macos": "macOS", "linux": "Linux x64", "linux_arm64": "Linux ARM64",
+             "android": "Android"}
 
 
 def stop(message: str) -> None:

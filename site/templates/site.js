@@ -111,7 +111,8 @@
   // An iPad says "Macintosh": the touch points tell them apart.
   var apple = /iPhone|iPad|iPod/.test(agent) || (/Macintosh/.test(agent) && navigator.maxTouchPoints > 1);
   var own = apple ? "ios" : /Android/.test(agent) ? "android" : /Windows/.test(agent) ? "windows"
-    : /Macintosh/.test(agent) ? "macos" : /Linux/.test(agent) ? "linux" : "";
+    : /Macintosh/.test(agent) ? "macos"
+    : /Linux/.test(agent) ? (/aarch64|arm64/i.test(agent) ? "linux_arm64" : "linux") : "";
 
   function choose(platform) {
     tabs.forEach(function (tab) {

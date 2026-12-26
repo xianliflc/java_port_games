@@ -6,7 +6,7 @@ This is an unofficial port. It has no connection with the original developer or 
 
 The original title is 初唐风云录. The English title is the one that the game shows in its English interface.
 
-Version: 0.20.70
+Version: 0.20.71
 
 ## Screenshots
 
@@ -36,7 +36,9 @@ You can change the keyboard keys and gamepad buttons in the settings. The gamepa
 
 You can also open the settings without F10. Select Settings in the title menu, or in the pause menu.
 
-The game starts in Chinese. To change to English, open the settings and set Language to English.
+On the first start, the game follows the system language. A Chinese system shows Chinese, and all other systems show English. A language that you select in the settings has priority.
+
+The title menu entry More Games opens the web page of this porting project.
 
 ## Download and install
 
@@ -47,12 +49,12 @@ Get the packages from the top of the game web page, or from the GitHub release p
 - Play in the browser. You do not install anything. The browser must support WebGL2. Sound starts after your first click.
 - Saves stay in this browser only. If you clear the browser data, you lose them. Another browser or device does not have them.
 - To back up a save, select Export save file on the load page. To put it back, select Import save file.
-- `chutang-0.20.70-web.zip` has the files of the web version. Put them on a static web server.
+- `chutang-0.20.71-web.zip` has the files of the web version. Put them on a static web server.
 - It was checked only in Chrome on a computer. It is not tested on a real phone, in Safari, or in Firefox.
 
 ### Windows
 
-1. Download `chutang-0.20.70-windows.zip` and unzip it.
+1. Download `chutang-0.20.71-windows.zip` and unzip it.
 2. Start `chutang.exe`.
 3. The program is not signed. If SmartScreen stops it, click More info, then Run anyway.
 
@@ -60,7 +62,7 @@ This version was never run on Windows.
 
 ### macOS
 
-1. Download `chutang-0.20.70-macos.zip` and unzip it.
+1. Download `chutang-0.20.71-macos.zip` and unzip it.
 2. Open the app.
 3. The app is not signed or notarized. If macOS blocks it, open System Settings, then Privacy & Security, then Open Anyway.
 
@@ -68,29 +70,40 @@ It works on Intel (macOS 10.13 or later) and Apple chips (macOS 11 or later). It
 
 ### Linux
 
-1. Download `chutang-0.20.70-linux.zip` and unzip it.
-2. Run `./chutang.x86_64`.
-3. The program is not signed. If it does not start, run `chmod +x chutang.x86_64` first.
+Select the package for your processor.
 
-There is only an x86_64 version. This version was never run on Linux.
+1. For x64 (Intel, AMD), download `chutang-0.20.71-linux.zip`. For ARM64, download `chutang-0.20.71-linux_arm64.zip`.
+2. Unzip it.
+3. Run `./chutang.x86_64`. For ARM64, run `./chutang.arm64`.
+4. The program is not signed. If it does not start, use `chmod +x` to make the file executable.
+
+Both versions started without a screen in a Linux container when the packages were made. No person played them on a Linux desktop. The ARM64 version was never run on a real ARM device.
 
 ### Android
 
-1. Download `chutang-0.20.70-android.apk`.
+1. Download `chutang-0.20.71-android.apk`.
 2. Allow apps from unknown sources when the system asks.
 3. Install it.
 
 It needs Android 7.0 or later. A debug key signs the package. If a later version has a new key, you must uninstall the old one first. That deletes your saves, so export them first.
 
-This version is not tested on a phone or an emulator.
+On an Android emulator, only the settings page, the start language, and More Games were tested. This version is not tested on a real device.
 
 ## Known problems
 
 - In the web version, Import Original Save cannot select a file on your computer. The window is larger than the screen. Press "Cancel" to close it.
 - In the web version, the picture stops after you select Quit Game. Reload the page to start again.
-- The full automated tests were not run for this version.
+- The full phone emulator tests were not run for this version.
 
 ## Changelog
+
+### 0.20.71 (2026-12-26)
+
+- On the first start, the game follows the system language: Chinese on a Chinese system, English on all others. A selected language has priority.
+- In the Chinese title menu, the sound settings entry now has the name Settings.
+- The title menu entry More Games opens the web page of this porting project.
+- There is a new Linux ARM64 version. The earlier Linux version is the x64 version.
+- Saves are compatible: not confirmed
 
 ### 0.20.70 (2026-12-25)
 

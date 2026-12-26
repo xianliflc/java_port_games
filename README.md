@@ -28,7 +28,7 @@ The website is in Simplified Chinese, Traditional Chinese, English, and French.
 - 原版和移植版的对比。
 - 操作说明和已知问题。
 
-《初唐风云录》可以在浏览器里玩，也可以下载 Windows、macOS、Linux 和 Android 版。其它三个游戏现在只有介绍。
+《初唐风云录》可以在浏览器里玩，也可以下载 Windows、macOS、Linux（x64 和 ARM64）和 Android 版。其它三个游戏现在只有介绍。
 
 ### 反馈问题
 
@@ -50,7 +50,7 @@ Each game page has these items:
 - A comparison of the original game and the port.
 - Controls and known problems.
 
-You can play *Chronicles of the Early Tang* in the browser. You can also download it for Windows, macOS, Linux, or Android. The other three games have only an introduction for now.
+You can play *Chronicles of the Early Tang* in the browser. You can also download it for Windows, macOS, Linux (x64 and ARM64), or Android. The other three games have only an introduction for now.
 
 ### Report a problem
 

@@ -8,20 +8,20 @@ This is an unofficial port, with no connection to the original developer or publ
 
 | Aspect | Original | Port | Change |
 |---|---|---|---|
-| Platforms | Java phones | Web, Windows, Linux, macOS, Android. The Windows, Linux, and Android versions are not tested on real devices | New |
+| Platforms | Java phones | Web, Windows, Linux (x64 and ARM64), macOS, Android. The Windows, Linux, and Android versions are not tested on real devices | New |
 | Picture modes | 240×320, portrait | Classic, widescreen, and high definition. Full screen and scaling | Better |
 | Art | Low-resolution pixel art | In high definition, an algorithm makes characters, portraits, and maps 4× larger. Text is sharper | Better |
 | Smoothness | Movement in fixed steps | The hero and the camera move more smoothly | Better |
 | Sound | MIDI music, no sound effects | The same tunes with a choice of sound sets. New sound effects and separate volumes | Better |
 | Controls | Phone keys | Keyboard, gamepad, and touch. You can change the keys and tap to walk. You can move the touch buttons and click the title menu | New |
 | Saves | 3 slots | Also autosave, small pictures, quick save, export, and import | Better |
-| Language | Simplified Chinese | Simplified Chinese and English. AI translated the English, and no person proofread it. Signs and flags in the scenes stay in Chinese | New |
+| Language | Simplified Chinese | Simplified Chinese and English. The first start follows the system language. AI translated the English, and no person proofread it. Signs and flags in the scenes stay in Chinese | New |
 | Speed and display settings | No speed-up | Up to 4× speed. Text size and contrast settings | New |
-| Payment and ads | Paid items by SMS, a trial limit, advertisement pages at start | Paid content is free. The trial limit, the advertisement pages, and the advertisement link are removed | Removed |
+| Payment and ads | Paid items by SMS, a trial limit, advertisement pages at start | Paid content is free. The trial limit, the advertisement pages, and the advertisement link are removed. The title menu entry More Games now opens the web page of the porting project | Removed |
 | Difficulty | Revival and instant victory cost money | The base numbers do not change. You can select revival, instant victory, level-ups, gold, and a higher level limit without payment | Changed |
 | Original bugs | Several bugs | Fixed, see the list below | Fixed |
 | New content | None | 12 content packs, all off by default | New |
-| Story | Full story | Full story with no paid part. Version 0.20.70 has no record of a full playthrough | Same |
+| Story | Full story | Full story with no paid part. Version 0.20.71 has no record of a full playthrough | Same |
 
 ## Added content
 

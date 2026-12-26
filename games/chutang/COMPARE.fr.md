@@ -8,20 +8,20 @@ Ceci est un portage non officiel, sans lien avec le développeur ou l'éditeur d
 
 | Aspect | Original | Portage | Changement |
 |---|---|---|---|
-| Plateformes | Téléphones Java | Web, Windows, Linux, macOS, Android. Les versions Windows, Linux et Android n'ont pas été testées sur des appareils réels | Nouveau |
+| Plateformes | Téléphones Java | Web, Windows, Linux (x64 et ARM64), macOS, Android. Les versions Windows, Linux et Android n'ont pas été testées sur des appareils réels | Nouveau |
 | Modes d'image | 240×320, vertical | Classique, écran large et haute définition. Plein écran et mise à l'échelle | Amélioré |
 | Graphismes | Pixel art en basse résolution | En haute définition, un algorithme agrandit 4 fois personnages, portraits et cartes. Le texte est plus net | Amélioré |
 | Fluidité | Mouvement par pas fixes | Le héros et la caméra se déplacent avec plus de fluidité | Amélioré |
 | Son | Musique MIDI, sans effets sonores | Les mêmes airs avec un choix de sonorités. Nouveaux effets et volumes séparés | Amélioré |
 | Commandes | Touches du téléphone | Clavier, manette et tactile. Touches modifiables et marche par pression. Boutons tactiles déplaçables, menu titre cliquable | Nouveau |
 | Sauvegardes | 3 emplacements | En plus : sauvegarde automatique, vignettes, sauvegarde rapide, export et import | Amélioré |
-| Langue | Chinois simplifié | Chinois simplifié et anglais. L'anglais est traduit par IA, sans relecture humaine. Les panneaux et drapeaux des décors restent en chinois | Nouveau |
+| Langue | Chinois simplifié | Chinois simplifié et anglais. Le premier démarrage suit la langue du système. L'anglais est traduit par IA, sans relecture humaine. Les panneaux et drapeaux des décors restent en chinois | Nouveau |
 | Vitesse et affichage | Pas d'accélération | Vitesse jusqu'à 4×. Réglages de taille du texte et de contraste | Nouveau |
-| Paiement et publicité | Achats par SMS, limite d'essai, pages de publicité au démarrage | Le contenu payant est gratuit. La limite d'essai, les pages et le lien de publicité sont retirés | Retiré |
+| Paiement et publicité | Achats par SMS, limite d'essai, pages de publicité au démarrage | Le contenu payant est gratuit. La limite d'essai, les pages et le lien de publicité sont retirés. L'entrée More Games du menu titre ouvre maintenant la page web du projet de portage | Retiré |
 | Difficulté | La résurrection et la victoire instantanée étaient payantes | Les valeurs de base ne changent pas. Résurrection, victoire instantanée, montée de niveau, or et niveau maximal plus élevé sont au choix, sans paiement | Modifié |
 | Bogues d'origine | Plusieurs bogues | Corrigés, voir la liste ci-dessous | Corrigé |
 | Nouveau contenu | Aucun | 12 packs de contenu, désactivés par défaut | Nouveau |
-| Histoire | Histoire complète | Histoire complète sans partie payante. La version 0.20.70 n'a pas de partie complète enregistrée | Identique |
+| Histoire | Histoire complète | Histoire complète sans partie payante. La version 0.20.71 n'a pas de partie complète enregistrée | Identique |
 
 ## Contenu ajouté
 

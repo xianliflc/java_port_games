@@ -11,8 +11,8 @@ The original title is 初唐风云录. The English title is the one that the gam
 | Genre | Turn-based RPG |
 | Original | Java phone game, 240×320 screen, published by 家天下 (Jiatianxia) |
 | Language in the game | Simplified Chinese, English |
-| Version described here | 0.20.70 |
-| Completeness | The port is complete. Automated tests played from the title screen to the ending, but they used an earlier version and increased the party values. The full tests were not run again for version 0.20.70. No record of a test on a real device. |
+| Version described here | 0.20.71 |
+| Completeness | The port is complete. Automated tests played from the title screen to the ending, but they used an earlier version and increased the party values. Version 0.20.71 has no record of a full playthrough. No record of a test on a real device. |
 
 ## About the game
 
@@ -26,9 +26,10 @@ Luo Fan and Li Yan travel from the 21st century to the Tang dynasty. The Tang ar
 
 ## Platforms
 
-Web, Windows, Linux, macOS, and Android.
+Web, Windows, Linux (x64 and ARM64), macOS, and Android.
 
-- The Windows and Linux versions were never run on those systems.
+- The Windows version was never run on Windows.
+- No person played the Linux version on a Linux desktop.
 - The Android version is not tested on a real device.
 - The web version was checked only in Chrome on a computer. The phone screen and touch were simulated. It is not tested on a real phone, in Safari, or in Firefox.
 - There is no iOS package.
