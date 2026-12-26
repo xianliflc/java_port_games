@@ -41,11 +41,12 @@
       "game_languages": ["zh-Hans", "en"],
       "genre_en": "Turn-based RPG",
       "status": "done",
-      "progress": {"version": "0.20.69", "done": 73, "total": 88, "required_open": 0},
+      "progress": {"version": "0.20.70", "done": 74, "total": 89, "required_open": 0},
       "categories": ["rpg", "turn-based", "time-travel", "history", "hd", "fixes", "qol", "content"],
       "publish": "public",
       "releases": [
-        {"version": "0.20.69", "build": 70, "source_hash": "8ad1742de89645ca", "tag": null, "repo": null, "date": "2026-12-25", "assets": {}, "withdrawn": null}
+        {"version": "0.20.69", "build": 70, "source_hash": "8ad1742de89645ca", "tag": null, "repo": null, "date": "2026-12-25", "assets": {}, "withdrawn": null},
+        {"version": "0.20.70", "build": 71, "source_hash": "5b99a2f15ccf90a7", "tag": "chutang-v0.20.70", "repo": "xianliflc/java_port_games", "date": "2026-12-25", "assets": {"SHA256SUMS.txt": "12001f7069684377404ebcea28c04c3a7531f154a017436e4a3b0abfa847f607", "chutang-0.20.70-android.apk": "3e2eb609f19da10b15e9c78760cab25823f337f732ed4da2537f014cc94abfc7", "chutang-0.20.70-linux.zip": "f919126c0bcc7d0dbca86bde454fb584272806e77200f8a3eed196f105251b7c", "chutang-0.20.70-macos.zip": "e6412fa28a67c51aa2c292abfc0004b3f382541cccd7de0166e378020573baa8", "chutang-0.20.70-web.zip": "1a7ee6e6d853fa70fc8fe1a8149b595e7893fd5169f551c885c940af3b5e8af0", "chutang-0.20.70-windows.zip": "c3210e040d65dab9ae4f2c1b9e4d8cf7db2c5e4a54eca85eea1de832739560ab"}, "withdrawn": null, "sizes": {"SHA256SUMS.txt": 462, "chutang-0.20.70-android.apk": 67021842, "chutang-0.20.70-linux.zip": 36139094, "chutang-0.20.70-macos.zip": 69835817, "chutang-0.20.70-web.zip": 19072996, "chutang-0.20.70-windows.zip": 45792090}}
       ]
     },
     {
@@ -61,11 +62,12 @@
       "game_languages": ["zh-Hans"],
       "genre_en": "Action RPG",
       "status": "porting",
-      "progress": {"version": "0.1.17", "done": 35, "total": 88, "required_open": 28},
-      "categories": ["rpg", "action", "fantasy", "qol"],
+      "progress": {"version": "0.1.18", "done": 53, "total": 86, "required_open": 15},
+      "categories": ["rpg", "action", "fantasy", "hd", "fixes", "qol"],
       "publish": "intro",
       "releases": [
-        {"version": "0.1.17", "build": 18, "source_hash": "a398cdd460ffc304", "tag": null, "repo": null, "date": "2026-12-25", "assets": {}, "withdrawn": null}
+        {"version": "0.1.17", "build": 18, "source_hash": "a398cdd460ffc304", "tag": null, "repo": null, "date": "2026-12-25", "assets": {}, "withdrawn": null},
+        {"version": "0.1.18", "build": 19, "source_hash": "b46ac4dc6a27d542", "tag": null, "repo": null, "date": "2026-12-25", "assets": {}, "withdrawn": null}
       ]
     },
     {
@@ -81,11 +83,12 @@
       "game_languages": ["zh-Hans"],
       "genre_en": "Action RPG",
       "status": "porting",
-      "progress": {"version": "0.1.13", "done": 43, "total": 85, "required_open": 21},
+      "progress": {"version": "0.1.14", "done": 50, "total": 85, "required_open": 17},
       "categories": ["rpg", "action", "fantasy", "hd", "fixes", "qol"],
       "publish": "intro",
       "releases": [
-        {"version": "0.1.13", "build": 14, "source_hash": "ca2fe13ee444e366", "tag": null, "repo": null, "date": "2026-12-25", "assets": {}, "withdrawn": null}
+        {"version": "0.1.13", "build": 14, "source_hash": "ca2fe13ee444e366", "tag": null, "repo": null, "date": "2026-12-25", "assets": {}, "withdrawn": null},
+        {"version": "0.1.14", "build": 15, "source_hash": "efa0e3f9cf44c3ee", "tag": null, "repo": null, "date": "2026-12-25", "assets": {}, "withdrawn": null}
       ]
     },
     {
@@ -101,11 +104,12 @@
       "game_languages": ["zh-Hans"],
       "genre_en": "Side-scrolling action",
       "status": "porting",
-      "progress": {"version": "0.13.31", "done": 15, "total": 87, "required_open": 46},
+      "progress": {"version": "0.13.33", "done": 16, "total": 87, "required_open": 45},
       "categories": ["action", "side-scrolling", "time-travel", "history", "qol"],
       "publish": "intro",
       "releases": [
-        {"version": "0.13.31", "build": 61, "source_hash": "265493507b6caad4", "tag": null, "repo": null, "date": "2026-12-25", "assets": {}, "withdrawn": null}
+        {"version": "0.13.31", "build": 61, "source_hash": "265493507b6caad4", "tag": null, "repo": null, "date": "2026-12-25", "assets": {}, "withdrawn": null},
+        {"version": "0.13.33", "build": 63, "source_hash": "3713e6a95911934a", "tag": null, "repo": null, "date": "2026-12-25", "assets": {}, "withdrawn": null}
       ]
     }
   ]

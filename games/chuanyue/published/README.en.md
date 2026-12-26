@@ -6,7 +6,7 @@ This is an unofficial port. It has no connection with the original developer or 
 
 The English title and names are translations. The original title is 时空英雄之穿越侠女传.
 
-Version: 0.13.31
+Version: 0.13.33
 
 Port status: preview, porting in progress.
 
@@ -28,11 +28,11 @@ At start, the game asks you a question about sound. This version has no sound.
 
 ## Known problems
 
-- Web version: if you reload the page a few seconds after you save, that save is lost. After you save, wait at least 10 seconds before you reload or close the page.
 - There is no sound.
-- You can play only to the middle of level 3. The generals in level 3 do not attack.
-- Some menu items show 尚未移植 ("not ported yet"). In the main menu, these are Help, Settings, and About.
-- In the menu before a level, hero selection (选择武将) and hero attributes (人物属性) show the same text.
+- You can complete only levels 1 to 3. The later levels are not ported yet.
+- Some menu items show 尚未移植 ("not ported yet"). In the main menu, these are Help and Settings.
+- In the menu before a level, hero selection (选择武将) and hero attributes (人物属性) also show 尚未移植.
+- When you select a new game (新的征途), the game says that it will clear all saves. The 3 manual slots stay.
 - In a level, Esc and the icons at the bottom of the screen do not open a menu.
 - The small picture of the autosave shows the menu before the level, not the battlefield.
 - A gamepad has no number keys, so it cannot do finishing moves or number-key attacks.
@@ -40,6 +40,14 @@ At start, the game asks you a question about sound. This version has no sound.
 - We ran only the web version. We did not test the Windows, Linux, macOS, and Android versions on real hardware.
 
 ## Changelog
+
+### 0.13.33 (2026-12-25)
+This part also has the changes of 0.13.32.
+- You can now complete level 3. The generals attack, and the exit works.
+- The generals, flying objects, portals, and rain of level 3 now match the original.
+- The hero movement was made again from the original. Portals, arenas, enemy walking, and ultimate attacks are closer to the original.
+- The About item (关于) in the main menu now opens. It has the full license texts.
+- Saves are compatible: not confirmed
 
 ### 0.13.31 (2026-12-25)
 - You can now go to level 3.
@@ -68,4 +76,4 @@ At start, the game asks you a question about sound. This version has no sound.
 
 ## Third-party licenses
 
-Godot (MIT), Fusion Pixel 12px pixel font (SIL OFL 1.1). The package of this version does not have the full license texts.
+Godot (MIT), Fusion Pixel 12px pixel font (SIL OFL 1.1). The full texts are in the package. You can read them on the About page (关于) in the game.

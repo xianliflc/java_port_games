@@ -11,8 +11,8 @@ The English title and names are translations. The original title is 战神之锤
 | Genre | Action RPG |
 | Original | Java phone game, 240×320 screen, Dalian Sphinx Software (大连斯芬克斯), distributed by Sohu as agent, 2009 |
 | Language in the game | Simplified Chinese |
-| Version described here | 0.1.13 |
-| Completeness | Version in development. Automated tests played from the title screen to the ending. Play tests in a real window did not reach the ending. |
+| Version described here | 0.1.14 |
+| Completeness | Version in development. Automated tests played from the title screen to the ending. There is no record of a complete playthrough by hand. |
 
 ## About the game
 
@@ -29,7 +29,7 @@ On the continent of Aolun, humans live on the ground and the Yaxin people live u
 ## Limits of this version
 
 - The game is still in development.
-- There are two situations in which you cannot continue. For the ways around them, see [Known problems](README.en.md#known-problems).
+- At the east exit of Ross village, the hero can walk off the map. Load a save to return. See [Known problems](README.en.md#known-problems).
 
 ## Platforms
 

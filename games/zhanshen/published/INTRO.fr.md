@@ -11,8 +11,8 @@ Le titre et les noms français sont des traductions. Le titre original est 战�
 | Genre | Action-RPG |
 | Original | Jeu Java pour téléphone, écran 240×320, Dalian Sphinx Software (大连斯芬克斯), distribué par Sohu comme agent, 2009 |
 | Langue du jeu | Chinois simplifié |
-| Version décrite | 0.1.13 |
-| État d'avancement | Version en développement. Des tests automatiques ont joué de l'écran titre à la fin. Les essais dans une vraie fenêtre n'ont pas atteint la fin. |
+| Version décrite | 0.1.14 |
+| État d'avancement | Version en développement. Des tests automatiques ont joué de l'écran titre à la fin. Aucune partie complète à la main n'est enregistrée. |
 
 ## À propos du jeu
 
@@ -29,7 +29,7 @@ Sur le continent d'Aolun, les humains vivent à la surface et le peuple Yaxin vi
 ## Limites de cette version
 
 - Le jeu est encore en développement.
-- Deux situations vous empêchent de continuer. Pour les contourner, voir [Problèmes connus](README.fr.md#problèmes-connus).
+- À la sortie est du village de Ross, le héros peut sortir de la carte. Chargez une sauvegarde pour revenir. Voir [Problèmes connus](README.fr.md#problèmes-connus).
 
 ## Plateformes
 
