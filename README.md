@@ -1,21 +1,26 @@
-# 移植游戏
+# 移植游戏 · Ported Java Phone Games
 
-这里收录老 Java 手机游戏的非官方移植版，让你在现在的设备上了解和重温这些游戏。
+这里收录老 Java (J2ME) 手机游戏的非官方移植版，让你在现在的设备上重温这些游戏。
 
-**网站：<https://xianliflc.github.io/java_port_games/>**
+Unofficial ports of old Java (J2ME) phone games, for the devices that you use today.
 
-[繁體中文](https://xianliflc.github.io/java_port_games/index.zh-Hant.html) ·
-[English](https://xianliflc.github.io/java_port_games/index.en.html) ·
-[Français](https://xianliflc.github.io/java_port_games/index.fr.html)
+**[中文](#中文) · [English](#english)**
 
-## 游戏
+**网站 / Website: <https://xianliflc.github.io/java_port_games/>**
 
-| 游戏 | 类型 | 状态 | 游戏内语言 |
+网站有简体中文、繁體中文、English 和 Français。
+The website is in Simplified Chinese, Traditional Chinese, English, and French.
+
+## 游戏 / Games
+
+| 游戏 / Game | 类型 / Genre | 状态 / Status | 游戏内语言 / Game language |
 |---|---|---|---|
-| [初唐风云录](https://xianliflc.github.io/java_port_games/chutang/index.html) | 回合制 RPG | 移植完成 | 简体中文、English |
-| [魔界战纪-魔女奇缘](https://xianliflc.github.io/java_port_games/mojie/index.html) | 动作 RPG | 移植中（预览版） | 简体中文 |
-| [战神之锤-黑暗复苏](https://xianliflc.github.io/java_port_games/zhanshen/index.html) | 动作 RPG | 移植中（预览版） | 简体中文 |
-| [时空英雄之穿越侠女传](https://xianliflc.github.io/java_port_games/chuanyue/index.html) | 横版动作 | 移植中（预览版） | 简体中文 |
+| [初唐风云录](https://xianliflc.github.io/java_port_games/chutang/)<br>[Chronicles of the Early Tang](https://xianliflc.github.io/java_port_games/chutang/index.en.html) | 回合制 RPG<br>Turn-based RPG | 移植完成<br>Port complete | 简体中文、English<br>Simplified Chinese, English |
+| [魔界战纪-魔女奇缘](https://xianliflc.github.io/java_port_games/mojie/)<br>[Demon Realm Chronicle: The Witch's Fate](https://xianliflc.github.io/java_port_games/mojie/index.en.html) | 动作 RPG<br>Action RPG | 移植中（预览版）<br>Preview, port in progress | 简体中文<br>Simplified Chinese |
+| [战神之锤-黑暗复苏](https://xianliflc.github.io/java_port_games/zhanshen/)<br>[Hammer of the War God: Darkness Revived](https://xianliflc.github.io/java_port_games/zhanshen/index.en.html) | 动作 RPG<br>Action RPG | 移植中（预览版）<br>Preview, port in progress | 简体中文<br>Simplified Chinese |
+| [时空英雄之穿越侠女传](https://xianliflc.github.io/java_port_games/chuanyue/)<br>[Heroes of Time and Space: The Time-Traveling Swordswoman](https://xianliflc.github.io/java_port_games/chuanyue/index.en.html) | 横版动作<br>Side-scrolling action | 移植中（预览版）<br>Preview, port in progress | 简体中文<br>Simplified Chinese |
+
+## 中文
 
 每个游戏页有下面的内容：
 
@@ -23,18 +28,38 @@
 - 原版和移植版的对比。
 - 操作说明和已知问题。
 
-《初唐风云录》可以下载和在线试玩。下载有 Windows、macOS、Linux 和 Android 版。其它三个游戏现在只有介绍。
+《初唐风云录》可以在浏览器里玩，也可以下载 Windows、macOS、Linux 和 Android 版。其它三个游戏现在只有介绍。
 
-## 反馈问题
+### 反馈问题
 
 如果你发现游戏或网站的问题，请[提一个 issue](https://github.com/xianliflc/java_port_games/issues)。翻译错误和原游戏的资料也欢迎告诉我们。
 
-## 捐款
+### 捐款
 
 捐款完全自愿，用来移植更多的游戏。说明见[捐款页](https://xianliflc.github.io/java_port_games/donate.html)。
 
-## 版权
+### 版权
 
-这些游戏是非官方移植，和原开发商、发行商无关。游戏素材的版权属于原权利人。
+这些游戏是非官方移植，和原开发商、发行商无关。游戏素材的版权属于原权利人。如果你是权利人并且要求下架，请提一个 issue。
 
-如果你是权利人并且要求下架，请提一个 issue。
+## English
+
+Each game page has these items:
+
+- An introduction and screenshots.
+- A comparison of the original game and the port.
+- Controls and known problems.
+
+You can play *Chronicles of the Early Tang* in the browser. You can also download it for Windows, macOS, Linux, or Android. The other three games have only an introduction for now.
+
+### Report a problem
+
+If you find a problem in a game or on the website, [open an issue](https://github.com/xianliflc/java_port_games/issues). We also welcome reports of translation errors and information about the original games.
+
+### Donate
+
+Donations are optional. They pay for the port of more games. See the [donation page](https://xianliflc.github.io/java_port_games/donate.en.html).
+
+### Copyright
+
+These games are unofficial ports. They have no connection with the original developers or publishers. The game assets belong to their owners. If you are a rights holder and want a game removed, open an issue.

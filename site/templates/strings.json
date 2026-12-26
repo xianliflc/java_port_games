@@ -1,5 +1,14 @@
 {
   "zh": {
+    "page_suffix": ".zh-Hans",
+    "home_title": "Java 手机游戏移植版（J2ME） | 移植游戏",
+    "game_title": "{name}：Java 手机游戏移植版 | 移植游戏",
+    "game_title_play": "{name}：Java 手机游戏移植版，在线试玩和下载 | 移植游戏",
+    "home_description": "老 Java（J2ME）手机游戏的非官方移植版。看介绍、截图和原版对比，部分游戏可以在浏览器里玩。",
+    "about_play": "非官方移植版，可以在浏览器里玩，也可以下载。",
+    "about_info": "非官方移植版：介绍、截图和原版对比。",
+    "switch_notice": "本页有简体中文版",
+    "close_label": "关闭",
     "html_lang": "zh-Hans",
     "suffix": "",
     "site_name": "移植游戏",
@@ -128,6 +137,15 @@
     "change_changed": "调整"
   },
   "zh-Hant": {
+    "page_suffix": ".zh-Hant",
+    "home_title": "Java 手機遊戲移植版（J2ME） | 移植遊戲",
+    "game_title": "{name}：Java 手機遊戲移植版 | 移植遊戲",
+    "game_title_play": "{name}：Java 手機遊戲移植版，線上試玩和下載 | 移植遊戲",
+    "home_description": "老 Java（J2ME）手機遊戲的非官方移植版。看介紹、截圖和原版對比，部分遊戲可以在瀏覽器裡玩。",
+    "about_play": "非官方移植版，可以在瀏覽器裡玩，也可以下載。",
+    "about_info": "非官方移植版：介紹、截圖和原版對比。",
+    "switch_notice": "本頁有繁體中文版",
+    "close_label": "關閉",
     "html_lang": "zh-Hant",
     "suffix": ".zh-Hant",
     "site_name": "移植遊戲",
@@ -256,6 +274,15 @@
     "change_changed": "調整"
   },
   "en": {
+    "page_suffix": ".en",
+    "home_title": "Java (J2ME) phone game ports | Ported games",
+    "game_title": "{name}: Java (J2ME) phone game port | Ported games",
+    "game_title_play": "{name}: Java phone game port, play online or download | Ported games",
+    "home_description": "Unofficial ports of old Java (J2ME) phone games. Compare them with the originals and play some in your browser.",
+    "about_play": "Unofficial port. Play it in your browser or download it.",
+    "about_info": "Unofficial port: description, screenshots, and comparison with the original.",
+    "switch_notice": "This page is also available in English",
+    "close_label": "Close",
     "html_lang": "en",
     "suffix": ".en",
     "site_name": "Ported games",
@@ -384,6 +411,15 @@
     "change_changed": "Changed"
   },
   "fr": {
+    "page_suffix": ".fr",
+    "home_title": "Portages de jeux mobiles Java (J2ME) | Jeux portés",
+    "game_title": "{name} : portage d'un jeu mobile Java (J2ME) | Jeux portés",
+    "game_title_play": "{name} : portage d'un jeu Java, à jouer en ligne ou télécharger | Jeux portés",
+    "home_description": "Portages non officiels d'anciens jeux mobiles Java (J2ME). Comparez-les aux originaux et jouez dans le navigateur.",
+    "about_play": "Portage non officiel, à jouer dans le navigateur ou à télécharger.",
+    "about_info": "Portage non officiel : présentation, captures d'écran et comparaison avec l'original.",
+    "switch_notice": "Cette page existe aussi en français",
+    "close_label": "Fermer",
     "html_lang": "fr",
     "suffix": ".fr",
     "lang_name": "Français",

@@ -533,18 +533,42 @@ def social(address: str, image: str) -> str:
     return "\n".join(tags)
 
 
-def page(strings: dict, lang: str, preview: bool, *, root: str, base: str, title: str, description: str,
-         page_class: str, content: str, address: str = "", image: str = "") -> str:
-    """One page. "base" is the file name without the language: the other languages are its neighbours."""
+def full_address(site_url: str, folder: str, name: str) -> str:
+    """The address of a page for search engines. A folder address stands for its index.html."""
+    if not site_url:
+        return name
+    return site_url + folder + ("" if name == "index.html" else name)
+
+
+def alternates(strings: dict, site_url: str, folder: str, base: str, own: str) -> str:
+    """The other languages of a page. "own" is the file name of a page that is not an entry page."""
+    links = []
+    for code in LANGS:
+        words = strings[code]
+        name = f'{base}{words["page_suffix"]}.html'
+        links.append(f'<link rel="alternate" hreflang="{words["html_lang"]}" href="{full_address(site_url, folder, name)}" '
+                     f'data-file="{name}" data-notice="{html.escape(words["switch_notice"])}" '
+                     f'data-dismiss="{html.escape(words["close_label"])}">')
+    links.append(f'<link rel="alternate" hreflang="x-default" href="{full_address(site_url, folder, base + ".html")}">')
+    if site_url and own:
+        links.append(f'<link rel="canonical" href="{full_address(site_url, folder, own)}">')
+    return "\n".join(links)
+
+
+def page(strings: dict, lang: str, preview: bool, *, entry: bool, root: str, folder: str, base: str, site_url: str,
+         title: str, description: str, page_class: str, content: str, image: str = "") -> str:
+    """One page. "base" is the file name without the language: the other languages are its neighbours.
+
+    An entry page has no language in its name. It moves the reader to their language.
+    """
     words = strings[lang]
-    files = {code: f'{base}{strings[code]["suffix"]}.html' for code in LANGS}
+    files = {code: f'{base}{strings[code]["page_suffix"]}.html' for code in LANGS}
+    name = f"{base}.html" if entry else files[lang]
     return fill("page.html", {
         "lang": words["html_lang"], "title": html.escape(title), "description": html.escape(description),
-        "social": social(address, image),
-        # The pages without a language suffix are the entry pages: they follow the reader's language.
-        "auto": "true" if not words["suffix"] else "false",
-        "alternates": "\n".join(f'<link rel="alternate" hreflang="{strings[c]["html_lang"]}" href="{files[c]}">'
-                                for c in LANGS),
+        "social": social(full_address(site_url, folder, name) if site_url else "", image),
+        "auto": "true" if entry else "false",
+        "alternates": alternates(strings, site_url, folder, base, "" if entry else name),
         "languages": "\n".join(
             f'<li><a class="dropdown-item{" active" if c == lang else ""}" href="{files[c]}" '
             f'data-lang="{strings[c]["html_lang"]}" lang="{strings[c]["html_lang"]}">{strings[c]["lang_name"]}</a></li>'
@@ -552,8 +576,8 @@ def page(strings: dict, lang: str, preview: bool, *, root: str, base: str, title
         "lang_name": words["lang_name"], "language_label": words["language_label"],
         "root": root, "page_class": page_class, "content": content, "asset_version": asset_version(),
         "banner": f'<div class="preview">{words["preview_banner"]}</div>\n' if preview else "",
-        "home_file": f'index{words["suffix"]}.html', "site_name": words["site_name"],
-        "donate_file": f'donate{words["suffix"]}.html', "donate_label": words["donate_label"],
+        "home_file": f'index{words["page_suffix"]}.html', "site_name": words["site_name"],
+        "donate_file": f'donate{words["page_suffix"]}.html', "donate_label": words["donate_label"],
         "footer": words["footer"],
         "theme_label": words["theme_label"], "mode_label": words["mode_label"], "color_label": words["color_label"],
         "modes": "\n".join(
@@ -563,6 +587,30 @@ def page(strings: dict, lang: str, preview: bool, *, root: str, base: str, title
             f'<button type="button" class="swatch" data-theme-key="color" data-value="{key}" aria-pressed="false" '
             f'title="{words[f"color_{key}"]}" aria-label="{words[f"color_{key}"]}"></button>' for key in COLORS),
     })
+
+
+def write_page(target: Path, strings: dict, lang: str, preview: bool, **options: str) -> None:
+    """Write the page of one language. Simplified Chinese is also written as the entry page."""
+    base = options["base"]
+    name = f'{base}{strings[lang]["page_suffix"]}.html'
+    write(target / name, page(strings, lang, preview, entry=False, **options))
+    if lang == "zh":
+        write(target / f"{base}.html", page(strings, lang, preview, entry=True, **options))
+
+
+def sitemap(strings: dict, site_url: str, pages: list[tuple[str, str]]) -> str:
+    """Every language of every page, each with the whole set of alternates. "pages" holds (folder, base)."""
+    entries = []
+    for folder, base in pages:
+        addresses = {strings[c]["html_lang"]: full_address(site_url, folder, f'{base}{strings[c]["page_suffix"]}.html')
+                     for c in LANGS}
+        links = addresses | {"x-default": full_address(site_url, folder, f"{base}.html")}
+        alternate = "".join(f'<xhtml:link rel="alternate" hreflang="{code}" href="{html.escape(address)}"/>'
+                            for code, address in links.items())
+        entries += [f"<url><loc>{html.escape(address)}</loc>{alternate}</url>" for address in addresses.values()]
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n'
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
+            + "\n".join(entries) + "\n</urlset>\n")
 
 
 def donation(channels: list[dict], words: dict, lang: str, out: Path) -> str:
@@ -609,6 +657,7 @@ def build(preview: bool) -> None:
     overview: dict[str, list[dict]] = {lang: [] for lang in LANGS}
     site_url = "" if preview else registry["site"].get("url", "")
     home_image: dict[str, str] = {}
+    pages = [("", "index"), ("", "donate")]
     for game in registry["games"]:
         slug = game["slug"]
         release = latest_release(game)
@@ -641,10 +690,11 @@ def build(preview: bool) -> None:
         offered = packages(assets) if preview or game["publish"] == "public" else []
         sizes = ({name: (snapshot / "assets" / name).stat().st_size for _, _, name in offered} if preview
                  else release.get("sizes", {}))
+        pages.append((f"{slug}/", "index"))
 
         for lang in LANGS:
             words = strings[lang]
-            suffix = words["suffix"]
+            suffix, page_suffix = words["suffix"], words["page_suffix"]
             compared = (docs / "COMPARE.md").is_file()
             if lang in SOURCES:
                 for document in ("INTRO", "README") + (("COMPARE",) if compared else ()):
@@ -696,14 +746,14 @@ def build(preview: bool) -> None:
                                  if not preview and (has_play or offered) else ""),
                 "badge_class": badge,
                 "status_label": words[f"status_{game['status']}"],
-                "home_query": f"index{suffix}.html?status={game['status']}",
+                "home_query": f"index{page_suffix}.html?status={game['status']}",
                 "intro": "\n".join("<p>" + " ".join(inline(t) for t in lines) + "</p>" for lines in intro),
                 "intro_text": html.escape(" ".join(plain(t) for lines in intro for t in lines)),
                 "more_label": words["more_label"],
                 "less_label": words["less_label"],
                 "search_text": html.escape(found),
                 "filter_data": " ".join(f'data-{group}="{" ".join(values)}"' for group, values in keys.items()),
-                "category_links": tags(keys, config, strings, lang, f"../index{suffix}.html"),
+                "category_links": tags(keys, config, strings, lang, f"../index{page_suffix}.html"),
                 "category_tags": tags(keys, config, strings, lang, None),
             }
             card_progress, game_progress = progress_blocks(done, total, required, words)
@@ -727,23 +777,24 @@ def build(preview: bool) -> None:
                                   if words["language_note"] else ""),
                 "actions": actions(release, offered, sizes, preview, has_play, install, words),
                 "progress": game_progress,
-                "back_href": f"../index{suffix}.html", "back_label": words["back_label"],
+                "back_href": f"../index{page_suffix}.html", "back_label": words["back_label"],
             })
             image = f"{site_url}{slug}/{pictured}{shots[0]}" if site_url and shots else ""
             home_image.setdefault(lang, image)
-            write(target / f"index{suffix}.html", page(
-                strings, lang, preview, root="../", base="index", title=name,
-                description=summary, page_class="game", content=content,
-                address=f"{site_url}{slug}/index{suffix}.html" if site_url else "", image=image))
+            title = words["game_title_play" if has_play and offered else "game_title"].replace("{name}", name)
+            about = words["about_play" if has_play and offered else "about_info"]
+            write_page(target, strings, lang, preview, root="../", folder=f"{slug}/", base="index", site_url=site_url,
+                       title=title, description=summary + ("" if lang.startswith("zh") else " ") + about,
+                       page_class="game", content=content, image=image)
             card_cover = f'<img src="{slug}/{pictured}{shots[0]}" alt="">' if shots else ""
             cards[lang].append(fill("card.html", values | {
-                "href": f"{slug}/index{suffix}.html", "cover": card_cover, "progress": card_progress,
+                "href": f"{slug}/index{page_suffix}.html", "cover": card_cover, "progress": card_progress,
             }))
 
     for lang in LANGS:
         words = strings[lang]
-        suffix = words["suffix"]
-        listing = ('<ul class="cards row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3 g-lg-4 list-unstyled">\n'
+        page_suffix = words["page_suffix"]
+        listing =('<ul class="cards row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3 g-lg-4 list-unstyled">\n'
                    + "".join(cards[lang]) + "</ul>" if cards[lang]
                    else f'<p class="alert alert-secondary">{words["empty"]}</p>')
         content = fill("home.html", {
@@ -752,14 +803,13 @@ def build(preview: bool) -> None:
             "dashboard": dashboard(overview[lang], words),
             "finder": finder(shown, config, strings, lang) if shown else "",
         })
-        write(out / f"index{suffix}.html", page(
-            strings, lang, preview, root="", base="index", title=words["site_name"],
-            description=words["home_intro"], page_class="home", content=content,
-            address=f"{site_url}index{suffix}.html" if site_url else "", image=home_image.get(lang, "")))
+        write_page(out, strings, lang, preview, root="", folder="", base="index", site_url=site_url,
+                   title=words["home_title"], description=words["home_description"], page_class="home",
+                   content=content, image=home_image.get(lang, ""))
         issues = f'https://github.com/{registry["site"]["repo"]}/issues'
         content = fill("donate.html", {
             "heading": words["donate_heading"], "intro": words["donate_intro"],
-            "back_href": f"index{suffix}.html", "back_label": words["back_label"],
+            "back_href": f"index{page_suffix}.html", "back_label": words["back_label"],
             "channels_heading": words["donate_channels_heading"],
             "channels": donation(registry.get("donate", []), words, lang, out),
             "work_heading": words["donate_work_heading"], "work": words["donate_work"],
@@ -770,11 +820,12 @@ def build(preview: bool) -> None:
                              for q, a in words["donate_faq"]),
             "unofficial": words["donate_unofficial"],
         })
-        write(out / f"donate{suffix}.html", page(
-            strings, lang, preview, root="", base="donate",
-            title=words["donate_heading"], description=words["donate_intro"],
-            page_class="donate", content=content))
+        write_page(out, strings, lang, preview, root="", folder="", base="donate", site_url=site_url,
+                   title=f'{words["donate_heading"]} | {words["site_name"]}', description=words["donate_intro"],
+                   page_class="donate", content=content)
 
+    if site_url:
+        write(out / "sitemap.xml", sitemap(strings, site_url, pages))
     (out / "assets").mkdir(exist_ok=True)
     for name in ("style.css", "site.js", "lang.js"):
         shutil.copyfile(TEMPLATES / name, out / "assets" / name)

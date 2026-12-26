@@ -35,9 +35,6 @@
     if (event.persisted) { read(); apply(); }
   });
 
-  // Only the entry pages move. An address with a language suffix stays as it is.
-  if (root.getAttribute("data-auto") !== "true") return;
-
   function match(tag) {
     var parts = tag.toLowerCase().split("-");
     if (parts[0] === "zh") {
@@ -54,8 +51,12 @@
   var preferred = navigator.languages || [navigator.language || ""];
   for (var i = 0; !want && i < preferred.length; i++) want = match(preferred[i]);
   want = want || "en";
+  window.siteLanguage = want;
 
-  if (want === root.lang) return;
+  // Only the entry pages move. A search engine must be able to read a page that has a language in its
+  // address, so that page stays.
+  if (root.getAttribute("data-auto") !== "true" || want === root.lang) return;
   var other = document.querySelector('link[rel="alternate"][hreflang="' + want + '"]');
-  if (other) location.replace(other.href + location.search + location.hash);
+  // The file name, not the full address: a local copy must not jump to the published site.
+  if (other) location.replace(other.getAttribute("data-file") + location.search + location.hash);
 })();

@@ -1,3 +1,34 @@
+(function () {
+  var root = document.documentElement;
+  var want = window.siteLanguage;
+  if (root.getAttribute("data-auto") === "true" || !want || want === root.lang) return;
+  var other = document.querySelector('link[rel="alternate"][hreflang="' + want + '"]');
+  if (!other) return;
+  try { if (sessionStorage.getItem("ported-games-notice") === "off") return; } catch (error) { /* storage is off */ }
+
+  var bar = document.createElement("div");
+  bar.className = "language-notice d-flex justify-content-center align-items-center gap-3 small border-bottom py-2 px-3";
+  bar.lang = want;
+  var link = document.createElement("a");
+  link.href = other.getAttribute("data-file") + location.search + location.hash;
+  link.textContent = other.getAttribute("data-notice") + " \u2192";
+  link.addEventListener("click", function () {
+    link.href = other.getAttribute("data-file") + location.search + location.hash;
+    try { localStorage.setItem("ported-games-lang", want); } catch (error) { /* storage is off */ }
+  });
+  var close = document.createElement("button");
+  close.type = "button";
+  close.className = "btn-close flex-shrink-0";
+  close.setAttribute("aria-label", other.getAttribute("data-dismiss"));
+  close.addEventListener("click", function () {
+    bar.remove();
+    try { sessionStorage.setItem("ported-games-notice", "off"); } catch (error) { /* storage is off */ }
+  });
+  bar.appendChild(link);
+  bar.appendChild(close);
+  document.querySelector("header").after(bar);
+})();
+
 // The header menus. A chosen language is remembered for the entry pages (lang.js).
 (function () {
   var menus = Array.prototype.slice.call(document.querySelectorAll(".menu"));
@@ -110,8 +141,9 @@
 (function () {
   var back = document.querySelector("a.back");
   if (!back) return;
+  // The entry page and the Simplified Chinese page show the same list.
   function path(address) {
-    return new URL(address, location.href).pathname.replace(/\/$/, "/index.html");
+    return new URL(address, location.href).pathname.replace(/\/$/, "/index.html").replace(".zh-Hans.", ".");
   }
   // Each jump to a section adds a history entry. The depth counts them.
   var depth = (history.state && history.state.depth) || 0;
