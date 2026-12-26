@@ -213,9 +213,9 @@ html:not(.js) .theme-menu { display: none; }
 .port-progress { max-width: 22rem; }
 .badge.tag-port { border-color: var(--accent) !important; }
 
-.stat { display: flex; flex-direction: column-reverse; padding: 0.6rem 0.9rem; border-radius: 0.7rem; background: rgba(var(--accent-rgb), 0.09); }
+.stat { display: flex; flex-direction: row-reverse; justify-content: flex-end; align-items: baseline; gap: 0.5rem; height: 100%; padding: 0.4rem 0.8rem; border-radius: 0.7rem; background: rgba(var(--accent-rgb), 0.09); }
 .stat dt { font-weight: 400; font-size: 0.8rem; color: var(--bs-secondary-color); }
-.stat dd { margin: 0; font-family: var(--serif); font-size: 1.9rem; font-weight: 700; line-height: 1.2; color: var(--accent); }
+.stat dd { margin: 0; font-family: var(--serif); font-size: 1.4rem; font-weight: 700; line-height: 1.2; color: var(--accent); }
 
 .kind-added { --kind: 46, 160, 90; }
 .kind-improved { --kind: 47, 116, 199; }
@@ -225,9 +225,16 @@ html:not(.js) .theme-menu { display: none; }
 .kind-removed { --kind: 180, 120, 60; }
 .kind-missing { --kind: 214, 158, 20; }
 .progress-bar[class*="kind-"] { width: 100%; background: rgb(var(--kind)); }
-.key { display: inline-block; width: 0.7rem; height: 0.7rem; border-radius: 0.2rem; background: rgb(var(--kind)); }
 .change { display: inline-block; padding: 0.1rem 0.55rem; border-radius: 1rem; border: 1px solid rgb(var(--kind)); background: rgba(var(--kind), 0.16); white-space: nowrap; }
 
+.change-groups { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(24rem, 100%), 1fr)); gap: 0.45rem 1.5rem; }
+.change-group { display: flex; align-items: baseline; gap: 0.6rem; }
+.change-group dt { flex: 0 0 6.5rem; font-weight: 400; }
+.change-group dd { margin: 0; }
+.change-group dd span { white-space: nowrap; }
+.compare-full summary { list-style: none; }
+.compare-full summary::-webkit-details-marker { display: none; }
+.compare-full:not([open]) .when-open, .compare-full[open] .when-closed { display: none; }
 .compare .table { --bs-table-bg: transparent; }
 .compare tbody th { width: 9rem; }
 .compare .change-cell { width: 7rem; text-align: right; }

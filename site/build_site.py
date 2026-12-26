@@ -203,6 +203,7 @@ def comparison(found: list[tuple], words: dict, source: Path) -> tuple[str, str,
     """Take the first section of a comparison document. Return (card, contents entry, other blocks).
 
     That section holds the table "original against port". Its last column is one of the change words.
+    The card shows the aspects grouped by change; the table itself is folded.
     """
     starts = [i for i, block in enumerate(found) if block[0] == "h" and block[1] == 2]
     if not starts:
@@ -213,33 +214,37 @@ def comparison(found: list[tuple], words: dict, source: Path) -> tuple[str, str,
     if len(tables) != 1 or tables[0][0] != words["compare_header"] or any(b[0] not in ("p", "table") for b in section):
         stop(f"{source.name}: the first section needs one table with the header {words['compare_header']}")
     kinds = {words[f"change_{kind}"]: kind for kind in CHANGES}
-    rows, counts = [], dict.fromkeys(CHANGES, 0)
+    rows, aspects = [], {kind: [] for kind in CHANGES}
     for row in tables[0][1:]:
         if len(row) != 4 or row[3] not in kinds:
             stop(f"{source.name}: the last column must be one of {', '.join(kinds)}: {row}")
         kind = kinds[row[3]]
-        counts[kind] += 1
+        aspects[kind].append(f"<span>{inline(row[0])}</span>")
         rows.append(f'<tr><th scope="row">{inline(row[0])}</th>'
                     f'<td data-label="{html.escape(words["compare_header"][1])}">{inline(row[1])}</td>'
                     f'<td data-label="{html.escape(words["compare_header"][2])}">{inline(row[2])}</td>'
                     f'<td class="change-cell"><span class="change kind-{kind}">{html.escape(row[3])}</span></td></tr>')
     total = len(rows)
+    used = {kind: names for kind, names in aspects.items() if names}
     bar = "".join(
-        f'<div class="progress" role="progressbar" aria-label="{html.escape(words[f"change_{k}"])}" aria-valuenow="{n}" '
-        f'aria-valuemin="0" aria-valuemax="{total}" style="width: {100 * n / total:.2f}%">'
-        f'<div class="progress-bar kind-{k}"></div></div>' for k, n in counts.items() if n)
-    legend = "".join(
-        f'<li class="list-inline-item"><span class="key kind-{k}"></span> {html.escape(words[f"change_{k}"])} '
-        f'<strong>{n}</strong></li>' for k, n in counts.items() if n)
+        f'<div class="progress" role="progressbar" aria-label="{html.escape(words[f"change_{k}"])}" aria-valuenow="{len(n)}" '
+        f'aria-valuemin="0" aria-valuemax="{total}" style="width: {100 * len(n) / total:.2f}%">'
+        f'<div class="progress-bar kind-{k}"></div></div>' for k, n in used.items())
+    groups = "\n".join(
+        f'<div class="change-group"><dt><span class="change kind-{k}">{html.escape(words[f"change_{k}"])} {len(n)}</span></dt>'
+        f'<dd>{" · ".join(n)}</dd></div>' for k, n in used.items())
     head = "".join(f'<th scope="col">{html.escape(c)}</th>' for c in words["compare_header"])
     notes = "".join("<p class=\"small text-body-secondary mt-3 mb-0\">" + "<br>\n".join(inline(t) for t in block[1])
                     + "</p>" for block in section if block[0] == "p")
     key = html.escape(anchor(heading))
     card = (f'<section class="compare card border-0 shadow-sm mt-4" aria-labelledby="{key}">\n'
             f'<div class="card-body p-3 p-md-4">\n<h2 class="h4" id="{key}">{inline(heading)}</h2>\n'
-            f'<div class="progress-stacked my-3">{bar}</div>\n<ul class="list-inline small">{legend}</ul>\n'
-            f'<table class="table align-top small mb-0">\n<thead><tr>{head}</tr></thead>\n<tbody>\n'
-            + "\n".join(rows) + f"\n</tbody>\n</table>\n{notes}\n</div>\n</section>")
+            f'<div class="progress-stacked my-3">{bar}</div>\n<dl class="change-groups small">\n{groups}\n</dl>\n'
+            f'<details class="compare-full">\n<summary class="btn btn-sm btn-outline-secondary">'
+            f'<span class="when-closed">{html.escape(words["compare_show"].replace("{count}", str(total)))}</span>'
+            f'<span class="when-open">{html.escape(words["compare_hide"])}</span></summary>\n'
+            f'<table class="table align-top small mt-3 mb-0">\n<thead><tr>{head}</tr></thead>\n<tbody>\n'
+            + "\n".join(rows) + f"\n</tbody>\n</table>\n{notes}\n</details>\n</div>\n</section>")
     entry = f'<li class="nav-item"><a class="nav-link py-1 px-2" href="#{key}">{inline(heading)}</a></li>'
     return card, entry, rest
 
@@ -287,7 +292,7 @@ def required_text(required: int, words: dict) -> str:
 
 
 def dashboard(entries: list[dict], words: dict) -> str:
-    """The state of all shown ports: totals, then one progress bar per game."""
+    """The totals of all shown ports."""
     if not entries:
         return ""
     totals = [
@@ -298,15 +303,8 @@ def dashboard(entries: list[dict], words: dict) -> str:
     ]
     stats = "\n".join(f'<div class="col"><div class="stat"><dt>{html.escape(name)}</dt><dd>{number}</dd></div></div>'
                       for name, number in totals)
-    rows = "\n".join(
-        f'<li class="col"><div class="d-flex justify-content-between align-items-baseline gap-2 small">'
-        f'<a class="fw-semibold" href="{e["href"]}">{html.escape(e["name"])}</a>'
-        f'<span class="text-nowrap text-body-secondary">{e["done"]} / {e["total"]}</span></div>\n'
-        f'{progress_bar(e["done"], e["total"], e["required"], e["name"])}'
-        f'<div class="small text-body-secondary mt-1">{required_text(e["required"], words)}</div></li>' for e in entries)
     return fill("dashboard.html", {
-        "heading": words["dashboard_heading"], "stats": stats, "rows": rows,
-        "note": words["progress_note"],
+        "heading": words["dashboard_heading"], "stats": stats, "note": words["progress_note"],
     })
 
 
@@ -646,14 +644,12 @@ def build(preview: bool) -> None:
                 "category_links": tags(keys, config, strings, lang, f"../index{suffix}.html"),
                 "category_tags": tags(keys, config, strings, lang, None),
                 "progress_label": words["progress_label"],
+                "card_progress": words["card_progress"],
                 "progress_count": f"{done} / {total}",
                 "progress_bar": progress_bar(done, total, required, words["progress_label"]),
                 "progress_required": required_text(required, words),
             }
-            overview[lang].append({
-                "name": name, "href": f"{slug}/index{suffix}.html", "status": game["status"],
-                "content": "content" in keys.get("port", []), "done": done, "total": total, "required": required,
-            })
+            overview[lang].append({"status": game["status"], "content": "content" in keys.get("port", [])})
             pictured = "screenshots/" + shot_folders[picture_language(game["game_languages"], lang)]
             gallery = ""
             if shots:
