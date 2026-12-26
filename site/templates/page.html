@@ -21,6 +21,7 @@
 <div class="container flex-nowrap gap-2 gap-sm-3">
 <a class="navbar-brand d-flex align-items-center gap-2 me-auto text-truncate" href="{{root}}{{home_file}}"><span class="mark" aria-hidden="true"></span>{{site_name}}</a>
 <a class="nav-link small text-nowrap" href="{{root}}{{donate_file}}">{{donate_label}}</a>
+<a class="nav-link repo-link" href="{{repo_url}}" aria-label="{{repo_label}}" title="{{repo_label}}"><svg width="20" height="20" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg></a>
 <details class="menu theme-menu dropdown">
 <summary class="btn btn-sm btn-outline-secondary rounded-pill" aria-label="{{theme_label}}" title="{{theme_label}}"><span class="dot" aria-hidden="true"></span></summary>
 <div class="dropdown-menu shadow">
@@ -46,7 +47,10 @@
 {{content}}
 </main>
 <footer class="border-top py-4 small text-body-secondary">
-<div class="container">{{footer}}</div>
+<div class="container d-flex flex-wrap gap-3 justify-content-between">
+<span>{{footer}}</span>
+<span class="d-flex gap-3"><a class="link-secondary" href="{{repo_url}}">{{repo_label}}</a><a class="link-secondary" href="{{repo_url}}/issues/new/choose">{{report_label}}</a></span>
+</div>
 </footer>
 </body>
 </html>

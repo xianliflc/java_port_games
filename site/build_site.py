@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Render the game website from the templates/ folder next to this file. No network. Same input gives the same files.
+"""Render the game website from the templates/ folder next to this file.
+
+The only network use is the read of the download counts from GitHub. Without them, the pages show no count.
 
 Usage:
   build_site.py            write staging/site/ from approved content only
@@ -23,10 +25,12 @@ import argparse
 import hashlib
 import html
 import json
+import os
 import re
 import shutil
 import sys
 import urllib.parse
+import urllib.request
 import zipfile
 from pathlib import Path
 
@@ -42,6 +46,7 @@ COLORS = ("red", "blue", "green", "purple")  # accent colours, defined in style.
 CHANGES = ("added", "improved", "fixed", "changed", "removed", "same", "missing")  # comparison of original and port
 PLATFORMS = {"windows": "Windows", "macos": "macOS", "linux": "Linux x64", "linux_arm64": "Linux ARM64",
              "android": "Android"}
+DOWNLOADS_SHOWN_FROM = 50  # a game page shows the download count from this number on
 
 
 def stop(message: str) -> None:
@@ -365,8 +370,30 @@ def picture_language(languages: list[str], site_lang: str) -> str:
     return next((code for code in choices if code in languages), languages[0])
 
 
+def download_counts(repo: str) -> dict[str, int]:
+    """Package downloads of each release tag, as GitHub counts them. Empty if GitHub does not answer.
+
+    The web zip is not counted: the site workflow downloads it at every build.
+    """
+    headers = {"Accept": "application/vnd.github+json", "User-Agent": "site-build"}
+    if os.environ.get("GH_TOKEN"):
+        headers["Authorization"] = f'Bearer {os.environ["GH_TOKEN"]}'
+    request = urllib.request.Request(f"https://api.github.com/repos/{repo}/releases?per_page=100", headers=headers)
+    try:
+        with urllib.request.urlopen(request, timeout=30) as answer:
+            releases = json.load(answer)
+    except (OSError, ValueError) as error:
+        print(f"download counts left out: {error}")
+        return {}
+    counts = {}
+    for release in releases:
+        files = {asset["name"]: asset["download_count"] for asset in release["assets"]}
+        counts[release["tag_name"]] = sum(files[name] for _, _, name in packages(list(files)))
+    return counts
+
+
 def actions(release: dict | None, offered: list[tuple], sizes: dict, preview: bool, has_play: bool,
-            install: str, words: dict) -> str:
+            install: str, downloads: int, words: dict) -> str:
     """The box "download or play" of a game page. "offered" holds (order, platform key, file name)."""
     if not (has_play or offered):
         return f'<p class="alert alert-secondary d-inline-block py-2 px-3 mb-0">{words["no_download"]}</p>'
@@ -376,6 +403,9 @@ def actions(release: dict | None, offered: list[tuple], sizes: dict, preview: bo
                      f'<p class="small text-body-secondary mt-1 mb-2">{words["save_note"]}</p>')
     if offered:
         parts.append(platform_choice(release, offered, sizes, preview, install, words))
+    if offered and downloads >= DOWNLOADS_SHOWN_FROM:
+        count = words["downloads"].replace("{count}", str(downloads))
+        parts.append(f'<p class="downloads small text-body-secondary mt-2 mb-0">{count}</p>')
     return '<div class="get border rounded-3 p-3">\n' + "\n".join(parts) + "\n</div>"
 
 
@@ -399,6 +429,11 @@ def platform_choice(release: dict | None, offered: list[tuple], sizes: dict, pre
         links.append(f'<a href="#{html.escape(install)}">{words["install_link"]}</a>')
     if not preview and "SHA256SUMS.txt" in release["assets"]:
         links.append(f'<a href="{base}/SHA256SUMS.txt">{words["checksums"]}</a>')
+    if not preview:
+        # One repository holds the releases of all games: the search keeps those of this game.
+        slug = release["tag"].rsplit("-v", 1)[0]
+        links.append(f'<a href="https://github.com/{release["repo"]}/releases?q={slug}&amp;expanded=true">'
+                     f'{words["all_versions"]}</a>')
     note = f'<p class="small text-body-secondary mb-1">{words["download_note"]}</p>\n' if preview else ""
     return ('<div class="platform-choice">\n'
             f'<h3 class="h6 mt-3 mb-2">{words["choose_platform"]}</h3>\n{note}'
@@ -557,7 +592,7 @@ def alternates(strings: dict, site_url: str, folder: str, base: str, own: str) -
 
 
 def page(strings: dict, lang: str, preview: bool, *, entry: bool, root: str, folder: str, base: str, site_url: str,
-         title: str, description: str, page_class: str, content: str, image: str = "") -> str:
+         repo_url: str, title: str, description: str, page_class: str, content: str, image: str = "") -> str:
     """One page. "base" is the file name without the language: the other languages are its neighbours.
 
     An entry page has no language in its name. It moves the reader to their language.
@@ -579,7 +614,8 @@ def page(strings: dict, lang: str, preview: bool, *, entry: bool, root: str, fol
         "banner": f'<div class="preview">{words["preview_banner"]}</div>\n' if preview else "",
         "home_file": f'index{words["page_suffix"]}.html', "site_name": words["site_name"],
         "donate_file": f'donate{words["page_suffix"]}.html', "donate_label": words["donate_label"],
-        "footer": words["footer"],
+        "footer": words["footer"], "repo_url": html.escape(repo_url),
+        "repo_label": words["repo_label"], "report_label": words["report_label"],
         "theme_label": words["theme_label"], "mode_label": words["mode_label"], "color_label": words["color_label"],
         "modes": "\n".join(
             f'<li><button type="button" class="dropdown-item" data-theme-key="mode" data-value="{key}" '
@@ -658,7 +694,9 @@ def build(preview: bool) -> None:
     overview: dict[str, list[dict]] = {lang: [] for lang in LANGS}
     site_url = "" if preview else registry["site"].get("url", "")
     home_image: dict[str, str] = {}
-    pages = [("", "index"), ("", "donate")]
+    repo_url = f'https://github.com/{registry["site"]["repo"]}'
+    counts = download_counts(registry["site"]["repo"])
+    pages =[("", "index"), ("", "donate")]
     for game in registry["games"]:
         slug = game["slug"]
         release = latest_release(game)
@@ -691,6 +729,7 @@ def build(preview: bool) -> None:
         offered = packages(assets) if preview or game["publish"] == "public" else []
         sizes = ({name: (snapshot / "assets" / name).stat().st_size for _, _, name in offered} if preview
                  else release.get("sizes", {}))
+        downloads = sum(counts.get(r["tag"], 0) for r in game["releases"] if r.get("tag"))
         pages.append((f"{slug}/", "index"))
 
         for lang in LANGS:
@@ -776,7 +815,7 @@ def build(preview: bool) -> None:
                 "toc_label": words["toc"], "unofficial": words["unofficial"],
                 "language_note": (f'<p class="small text-body-secondary mb-0">{words["language_note"]}</p>'
                                   if words["language_note"] else ""),
-                "actions": actions(release, offered, sizes, preview, has_play, install, words),
+                "actions": actions(release, offered, sizes, preview, has_play, install, downloads, words),
                 "progress": game_progress,
                 "back_href": f"../index{page_suffix}.html", "back_label": words["back_label"],
             })
@@ -785,7 +824,7 @@ def build(preview: bool) -> None:
             title = words["game_title_play" if has_play and offered else "game_title"].replace("{name}", name)
             about = words["about_play" if has_play and offered else "about_info"]
             write_page(target, strings, lang, preview, root="../", folder=f"{slug}/", base="index", site_url=site_url,
-                       title=title, description=summary + ("" if lang.startswith("zh") else " ") + about,
+                       repo_url=repo_url, title=title, description=summary + ("" if lang.startswith("zh") else " ") + about,
                        page_class="game", content=content, image=image)
             card_cover = f'<img src="{slug}/{pictured}{shots[0]}" alt="">' if shots else ""
             cards[lang].append(fill("card.html", values | {
@@ -805,9 +844,9 @@ def build(preview: bool) -> None:
             "finder": finder(shown, config, strings, lang) if shown else "",
         })
         write_page(out, strings, lang, preview, root="", folder="", base="index", site_url=site_url,
-                   title=words["home_title"], description=words["home_description"], page_class="home",
+                   repo_url=repo_url, title=words["home_title"], description=words["home_description"], page_class="home",
                    content=content, image=home_image.get(lang, ""))
-        issues = f'https://github.com/{registry["site"]["repo"]}/issues'
+        issues = f"{repo_url}/issues/new/choose"
         content = fill("donate.html", {
             "heading": words["donate_heading"], "intro": words["donate_intro"],
             "back_href": f"index{page_suffix}.html", "back_label": words["back_label"],
@@ -822,7 +861,7 @@ def build(preview: bool) -> None:
             "unofficial": words["donate_unofficial"],
         })
         write_page(out, strings, lang, preview, root="", folder="", base="donate", site_url=site_url,
-                   title=f'{words["donate_heading"]} | {words["site_name"]}', description=words["donate_intro"],
+                   repo_url=repo_url, title=f'{words["donate_heading"]} | {words["site_name"]}', description=words["donate_intro"],
                    page_class="donate", content=content)
 
     if site_url:
