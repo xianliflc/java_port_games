@@ -263,11 +263,20 @@ def progress_of(game: dict, version: str) -> tuple[int, int, int]:
     return done, total, required
 
 
-def progress_bar(done: int, total: int, required: int, name: str) -> str:
-    kind = "bg-success" if required == 0 else "bg-warning"
-    return (f'<div class="progress" role="progressbar" aria-label="{html.escape(name)}" aria-valuenow="{done}" '
-            f'aria-valuemin="0" aria-valuemax="{total}"><div class="progress-bar {kind}" '
-            f'style="width: {100 * done / total:.2f}%"></div></div>')
+def progress_blocks(done: int, total: int, required: int, words: dict) -> tuple[str, str]:
+    """The progress of a card and of a game page. A finished port shows none."""
+    if required == 0:
+        return "", ""
+    name = html.escape(words["progress_label"])
+    values = {
+        "progress_label": words["progress_label"], "card_progress": words["card_progress"],
+        "progress_note": html.escape(words["progress_note"]), "progress_count": f"{done} / {total}",
+        "progress_required": words["required_open"].replace("{count}", str(required)),
+        "progress_bar": (f'<div class="progress" role="progressbar" aria-label="{name}" aria-valuenow="{done}" '
+                         f'aria-valuemin="0" aria-valuemax="{total}"><div class="progress-bar bg-warning" '
+                         f'style="width: {100 * done / total:.2f}%"></div></div>'),
+    }
+    return fill("card-progress.html", values), fill("game-progress.html", values)
 
 
 def tags(keys: dict, config: dict, strings: dict, lang: str, href: str | None) -> str:
@@ -285,10 +294,6 @@ def tags(keys: dict, config: dict, strings: dict, lang: str, href: str | None) -
             else:
                 out.append(f'<span class="badge rounded-pill border text-body-secondary fw-normal{extra}">{text}</span>')
     return "\n".join(out)
-
-
-def required_text(required: int, words: dict) -> str:
-    return words["required_done"] if required == 0 else words["required_open"].replace("{count}", str(required))
 
 
 def dashboard(entries: list[dict], words: dict) -> str:
@@ -689,7 +694,6 @@ def build(preview: bool) -> None:
                 "version_line": html.escape(version if preview else f"{version} · {release['date']}"),
                 "public_badge": (f'<span class="badge rounded-pill text-bg-primary">&#9654; {words["badge_public"]}</span>'
                                  if not preview and (has_play or offered) else ""),
-                "progress_note": html.escape(words["progress_note"]),
                 "badge_class": badge,
                 "status_label": words[f"status_{game['status']}"],
                 "home_query": f"index{suffix}.html?status={game['status']}",
@@ -701,12 +705,8 @@ def build(preview: bool) -> None:
                 "filter_data": " ".join(f'data-{group}="{" ".join(values)}"' for group, values in keys.items()),
                 "category_links": tags(keys, config, strings, lang, f"../index{suffix}.html"),
                 "category_tags": tags(keys, config, strings, lang, None),
-                "progress_label": words["progress_label"],
-                "card_progress": words["card_progress"],
-                "progress_count": f"{done} / {total}",
-                "progress_bar": progress_bar(done, total, required, words["progress_label"]),
-                "progress_required": required_text(required, words),
             }
+            card_progress, game_progress = progress_blocks(done, total, required, words)
             overview[lang].append({"status": game["status"], "content": "content" in keys.get("port", [])})
             pictured = "screenshots/" + shot_folders[picture_language(game["game_languages"], lang)]
             gallery = ""
@@ -726,6 +726,7 @@ def build(preview: bool) -> None:
                 "language_note": (f'<p class="small text-body-secondary mb-0">{words["language_note"]}</p>'
                                   if words["language_note"] else ""),
                 "actions": actions(release, offered, sizes, preview, has_play, install, words),
+                "progress": game_progress,
                 "back_href": f"../index{suffix}.html", "back_label": words["back_label"],
             })
             image = f"{site_url}{slug}/{pictured}{shots[0]}" if site_url and shots else ""
@@ -735,7 +736,9 @@ def build(preview: bool) -> None:
                 description=summary, page_class="game", content=content,
                 address=f"{site_url}{slug}/index{suffix}.html" if site_url else "", image=image))
             card_cover = f'<img src="{slug}/{pictured}{shots[0]}" alt="">' if shots else ""
-            cards[lang].append(fill("card.html", values | {"href": f"{slug}/index{suffix}.html", "cover": card_cover}))
+            cards[lang].append(fill("card.html", values | {
+                "href": f"{slug}/index{suffix}.html", "cover": card_cover, "progress": card_progress,
+            }))
 
     for lang in LANGS:
         words = strings[lang]

@@ -112,7 +112,6 @@
     "card_progress": "移植进度",
     "compare_show": "展开对比表（{count} 项）",
     "compare_hide": "收起对比表",
-    "required_done": "必做项全部完成",
     "required_open": "还有 {count} 个必做项未完成",
     "compare_header": [
       "方面",
@@ -241,7 +240,6 @@
     "card_progress": "移植進度",
     "compare_show": "展開對比表（{count} 項）",
     "compare_hide": "收起對比表",
-    "required_done": "必做項全部完成",
     "required_open": "還有 {count} 個必做項未完成",
     "compare_header": [
       "方面",
@@ -370,7 +368,6 @@
     "card_progress": "Port progress",
     "compare_show": "Show the full table ({count} aspects)",
     "compare_hide": "Hide the table",
-    "required_done": "All required items are done",
     "required_open": "{count} required items are open",
     "compare_header": [
       "Aspect",
@@ -499,7 +496,6 @@
     "card_progress": "Avancement",
     "compare_show": "Afficher le tableau ({count} points)",
     "compare_hide": "Masquer le tableau",
-    "required_done": "Tous les éléments requis sont faits",
     "required_open": "{count} éléments requis restent à faire",
     "compare_header": [
       "Aspect",
