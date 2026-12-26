@@ -6,7 +6,7 @@ Ceci est un portage non officiel. Il n'a aucun lien avec le développeur ou l'é
 
 Le titre et les noms français sont des traductions. Le texte du jeu est uniquement en chinois.
 
-Version : 0.1.13
+Version : 0.1.14
 
 État du portage : aperçu, portage en cours.
 
@@ -36,7 +36,7 @@ Le paquet de cette version sert uniquement à des tests locaux. Ne le distribuez
 - Dans le menu du jeu, gauche et droite changent de page : état, sac, amélioration, quêtes, système.
 - Au démarrage, le jeu demande si vous voulez la musique. La touche de validation signifie oui, la touche retour signifie non.
 - Sur les écrans de logo, d'histoire et de pause, une touche quelconque fait continuer.
-- Vous pouvez changer les touches et les boutons sur la page de réglage des touches. Les deux gâchettes ne sont pas modifiables.
+- Vous pouvez changer les touches, les boutons et les deux gâchettes sur la page de réglage des touches. Le tableau donne les valeurs par défaut.
 
 ## Page des réglages du portage
 
@@ -45,11 +45,14 @@ Appuyez sur F10.
 | Élément | Contenu |
 |---|---|
 | Taille du texte | Texte des pages du portage : standard, grand, très grand |
-| Commandes tactiles | Automatique, activé, désactivé. Activé, la page propose aussi les touches virtuelles |
+| Commandes tactiles | Automatique, activé, désactivé. Activé, la page propose aussi les touches virtuelles : taille, opacité, mode gaucher et vibration |
 | Vitesse de jeu | 1× à 4× |
 | Répétition des touches dans les menus | Désactivée par défaut |
-| Correctif du blocage au changement de carte | Activé par défaut |
+| Correctifs du blocage au changement de carte et des sorties fermées vers la fin | Activés par défaut |
 | Sauvegarde auto au changement de carte, sauvegarde auto périodique | Désactivées par défaut |
+| Contraste élevé | Désactivé par défaut |
+| Marche par simple appui | Désactivée par défaut. Activée, un appui sur une direction suffit et le héros continue de marcher |
+| Lecteur d'écran | Désactivé par défaut |
 | Son | Muet, volume de la musique |
 | Affichage | Mise à l'échelle, plein écran, écran large, texte net, textures haute définition |
 | Sauvegardes | Charger une partie. En jeu, sauvegarder. Importer une sauvegarde d'origine |
@@ -59,22 +62,32 @@ Appuyez sur F10.
 
 - Le point de sauvegarde de l'original fonctionne toujours. Allez à la statue du premier village et appuyez sur attaque. Le jeu sauvegarde dans l'emplacement 1 et remplace l'ancienne progression sans demander.
 - Le portage permet de sauvegarder à tout moment : F6, puis choisissez un emplacement. Pour remplacer une sauvegarde, appuyez une deuxième fois. Utilisez les emplacements 2 ou 3 pour les sauvegardes manuelles.
-- Vous ne pouvez pas sauvegarder pendant le prologue ni avant certains événements. La page indique la raison.
-- Pour charger, appuyez sur F6 et choisissez un emplacement.
+- Vous ne pouvez pas sauvegarder pendant le prologue, avant certains événements ou quand un boss reste à combattre. La page indique la raison.
+- Pour charger, appuyez sur F6 à l'écran titre et choisissez un emplacement. En jeu, appuyez sur F6 puis choisissez « 转到读取 » (aller au chargement).
 - Pour importer une sauvegarde d'origine, choisissez « 导入原版存档 » (importer une sauvegarde d'origine) sur la page des sauvegardes. Choisissez un emplacement, puis les trois fichiers en même temps. Leurs noms commencent par cat2, HeroBag et fast.
 
 ## Problèmes connus
 
-- **Ne sauvegardez pas manuellement dans une scène avec un boss.** En chargeant cette sauvegarde, des portes fermées par l'histoire sont ouvertes. Vous pouvez alors manquer le boss et entrer dans une carte sans sortie.
-- **À un endroit vers la fin du jeu, vous ne pouvez pas sortir.** Sans jamais charger, les deux sorties d'une carte sont fermées (l'original aussi). Sauvegardez au point de sauvegarde de cette carte, chargez et continuez.
-- Web : si vous fermez ou rechargez la page juste après une sauvegarde, elle peut être perdue. Attendez quelques secondes avant de fermer la page.
-- Avec la sauvegarde automatique, après le chargement d'une sauvegarde manuelle, l'emplacement automatique peut être remplacé.
-- Après un chargement depuis « 存档…… » (sauvegardes) dans les réglages, la page reste ouverte. Appuyez sur F10 pour la fermer.
-- Sur la page des touches, le bouton « par défaut » d'une action peut retirer la dernière touche d'une autre. Utilisez « tout rétablir ».
-- Tactile : un bouton de la page des réglages ne réagit parfois pas. Touchez-le de nouveau.
-- Dans un navigateur de téléphone, ne désactivez pas les commandes tactiles. Les touches virtuelles et l'icône disparaissent. Sans clavier, vous ne pouvez plus revenir aux réglages.
+- **La sortie est du village de Ross.** Cela arrive avant la fin de la quête. Si vous attaquez vers la sortie puis avancez, le héros peut sortir de la carte. Il ne peut pas revenir à pied. Chargez une sauvegarde pour revenir.
+- Les manettes, les écrans tactiles et les navigateurs de téléphone ne sont pas testés sur de vrais appareils.
+- Personne n'a écouté le lecteur d'écran. Sa qualité n'est pas confirmée.
 
 ## Historique des versions
+
+### 0.1.14 (2026-12-25)
+- Nouveaux réglages : contraste élevé, marche par simple appui et lecteur d'écran. Désactivés par défaut.
+- Nouveau réglage : correctif des sorties fermées vers la fin, activé par défaut.
+- Les deux gâchettes de la manette sont modifiables.
+- Web : une sauvegarde n'est plus perdue quand vous rechargez ou fermez la page aussitôt.
+- Vous ne pouvez plus sauvegarder quand un boss reste à combattre. Un chargement ne peut donc plus sauter le boss.
+- Un chargement ne remplace plus aussitôt la sauvegarde automatique. La page des réglages se ferme après un chargement.
+- Sur la page des touches, le bouton « par défaut » d'une action ne retire plus la dernière touche d'une autre.
+- Tactile : les boutons réagissent mieux, même sur une page qui vient de s'ouvrir.
+- Dans un navigateur de téléphone et sur iPad, vous pouvez revenir aux réglages après avoir désactivé les commandes tactiles.
+- En mode gaucher, les touches d'objets numérotées gardent leur ordre.
+- L'icône d'engrenage ne couvre plus l'image du jeu.
+- Les touches agissent sur le texte des dialogues comme dans l'original.
+- Compatibilité des sauvegardes : non confirmée
 
 ### 0.1.13 (2026-12-25)
 - Nouveau réglage : textures haute définition, désactivé par défaut.
@@ -90,12 +103,12 @@ Appuyez sur F10.
 
 ### 0.1.8 à 0.1.10 (2026-12-24)
 - Les pages de menu tiennent à l'écran et fonctionnent avec une manette.
-- Nouvelle secousse d'écran.
+- La secousse d'écran suit maintenant l'original.
 - La page des sauvegardes indique pourquoi la sauvegarde est impossible.
 - La touche qui reprend le jeu n'agit plus aussi dans le jeu.
 
 ### 0.1.6 à 0.1.7 (2026-12-23 à 2026-12-24)
-- Nouveau rendu de la musique. Volumes séparés pour la musique et les effets.
+- Nouveau rendu de la musique. Coupure du son et volume de la musique. Le jeu n'a pas d'effets sonores.
 - Combats, dialogues, boutique et écrans ont passé les vérifications du portage.
 - Touches modifiables au clavier, à la manette et au tactile.
 - Import d'une sauvegarde du jeu d'origine.

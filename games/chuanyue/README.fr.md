@@ -6,7 +6,7 @@ Ceci est un portage non officiel. Il n'a aucun lien avec le développeur ou l'é
 
 Le titre et les noms français sont des traductions. Le titre original est 时空英雄之穿越侠女传.
 
-Version : 0.13.31
+Version : 0.13.33
 
 État du portage : aperçu, portage en cours.
 
@@ -28,11 +28,11 @@ Au démarrage, le jeu pose une question sur le son. Cette version n'a pas de son
 
 ## Problèmes connus
 
-- Version web : si vous rechargez la page quelques secondes après une sauvegarde, elle est perdue. Attendez au moins 10 secondes avant de recharger ou de fermer la page.
 - Il n'y a pas de son.
-- Vous ne pouvez jouer que jusqu'au milieu du niveau 3. Les généraux du niveau 3 n'attaquent pas.
-- Certaines entrées de menu affichent 尚未移植 (« pas encore porté »). Dans le menu principal, ce sont Aide, Réglages et À propos.
-- Dans le menu avant un niveau, le choix du héros (选择武将) et les attributs (人物属性) affichent le même texte.
+- Seuls les niveaux 1 à 3 se terminent. Les niveaux suivants ne sont pas encore portés.
+- Certaines entrées de menu affichent 尚未移植 (« pas encore porté »). Dans le menu principal, ce sont Aide et Réglages.
+- Dans le menu avant un niveau, le choix du héros (选择武将) et les attributs (人物属性) affichent aussi 尚未移植.
+- Quand vous choisissez une nouvelle partie (新的征途), le jeu annonce qu'il efface les sauvegardes. Les 3 emplacements manuels restent.
 - Dans un niveau, Échap et les icônes du bas de l'écran n'ouvrent pas de menu.
 - La petite image de la sauvegarde automatique montre le menu avant le niveau, pas le champ de bataille.
 - Une manette n'a pas de touches numériques : ni coups finaux ni attaques à touches numériques.
@@ -40,6 +40,14 @@ Au démarrage, le jeu pose une question sur le son. Cette version n'a pas de son
 - Nous n'avons exécuté que la version web. Les versions Windows, Linux, macOS et Android ne sont pas testées sur du matériel réel.
 
 ## Historique des versions
+
+### 0.13.33 (2026-12-25)
+Cette partie inclut aussi les changements de la version 0.13.32.
+- Vous pouvez terminer le niveau 3. Les généraux attaquent et la sortie fonctionne.
+- Les généraux, les projectiles, les portails et la pluie du niveau 3 sont conformes à l'original.
+- Le déplacement du héros est refait d'après l'original. Les portails, les arènes, la marche des ennemis et les attaques ultimes sont plus proches de l'original.
+- L'entrée « À propos » (关于) du menu principal s'ouvre. Elle contient le texte complet des licences.
+- Compatibilité des sauvegardes : non confirmée
 
 ### 0.13.31 (2026-12-25)
 - Vous pouvez atteindre le niveau 3.
@@ -68,4 +76,4 @@ Au démarrage, le jeu pose une question sur le son. Cette version n'a pas de son
 
 ## Licences tierces
 
-Godot (MIT) et la police en pixels Fusion Pixel 12px (SIL OFL 1.1). Le paquet de cette version ne contient pas le texte complet de ces licences.
+Godot (MIT) et la police en pixels Fusion Pixel 12px (SIL OFL 1.1). Le texte complet est dans le paquet. La page « À propos » (关于) du jeu permet de le lire.

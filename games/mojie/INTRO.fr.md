@@ -11,8 +11,8 @@ Le titre et les noms français sont des traductions. Le titre original est 魔�
 | Genre | Action-RPG |
 | Original | Jeu Java pour téléphone, écran 240×320, LEVEL-9, 2010 |
 | Langue du jeu | Chinois simplifié |
-| Version décrite | 0.1.17 |
-| État d'avancement | Version en développement. Les tests automatiques du projet de portage ont atteint l'écran de fin. Aucune partie complète jouée par une personne n'est consignée. La vérification pour cette publication n'a joué que jusqu'à la première carte après l'ouverture. |
+| Version décrite | 0.1.18 |
+| État d'avancement | Version en développement. Un test automatique du projet de portage est allé du titre jusqu'à la fin avec les touches seules. Aucune partie complète jouée par une personne n'est consignée. La vérification pour cette publication n'a joué que jusqu'à la première carte après l'ouverture. |
 
 ## À propos du jeu
 
@@ -28,14 +28,14 @@ Il y a plus de dix ans, le roi démon Yuchun a pris la conscience de la plupart 
 
 ## Limites de cette version
 
-- Version web : si vous rechargez ou fermez la page quelques secondes après une sauvegarde, cette sauvegarde est perdue.
-- Version web : dans un navigateur de téléphone, il est possible que les boutons tactiles n'apparaissent pas. Vous ne pouvez alors pas jouer.
-- Avec une manette seule, vous ne pouvez pas ouvrir la page des réglages du portage.
+- Version web : si vous tournez le téléphone ou changez la taille de la fenêtre pendant le jeu, certains boutons tactiles peuvent sortir de l'écran. Sauvegardez d'abord. Puis rechargez la page.
+- Navigateur de téléphone : il est possible que le clavier du système ne s'affiche pas quand vous nommez le héros. Vous pouvez garder le nom par défaut.
+- Les téléphones et les vraies manettes n'ont pas été testés.
 - Pour les autres problèmes, voir [Problèmes connus](README.fr.md#problèmes-connus).
 
 ## Plateformes
 
 Web, Windows, Linux, macOS et Android.
 Les versions Windows et Linux n'ont pas de test de lancement.
-La version Android n'est testée que sur un émulateur, pas sur un vrai téléphone.
+Pour Android, seule une version de débogage a été testée, sur un émulateur. Elle n'est pas testée sur un vrai téléphone.
 Il n'y a pas de version iOS.

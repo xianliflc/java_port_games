@@ -1,6 +1,6 @@
 {
   "work_repo": "xianliflc/java_port_games",
-  "site": {"repo": "xianliflc/java_port_games", "branch": "master", "build": "actions"},
+  "site": {"repo": "xianliflc/java_port_games", "branch": "master", "build": "actions", "url": "https://xianliflc.github.io/java_port_games/"},
   "donate": [],
   "category_groups": {
     "type": {"zh": "类型", "zh-Hant": "類型", "en": "Type", "fr": "Genre"},
@@ -43,7 +43,7 @@
       "status": "done",
       "progress": {"version": "0.20.69", "done": 73, "total": 88, "required_open": 0},
       "categories": ["rpg", "turn-based", "time-travel", "history", "hd", "fixes", "qol", "content"],
-      "publish": "intro",
+      "publish": "public",
       "releases": [
         {"version": "0.20.69", "build": 70, "source_hash": "8ad1742de89645ca", "tag": null, "repo": null, "date": "2026-12-25", "assets": {}, "withdrawn": null}
       ]

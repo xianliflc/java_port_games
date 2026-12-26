@@ -3,9 +3,10 @@
 <div class="ratio cover-ratio">{{cover}}</div>
 <div class="card-body">
 <span class="badge rounded-pill {{badge_class}}">{{status_label}}</span>
+{{public_badge}}
 <h2 class="card-title h5 mt-2 mb-1"><a class="stretched-link text-reset text-decoration-none" href="{{href}}">{{name}}</a></h2>
-<p class="small text-body-secondary mb-2">{{version}}</p>
-<div class="small mb-2">
+<p class="small text-body-secondary mb-2">{{version_line}}</p>
+<div class="small mb-2" title="{{progress_note}}">
 <div class="d-flex flex-wrap justify-content-between column-gap-2 mb-1"><span class="text-body-secondary">{{card_progress}}</span><span class="fw-semibold">{{progress_count}}</span></div>
 {{progress_bar}}
 </div>

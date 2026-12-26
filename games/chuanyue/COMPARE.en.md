@@ -17,8 +17,8 @@ This is an unofficial port, with no connection to the original developer or publ
 | Saves | 1 record | 3 manual slots, autosave, quick save, and quick load | Better |
 | Language | Simplified Chinese | Simplified Chinese | Same |
 | Payment and ads | SMS payment, advertisement pages, a license check page | The advertisement pages, the check page, and the payment entries are removed. The paid boosts are not ported yet | Removed |
-| Settings and menus | Help, settings, about, hero selection, attributes | No settings page. These menus show 尚未移植 (not ported) | Not done |
-| Playable content | Two heroes, branches, several endings | Only 云舞. You can complete levels 1 and 2, and level 3 to the middle | Not done |
+| Settings and menus | Help, settings, about, hero selection, attributes | About opens. There is no settings page. The other four show 尚未移植 (not ported) | Not done |
+| Playable content | Two heroes, branches, several endings | Only 云舞. You can complete levels 1 to 3. The later levels are not there yet | Not done |
 | New content | None | No new levels, monsters, or equipment | Same |
 
 ## Added functions
@@ -33,5 +33,5 @@ This version adds no levels, monsters, or equipment. It adds these functions.
 
 - You use one key to confirm and to attack.
 - A new game starts at chapter 2 (第二章). The original has two levels before it.
-- The movement of the hero is slightly different from the original.
 - The opening scene has no snow, and the colors of the soldiers differ from the original.
+- Some attacks do not have all the effects of the original. One example is the dash scene of number key 1.

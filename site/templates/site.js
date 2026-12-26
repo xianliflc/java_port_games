@@ -69,6 +69,43 @@
   });
 })();
 
+// The reader chooses a platform to download. Their own system is chosen first.
+(function () {
+  var box = document.querySelector(".platform-choice");
+  if (!box) return;
+  var row = box.querySelector(".platform-tabs");
+  var tabs = Array.prototype.slice.call(row.querySelectorAll("button"));
+  var panels = Array.prototype.slice.call(box.querySelectorAll(".platform"));
+  var agent = navigator.userAgent;
+  // An iPad says "Macintosh": the touch points tell them apart.
+  var apple = /iPhone|iPad|iPod/.test(agent) || (/Macintosh/.test(agent) && navigator.maxTouchPoints > 1);
+  var own = apple ? "ios" : /Android/.test(agent) ? "android" : /Windows/.test(agent) ? "windows"
+    : /Macintosh/.test(agent) ? "macos" : /Linux/.test(agent) ? "linux" : "";
+
+  function choose(platform) {
+    tabs.forEach(function (tab) {
+      var on = tab.getAttribute("data-platform") === platform;
+      tab.setAttribute("aria-pressed", on ? "true" : "false");
+      tab.classList.toggle("active", on);
+    });
+    panels.forEach(function (panel) { panel.hidden = panel.getAttribute("data-platform") !== platform; });
+  }
+
+  tabs.forEach(function (tab) {
+    tab.addEventListener("click", function () { choose(tab.getAttribute("data-platform")); });
+  });
+  var mine = tabs.filter(function (tab) { return tab.getAttribute("data-platform") === own; })[0];
+  if (mine) {
+    var mark = document.createElement("span");
+    mark.className = "own-system";
+    mark.textContent = " · " + row.getAttribute("data-current");
+    mine.appendChild(mark);
+  }
+  box.querySelector(".ios-note").hidden = !apple;
+  row.hidden = false;
+  choose((mine || tabs[0]).getAttribute("data-platform"));
+})();
+
 // "Back" returns to the list the reader came from, with its filters and scroll position.
 (function () {
   var back = document.querySelector("a.back");
@@ -106,6 +143,16 @@
     return { link: link, page: link.getAttribute("href") };
   });
   var chosen = {};
+  var toggle = finder.querySelector(".filter-toggle");
+  var panel = finder.querySelector(".filters");
+  var badge = finder.querySelector(".filter-count");
+
+  function setOpen(open) {
+    panel.hidden = !open;
+    toggle.setAttribute("aria-expanded", open ? "true" : "false");
+  }
+
+  toggle.addEventListener("click", function () { setOpen(panel.hidden); });
 
   // The address holds the search, so a link or the other language keeps it.
   var params = new URLSearchParams(location.search);
@@ -141,6 +188,9 @@
     history.replaceState(null, "", location.pathname + query + location.hash);
     languages.forEach(function (other) { other.link.setAttribute("href", other.page + query); });
 
+    var active = Object.keys(chosen).length;
+    badge.textContent = active;
+    badge.hidden = !active;
     count.textContent = finder.getAttribute("data-count").replace("{n}", shown);
     clear.hidden = !query;
     empty.hidden = shown > 0;
@@ -171,6 +221,8 @@
   });
 
   finder.hidden = false;
+  // A link from a game page chooses a category: show which one.
+  setOpen(Object.keys(chosen).length > 0);
   apply();
 })();
 

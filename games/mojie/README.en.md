@@ -6,7 +6,7 @@ This is an unofficial port. It has no connection with the original developer or 
 
 The English title and names are translations. All text in the game is Chinese.
 
-Version: 0.1.17
+Version: 0.1.18
 
 Port status: preview, porting in progress.
 
@@ -22,31 +22,60 @@ Port status: preview, porting in progress.
 | Quick item * | Q, * | Push the left stick | * button |
 | Quick item # | E, # | Push the right stick | # button |
 | Speed (1× to 4×) | Tab | No default | Speed button |
-| Settings page of the port | F10 | None | Gear |
-| Quick save, save page, quick load | F5, F6, F9 | None | Gear, then "存档" (Save) |
-| Full screen | F11 | None | None |
+| Settings page of the port | F10 | Left trigger | Gear |
+| Quick save, save page, quick load | F5, F6, F9 | "存档" (Save) on the settings page | Gear, then "存档" (Save) |
+| Full screen | F11 | "全屏" (Full screen) on the settings page | "全屏" on the settings page |
 
+Mouse: the wheel moves the menu cursor. The right button goes back.
 You can change the keyboard keys and gamepad buttons in "按键设置……" (Key settings) on the settings page.
-A desktop computer does not show the touch buttons by default. To show them, set "触屏操作" (Touch controls) to "开" (On).
+"操作说明" (Controls guide) on the settings page lists the current keys.
+"触屏操作" (Touch controls) is "自动" (Automatic) by default. A computer with no touch screen does not show the touch buttons. To show them, set it to "开" (On).
+The gamepad controls were not tested with a real gamepad.
+
+## Picture
+
+"画面" (Picture) on the settings page has three choices:
+
+- "经典" (Classic): the 240×320 picture of the original. This is the default.
+- "宽屏" (Widescreen): a wider window shows more of the map.
+- "高清" (HD): the same view as widescreen, with 4× art and an outline font.
+
+In story scenes, widescreen and HD also show only the original picture size, with black around it.
 
 ## Saves
 
 - "继续游戏" (Continue) in the title menu loads the original save.
 - Before the first use of "即时存储" (Instant save) on the "系统" (System) tab, you must confirm it. It is free.
-- The port also has 3 manual save slots and 1 autosave slot. F6 opens the save page.
-- On the load page, you can export and import save files. An import replaces the selected slot and does not ask again.
+- The port also has 3 manual save slots and 1 autosave slot. F6 opens the save page. Each slot shows a small picture, the map name, the level, and the play time.
+- F5 saves to the current slot. F9 loads the current slot.
+- After a load, the hero is at the place where you entered the current map.
+- The port autosaves when you enter a new map, at intervals, and when the window loses focus. You can turn off "自动存档" (Autosave) on the settings page.
+- On the load page, you can export, import, and delete saves. Press confirm a second time to write over a save on the save page, to import into a used slot, or to delete a save.
 
 ## Known problems
 
-- Web version: if you reload or close the page within a few seconds after a save, that save is lost. After a save, wait more than 10 seconds before you close the page.
-- With only a gamepad, you cannot open the settings page of the port. You also cannot push the buttons on the pages of the port. Use a keyboard or touch.
-- Web version: some or all touch buttons can be off the screen. It is possible that you cannot play in a phone browser. Use a desktop browser and a keyboard. This problem was seen only in a simulation on a computer, not on a real phone.
-- After you change "触屏操作" (Touch controls), close the settings page and open it again. Then the "虚拟按键……" (Touch layout) button shows.
-- After you enter with "继续游戏" (Continue), the play time on the save page starts again from 0.
-- In some story scenes, the picture stops if a monster blocks the way. Then start the game again and load your save. The original does this too.
-- Some key names on the key settings page are in English, for example `Kp 1` and `Asterisk`.
+- Web version: if you turn the phone or change the window size while the game runs, some touch buttons can go off the screen. Save first. Then reload the page. This problem was seen only in a simulation on a computer.
+- Phone browser: it is possible that the system keyboard does not show when you name the hero. You can keep the default name. This was not tried on a real phone.
+- Android version: after you press a volume key or the back key, the settings page can show an extra "按键设置……" (Key settings) button. The Android version stays in portrait.
+- In chapter 30 you must carry three collection items, and the bag can be too small. First make the bag larger in the paid menu (free in this version).
+- One late exit leads to a map that you cannot leave. The original does this too. After you go in, the autosave is on that map. Load a manual slot. Save to a manual slot often.
+- In some story scenes, the picture stops if a monster blocks the way. The original does this too. Set "过场卡住时放行" (Let a blocked scene continue) to on in the settings page.
 
 ## Changelog
+
+### 0.1.18 (2026-12-25)
+- New widescreen and HD picture.
+- New: smooth motion, high contrast, delete save, a controls guide, and a license page.
+- New option "过场卡住时放行" (Let a blocked scene continue), off by default.
+- Separate volume for music and sound effects. A SoundFont option for the music.
+- With only a gamepad, the left trigger opens the settings page, and you can push the buttons on the pages.
+- Fixed: in the web version, a save was lost if you reloaded the page too soon.
+- Fixed: a quick save right after a load could write over the save that you loaded.
+- Fixed: in the web version at phone sizes, the touch buttons were in the wrong place.
+- Fixed: the colors of some grey maps.
+- The small save pictures no longer include the gear and messages.
+- The packages now contain the full third-party license texts.
+- Saves are compatible: not confirmed
 
 ### 0.1.17 (2026-12-23)
 - The game shows all dialog and text, with no empty boxes for missing characters.
@@ -78,4 +107,4 @@ A desktop computer does not show the touch buttons by default. To show them, set
 
 ## Third-party licenses
 
-Godot (MIT) and the Fusion Pixel 12px font (SIL OFL 1.1). The packages of this version do not contain the full license texts.
+Godot (MIT) and the third-party parts of the engine, the Fusion Pixel 12px and LXGW WenKai fonts (SIL OFL 1.1), the GeneralUser GS SoundFont, and runtime libraries (Apache 2.0, MIT). The code written for the port is under the MIT license. The original content is not. The full texts are in the package. See "关于与许可" (About and licenses) on the settings page.

@@ -6,7 +6,7 @@ This is an unofficial port. It has no connection with the original developer or 
 
 The English title and names are translations. The text in the game is Chinese only.
 
-Version: 0.1.13
+Version: 0.1.14
 
 Port status: preview, porting in progress.
 
@@ -36,7 +36,7 @@ The package of this version is for local tests only. Do not distribute it.
 - In the game menu, press left or right to change the page: status, bag, equipment upgrade, quest, system.
 - At start, the game asks if you want music. The confirm key means yes. The back key means no.
 - On the logo, story, and pause screens, press any key to continue.
-- You can change the keys and gamepad buttons on the key settings page. You cannot change the two triggers.
+- You can change the keys, the gamepad buttons, and the two triggers on the key settings page. The table shows the defaults.
 
 ## Settings page of the port
 
@@ -45,11 +45,14 @@ Press F10.
 | Item | Content |
 |---|---|
 | Text size | Text on the pages of the port: standard, large, extra large |
-| Touch controls | Automatic, on, off. When on, the settings page also has an entry for the virtual keys |
+| Touch controls | Automatic, on, off. When on, the settings page also has an entry for the virtual keys: size, opacity, left-handed mode, and vibration |
 | Game speed | 1× to 4× |
 | Key repeat in menus | Off by default |
-| Fix for the stop at a map change | On by default |
+| Fixes for the stop at a map change and for the closed exits late in the game | On by default |
 | Autosave at a map change, timed autosave | Off by default |
+| High contrast | Off by default |
+| Tap to walk | Off by default. When on, press a direction once and the hero keeps walking |
+| Screen reader | Off by default |
 | Sound | Mute, music volume |
 | Display | Scaling, full screen, widescreen, clear text, high-definition textures |
 | Saves | Load a game. During play you can also save. You can import a save of the original |
@@ -59,22 +62,32 @@ Press F10.
 
 - The save point of the original still works. Go to the statue in the first village and press the attack key. The game saves to slot 1 and replaces the old progress there without a question.
 - The port lets you save at any time: press F6 and select a slot. To replace a save, press a second time to confirm. Use slot 2 or 3 for manual saves.
-- You cannot save in the prologue and before some story events. The save page shows the reason.
-- To load, press F6 and select a slot.
+- You cannot save in the prologue, before some story events, or while there is a boss to fight. The save page shows the reason.
+- To load, press F6 on the title screen and select a slot. During play, press F6 and then select "转到读取" (go to load).
 - To import a save of the original, select "导入原版存档" (import original save) on the save page. Select a slot. Then select the three record files at the same time. Their names start with cat2, HeroBag, and fast.
 
 ## Known problems
 
-- **Do not save manually in a scene with a boss.** When you load such a save, doors that the story closed are open. You can then miss the boss and enter a map with no exit.
-- **At one place late in the game you cannot leave.** If you never load a save, both exits of one map are closed (the original does this too). Save at the save point on that map, load the save, and continue.
-- Web: if you close or reload the page immediately after a save, the save can be lost. Wait some seconds before you close the page.
-- With autosave on, after you load a manual save, the autosave slot can be replaced with the loaded progress.
-- After you load from "存档……" (saves) on the settings page, the settings page stays open. Press F10 to close it.
-- On the key settings page, the "default" button of one action can take away the last key of a different action. Use "restore all defaults".
-- Touch: a button on the settings page sometimes does not react. Touch it again.
-- In a phone browser, do not set touch controls to "off". If you do, the virtual keys and the icon disappear. Without a keyboard, you cannot return to the settings page.
+- **The east exit of Ross village.** This occurs before the quest is done. If you attack toward the exit and then walk on, the hero can go off the map. He cannot walk back. Load a save to return.
+- Gamepads, touch screens, and phone browsers are not tested on real devices.
+- Nobody has listened to the screen reader. Its quality is not confirmed.
 
 ## Changelog
+
+### 0.1.14 (2026-12-25)
+- New settings: high contrast, tap to walk, and screen reader. Off by default.
+- New setting: fix for the closed exits late in the game. On by default.
+- You can change the two gamepad triggers.
+- Web: a save is no longer lost when you reload or close the page immediately.
+- You can no longer save while there is a boss to fight. This stops a load from skipping the boss.
+- A load no longer replaces the autosave immediately. The settings page closes after a load.
+- On the key settings page, the "default" button of one action no longer takes the last key of a different action.
+- Touch: buttons react more reliably, also on a page that has just opened.
+- In a phone browser and on an iPad, you can return to the settings page after you turn touch controls off.
+- In left-handed mode, the number item keys keep their order.
+- The gear icon no longer covers the game picture.
+- Keys act on dialog text in the same way as in the original.
+- Saves are compatible: not confirmed
 
 ### 0.1.13 (2026-12-25)
 - New setting: high-definition textures. Off by default.
@@ -90,12 +103,12 @@ Press F10.
 
 ### 0.1.8 to 0.1.10 (2026-12-24)
 - The menu pages fit on the screen and work with a gamepad.
-- New screen shake.
+- The screen shake now matches the original.
 - The save page shows why you cannot save.
 - The key that resumes the game no longer also acts in the game.
 
 ### 0.1.6 to 0.1.7 (2026-12-23 to 2026-12-24)
-- New music rendering. Music and sound effects have separate volume settings.
+- New music rendering. You can mute and set the music volume. The game has no sound effects.
 - Battle, dialog, shop, and screens passed the port checks.
 - You can change the keys for keyboard, gamepad, and touch.
 - You can import a save of the original game.

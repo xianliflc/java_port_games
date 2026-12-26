@@ -8,7 +8,7 @@ __pycache__/
 .DS_Store
 # open points for the user; not tracked
 NOTES.local.md
-# internal files of the release work; they stay on this machine
+# internal files of the release work; never add them to this repository
 .claude/
 AGENTS.md
 CLAUDE.md

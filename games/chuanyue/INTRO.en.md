@@ -11,8 +11,8 @@ The English title and names are translations. The original title is 时空英雄
 | Genre | Side-scrolling action |
 | Original | Java phone game, 240×320 screen, publisher recorded as BJWX |
 | Language in the game | Simplified Chinese |
-| Version described here | 0.13.31 |
-| Completeness | **Incomplete version.** You can play only to the middle of level 3. There is no sound. |
+| Version described here | 0.13.33 |
+| Completeness | **Incomplete version.** You can play the first 3 levels of a new game. Later levels are not there yet. There is no sound. |
 
 In this text, "level 1" is the first level that you play after you start a new game. The game shows it as chapter 2 (第二章).
 
@@ -31,12 +31,12 @@ The original has two heroes to choose from, more levels, branching routes, and s
 
 ## Limits of this version
 
-- You can complete level 1 and level 2. You can play only to the middle of level 3.
+- You can complete levels 1 to 3. The levels after level 3 are not ported yet.
 - The original has two levels before level 1. This version does not have them. A new game starts at chapter 2.
 - There is no sound.
 - There is no settings page.
-- Some menu items show 尚未移植 ("not ported yet"). In the main menu, these are Help, Settings, and About.
-- In the menu before a level, hero selection (选择武将) and hero attributes (人物属性) show the same text.
+- Some menu items show 尚未移植 ("not ported yet"). In the main menu, these are Help and Settings.
+- In the menu before a level, hero selection (选择武将) and hero attributes (人物属性) also show 尚未移植.
 - A gamepad has no number keys, so it cannot do finishing moves and some attacks.
 - There are no touch buttons to attack or move, so you cannot play properly on a phone.
 

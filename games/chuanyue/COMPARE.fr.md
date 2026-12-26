@@ -17,8 +17,8 @@ Ceci est un portage non officiel, sans lien avec le développeur ou l'éditeur d
 | Sauvegardes | 1 enregistrement | 3 emplacements manuels, sauvegarde automatique, sauvegarde et chargement rapides | Amélioré |
 | Langue | Chinois simplifié | Chinois simplifié | Identique |
 | Paiement et publicité | Paiement par SMS, pages de publicité, page de vérification | Les pages de publicité et de vérification et les accès au paiement sont retirés. Les bonus payants ne sont pas encore portés | Retiré |
-| Réglages et menus | Aide, réglages, à propos, choix du héros, attributs | Pas de page de réglages. Ces menus affichent 尚未移植 (pas encore porté) | Pas fait |
-| Contenu jouable | Deux héros, des embranchements, plusieurs fins | Seulement 云舞. Les niveaux 1 et 2 se terminent, le niveau 3 jusqu'au milieu | Pas fait |
+| Réglages et menus | Aide, réglages, à propos, choix du héros, attributs | « À propos » s'ouvre. Pas de page de réglages. Les quatre autres affichent 尚未移植 (pas encore porté) | Pas fait |
+| Contenu jouable | Deux héros, des embranchements, plusieurs fins | Seulement 云舞. Les niveaux 1 à 3 se terminent. La suite manque encore | Pas fait |
 | Nouveau contenu | Aucun | Aucun niveau, monstre ou équipement nouveau | Identique |
 
 ## Fonctions ajoutées
@@ -33,5 +33,5 @@ Cette version n'ajoute ni niveau, ni monstre, ni équipement. Elle ajoute les fo
 
 - La même touche sert à valider et à attaquer.
 - Une nouvelle partie commence au chapitre 2 (第二章). L'original a deux niveaux avant.
-- Le déplacement du héros diffère un peu de l'original.
 - La scène d'ouverture n'a pas de neige, et les couleurs des soldats diffèrent de l'original.
+- Certaines attaques n'ont pas tous les effets de l'original. Exemple : la scène de ruée de la touche 1.

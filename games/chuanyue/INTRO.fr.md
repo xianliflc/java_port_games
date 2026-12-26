@@ -11,8 +11,8 @@ Le titre et les noms français sont des traductions. Le titre original est 时�
 | Genre | Action à défilement horizontal |
 | Original | Jeu Java pour téléphone, écran 240×320, éditeur indiqué comme BJWX |
 | Langue du jeu | Chinois simplifié |
-| Version décrite | 0.13.31 |
-| État d'avancement | **Version incomplète.** Vous ne pouvez jouer que jusqu'au milieu du niveau 3. Il n'y a pas de son. |
+| Version décrite | 0.13.33 |
+| État d'avancement | **Version incomplète.** Vous pouvez jouer les 3 premiers niveaux d'une partie. La suite n'est pas encore là. Il n'y a pas de son. |
 
 Dans ce texte, « niveau 1 » désigne le premier niveau joué après le début d'une partie. Le jeu l'affiche comme le chapitre 2 (第二章).
 
@@ -31,12 +31,12 @@ L'original propose deux héros, plus de niveaux, des chemins multiples et plusie
 
 ## Limites de cette version
 
-- Vous pouvez terminer les niveaux 1 et 2. Vous ne pouvez jouer que jusqu'au milieu du niveau 3.
+- Vous pouvez terminer les niveaux 1 à 3. Les niveaux suivants ne sont pas encore portés.
 - L'original a deux niveaux avant le niveau 1. Cette version ne les a pas. Une partie commence au chapitre 2.
 - Il n'y a pas de son.
 - Il n'y a pas de page de réglages.
-- Certaines entrées de menu affichent 尚未移植 (« pas encore porté »). Dans le menu principal, ce sont Aide, Réglages et À propos.
-- Dans le menu avant un niveau, le choix du héros (选择武将) et les attributs (人物属性) affichent le même texte.
+- Certaines entrées de menu affichent 尚未移植 (« pas encore porté »). Dans le menu principal, ce sont Aide et Réglages.
+- Dans le menu avant un niveau, le choix du héros (选择武将) et les attributs (人物属性) affichent aussi 尚未移植.
 - Une manette n'a pas de touches numériques : elle ne permet ni les coups finaux ni certaines attaques.
 - Il n'y a pas de boutons tactiles pour attaquer ou avancer. Vous ne pouvez pas vraiment jouer sur un téléphone.
 

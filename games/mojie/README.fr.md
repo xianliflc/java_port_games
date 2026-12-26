@@ -6,7 +6,7 @@ Ceci est un portage non officiel. Il n'a aucun lien avec le développeur ou l'é
 
 Le titre et les noms français sont des traductions. Tout le texte du jeu est en chinois.
 
-Version : 0.1.17
+Version : 0.1.18
 
 État du portage : aperçu, portage en cours.
 
@@ -22,31 +22,60 @@ Version : 0.1.17
 | Objet rapide * | Q, * | Enfoncer le stick gauche | Bouton * |
 | Objet rapide # | E, # | Enfoncer le stick droit | Bouton # |
 | Vitesse (1× à 4×) | Tab | Aucune par défaut | Bouton vitesse |
-| Réglages du portage | F10 | Aucune | Engrenage |
-| Sauvegarde rapide, page des sauvegardes, chargement rapide | F5, F6, F9 | Aucune | Engrenage, puis « 存档 » (Sauvegarde) |
-| Plein écran | F11 | Aucune | Aucune |
+| Réglages du portage | F10 | Gâchette gauche | Engrenage |
+| Sauvegarde rapide, page des sauvegardes, chargement rapide | F5, F6, F9 | « 存档 » (Sauvegarde) sur la page des réglages | Engrenage, puis « 存档 » (Sauvegarde) |
+| Plein écran | F11 | « 全屏 » (Plein écran) sur la page des réglages | « 全屏 » sur la page des réglages |
 
+Souris : la molette déplace le curseur du menu. Le bouton droit revient en arrière.
 Vous pouvez changer les touches et les boutons dans « 按键设置…… » (Réglage des touches), sur la page des réglages.
-Un ordinateur de bureau n'affiche pas les boutons tactiles par défaut. Pour les afficher, mettez « 触屏操作 » (Commandes tactiles) sur « 开 » (Activé).
+« 操作说明 » (Aide des commandes), sur la page des réglages, donne les touches actuelles.
+« 触屏操作 » (Commandes tactiles) est sur « 自动 » (Automatique) par défaut. Un ordinateur sans écran tactile n'affiche pas les boutons tactiles. Pour les afficher, choisissez « 开 » (Activé).
+Les commandes à la manette n'ont pas été testées avec une vraie manette.
+
+## Image
+
+« 画面 » (Image), sur la page des réglages, propose trois choix :
+
+- « 经典 » (Classique) : l'image 240×320 de l'original. C'est le choix par défaut.
+- « 宽屏 » (Écran large) : une fenêtre plus large montre plus de carte.
+- « 高清 » (HD) : la même vue que l'écran large, avec des images 4× et une police vectorielle.
+
+Pendant les scènes de l'histoire, l'écran large et la HD montrent aussi l'image à la taille d'origine, entourée de noir.
 
 ## Sauvegardes
 
 - « 继续游戏 » (Continuer), dans le menu titre, charge la sauvegarde d'origine.
 - Avant le premier usage de « 即时存储 » (Sauvegarde instantanée), dans l'onglet « 系统 » (Système), vous devez confirmer. C'est gratuit.
-- Le portage a aussi 3 emplacements manuels et 1 automatique. F6 ouvre la page des sauvegardes.
-- Sur la page de chargement, vous pouvez exporter et importer des fichiers de sauvegarde. Un import remplace l'emplacement choisi sans nouvelle demande.
+- Le portage a aussi 3 emplacements manuels et 1 automatique. F6 ouvre la page des sauvegardes. Chaque emplacement montre une vignette, le nom de la carte, le niveau et le temps de jeu.
+- F5 sauvegarde dans l'emplacement actuel. F9 charge l'emplacement actuel.
+- Après un chargement, le héros est à l'endroit où vous êtes entré dans la carte actuelle.
+- Le portage sauvegarde seul quand vous entrez dans une nouvelle carte, à intervalles, et quand la fenêtre perd le focus. Vous pouvez désactiver « 自动存档 » (Sauvegarde automatique) sur la page des réglages.
+- Sur la page de chargement, vous pouvez exporter, importer et supprimer des sauvegardes. Validez une deuxième fois pour remplacer une sauvegarde sur la page de sauvegarde, pour importer dans un emplacement occupé ou pour supprimer.
 
 ## Problèmes connus
 
-- Version web : si vous rechargez ou fermez la page quelques secondes après une sauvegarde, cette sauvegarde est perdue. Attendez plus de 10 secondes avant de fermer la page.
-- Avec une manette seule, vous ne pouvez pas ouvrir la page des réglages du portage, ni appuyer sur les boutons des pages du portage. Utilisez un clavier ou le tactile.
-- Version web : certains ou tous les boutons tactiles peuvent sortir de l'écran. Il est possible que vous ne puissiez pas jouer dans un navigateur de téléphone. Utilisez un ordinateur et un clavier. Ce problème n'a été vu qu'en simulation sur ordinateur, pas sur un vrai téléphone.
-- Après un changement de « 触屏操作 » (Commandes tactiles), fermez la page des réglages et rouvrez-la. Le bouton « 虚拟按键…… » (Disposition tactile) apparaît alors.
-- Après une entrée par « 继续游戏 » (Continuer), le temps de jeu de la page des sauvegardes repart de 0.
-- Dans certaines scènes, l'image se fige si un monstre barre le chemin. Relancez le jeu et chargez votre sauvegarde. L'original fait de même.
-- Certains noms de touches sont en anglais, par exemple `Kp 1` et `Asterisk`.
+- Version web : si vous tournez le téléphone ou changez la taille de la fenêtre pendant le jeu, certains boutons tactiles peuvent sortir de l'écran. Sauvegardez d'abord. Puis rechargez la page. Ce problème n'a été vu qu'en simulation sur ordinateur.
+- Navigateur de téléphone : il est possible que le clavier du système ne s'affiche pas quand vous nommez le héros. Vous pouvez garder le nom par défaut. Cela n'a pas été essayé sur un vrai téléphone.
+- Version Android : après une pression sur une touche de volume ou sur la touche retour, la page des réglages peut montrer un bouton « 按键设置…… » (Réglage des touches) en plus. La version Android reste en mode portrait.
+- Au chapitre 30, vous devez porter trois objets de collection et le sac peut être trop petit. Agrandissez d'abord le sac dans le menu payant (gratuit dans cette version).
+- Une sortie, vers la fin du jeu, mène à une carte que l'on ne peut pas quitter. L'original fait de même. Après l'entrée, la sauvegarde automatique est sur cette carte. Chargez un emplacement manuel. Sauvegardez souvent dans un emplacement manuel.
+- Dans certaines scènes, l'image se fige si un monstre barre le chemin. L'original fait de même. Activez « 过场卡住时放行 » (Laisser passer une scène bloquée) sur la page des réglages.
 
 ## Historique des versions
+
+### 0.1.18 (2026-12-25)
+- Nouvelles images : écran large et HD.
+- Nouveau : mouvement fluide, contraste élevé, suppression des sauvegardes, aide des commandes et page des licences.
+- Nouvelle option « 过场卡住时放行 » (Laisser passer une scène bloquée), désactivée par défaut.
+- Volumes séparés pour la musique et les effets. Banque de sons en option pour la musique.
+- Avec une manette seule, la gâchette gauche ouvre la page des réglages, et les boutons des pages répondent.
+- Corrigé : dans la version web, une sauvegarde était perdue si la page était rechargée trop tôt.
+- Corrigé : une sauvegarde rapide juste après un chargement pouvait écraser la sauvegarde chargée.
+- Corrigé : dans la version web aux tailles d'un téléphone, les boutons tactiles étaient mal placés.
+- Corrigé : les couleurs de certaines cartes grises.
+- Les vignettes des sauvegardes ne montrent plus l'engrenage ni les messages.
+- Les paquets contiennent maintenant le texte complet des licences tierces.
+- Compatibilité des sauvegardes : non confirmée
 
 ### 0.1.17 (2026-12-23)
 - Tous les dialogues et textes s'affichent, sans carrés à la place de caractères manquants.
@@ -78,4 +107,4 @@ Un ordinateur de bureau n'affiche pas les boutons tactiles par défaut. Pour les
 
 ## Licences tierces
 
-Godot (MIT) et la police Fusion Pixel 12px (SIL OFL 1.1). Les paquets de cette version ne contiennent pas le texte complet de ces licences.
+Godot (MIT) et les composants tiers du moteur, les polices Fusion Pixel 12px et LXGW WenKai (SIL OFL 1.1), la banque de sons GeneralUser GS et des bibliothèques d'exécution (Apache 2.0, MIT). Le code écrit pour le portage est sous licence MIT. Le contenu d'origine ne l'est pas. Le texte complet est dans le paquet. Voir « 关于与许可 » (À propos et licences) sur la page des réglages.

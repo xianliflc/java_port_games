@@ -213,9 +213,24 @@ html:not(.js) .theme-menu { display: none; }
 .port-progress { max-width: 22rem; }
 .badge.tag-port { border-color: var(--accent) !important; }
 
-.stat { display: flex; flex-direction: row-reverse; justify-content: flex-end; align-items: baseline; gap: 0.5rem; height: 100%; padding: 0.4rem 0.8rem; border-radius: 0.7rem; background: rgba(var(--accent-rgb), 0.09); }
+.stat { display: flex; flex-direction: row-reverse; align-items: baseline; gap: 0.35rem; }
 .stat dt { font-weight: 400; font-size: 0.8rem; color: var(--bs-secondary-color); }
-.stat dd { margin: 0; font-family: var(--serif); font-size: 1.4rem; font-weight: 700; line-height: 1.2; color: var(--accent); }
+.stat dd { margin: 0; font-family: var(--serif); font-size: 1.25rem; font-weight: 700; line-height: 1.2; color: var(--accent); }
+
+.filter-count { background: var(--accent); color: var(--on-accent); }
+
+/* Download or play */
+
+.get { max-width: 34rem; background: rgba(var(--bs-body-bg-rgb), 0.55); }
+.get h2, .get h3 { font-family: var(--bs-body-font-family); }
+.platform-tabs[hidden] { display: none !important; }
+.platform-tabs .btn {
+  --bs-btn-active-bg: rgba(var(--accent-rgb), 0.18);
+  --bs-btn-active-border-color: var(--accent);
+  --bs-btn-active-color: var(--bs-body-color);
+}
+.own-system { font-size: 0.75rem; opacity: 0.75; }
+.badge.text-bg-primary { color: var(--on-accent) !important; white-space: normal; }
 
 .kind-added { --kind: 46, 160, 90; }
 .kind-improved { --kind: 47, 116, 199; }

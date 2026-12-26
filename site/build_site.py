@@ -40,7 +40,7 @@ STATUSES = ("done", "porting")  # registry field "status", also the CSS class of
 MODES = ("auto", "light", "dark")  # theme menu, read by lang.js
 COLORS = ("red", "blue", "green", "purple")  # accent colours, defined in style.css
 CHANGES = ("added", "improved", "fixed", "changed", "removed", "same", "missing")  # comparison of original and port
-PLATFORMS = {"windows": "Windows", "macos": "macOS", "linux": "Linux", "android": "Android APK"}
+PLATFORMS = {"windows": "Windows", "macos": "macOS", "linux": "Linux", "android": "Android"}
 
 
 def stop(message: str) -> None:
@@ -301,10 +301,9 @@ def dashboard(entries: list[dict], words: dict) -> str:
         (words["stat_porting"], sum(e["status"] == "porting" for e in entries)),
         (words["stat_content"], sum(e["content"] for e in entries)),
     ]
-    stats = "\n".join(f'<div class="col"><div class="stat"><dt>{html.escape(name)}</dt><dd>{number}</dd></div></div>'
-                      for name, number in totals)
+    stats = "\n".join(f'<div class="stat"><dt>{html.escape(name)}</dt><dd>{number}</dd></div>' for name, number in totals)
     return fill("dashboard.html", {
-        "heading": words["dashboard_heading"], "stats": stats, "note": words["progress_note"],
+        "heading": words["dashboard_heading"], "stats": stats,
     })
 
 
@@ -360,26 +359,58 @@ def picture_language(languages: list[str], site_lang: str) -> str:
     return next((code for code in choices if code in languages), languages[0])
 
 
-def actions(game: dict, release: dict | None, assets: list[str], preview: bool, has_play: bool, words: dict) -> str:
-    items = []
+def actions(release: dict | None, offered: list[tuple], sizes: dict, preview: bool, has_play: bool,
+            install: str, words: dict) -> str:
+    """The box "download or play" of a game page. "offered" holds (order, platform key, file name)."""
+    if not (has_play or offered):
+        return f'<p class="alert alert-secondary d-inline-block py-2 px-3 mb-0">{words["no_download"]}</p>'
+    parts = [f'<h2 class="h6 mb-2">{words["get_heading"]}</h2>']
     if has_play:
-        items.append(f'<a class="btn btn-primary" href="play/index.html">&#9654; {words["play"]}</a>')
-    offered = []
+        parts.append(f'<a class="btn btn-primary btn-lg" href="play/index.html">&#9654; {words["play"]}</a>\n'
+                     f'<p class="small text-body-secondary mt-1 mb-2">{words["save_note"]}</p>')
+    if offered:
+        parts.append(platform_choice(release, offered, sizes, preview, install, words))
+    return '<div class="get border rounded-3 p-3">\n' + "\n".join(parts) + "\n</div>"
+
+
+def platform_choice(release: dict | None, offered: list[tuple], sizes: dict, preview: bool, install: str,
+                    words: dict) -> str:
+    """One panel for each package. site.js shows the chosen one; without JavaScript all are listed."""
+    base = "" if preview else f'https://github.com/{release["repo"]}/releases/download/{release["tag"]}'
+    tabs, panels = [], []
+    for _, key, name in sorted(offered):
+        platform = PLATFORMS[key]
+        size = f' <small class="opacity-75">{sizes[name] / 1e6:.0f} {words["size_unit"]}</small>' if name in sizes else ""
+        text = "&#8595; " + words["download_for"].replace("{platform}", platform) + size
+        button = (f'<span class="btn btn-primary disabled">{text}</span>' if preview
+                  else f'<a class="btn btn-primary" href="{base}/{name}">{text}</a>')
+        tabs.append(f'<button type="button" class="btn btn-sm btn-outline-secondary rounded-pill" '
+                    f'data-platform="{key}" aria-pressed="false">{platform}</button>')
+        panels.append(f'<div class="platform" data-platform="{key}">\n{button}\n'
+                      f'<p class="small text-body-secondary mt-1 mb-2">{words[f"install_{key}"]}</p>\n</div>')
+    links = []
+    if install:
+        links.append(f'<a href="#{html.escape(install)}">{words["install_link"]}</a>')
+    if not preview and "SHA256SUMS.txt" in release["assets"]:
+        links.append(f'<a href="{base}/SHA256SUMS.txt">{words["checksums"]}</a>')
+    note = f'<p class="small text-body-secondary mb-1">{words["download_note"]}</p>\n' if preview else ""
+    return ('<div class="platform-choice">\n'
+            f'<h3 class="h6 mt-3 mb-2">{words["choose_platform"]}</h3>\n{note}'
+            f'<div class="platform-tabs d-flex flex-wrap gap-2 mb-2" role="group" '
+            f'aria-label="{html.escape(words["choose_platform"])}" data-current="{html.escape(words["your_device"])}" hidden>\n'
+            + "\n".join(tabs) + "\n</div>\n"
+            f'<p class="ios-note small mb-2" hidden>{words["ios_note"]}</p>\n'
+            + "\n".join(panels) + f'\n<p class="small mb-0">{" · ".join(links)}</p>\n</div>')
+
+
+def packages(assets: list[str]) -> list[tuple]:
+    """The install packages among the release files: (order, platform key, file name)."""
+    found = []
     for name in assets:
         platform = name.rsplit("-", 1)[-1].split(".")[0]
         if platform in PLATFORMS:
-            offered.append((list(PLATFORMS).index(platform), PLATFORMS[platform], name))
-    if preview and offered:
-        items.append(f'<small class="w-100 text-body-secondary">{words["download_note"]}</small>')
-        items += [f'<span class="btn btn-outline-secondary disabled">{label}</span>' for _, label, _ in sorted(offered)]
-    elif not preview and game["publish"] == "public" and release and offered:
-        base = f'https://github.com/{release["repo"]}/releases/download/{release["tag"]}'
-        items += [f'<a class="btn btn-outline-secondary" href="{base}/{name}">{label}</a>' for _, label, name in sorted(offered)]
-        if "SHA256SUMS.txt" in release["assets"]:
-            items.append(f'<small class="w-100"><a href="{base}/SHA256SUMS.txt">{words["checksums"]}</a></small>')
-    if not items:
-        return f'<p class="alert alert-secondary d-inline-block py-2 px-3 mb-0">{words["no_download"]}</p>'
-    return '<div class="d-flex flex-wrap align-items-center gap-2">\n' + "\n".join(items) + "\n</div>"
+            found.append((list(PLATFORMS).index(platform), platform, name))
+    return found
 
 
 def game_keys(game: dict, config: dict) -> dict[str, list[str]]:
@@ -456,6 +487,7 @@ def finder(shown: list[dict], config: dict, strings: dict, lang: str) -> str:
                         f'<div class="d-flex flex-wrap gap-2">\n' + "\n".join(buttons) + "\n</div>\n</fieldset>")
     return fill("finder.html", {
         "search_label": words["search_label"], "search_hint": words["search_hint"],
+        "filter_label": words["filter_label"],
         "count_text": words["count_text"], "clear_label": words["clear_label"],
         "no_result": words["no_result"], "filters": "\n".join(rows),
     })
@@ -485,13 +517,25 @@ def asset_version() -> str:
     return hashlib.sha256(b"".join(f.read_bytes() for f in files)).hexdigest()[:10]
 
 
+def social(address: str, image: str) -> str:
+    """The address and picture that a shared link shows. They must be full addresses."""
+    if not address:
+        return ""
+    tags = [f'<meta property="og:url" content="{html.escape(address)}">']
+    if image:
+        tags += [f'<meta property="og:image" content="{html.escape(image)}">',
+                 '<meta name="twitter:card" content="summary">']
+    return "\n".join(tags)
+
+
 def page(strings: dict, lang: str, preview: bool, *, root: str, base: str, title: str, description: str,
-         page_class: str, content: str) -> str:
+         page_class: str, content: str, address: str = "", image: str = "") -> str:
     """One page. "base" is the file name without the language: the other languages are its neighbours."""
     words = strings[lang]
     files = {code: f'{base}{strings[code]["suffix"]}.html' for code in LANGS}
     return fill("page.html", {
         "lang": words["html_lang"], "title": html.escape(title), "description": html.escape(description),
+        "social": social(address, image),
         # The pages without a language suffix are the entry pages: they follow the reader's language.
         "auto": "true" if not words["suffix"] else "false",
         "alternates": "\n".join(f'<link rel="alternate" hreflang="{strings[c]["html_lang"]}" href="{files[c]}">'
@@ -558,6 +602,8 @@ def build(preview: bool) -> None:
 
     cards: dict[str, list[str]] = {lang: [] for lang in LANGS}
     overview: dict[str, list[dict]] = {lang: [] for lang in LANGS}
+    site_url = "" if preview else registry["site"].get("url", "")
+    home_image: dict[str, str] = {}
     for game in registry["games"]:
         slug = game["slug"]
         release = latest_release(game)
@@ -587,6 +633,9 @@ def build(preview: bool) -> None:
                 if name in release["assets"]:
                     unpack(snapshot / "assets" / name, release["assets"][name], target / "play")
                     has_play = True
+        offered = packages(assets) if preview or game["publish"] == "public" else []
+        sizes = ({name: (snapshot / "assets" / name).stat().st_size for _, _, name in offered} if preview
+                 else release.get("sizes", {}))
 
         for lang in LANGS:
             words = strings[lang]
@@ -613,6 +662,11 @@ def build(preview: bool) -> None:
                 documents.append(blocks(readme.read_text(encoding="utf-8"), readme)[1])
             if game["status"] == "porting" and ("h", 2, words["changelog_section"]) not in documents[-1]:
                 stop(f"{slug}: a porting game needs the section \"{words['changelog_section']}\" in README{suffix}.md")
+            install = ""
+            if ("h", 2, words["install_section"]) in documents[-1]:
+                install = anchor(words["install_section"])
+            elif offered and not preview:
+                stop(f"{slug}: a game with downloads needs the section \"{words['install_section']}\" in README{suffix}.md")
             body, contents, intro = page_body(documents, words)
             if not intro:
                 stop(f"{slug}: {intro_name} needs the section \"{words['about']}\"")
@@ -632,6 +686,10 @@ def build(preview: bool) -> None:
                 "game_languages": spoken,
                 "game_languages_label": words["game_languages_label"],
                 "version": html.escape(version),
+                "version_line": html.escape(version if preview else f"{version} · {release['date']}"),
+                "public_badge": (f'<span class="badge rounded-pill text-bg-primary">&#9654; {words["badge_public"]}</span>'
+                                 if not preview and (has_play or offered) else ""),
+                "progress_note": html.escape(words["progress_note"]),
                 "badge_class": badge,
                 "status_label": words[f"status_{game['status']}"],
                 "home_query": f"index{suffix}.html?status={game['status']}",
@@ -667,12 +725,15 @@ def build(preview: bool) -> None:
                 "toc_label": words["toc"], "unofficial": words["unofficial"],
                 "language_note": (f'<p class="small text-body-secondary mb-0">{words["language_note"]}</p>'
                                   if words["language_note"] else ""),
-                "actions": actions(game, release, assets, preview, has_play, words),
+                "actions": actions(release, offered, sizes, preview, has_play, install, words),
                 "back_href": f"../index{suffix}.html", "back_label": words["back_label"],
             })
+            image = f"{site_url}{slug}/{pictured}{shots[0]}" if site_url and shots else ""
+            home_image.setdefault(lang, image)
             write(target / f"index{suffix}.html", page(
                 strings, lang, preview, root="../", base="index", title=name,
-                description=summary, page_class="game", content=content))
+                description=summary, page_class="game", content=content,
+                address=f"{site_url}{slug}/index{suffix}.html" if site_url else "", image=image))
             card_cover = f'<img src="{slug}/{pictured}{shots[0]}" alt="">' if shots else ""
             cards[lang].append(fill("card.html", values | {"href": f"{slug}/index{suffix}.html", "cover": card_cover}))
 
@@ -690,7 +751,8 @@ def build(preview: bool) -> None:
         })
         write(out / f"index{suffix}.html", page(
             strings, lang, preview, root="", base="index", title=words["site_name"],
-            description=words["home_intro"], page_class="home", content=content))
+            description=words["home_intro"], page_class="home", content=content,
+            address=f"{site_url}index{suffix}.html" if site_url else "", image=home_image.get(lang, "")))
         issues = f'https://github.com/{registry["site"]["repo"]}/issues'
         content = fill("donate.html", {
             "heading": words["donate_heading"], "intro": words["donate_intro"],
