@@ -11,7 +11,7 @@ The English title and names are translations. The original title is 魔界战纪
 | Genre | Action RPG |
 | Original | Java phone game, 240×320 screen, LEVEL-9, 2010 |
 | Language in the game | Simplified Chinese |
-| Version described here | 0.1.18 |
+| Version described here | 0.1.19 |
 | Completeness | Version in development. An automated test of the porting project went from the title to the ending with key presses only. No record of a full play by a person. The check for this release played only up to the first field map after the opening. |
 
 ## About the game

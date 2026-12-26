@@ -6,7 +6,7 @@ This is an unofficial port. It has no connection with the original developer or 
 
 The English title and names are translations. The original title is 时空英雄之穿越侠女传.
 
-Version: 0.13.33
+Version: 0.13.34
 
 Port status: preview, porting in progress.
 
@@ -17,7 +17,7 @@ Port status: preview, porting in progress.
 | Move, select in menus | Arrow keys, WASD, 2/4/6/8 | D-pad, left stick | Not supported |
 | Attack, confirm, next dialog page | Enter, Space, Z, 5 | A, Start | Not supported |
 | Back, skip the opening | Esc, X, Backspace | B | Not supported |
-| Dash with shield | 1 | Not supported | Not supported |
+| Clone assist (when the assist bar is full) | 1 | Not supported | Not supported |
 | Power attack (uses the rage bar) | 3 | Not supported | Not supported |
 | Answer for a finishing move (when a general is dazed) | 1–9 | Not supported | Not supported |
 | Quick save | F5 | Not supported | Not supported |
@@ -34,12 +34,20 @@ At start, the game asks you a question about sound. This version has no sound.
 - In the menu before a level, hero selection (选择武将) and hero attributes (人物属性) also show 尚未移植.
 - When you select a new game (新的征途), the game says that it will clear all saves. The 3 manual slots stay.
 - In a level, Esc and the icons at the bottom of the screen do not open a menu.
+- Some moves do not have all the effects of the original. For example, the ultimate attack has no black and red flash and no large picture.
 - The small picture of the autosave shows the menu before the level, not the battlefield.
 - A gamepad has no number keys, so it cannot do finishing moves or number-key attacks.
 - There are no touch controls, so you cannot play properly on a phone.
 - We ran only the web version. We did not test the Windows, Linux, macOS, and Android versions on real hardware.
 
 ## Changelog
+
+### 0.13.34 (2026-12-26)
+- The clone assist on number key 1 now works: the screen gets dark, and a clone comes and attacks.
+- The attack power of the hero is the original value again. It is higher than in the last version.
+- The timing of dialogs, portals, the camera, and idle hints is closer to the original.
+- A Linux ARM64 package is added.
+- Saves are compatible: not confirmed
 
 ### 0.13.33 (2026-12-25)
 This part also has the changes of 0.13.32.

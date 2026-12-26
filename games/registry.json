@@ -68,7 +68,8 @@
       "publish": "intro",
       "releases": [
         {"version": "0.1.17", "build": 18, "source_hash": "a398cdd460ffc304", "tag": null, "repo": null, "date": "2026-12-25", "assets": {}, "withdrawn": null},
-        {"version": "0.1.18", "build": 19, "source_hash": "b46ac4dc6a27d542", "tag": null, "repo": null, "date": "2026-12-25", "assets": {}, "withdrawn": null}
+        {"version": "0.1.18", "build": 19, "source_hash": "b46ac4dc6a27d542", "tag": null, "repo": null, "date": "2026-12-25", "assets": {}, "withdrawn": null},
+        {"version": "0.1.19", "build": 20, "source_hash": "4f48c034fff15b33", "tag": null, "repo": null, "date": "2026-12-25", "assets": {}, "withdrawn": null}
       ]
     },
     {
@@ -89,7 +90,8 @@
       "publish": "intro",
       "releases": [
         {"version": "0.1.13", "build": 14, "source_hash": "ca2fe13ee444e366", "tag": null, "repo": null, "date": "2026-12-25", "assets": {}, "withdrawn": null},
-        {"version": "0.1.14", "build": 15, "source_hash": "efa0e3f9cf44c3ee", "tag": null, "repo": null, "date": "2026-12-25", "assets": {}, "withdrawn": null}
+        {"version": "0.1.14", "build": 15, "source_hash": "efa0e3f9cf44c3ee", "tag": null, "repo": null, "date": "2026-12-25", "assets": {}, "withdrawn": null},
+        {"version": "0.2.0", "build": 16, "source_hash": "176c32cffc30d944", "tag": null, "repo": null, "date": "2026-12-26", "assets": {}, "withdrawn": null}
       ]
     },
     {
@@ -110,7 +112,8 @@
       "publish": "intro",
       "releases": [
         {"version": "0.13.31", "build": 61, "source_hash": "265493507b6caad4", "tag": null, "repo": null, "date": "2026-12-25", "assets": {}, "withdrawn": null},
-        {"version": "0.13.33", "build": 63, "source_hash": "3713e6a95911934a", "tag": null, "repo": null, "date": "2026-12-25", "assets": {}, "withdrawn": null}
+        {"version": "0.13.33", "build": 63, "source_hash": "3713e6a95911934a", "tag": null, "repo": null, "date": "2026-12-25", "assets": {}, "withdrawn": null},
+        {"version": "0.13.34", "build": 64, "source_hash": "7463892e96790b4a", "tag": null, "repo": null, "date": "2026-12-26", "assets": {}, "withdrawn": null}
       ]
     }
   ]

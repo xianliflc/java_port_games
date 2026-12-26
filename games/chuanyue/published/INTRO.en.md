@@ -11,7 +11,7 @@ The English title and names are translations. The original title is 时空英雄
 | Genre | Side-scrolling action |
 | Original | Java phone game, 240×320 screen, publisher recorded as BJWX |
 | Language in the game | Simplified Chinese |
-| Version described here | 0.13.33 |
+| Version described here | 0.13.34 |
 | Completeness | **Incomplete version.** You can play the first 3 levels of a new game. Later levels are not there yet. There is no sound. |
 
 In this text, "level 1" is the first level that you play after you start a new game. The game shows it as chapter 2 (第二章).
@@ -24,6 +24,7 @@ An accident with a light-speed ion cannon sends Yunwu from the 21st century into
 
 - Real-time action battles in a side view.
 - Dash, combination attacks, and attacks that use the rage bar.
+- When the assist bar is full, press number key 1 to call a clone that fights.
 - When an enemy general is dazed, answer with number keys to do a finishing move.
 - Levels have story dialogs, switches, portals, and arenas.
 
@@ -42,7 +43,7 @@ The original has two heroes to choose from, more levels, branching routes, and s
 
 ## Platforms
 
-Web, Windows, Linux, and macOS. Use a keyboard.
+Web, Windows, Linux (x64 and ARM64), and macOS. Use a keyboard.
 For this text, we ran only the web version. We did not test the Windows, Linux, and macOS versions on real hardware.
 The package also has an Android version, but you cannot play it properly now.
 There is no iOS version.

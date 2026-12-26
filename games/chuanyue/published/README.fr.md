@@ -6,7 +6,7 @@ Ceci est un portage non officiel. Il n'a aucun lien avec le développeur ou l'é
 
 Le titre et les noms français sont des traductions. Le titre original est 时空英雄之穿越侠女传.
 
-Version : 0.13.33
+Version : 0.13.34
 
 État du portage : aperçu, portage en cours.
 
@@ -17,7 +17,7 @@ Version : 0.13.33
 | Se déplacer, choisir dans les menus | Flèches, WASD, 2/4/6/8 | Croix, stick gauche | Non pris en charge |
 | Attaquer, valider, page de dialogue suivante | Entrée, Espace, Z, 5 | A, Start | Non pris en charge |
 | Retour, passer l'ouverture | Échap, X, Retour arrière | B | Non pris en charge |
-| Ruée avec bouclier | 1 | Non pris en charge | Non pris en charge |
+| Renfort d'un clone (jauge de renfort pleine) | 1 | Non pris en charge | Non pris en charge |
 | Attaque puissante (utilise la jauge de rage) | 3 | Non pris en charge | Non pris en charge |
 | Réponse pour un coup final (général étourdi) | 1–9 | Non pris en charge | Non pris en charge |
 | Sauvegarde rapide | F5 | Non pris en charge | Non pris en charge |
@@ -34,12 +34,20 @@ Au démarrage, le jeu pose une question sur le son. Cette version n'a pas de son
 - Dans le menu avant un niveau, le choix du héros (选择武将) et les attributs (人物属性) affichent aussi 尚未移植.
 - Quand vous choisissez une nouvelle partie (新的征途), le jeu annonce qu'il efface les sauvegardes. Les 3 emplacements manuels restent.
 - Dans un niveau, Échap et les icônes du bas de l'écran n'ouvrent pas de menu.
+- Certains coups n'ont pas tous les effets de l'original. Par exemple, l'attaque ultime n'a ni éclair noir et rouge ni grande image.
 - La petite image de la sauvegarde automatique montre le menu avant le niveau, pas le champ de bataille.
 - Une manette n'a pas de touches numériques : ni coups finaux ni attaques à touches numériques.
 - Il n'y a pas de commandes tactiles. Vous ne pouvez pas vraiment jouer sur un téléphone.
 - Nous n'avons exécuté que la version web. Les versions Windows, Linux, macOS et Android ne sont pas testées sur du matériel réel.
 
 ## Historique des versions
+
+### 0.13.34 (2026-12-26)
+- Le renfort d'un clone (touche 1) fonctionne : l'écran s'assombrit, un clone arrive et attaque.
+- La force d'attaque du héros reprend la valeur d'origine. Elle est plus élevée qu'à la version précédente.
+- Le moment des dialogues, des portails, de la caméra et des messages d'attente est plus proche de l'original.
+- Un paquet Linux ARM64 est ajouté.
+- Compatibilité des sauvegardes : non confirmée
 
 ### 0.13.33 (2026-12-25)
 Cette partie inclut aussi les changements de la version 0.13.32.

@@ -8,7 +8,7 @@ Ceci est un portage non officiel, sans lien avec le développeur ou l'éditeur d
 
 | Aspect | Original | Portage | Changement |
 |---|---|---|---|
-| Plateformes | Téléphones Java | Web, Windows, Linux, macOS. Seule la version web a été lancée. Le paquet Android n'est pas jouable | Nouveau |
+| Plateformes | Téléphones Java | Web, Windows, Linux (x64, ARM64), macOS. Seule la version web a été lancée. Le paquet Android n'est pas jouable | Nouveau |
 | Image | 240×320 | Même résolution, agrandie par nombres entiers | Identique |
 | Texte | Police du téléphone | Police pixel, avec des formes différentes | Modifié |
 | Fluidité | Pas fixes, environ 15 images par seconde | Mêmes pas | Identique |
@@ -34,4 +34,4 @@ Cette version n'ajoute ni niveau, ni monstre, ni équipement. Elle ajoute les fo
 - La même touche sert à valider et à attaquer.
 - Une nouvelle partie commence au chapitre 2 (第二章). L'original a deux niveaux avant.
 - La scène d'ouverture n'a pas de neige, et les couleurs des soldats diffèrent de l'original.
-- Certaines attaques n'ont pas tous les effets de l'original. Exemple : la scène de ruée de la touche 1.
+- Certains coups n'ont pas tous les effets de l'original. Par exemple, l'attaque ultime n'a ni éclair noir et rouge ni grande image.

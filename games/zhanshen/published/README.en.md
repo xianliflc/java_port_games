@@ -6,11 +6,9 @@ This is an unofficial port. It has no connection with the original developer or 
 
 The English title and names are translations. The text in the game is Chinese only.
 
-Version: 0.1.14
+Version: 0.2.0
 
 Port status: preview, porting in progress.
-
-The package of this version is for local tests only. Do not distribute it.
 
 ## Controls
 
@@ -36,6 +34,7 @@ The package of this version is for local tests only. Do not distribute it.
 - In the game menu, press left or right to change the page: status, bag, equipment upgrade, quest, system.
 - At start, the game asks if you want music. The confirm key means yes. The back key means no.
 - On the logo, story, and pause screens, press any key to continue.
+- "更多游戏" (more games) in the title menu shows the address of the web site of this porting project. Press confirm to open it.
 - You can change the keys, the gamepad buttons, and the two triggers on the key settings page. The table shows the defaults.
 
 ## Settings page of the port
@@ -73,6 +72,14 @@ Press F10.
 - Nobody has listened to the screen reader. Its quality is not confirmed.
 
 ## Changelog
+
+### 0.2.0 (2026-12-26)
+- "More games" is back in the title menu. It opens the web site of this porting project.
+- When the storage is full, the saves and settings that you have stay as they are.
+- The buttons are larger in the web version on phones.
+- On some phone screens, the arrow keys could not reach the "default" button on the key settings page. This is corrected.
+- New package for Linux ARM64.
+- Saves are compatible: not confirmed
 
 ### 0.1.14 (2026-12-25)
 - New settings: high contrast, tap to walk, and screen reader. Off by default.
