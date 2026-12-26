@@ -11,6 +11,15 @@ Unofficial ports of old Java (J2ME) phone games, for the devices that you use to
 网站有简体中文、繁體中文、English 和 Français。
 The website is in Simplified Chinese, Traditional Chinese, English, and French.
 
+**▶ [在浏览器里玩《初唐风云录》 / Play Chronicles of the Early Tang in your browser](https://xianliflc.github.io/java_port_games/chutang/play/index.html)**
+
+<p align="center">
+<a href="https://xianliflc.github.io/java_port_games/chutang/"><img src="games/chutang/published/screenshots/1-title.png" alt="初唐风云录 Chronicles of the Early Tang" width="23%"></a>
+<a href="https://xianliflc.github.io/java_port_games/mojie/"><img src="games/mojie/published/screenshots/01-title.png" alt="魔界战纪-魔女奇缘 Demon Realm Chronicle" width="23%"></a>
+<a href="https://xianliflc.github.io/java_port_games/zhanshen/"><img src="games/zhanshen/published/screenshots/1-title.png" alt="战神之锤-黑暗复苏 Hammer of the War God" width="23%"></a>
+<a href="https://xianliflc.github.io/java_port_games/chuanyue/"><img src="games/chuanyue/published/screenshots/01-title.png" alt="时空英雄之穿越侠女传 Heroes of Time and Space" width="23%"></a>
+</p>
+
 ## 游戏 / Games
 
 | 游戏 / Game | 类型 / Genre | 状态 / Status | 游戏内语言 / Game language |
@@ -32,7 +41,7 @@ The website is in Simplified Chinese, Traditional Chinese, English, and French.
 
 ### 反馈问题
 
-如果你发现游戏或网站的问题，请[提一个 issue](https://github.com/xianliflc/java_port_games/issues)。翻译错误和原游戏的资料也欢迎告诉我们。
+如果你发现游戏或网站的问题，请[提一个 issue](https://github.com/xianliflc/java_port_games/issues/new/choose)。翻译错误和原游戏的资料也欢迎告诉我们。
 
 ### 捐款
 
@@ -54,7 +63,7 @@ You can play *Chronicles of the Early Tang* in the browser. You can also downloa
 
 ### Report a problem
 
-If you find a problem in a game or on the website, [open an issue](https://github.com/xianliflc/java_port_games/issues). We also welcome reports of translation errors and information about the original games.
+If you find a problem in a game or on the website, [open an issue](https://github.com/xianliflc/java_port_games/issues/new/choose). We also welcome reports of translation errors and information about the original games.
 
 ### Donate
 
