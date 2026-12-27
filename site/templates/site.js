@@ -168,7 +168,7 @@
 
   var input = finder.querySelector("input");
   var chips = Array.prototype.slice.call(finder.querySelectorAll("button[data-group]"));
-  var cards = Array.prototype.slice.call(document.querySelectorAll(".cards > li"));
+  var cards = Array.prototype.slice.call(document.querySelectorAll(".cards > li[data-order]"));
   var count = finder.querySelector(".result span");
   var clear = finder.querySelector(".clear");
   var empty = finder.querySelector(".no-result");
@@ -201,8 +201,10 @@
     },
     progress: function (a, b) { return b.getAttribute("data-done") - a.getAttribute("data-done") || order(a) - order(b); }
   };
+  var request = document.querySelector(".cards > .card-request");
   function arrange() {
     cards.slice().sort(compare[sort.value]).forEach(function (card) { card.parentNode.appendChild(card); });
+    if (request) { request.parentNode.appendChild(request); }
   }
 
   // The address holds the search, so a link or the other language keeps it.

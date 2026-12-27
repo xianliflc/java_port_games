@@ -1,0 +1,20 @@
+name: 建议一个游戏 / Suggest a game
+description: 下一个移植哪个 Java 手机游戏。Which Java phone game to port next.
+title: "建议 / Request: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请不要上传或链接游戏文件。我们会看每个建议，但不保证移植。
+        Do not upload or link game files. We read each request, but we do not promise a port.
+  - type: input
+    id: game
+    attributes:
+      label: 游戏名 / Game name
+    validations:
+      required: true
+  - type: textarea
+    id: about
+    attributes:
+      label: 你记得什么 / What you remember
+      description: 开发商、年份、机型、玩法。Developer, year, phone model, and how you played it.

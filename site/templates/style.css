@@ -161,8 +161,9 @@ html:not(.js) .theme-menu { display: none; }
 .finder-search { grid-area: search; }
 .filter-toggle { grid-area: filter; }
 .filters { grid-area: filters; }
-.result { grid-area: result; margin-top: 0.5rem; }
-.sort { grid-area: sort; justify-self: end; margin-top: 0.5rem; }
+.result { grid-area: result; margin-top: 0.5rem; white-space: nowrap; }
+.sort { grid-area: sort; justify-self: end; min-width: 0; margin-top: 0.5rem; }
+.sort select { min-width: 0; max-width: 10rem; }
 .no-result { grid-area: none; }
 @media (min-width: 768px) {
   .finder-grid { grid-template-columns: minmax(0, 1fr) auto auto auto; column-gap: 0.9rem;
@@ -176,8 +177,16 @@ html:not(.js) .theme-menu { display: none; }
 
 /* Desktop: a shorter cover, so that the name of each game is on the first screen. The titles are at the top. */
 @media (min-width: 992px) {
-  .game-card .cover-ratio { --bs-aspect-ratio: 116%; }
+  /* 110% cuts below the menu button of a title screen, not through it. */
+  .game-card .cover-ratio { --bs-aspect-ratio: 110%; }
   .game-card .cover-ratio img { object-position: top; }
+}
+
+/* A wide desktop puts the download box beside the text, so that the screenshots start higher. */
+@media (min-width: 1200px) {
+  .hero-grid:has(.hero-actions > *) { grid-template-columns: 15rem minmax(0, 1fr) 23rem;
+    grid-template-areas: "cover head actions" "cover about actions" "cover foot actions";
+    grid-template-rows: auto auto 1fr; }
 }
 
 /* Older versions of the changelog are folded. */
@@ -382,16 +391,29 @@ article .table { --bs-table-bg: transparent; }
 @media (max-width: 575.98px) {
   .filter legend { float: none; width: 100%; }
 
-  /* A phone shows one game per row: the cover at the left, as high as the text. */
-  .game-card { flex-direction: row; }
-  .card-art { display: flex; flex: 0 0 36%; }
-  .card-art .ratio { height: 100%; }
-  .card-art .ratio::before { display: none; }
-  .card-art img { object-position: top; }
-  .game-card .card-body { min-width: 0; padding: 0.65rem 0.75rem; }
-  .game-card .card-title { min-height: 0; }
-  .card-tags { display: none; }
+  /* A phone shows one game per row: the whole cover at the left, the text at the right. The progress and
+     the button use the full width below both. */
+  .game-card { display: grid; grid-template-columns: 34% minmax(0, 1fr); grid-template-rows: auto auto auto 1fr auto; }
+  .card-art { grid-column: 1; grid-row: 1 / 5; align-self: start; }
+  .cards .game-card .card-body { display: contents; }
+  .game-card .card-body > * { grid-column: 2; margin-right: 0.75rem; margin-left: 0.75rem; }
+  .game-card .card-title { grid-row: 1; min-height: 0; margin-top: 0.65rem; }
+  .game-card .card-body > p.small:not(.intro) { grid-row: 2; }
+  .game-card .intro { grid-row: 3; }
+  .game-card .more { grid-row: 4; align-self: start; justify-self: start; }
+  .game-card .card-foot { grid-column: 1 / -1; grid-row: 5; margin-bottom: 0.65rem; }
+  .game-card .card-tags { display: none; }
   .js .game-card .intro.clamp { -webkit-line-clamp: 2; }
+
+  /* A wide table of a game page shows each row as a block, with the column name before each value. */
+  article .stack thead { display: none; }
+  article .stack table, article .stack tbody, article .stack tr, article .stack td { display: block; width: auto; }
+  article .stack tr { padding: 0.55rem 0.75rem; border-bottom: 1px solid var(--bs-border-color); }
+  article .stack tr:last-child { border-bottom: 0; }
+  article .stack td { padding: 0.05rem 0; border: 0; }
+  article .stack td:first-child { font-weight: 600; }
+  article .stack td[data-label]::before { content: attr(data-label); display: inline-block; min-width: 3.5rem;
+    margin-right: 0.5rem; color: var(--bs-secondary-color); }
 }
 
 /* The header of a phone has no room for the repository link. The footer has one. */
@@ -403,7 +425,7 @@ article .table { --bs-table-bg: transparent; }
 /* The narrowest phones: the diamond alone is the home link, and the card text gets more room. */
 @media (max-width: 374.98px) {
   .site-nav .navbar-brand { font-size: 0; min-width: 2rem; }
-  .card-art { flex-basis: 30%; }
+  .game-card { grid-template-columns: 30% minmax(0, 1fr); }
   .card-progress .progress { min-width: 1rem; }
 }
 
@@ -411,6 +433,9 @@ p.card-progress { white-space: normal; }
 .recent a > span { white-space: nowrap; }
 
 .early-note { border-left: 3px solid var(--accent); padding: 0.25rem 0 0.25rem 0.75rem; }
+
+/* The last tile of the list asks for the next game. */
+.card-request > div { border: 2px dashed var(--bs-border-color); }
 
 /* Phones: the first game card belongs on the first screen. */
 @media (max-width: 575.98px) {

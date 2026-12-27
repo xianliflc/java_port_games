@@ -199,16 +199,20 @@ def page_body(documents: list[list[tuple]], words: dict) -> tuple[str, str, str]
                 head, *rows = block[1]
                 if head == words["facts_header"] and number == 0:
                     facts = [
-                        f'<div class="list-group-item"><div class="row gx-3"><dt class="col-sm-4 col-xl-3 fw-normal '
-                        f'text-body-secondary">{inline(r[0])}</dt><dd class="col-sm-8 col-xl-9 mb-0">{inline(r[1])}</dd>'
+                        f'<div class="list-group-item"><div class="row gx-3"><dt class="col-4 col-xl-3 fw-normal '
+                        f'text-body-secondary">{inline(r[0])}</dt><dd class="col-8 col-xl-9 mb-0">{inline(r[1])}</dd>'
                         f'</div></div>'
                         for r in rows
                     ]
                     body.append('<dl class="facts list-group mb-3">\n' + "\n".join(facts) + "\n</dl>")
                 else:
                     table = ["<thead><tr>" + "".join(f"<th>{inline(c)}</th>" for c in head) + "</tr></thead>"]
-                    table += ["<tr>" + "".join(f"<td>{inline(c)}</td>" for c in r) + "</tr>" for r in rows]
-                    body.append('<div class="table-responsive border rounded-3 mb-3">'
+                    # A phone shows a table of three or more columns as blocks. Each value then needs its column name.
+                    labels = [""] + [f' data-label="{html.escape(plain(c))}"' for c in head[1:]]
+                    table += ["<tr>" + "".join(f"<td{label}>{inline(c)}</td>" for label, c in zip(labels, r)) + "</tr>"
+                              for r in rows]
+                    stack = " stack" if len(head) > 2 else ""
+                    body.append(f'<div class="table-responsive border rounded-3 mb-3{stack}">'
                                 '<table class="table table-hover align-top small mb-0">\n'
                                 + "\n".join(table) + "\n</table></div>")
             else:
@@ -217,6 +221,16 @@ def page_body(documents: list[list[tuple]], words: dict) -> tuple[str, str, str]
         if folded:
             body.append("</details>")
     return "\n".join(body), "\n".join(contents), intro
+
+
+def request_tile(words: dict, repo_url: str) -> str:
+    """The last tile of the game list: it asks the reader which game to port next."""
+    return ('<li class="col card-request"><div class="h-100 rounded-4 p-4 d-flex flex-column justify-content-center '
+            f'text-center">\n<h2 class="h6">{words["request_title"]}</h2>\n'
+            f'<p class="small text-body-secondary">{words["request_text"]}</p>\n'
+            f'<p class="mb-0"><a class="btn btn-sm btn-outline-secondary rounded-pill" '
+            f'href="{html.escape(repo_url)}/issues/new?template=request.yml">{words["request_button"]}</a></p>\n'
+            '</div></li>')
 
 
 def first_sentence(text: str) -> str:
@@ -1233,7 +1247,7 @@ def build(preview: bool) -> None:
         words = strings[lang]
         page_suffix = words["page_suffix"]
         listing =('<ul class="cards row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-3 g-lg-4 list-unstyled">\n'
-                   + "".join(cards[lang]) + "</ul>" if cards[lang]
+                   + "".join(cards[lang]) + request_tile(words, repo_url) + "</ul>" if cards[lang]
                    else f'<p class="alert alert-secondary">{words["empty"]}</p>')
         newest = [link for _, link in sorted(recent[lang], key=lambda item: item[0], reverse=True)[:4]]
         # Only lists that show the project now. A submission that waits for an answer is not a listing.

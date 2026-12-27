@@ -232,6 +232,9 @@
     ],
     "feed_title": "移植游戏的版本更新",
     "feed_label": "订阅更新",
+    "request_title": "想看哪个游戏？",
+    "request_text": "告诉我们下一个移植哪个 Java 手机游戏。请不要发送游戏文件。",
+    "request_button": "提一个建议",
     "not_found": "找不到这个页面。",
     "not_found_home": "返回首页"
   },
@@ -468,6 +471,9 @@
     ],
     "feed_title": "移植遊戲的版本更新",
     "feed_label": "訂閱更新",
+    "request_title": "想看哪個遊戲？",
+    "request_text": "告訴我們下一個移植哪個 Java 手機遊戲。請不要傳送遊戲檔案。",
+    "request_button": "提一個建議",
     "not_found": "找不到這個頁面。",
     "not_found_home": "返回首頁"
   },
@@ -704,6 +710,9 @@
     ],
     "feed_title": "Releases of the ported games",
     "feed_label": "Updates feed",
+    "request_title": "Which game next?",
+    "request_text": "Tell us which Java phone game to port next. Please do not send game files.",
+    "request_button": "Suggest a game",
     "not_found": "This page does not exist.",
     "not_found_home": "Go to the home page"
   },
@@ -940,6 +949,9 @@
     ],
     "feed_title": "Versions des jeux portés",
     "feed_label": "Flux des mises à jour",
+    "request_title": "Quel jeu ensuite ?",
+    "request_text": "Dites-nous quel jeu Java pour téléphone porter ensuite. N'envoyez pas de fichiers du jeu.",
+    "request_button": "Proposer un jeu",
     "not_found": "Cette page n'existe pas.",
     "not_found_home": "Aller à l'accueil"
   }
