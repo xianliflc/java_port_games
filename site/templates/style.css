@@ -170,6 +170,11 @@ html:not(.js) .theme-menu { display: none; }
 }
 
 .cover { display: block; width: 100%; height: auto; border-radius: 0.7rem; box-shadow: var(--shade); }
+.default-cover { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.5rem;
+  padding: 0.75rem; overflow: hidden; border-radius: inherit; text-align: center; color: #fff;
+  background: linear-gradient(160deg, rgb(var(--accent-rgb)), #191316 75%); }
+.default-cover-name { font-family: Georgia, "Songti SC", serif; font-size: 1.5rem; font-weight: 700; }
+.default-cover-note { font-size: 0.8rem; opacity: 0.8; }
 
 .shots {
   display: flex;
@@ -294,3 +299,30 @@ article .table { --bs-table-bg: transparent; }
   :root { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+
+/* Play button of a card: above the link that covers the card. */
+.card-play { position: relative; z-index: 2; align-self: flex-start; margin-bottom: 0.6rem; }
+.game-card .card-body { display: flex; flex-direction: column; align-items: stretch; }
+.game-card .card-body > .badge { align-self: flex-start; }
+.game-card .more { align-self: flex-start; }
+
+.recent { display: flex; gap: 0.4rem 1.2rem; margin: 0.75rem 0; padding: 0 0.25rem; overflow-x: auto; white-space: nowrap; }
+.latest ul { padding-left: 1.2rem; }
+.latest-more summary { cursor: pointer; margin-bottom: 0.25rem; }
+
+/* The page over a browser game. */
+body.play { display: flex; flex-direction: column; height: 100vh; height: 100dvh; margin: 0; overflow: hidden; }
+.play-bar { display: flex; align-items: center; gap: 0.5rem; padding: 0.3rem 0.5rem; }
+.play-name { flex: 1; min-width: 0; margin: 0; font-size: 1rem; }
+.play-keys summary { list-style: none; }
+.play-panel { position: absolute; right: 0.5rem; left: 0.5rem; max-width: 46rem; margin: 0.4rem 0 0 auto; max-height: 75vh;
+  overflow: auto; z-index: 5; background: var(--bs-body-bg); border-radius: 0.6rem; padding: 0.75rem 1rem; font-size: 0.875rem; }
+.play-panel h2 { font-size: 1.05rem; }
+.play-frame { flex: 1; width: 100%; min-height: 0; border: 0; background: #000; }
+.play-safari { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; }
+.play-safari[hidden] { display: none; }
+
+/* A keyboard game on a touch device: Bootstrap's own disabled colour is blue, not grey. */
+a.btn[data-needs-keyboard].disabled { --bs-btn-disabled-bg: var(--bs-secondary-bg); --bs-btn-disabled-color: var(--bs-secondary-color);
+  --bs-btn-disabled-border-color: var(--bs-border-color); }
+.keyboard-override:not([hidden]) { display: block; margin: 0.5rem 0 0; }

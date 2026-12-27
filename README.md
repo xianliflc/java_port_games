@@ -27,6 +27,7 @@ Unofficial ports of old Java (J2ME) phone games, for the devices that you use to
 | [魔界战纪-魔女奇缘](https://xianliflc.github.io/java_port_games/mojie/)<br>[Netherworld Chronicle: The Witch's Fate](https://xianliflc.github.io/java_port_games/mojie/index.en.html) | 动作 RPG<br>Action RPG | 移植中（预览版）<br>Preview, port in progress | 简体中文、English<br>Simplified Chinese, English |
 | [战神之锤-黑暗复苏](https://xianliflc.github.io/java_port_games/zhanshen/)<br>[Hammer of the War God: Darkness Revived](https://xianliflc.github.io/java_port_games/zhanshen/index.en.html) | 动作 RPG<br>Action RPG | 移植中（预览版）<br>Preview, port in progress | 简体中文<br>Simplified Chinese |
 | [时空英雄之穿越侠女传](https://xianliflc.github.io/java_port_games/chuanyue/)<br>[Heroes of Time and Space: The Time-Traveling Swordswoman](https://xianliflc.github.io/java_port_games/chuanyue/index.en.html) | 横版动作<br>Side-scrolling action | 移植中（预览版）<br>Preview, port in progress | 简体中文<br>Simplified Chinese |
+| [盗梦封神](https://xianliflc.github.io/java_port_games/daomeng/)<br>[Dream Thief: Investiture of the Gods](https://xianliflc.github.io/java_port_games/daomeng/index.en.html) | 回合制 RPG<br>Turn-based RPG | 起步阶段<br>Early work | 简体中文<br>Simplified Chinese |
 
 ## 中文
 
@@ -36,10 +37,11 @@ Unofficial ports of old Java (J2ME) phone games, for the devices that you use to
 - 原版和移植版的对比。
 - 操作说明和已知问题。
 
-四个游戏都可以在浏览器里玩。
+有发行版的游戏都可以在浏览器里玩。
 
 - 移植完成的游戏还可以下载各平台版本。《初唐风云录》有 Windows、macOS、Linux（x64 和 ARM64）和 Android 版。
 - 移植中的游戏是预览版，只提供网页版。新版本可能读不了旧存档。
+- 起步阶段的游戏还不能玩，页面只有介绍。
 
 ### 反馈问题
 
@@ -61,10 +63,11 @@ Each game page has these items:
 - A comparison of the original game and the port.
 - Controls and known problems.
 
-You can play all four games in the browser.
+You can play each game that has a release in the browser.
 
 - A finished port also has downloads. *Chronicles of the Early Tang* is available for Windows, macOS, Linux (x64 and ARM64), and Android.
 - A port in progress is a preview, available as a browser version only. A new version can fail to read old saves.
+- A port in early work is not playable yet. Its page has only an introduction.
 
 ### Report a problem
 

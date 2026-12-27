@@ -119,6 +119,23 @@
         {"version": "0.13.34", "build": 64, "source_hash": "7463892e96790b4a", "tag": null, "repo": null, "date": "2026-12-26", "assets": {}, "withdrawn": null},
         {"version": "0.14.1", "build": 66, "source_hash": "1a42e8229dc5020c", "tag": "chuanyue-v0.14.1", "repo": "xianliflc/java_port_games", "date": "2026-12-26", "assets": {"SHA256SUMS.txt": "0be15efdc00321992514c480843d698a840702ffcbdbdf4846771b0de65d5419", "chuanyue-0.14.1-web.zip": "fc39b685fec582779eec2337d42fe6de484ced925e73767d559702da1e7388f0"}, "withdrawn": null, "sizes": {"SHA256SUMS.txt": 90, "chuanyue-0.14.1-web.zip": 18199839}}
       ]
+    },
+    {
+      "slug": "daomeng",
+      "project": "project_5",
+      "title": "盗梦封神",
+      "title_hant": "盜夢封神",
+      "title_fr": "Voleur de rêves : l'investiture des dieux",
+      "title_en": "Dream Thief: Investiture of the Gods",
+      "genre": "回合制 RPG",
+      "genre_hant": "回合制 RPG",
+      "genre_fr": "RPG au tour par tour",
+      "game_languages": ["zh-Hans"],
+      "genre_en": "Turn-based RPG",
+      "status": "porting",
+      "categories": ["rpg", "turn-based", "fantasy"],
+      "publish": "intro",
+      "releases": []
     }
   ]
 }

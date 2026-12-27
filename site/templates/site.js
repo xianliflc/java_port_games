@@ -298,3 +298,19 @@
     if (event.key === "ArrowRight") show(current + 1);
   });
 })();
+
+// A game without touch buttons: on a touch device the play button is grey. A link under it still opens the
+// game, because a tablet can have a keyboard.
+(function () {
+  if (!window.matchMedia("(hover: none) and (pointer: coarse)").matches) return;
+  Array.prototype.forEach.call(document.querySelectorAll("a[data-needs-keyboard]"), function (button) {
+    var label = button.getAttribute("data-needs-keyboard");
+    if (label) button.textContent = label;
+    button.removeAttribute("href");
+    button.setAttribute("aria-disabled", "true");
+    button.classList.add("disabled");
+  });
+  Array.prototype.forEach.call(document.querySelectorAll(".keyboard-override"), function (link) {
+    link.hidden = false;
+  });
+})();

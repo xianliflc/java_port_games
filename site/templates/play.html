@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="{{lang}}" data-auto="{{auto}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23a8332a'/%3E%3Cpath d='M8 12h5V8h6v4h5v6h-5v6h-6v-6H8z' fill='%23fff'/%3E%3C/svg%3E">
+{{alternates}}
+<script src="{{root}}assets/lang.js?v={{asset_version}}"></script>
+<link rel="stylesheet" href="{{root}}assets/bootstrap.min.css?v={{asset_version}}">
+<link rel="stylesheet" href="{{root}}assets/style.css?v={{asset_version}}">
+<script src="{{root}}assets/saves.js?v={{asset_version}}" defer></script>
+<script src="{{root}}assets/play.js?v={{asset_version}}" defer></script>
+</head>
+<body class="play" data-save="{{save}}">
+{{banner}}<header class="play-bar border-bottom">
+<a class="btn btn-sm btn-outline-secondary rounded-pill text-nowrap" href="{{back_href}}">&#8592; {{back_label}}</a>
+<h1 class="play-name text-truncate">{{name}}</h1>
+{{keys}}
+<button type="button" class="play-full btn btn-sm btn-outline-secondary rounded-pill text-nowrap" hidden>{{fullscreen_label}}</button>
+</header>
+{{keyboard}}<div class="play-safari alert alert-info rounded-0 small mb-0 py-2" hidden>
+<span>{{safari_note}}</span>
+<button type="button" class="btn-close flex-shrink-0" aria-label="{{dismiss_label}}"></button>
+</div>
+<iframe class="play-frame" src="game/index.html" title="{{name}}" allow="autoplay; fullscreen; gamepad; clipboard-read; clipboard-write" allowfullscreen></iframe>
+</body>
+</html>

@@ -29,6 +29,7 @@ import json
 import os
 import re
 import shutil
+import struct
 import sys
 import urllib.parse
 import urllib.request
@@ -393,6 +394,75 @@ def download_counts(repo: str) -> dict[str, int]:
     return counts
 
 
+def section(document: list[tuple], heading: str) -> list[tuple]:
+    """The blocks of one level-2 section, without its heading."""
+    if ("h", 2, heading) not in document:
+        return []
+    rest = document[document.index(("h", 2, heading)) + 1:]
+    end = next((i for i, block in enumerate(rest) if block[0] == "h" and block[1] == 2), len(rest))
+    return rest[:end]
+
+
+def latest_changes(readme: list[tuple], version: str, words: dict) -> str:
+    """The changelog entry of the shown version, for the top of the game page. Empty without one."""
+    entries = section(readme, words["changelog_section"])
+    if not (entries and entries[0][0] == "h" and entries[0][2].startswith(version)):
+        return ""
+    items = []
+    for block in entries[1:]:
+        if block[0] == "h":
+            break
+        if block[0] in ("ul", "ol"):
+            items += [f"<li>{inline(item)}</li>" for item in block[1]]
+    if not items:
+        return ""
+    shown, folded = items[:4], items[4:]
+    more = (f'<details class="latest-more"><summary>{words["latest_more"].replace("{count}", str(len(folded)))}'
+            f'</summary>\n<ul>\n' + "\n".join(folded) + "\n</ul></details>\n") if folded else ""
+    return ('<section class="latest card border-0 shadow-sm mt-3" id="latest">\n<div class="card-body p-3 p-md-4">\n'
+            f'<h2 class="h5">{words["latest_heading"]} <span class="text-body-secondary fw-normal fs-6">'
+            f'{inline(entries[0][2])}</span></h2>\n<ul class="mb-1">\n' + "\n".join(shown) + "\n</ul>\n" + more
+            + f'<a class="small" href="#{html.escape(anchor(words["changelog_section"]))}">{words["latest_all"]}</a>\n'
+            "</div>\n</section>")
+
+
+def project_name(pck: Path) -> str:
+    """The Godot project name of a web package. The browser game keeps its saves under this name."""
+    key = b"application/config/name"
+    data = pck.read_bytes()
+    # project.binary holds: key length, key, value length, value type (4 is a string), string length, string.
+    at = data.find(struct.pack("<I", len(key)) + key)
+    if at < 0:
+        sys.exit(f"STOP: no project name in {pck}")
+    start = at + 4 + len(key)
+    _, kind, size = struct.unpack_from("<III", data, start)
+    if kind != 4:
+        sys.exit(f"STOP: the project name in {pck} is not a string")
+    return data[start + 12:start + 12 + size].decode("utf-8")
+
+
+def play_page(strings: dict, lang: str, preview: bool, *, entry: bool, name: str, controls: str, keyboard: bool,
+              save: str, site_url: str, folder: str) -> str:
+    """The bar over the browser game of one language. The game files are in play/game/."""
+    words = strings[lang]
+    keys = (f'<details class="play-keys"><summary class="btn btn-sm btn-outline-secondary rounded-pill text-nowrap">'
+            f'{words["keys_label"]}</summary>\n<div class="play-panel border shadow">\n{controls}\n</div></details>'
+            if controls else "")
+    note = (f'<p class="play-keyboard alert alert-warning rounded-0 small mb-0 py-2" hidden>{words["keyboard_note"]}</p>\n'
+            if keyboard else "")
+    return fill("play.html", {
+        "lang": words["html_lang"], "auto": "true" if entry else "false",
+        "title": html.escape(words["title_play_page"].replace("{name}", name)),
+        "description": html.escape(words["about_web"]),
+        "alternates": alternates(strings, site_url, folder, "index", "" if entry else f'index{words["page_suffix"]}.html'),
+        "root": "../../", "asset_version": asset_version(),
+        "banner": f'<div class="preview">{words["preview_banner"]}</div>\n' if preview else "",
+        "back_href": f'../index{words["page_suffix"]}.html', "back_label": words["back_label"],
+        "name": html.escape(name), "keys": keys, "keyboard": note, "fullscreen_label": words["fullscreen_label"],
+        "save": html.escape(save), "safari_note": words["safari_save_note"], "dismiss_label": words["close_label"],
+    })
+
+
 def play_notes(porting: bool, keyboard: bool, web_size: int, words: dict) -> str:
     """The lines under the play button."""
     notes = [words["keyboard_note"]] if keyboard else []
@@ -405,14 +475,17 @@ def play_notes(porting: bool, keyboard: bool, web_size: int, words: dict) -> str
 
 
 def actions(release: dict | None, offered: list[tuple], sizes: dict, preview: bool, has_play: bool,
-            notes: str, install: str, downloads: int, words: dict) -> str:
+            notes: str, keyboard: bool, saved: str, install: str, downloads: int, words: dict) -> str:
     """The box "download or play" of a game page. "offered" holds (order, platform key, file name)."""
     if not (has_play or offered):
         return f'<p class="alert alert-secondary d-inline-block py-2 px-3 mb-0">{words["no_download"]}</p>'
     parts = [f'<h2 class="h6 mb-2">{words["get_heading" if offered else "web_heading"]}</h2>']
     if has_play:
-        parts.append(f'<a class="btn btn-primary btn-lg" href="play/index.html">&#9654; {words["play"]}</a>\n'
-                     + notes)
+        target = f'play/index{words["page_suffix"]}.html'
+        mark = " data-needs-keyboard" if keyboard else ""
+        parts.append(f'<a class="btn btn-primary btn-lg" href="{target}"{mark}{saved}>&#9654; {words["play"]}</a>\n'
+                     + (f'<a class="keyboard-override small ms-2" href="{target}" hidden>{words["play_anyway"]}</a>\n'
+                        if keyboard else "") + notes)
     if offered:
         parts.append(platform_choice(release, offered, sizes, preview, install, words))
     if offered and downloads >= DOWNLOADS_SHOWN_FROM:
@@ -565,7 +638,8 @@ def write(path: Path, text: str) -> None:
 
 def asset_version() -> str:
     """Part of each asset address. A browser must not use a cached old stylesheet with a new page."""
-    files = [TEMPLATES / "style.css", TEMPLATES / "lang.js", TEMPLATES / "site.js",
+    files = [TEMPLATES / "style.css", TEMPLATES / "lang.js", TEMPLATES / "site.js", TEMPLATES / "play.js",
+             TEMPLATES / "saves.js",
              TEMPLATES / "vendor" / "bootstrap" / "bootstrap.min.css"]
     return hashlib.sha256(b"".join(f.read_bytes() for f in files)).hexdigest()[:10]
 
@@ -704,6 +778,7 @@ def build(preview: bool) -> None:
 
     cards: dict[str, list[str]] = {lang: [] for lang in LANGS}
     overview: dict[str, list[dict]] = {lang: [] for lang in LANGS}
+    recent: dict[str, list[tuple[str, str]]] = {lang: [] for lang in LANGS}  # (release date, link)
     site_url = "" if preview else registry["site"].get("url", "")
     home_image: dict[str, str] = {}
     repo_url = f'https://github.com/{registry["site"]["repo"]}'
@@ -712,23 +787,29 @@ def build(preview: bool) -> None:
     for game in registry["games"]:
         slug = game["slug"]
         release = latest_release(game)
-        if not preview and (game["publish"] not in ("intro", "public") or not release):
+        # A port without a first release has no version, no package and no progress to show.
+        early = not game["releases"]
+        if not preview and (game["publish"] not in ("intro", "public") or not (release or early)):
             continue
         if game.get("status") not in STATUSES:
             stop(f"{slug}: registry field \"status\" must be one of {', '.join(STATUSES)}")
-        version = preview_version(slug) if preview else release["version"]
+        if early and (game["status"] != "porting" or game["publish"] == "public"):
+            stop(f"{slug}: a game without a release must be \"porting\" and cannot be \"public\"")
+        version = "" if early else preview_version(slug) if preview else release["version"]
         docs = ROOT / "games" / slug / ("" if preview else "published")
         snapshot = ROOT / "staging" / slug / version
         target = out / slug
 
         keys = game_keys(game, config)
         shown.append(keys)
-        done, total, required = progress_of(game, version)
-        shots, shot_folders = pictures(snapshot / "preview" if preview else docs / "screenshots",
+        done, total, required = (0, 0, 0) if early else progress_of(game, version)
+        shots, shot_folders = pictures(snapshot / "preview" if preview and not early else docs / "screenshots",
                                        target / "screenshots", game["game_languages"], slug)
         has_play = False
-        if preview:
-            shutil.copytree(snapshot / "raw" / "web", target / "play")
+        if early:
+            assets = []
+        elif preview:
+            shutil.copytree(snapshot / "raw" / "web", target / "play" / "game")
             has_play = True
             assets = sorted(p.name for p in (snapshot / "assets").iterdir())
         else:
@@ -736,7 +817,7 @@ def build(preview: bool) -> None:
             if game["publish"] == "public":
                 name = f"{slug}-{version}-web.zip"
                 if name in release["assets"]:
-                    unpack(snapshot / "assets" / name, release["assets"][name], target / "play")
+                    unpack(snapshot / "assets" / name, release["assets"][name], target / "play" / "game")
                     has_play = True
         porting = game["status"] == "porting"
         offered = packages(assets) if not porting and (preview or game["publish"] == "public") else []
@@ -748,10 +829,10 @@ def build(preview: bool) -> None:
             if not porting and not offered:
                 stop(f"{slug}: the release of a finished game needs the install packages")
         web = f"{slug}-{version}-web.zip"
-        web_size = ((snapshot / "assets" / web).stat().st_size if preview
+        web_size = (0 if early else (snapshot / "assets" / web).stat().st_size if preview
                     else release.get("sizes", {}).get(web, 0))
         sizes = ({name: (snapshot / "assets" / name).stat().st_size for _, _, name in offered} if preview
-                 else release.get("sizes", {}))
+                 else {} if early else release.get("sizes", {}))
         downloads = sum(counts.get(r["tag"], 0) for r in game["releases"] if r.get("tag"))
         pages.append((f"{slug}/", "index"))
 
@@ -760,7 +841,7 @@ def build(preview: bool) -> None:
             suffix, page_suffix = words["suffix"], words["page_suffix"]
             compared = (docs / "COMPARE.md").is_file()
             if lang in SOURCES:
-                for document in ("INTRO", "README") + (("COMPARE",) if compared else ()):
+                for document in ("INTRO",) + (() if early else ("README",)) + (("COMPARE",) if compared else ()):
                     check_translation(docs, document, lang)
             source = docs / f"INTRO{suffix}.md"
             intro_name = source.name
@@ -778,7 +859,7 @@ def build(preview: bool) -> None:
             readme = docs / f"README{suffix}.md"
             if readme.is_file():
                 documents.append(blocks(readme.read_text(encoding="utf-8"), readme)[1])
-            if game["status"] == "porting" and ("h", 2, words["changelog_section"]) not in documents[-1]:
+            if game["status"] == "porting" and not early and ("h", 2, words["changelog_section"]) not in documents[-1]:
                 stop(f"{slug}: a porting game needs the section \"{words['changelog_section']}\" in README{suffix}.md")
             install = ""
             if ("h", 2, words["install_section"]) in documents[-1]:
@@ -788,6 +869,10 @@ def build(preview: bool) -> None:
             body, contents, intro = page_body(documents, words)
             if not intro:
                 stop(f"{slug}: {intro_name} needs the section \"{words['about']}\"")
+            manual = blocks(readme.read_text(encoding="utf-8"), readme)[1] if readme.is_file() else []
+            latest = latest_changes(manual, version, words)
+            if game["status"] == "porting" and not early and not latest:
+                stop(f"{slug}: README{suffix}.md needs a changelog entry with a list for {version} at the top")
             summary = first_sentence(plain(intro[0][0]))
 
             title_field, genre_field = FIELDS[lang]
@@ -804,12 +889,13 @@ def build(preview: bool) -> None:
                 "game_languages": spoken,
                 "game_languages_label": words["game_languages_label"],
                 "version": html.escape(version),
-                "version_line": html.escape(version if preview else f"{version} · {release['date']}"),
+                "version_line": html.escape(words["no_release"] if early
+                                            else version if preview else f"{version} · {release['date']}"),
                 "public_badge": (f'<span class="badge rounded-pill text-bg-primary">&#9654; '
                                  f'{words["badge_public" if offered else "badge_web"]}</span>'
                                  if not preview and (has_play or offered) else ""),
                 "badge_class": badge,
-                "status_label": words[f"status_{game['status']}"],
+                "status_label": words["status_early" if early else f"status_{game['status']}"],
                 "home_query": f"index{page_suffix}.html?status={game['status']}",
                 "intro": "\n".join("<p>" + " ".join(inline(t) for t in lines) + "</p>" for lines in intro),
                 "intro_text": html.escape(" ".join(plain(t) for lines in intro for t in lines)),
@@ -821,6 +907,9 @@ def build(preview: bool) -> None:
                 "category_tags": tags(keys, config, strings, lang, None),
             }
             card_progress, game_progress = progress_blocks(done, total, required, words)
+            keyboard = game.get("needs_keyboard", False)
+            save = project_name(target / "play" / "game" / "index.pck") if has_play else ""
+            saved = f' data-save="{html.escape(save)}" data-continue="{words["continue_play"]}"'
             overview[lang].append({"status": game["status"], "content": "content" in keys.get("port", [])})
             pictured = "screenshots/" + shot_folders[picture_language(game["game_languages"], lang)]
             gallery = ""
@@ -832,16 +921,21 @@ def build(preview: bool) -> None:
                 )
                 gallery = f'<ul class="shots" aria-label="{words["screenshots_section"]}">\n{figures}\n</ul>'
             backdrop = f'<img class="backdrop" src="{pictured}{shots[0]}" alt="">\n' if shots else ""
-            cover = f'<img class="cover" src="{pictured}{shots[0]}" alt="">' if shots else ""
+            drawn = (f'<div class="default-cover"><span class="default-cover-name">{html.escape(name)}</span>'
+                     f'<span class="default-cover-note">{words["cover_pending"]}</span></div>')
+            cover = (f'<img class="cover" src="{pictured}{shots[0]}" alt="">' if shots
+                     else f'<div class="ratio cover-ratio cover">{drawn}</div>')
             content = fill("game.html", values | {
                 "backdrop": backdrop, "cover": cover, "gallery": gallery, "body": body,
                 "compare": compare_card, "toc": "\n".join(filter(None, (compare_entry, contents))),
                 "toc_label": words["toc"], "unofficial": words["unofficial"],
                 "language_note": (f'<p class="small text-body-secondary mb-0">{words["language_note"]}</p>'
                                   if words["language_note"] else ""),
-                "actions": actions(release, offered, sizes, preview, has_play,
-                                   play_notes(porting, game.get("needs_keyboard", False), web_size, words),
-                                   install, downloads, words),
+                "actions": (f'<p class="alert alert-secondary d-inline-block py-2 px-3 mb-0">{words["early_note"]}</p>'
+                            if early else actions(release, offered, sizes, preview, has_play,
+                                                  play_notes(porting, keyboard, web_size, words),
+                                                  keyboard, saved, install, downloads, words)),
+                "latest": latest,
                 "progress": game_progress,
                 "back_href": f"../index{page_suffix}.html", "back_label": words["back_label"],
             })
@@ -849,13 +943,30 @@ def build(preview: bool) -> None:
             home_image.setdefault(lang, image)
             kind = ("play" if offered else "web") if has_play else ""
             title = words[f"game_title_{kind}" if kind else "game_title"].replace("{name}", name)
-            about = words[f"about_{kind}" if kind else "about_info"]
+            about = words["about_early" if early else f"about_{kind}" if kind else "about_info"]
             write_page(target, strings, lang, preview, root="../", folder=f"{slug}/", base="index", site_url=site_url,
                        repo_url=repo_url, title=title, description=summary + ("" if lang.startswith("zh") else " ") + about,
                        page_class="game", content=content, image=image)
-            card_cover = f'<img src="{slug}/{pictured}{shots[0]}" alt="">' if shots else ""
+            card_play = ""
+            if has_play:
+                wait = f' data-needs-keyboard="{html.escape(words["play_needs_keyboard"])}"' if keyboard else ""
+                card_play = (f'<a class="card-play btn btn-sm btn-primary" href="{slug}/play/index{page_suffix}.html"{wait}{saved}>'
+                             f'&#9654; {words["play_short"]}</a>')
+                controls = section(manual, words["controls_section"])
+                controls_html = page_body([[("h", 2, words["controls_section"]), *controls]], words)[0] if controls else ""
+                options = {"name": name, "controls": controls_html, "keyboard": keyboard, "save": save,
+                           "site_url": site_url, "folder": f"{slug}/play/"}
+                write(target / "play" / f"index{page_suffix}.html", play_page(strings, lang, preview, entry=False, **options))
+                if lang == "zh":
+                    write(target / "play" / "index.html", play_page(strings, lang, preview, entry=True, **options))
+            if release:
+                recent[lang].append((release["date"], f'<a href="{slug}/index{page_suffix}.html#latest">'
+                                     f'{html.escape(name)} {html.escape(version)} '
+                                     f'<span class="text-body-secondary">{release["date"][5:]}</span></a>'))
+            card_cover = f'<img src="{slug}/{pictured}{shots[0]}" alt="">' if shots else drawn
             cards[lang].append(fill("card.html", values | {
                 "href": f"{slug}/index{page_suffix}.html", "cover": card_cover, "progress": card_progress,
+                "play": card_play,
             }))
 
     for lang in LANGS:
@@ -864,7 +975,11 @@ def build(preview: bool) -> None:
         listing =('<ul class="cards row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3 g-lg-4 list-unstyled">\n'
                    + "".join(cards[lang]) + "</ul>" if cards[lang]
                    else f'<p class="alert alert-secondary">{words["empty"]}</p>')
+        newest = [link for _, link in sorted(recent[lang], key=lambda item: item[0], reverse=True)[:4]]
         content = fill("home.html", {
+            "recent": (f'<nav class="recent small" aria-label="{words["recent_heading"]}">'
+                       f'<span class="fw-semibold">{words["recent_heading"]}</span>\n' + "\n".join(newest)
+                       + "\n</nav>") if newest else "",
             "kicker": words["kicker"], "heading": words["home_heading"],
             "intro": words["home_intro"], "listing": listing,
             "dashboard": dashboard(overview[lang], words),
@@ -894,7 +1009,7 @@ def build(preview: bool) -> None:
     if site_url:
         write(out / "sitemap.xml", sitemap(strings, site_url, pages))
     (out / "assets").mkdir(exist_ok=True)
-    for name in ("style.css", "site.js", "lang.js"):
+    for name in ("style.css", "site.js", "lang.js", "play.js", "saves.js"):
         shutil.copyfile(TEMPLATES / name, out / "assets" / name)
     bootstrap = TEMPLATES / "vendor" / "bootstrap"
     shutil.copyfile(bootstrap / "bootstrap.min.css", out / "assets" / "bootstrap.min.css")
