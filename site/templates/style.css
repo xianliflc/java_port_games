@@ -139,7 +139,18 @@ html:not(.js) .theme-menu { display: none; }
 .game-card:hover, .game-card:focus-within { transform: translateY(-5px); box-shadow: var(--shade); border-color: var(--accent); }
 .cover-ratio { --bs-aspect-ratio: 133.3333%; background: #000; }
 .cover-ratio img { object-fit: cover; }
-.game-card .card-body > .badge { white-space: normal; text-align: left; line-height: 1.3; }
+.card-art { position: relative; }
+/* At the bottom of the cover: the game titles are at the top of the pictures. */
+.card-status { position: absolute; left: 0.5rem; bottom: 0.5rem; max-width: calc(100% - 1rem); white-space: normal;
+  text-align: left; box-shadow: 0 1px 8px rgba(0, 0, 0, 0.6); }
+/* Two lines for each title, so that the text below starts at the same height on each card. */
+.game-card .card-title { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden;
+  line-height: 1.25; min-height: 2.5em; }
+.card-tags { display: flex; flex-wrap: wrap; gap: 0.25rem; margin-bottom: 0.5rem; }
+.card-progress { display: flex; align-items: center; gap: 0.5rem; white-space: nowrap; }
+.card-progress .progress { flex: 1; min-width: 2rem; height: 0.5rem; }
+.card-action { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.4rem;
+  min-height: 2rem; }
 
 .hero .intro p { margin-bottom: 0.5rem; }
 
@@ -150,6 +161,8 @@ html:not(.js) .theme-menu { display: none; }
   -webkit-line-clamp: 4;
   overflow: hidden;
 }
+
+.js .game-card .intro.clamp { -webkit-line-clamp: 3; }
 
 /* The button stays above the link that covers the card. */
 .more { position: relative; z-index: 2; }
@@ -291,9 +304,39 @@ article .table { --bs-table-bg: transparent; }
 
 @media (max-width: 575.98px) {
   .filter legend { float: none; width: 100%; }
-  .game-card .card-body { padding: 0.65rem; }
-  .game-card .card-title { font-size: 0.98rem; }
+
+  /* A phone shows one game per row: the cover at the left, as high as the text. */
+  .game-card { flex-direction: row; }
+  .card-art { display: flex; flex: 0 0 36%; }
+  .card-art .ratio { height: 100%; }
+  .card-art .ratio::before { display: none; }
+  .card-art img { object-position: top; }
+  .game-card .card-body { min-width: 0; padding: 0.65rem 0.75rem; }
+  .game-card .card-title { min-height: 0; }
+  .card-tags { display: none; }
+  .js .game-card .intro.clamp { -webkit-line-clamp: 2; }
+  .recent a:nth-of-type(n+3) { display: none; }
 }
+
+@media (max-width: 419.98px) {
+  .site-nav .navbar-brand { font-size: 1rem; }
+}
+
+/* The narrowest phones: the diamond alone is the home link, and the card text gets more room. */
+@media (max-width: 374.98px) {
+  .site-nav .navbar-brand { font-size: 0; }
+  .card-art { flex-basis: 30%; }
+  .card-progress .progress { min-width: 1rem; }
+}
+
+p.card-progress { white-space: normal; }
+.recent a > span { white-space: nowrap; }
+
+@media (min-width: 768px) {
+  .shots { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); overflow: visible; }
+}
+
+.early-note { border-left: 3px solid var(--accent); padding: 0.25rem 0 0.25rem 0.75rem; }
 
 @media (prefers-reduced-motion: reduce) {
   :root { scroll-behavior: auto; }
@@ -301,12 +344,11 @@ article .table { --bs-table-bg: transparent; }
 }
 
 /* Play button of a card: above the link that covers the card. */
-.card-play { position: relative; z-index: 2; align-self: flex-start; margin-bottom: 0.6rem; }
+.card-play { position: relative; z-index: 2; }
 .game-card .card-body { display: flex; flex-direction: column; align-items: stretch; }
-.game-card .card-body > .badge { align-self: flex-start; }
 .game-card .more { align-self: flex-start; }
 
-.recent { display: flex; gap: 0.4rem 1.2rem; margin: 0.75rem 0; padding: 0 0.25rem; overflow-x: auto; white-space: nowrap; }
+.recent { display: flex; flex-wrap: wrap; gap: 0.4rem 1.2rem; margin: 0.75rem 0; padding: 0 0.25rem; }
 .latest ul { padding-left: 1.2rem; }
 .latest-more summary { cursor: pointer; margin-bottom: 0.25rem; }
 

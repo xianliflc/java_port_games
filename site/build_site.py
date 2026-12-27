@@ -890,10 +890,9 @@ def build(preview: bool) -> None:
                 "game_languages_label": words["game_languages_label"],
                 "version": html.escape(version),
                 "version_line": html.escape(words["no_release"] if early
-                                            else version if preview else f"{version} · {release['date']}"),
-                "public_badge": (f'<span class="badge rounded-pill text-bg-primary">&#9654; '
-                                 f'{words["badge_public" if offered else "badge_web"]}</span>'
-                                 if not preview and (has_play or offered) else ""),
+                                            else version if preview else f"{version} · {release['date'][5:]}"),
+                "card_status": words["card_porting" if game["status"] == "porting" and not early
+                                     else "status_early" if early else "status_done"],
                 "badge_class": badge,
                 "status_label": words["status_early" if early else f"status_{game['status']}"],
                 "home_query": f"index{page_suffix}.html?status={game['status']}",
@@ -904,7 +903,7 @@ def build(preview: bool) -> None:
                 "search_text": html.escape(found),
                 "filter_data": " ".join(f'data-{group}="{" ".join(values)}"' for group, values in keys.items()),
                 "category_links": tags(keys, config, strings, lang, f"../index{page_suffix}.html"),
-                "category_tags": tags(keys, config, strings, lang, None),
+                "port_tags": tags({"port": keys.get("port", [])}, config, strings, lang, None),
             }
             card_progress, game_progress = progress_blocks(done, total, required, words)
             keyboard = game.get("needs_keyboard", False)
@@ -913,7 +912,8 @@ def build(preview: bool) -> None:
             overview[lang].append({"status": game["status"], "content": "content" in keys.get("port", [])})
             pictured = "screenshots/" + shot_folders[picture_language(game["game_languages"], lang)]
             gallery = ""
-            if shots:
+            # A single picture is the cover already.
+            if len(shots) > 1:
                 figures = "\n".join(
                     f'<li><a href="{pictured}{n}"><img src="{pictured}{n}" '
                     f'alt="{html.escape(name)} {i}" loading="lazy"></a></li>'
@@ -931,7 +931,7 @@ def build(preview: bool) -> None:
                 "toc_label": words["toc"], "unofficial": words["unofficial"],
                 "language_note": (f'<p class="small text-body-secondary mb-0">{words["language_note"]}</p>'
                                   if words["language_note"] else ""),
-                "actions": (f'<p class="alert alert-secondary d-inline-block py-2 px-3 mb-0">{words["early_note"]}</p>'
+                "actions": (f'<p class="early-note mb-0">{words["early_note"]}</p>'
                             if early else actions(release, offered, sizes, preview, has_play,
                                                   play_notes(porting, keyboard, web_size, words),
                                                   keyboard, saved, install, downloads, words)),
@@ -964,6 +964,9 @@ def build(preview: bool) -> None:
                                      f'{html.escape(name)} {html.escape(version)} '
                                      f'<span class="text-body-secondary">{release["date"][5:]}</span></a>'))
             card_cover = f'<img src="{slug}/{pictured}{shots[0]}" alt="">' if shots else drawn
+            # A finished port has no progress bar; the download note takes that line.
+            if offered and not preview and not card_progress:
+                card_progress = f'<p class="card-progress small text-body-secondary mb-2">&#8595; {words["card_download"]}</p>'
             cards[lang].append(fill("card.html", values | {
                 "href": f"{slug}/index{page_suffix}.html", "cover": card_cover, "progress": card_progress,
                 "play": card_play,
@@ -972,7 +975,7 @@ def build(preview: bool) -> None:
     for lang in LANGS:
         words = strings[lang]
         page_suffix = words["page_suffix"]
-        listing =('<ul class="cards row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3 g-lg-4 list-unstyled">\n'
+        listing =('<ul class="cards row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-3 g-lg-4 list-unstyled">\n'
                    + "".join(cards[lang]) + "</ul>" if cards[lang]
                    else f'<p class="alert alert-secondary">{words["empty"]}</p>')
         newest = [link for _, link in sorted(recent[lang], key=lambda item: item[0], reverse=True)[:4]]
