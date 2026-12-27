@@ -4,7 +4,8 @@
   "donate": [],
   "listed_in": [
     {"name": "awesome-j2me", "url": "https://github.com/hstsethi/awesome-j2me"},
-    {"name": "chinese-independent-developer", "url": "https://github.com/1c7/chinese-independent-developer/blob/master/.github/pages/README-Game.md"}
+    {"name": "chinese-independent-developer", "url": "https://github.com/1c7/chinese-independent-developer/blob/master/.github/pages/README-Game.md"},
+    {"name": "chinese-indie-vibe-coding", "url": "https://github.com/DevEloLin/chinese-indie-vibe-coding"}
   ],
   "category_groups": {
     "type": {"zh": "类型", "zh-Hant": "類型", "en": "Type", "fr": "Genre"},
@@ -61,22 +62,24 @@
       "title": "魔界战纪-魔女奇缘",
       "title_hant": "魔界戰紀-魔女奇緣",
       "title_fr": "Chronique du royaume démoniaque : le destin de la sorcière",
-      "title_en": "Netherworld Chronicle: The Witch's Fate",
+      "title_en": "Netherworld Chronicle: The Witch's Tale",
       "genre": "动作 RPG",
       "genre_hant": "動作 RPG",
       "genre_fr": "Action-RPG",
       "game_languages": ["zh-Hans", "en"],
       "genre_en": "Action RPG",
-      "status": "porting",
-      "progress": {"version": "0.1.20", "done": 62, "total": 86, "required_open": 8},
-      "categories": ["rpg", "action", "fantasy", "hd", "fixes", "qol"],
+      "status": "done",
+      "done_by_user": "2026-12-27",
+      "progress": {"version": "0.1.21", "done": 73, "total": 91, "required_open": 5},
+      "categories": ["rpg", "action", "fantasy", "hd", "fixes", "qol", "content"],
       "play_tools": ["saves", "save", "settings", "speed"],
       "publish": "public",
       "releases": [
         {"version": "0.1.17", "build": 18, "source_hash": "a398cdd460ffc304", "tag": null, "repo": null, "date": "2026-12-25", "assets": {}, "withdrawn": null},
         {"version": "0.1.18", "build": 19, "source_hash": "b46ac4dc6a27d542", "tag": null, "repo": null, "date": "2026-12-25", "assets": {}, "withdrawn": null},
         {"version": "0.1.19", "build": 20, "source_hash": "4f48c034fff15b33", "tag": null, "repo": null, "date": "2026-12-25", "assets": {}, "withdrawn": null},
-        {"version": "0.1.20", "build": 21, "source_hash": "20bd0dfa7e627963", "tag": "mojie-v0.1.20", "repo": "xianliflc/java_port_games", "date": "2026-12-26", "assets": {"SHA256SUMS.txt": "b217a8db0b80c49679007f07ed5b7859388efbcc0a9fddd3a9939a5c553e025b", "mojie-0.1.20-web.zip": "2436774ba9da84a45a7ff439f367388869303bdad1eef5e286cdc205a66866a4"}, "withdrawn": null, "sizes": {"SHA256SUMS.txt": 87, "mojie-0.1.20-web.zip": 22312594}}
+        {"version": "0.1.20", "build": 21, "source_hash": "20bd0dfa7e627963", "tag": "mojie-v0.1.20", "repo": "xianliflc/java_port_games", "date": "2026-12-26", "assets": {"SHA256SUMS.txt": "b217a8db0b80c49679007f07ed5b7859388efbcc0a9fddd3a9939a5c553e025b", "mojie-0.1.20-web.zip": "2436774ba9da84a45a7ff439f367388869303bdad1eef5e286cdc205a66866a4"}, "withdrawn": null, "sizes": {"SHA256SUMS.txt": 87, "mojie-0.1.20-web.zip": 22312594}},
+        {"version": "0.1.21", "build": 22, "source_hash": "716d7d04e71ce9b6", "tag": "mojie-v0.1.21", "repo": "xianliflc/java_port_games", "date": "2026-12-27", "assets": {"SHA256SUMS.txt": "aae7cb3cc1d7da3c205ce56c1beb6006fd203247515ce3e177290d9dfd60a244", "mojie-0.1.21-android.apk": "80290c291547e56f89093d7753ca46878f9cbe77aa7dc52c3c6a5c23619e3dcb", "mojie-0.1.21-linux.zip": "b3213196b19a67bb9d2030068c9468fd344e1641596a32ac156de27b49f1fe38", "mojie-0.1.21-linux_arm64.zip": "7056fa5735a5d71eda3a9ea27429f4aa9643cb14cb04fa6e3f4a618726cdfe9d", "mojie-0.1.21-macos.zip": "86c9b9e64a8763107cbead47bec5af3c9fc2b0b7f788cd52ef1c2ba8fcd228e1", "mojie-0.1.21-web.zip": "8852ce52fcca31d994a162dd043d920ea4377f88927e7e6fe881ee2b63c840be", "mojie-0.1.21-windows.zip": "01fb0e880033b480e4224caba99e17f69549dc7b31bc27796dcc1293fd1800b9"}, "withdrawn": null, "sizes": {"SHA256SUMS.txt": 542, "mojie-0.1.21-android.apk": 67782781, "mojie-0.1.21-linux.zip": 37086910, "mojie-0.1.21-linux_arm64.zip": 36240351, "mojie-0.1.21-macos.zip": 71450297, "mojie-0.1.21-web.zip": 22427177, "mojie-0.1.21-windows.zip": 46739884}}
       ]
     },
     {

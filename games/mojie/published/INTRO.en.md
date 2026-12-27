@@ -1,18 +1,18 @@
-# Netherworld Chronicle: The Witch's Fate: introduction and features
+# Netherworld Chronicle: The Witch's Tale: introduction and features
 
 [中文](INTRO.md) · [Original and port](COMPARE.en.md)
 
 This is an unofficial port. It has no connection with the original developer or publisher.
 
-"Netherworld Chronicle" is the title that the English version of the game shows. The original title is 魔界战纪-魔女奇缘.
+"Netherworld Chronicle: The Witch's Tale" is the title that the English version of the game shows. The original title is 魔界战纪-魔女奇缘.
 
 | Item | Content |
 |---|---|
 | Genre | Action RPG |
 | Original | Java phone game, 240×320 screen, LEVEL-9, 2010 |
 | Language in the game | Simplified Chinese, English |
-| Version described here | 0.1.20 |
-| Completeness | Version in development. An automated test of the porting project went from the title to the ending with key presses only. No record of a full play by a person. The check for this release played only up to the first field map after the opening. |
+| Version described here | 0.1.21 |
+| Completeness | Port complete. The check of the key mapping and the last play test are not done. An automated test of the porting project went from the title to the ending with key presses only. No record of a full play by a person. The release check played only up to the first field map after the opening. |
 
 ## About the game
 
@@ -25,13 +25,20 @@ More than ten years ago, Overlord Yuchun took the conscience of most people. The
 - You give points to strength, body, agility, and skill.
 - Shops, equipment, and forging.
 - After the ending, you can start a new game cycle.
+- The port adds 4 content packs that are off by default: extra gear and items, extra skills, elite monsters, and hard mode.
+- The port adds boss rematches and challenges, a bestiary, achievements, and a story recap.
 
 ## Limits of this version
 
+- No person played the content packs and challenges fully. The numbers can change.
 - Phone browser: it is possible that the system keyboard does not show when you name the hero. You can keep the default name.
 - Safari, iPhone, iPad, real phones, and real gamepads were not tested.
 - For other problems, see [Known problems](README.en.md#known-problems).
 
 ## Platforms
 
-This site offers only the browser version. It opens in computer and phone browsers. Packages for each platform come when the port is complete.
+Browser, Windows, Linux (x64 and ARM64), macOS, and Android.
+
+- The Windows, Linux, and Android versions were not played before this release.
+- The browser version was checked only in Chrome on a computer. The phone screen and touch were simulated.
+- There is no iOS package.

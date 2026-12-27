@@ -1,23 +1,70 @@
-# Netherworld Chronicle: The Witch's Fate
+# Netherworld Chronicle: The Witch's Tale
 
 [中文](README.md) · [Introduction and features](INTRO.en.md) · [Original and port](COMPARE.en.md)
 
 This is an unofficial port. It has no connection with the original developer or publisher. The rights to the original belong to their owners.
 
-The game has Chinese and English. The port made the English text, and no native speaker checked it. "Netherworld Chronicle" is the title that the game shows. "The Witch's Fate" is our translation of the subtitle.
+The game has Chinese and English. The port made the English text, and no native speaker checked it. "Netherworld Chronicle: The Witch's Tale" is the title that the English version of the game shows.
 
-Version: 0.1.20
+Version: 0.1.21
 
-Port status: preview, porting in progress.
+Port status: port complete (2026-12-27). The check of the key mapping and the last play test are not done.
 
 ## Where to play
 
-This site offers only the browser version. Packages for each platform come when the port is complete.
+Play in the browser, or download the version for Windows, macOS, Linux, or Android.
 
 - Computer: use a keyboard or a gamepad.
 - Phone and tablet: use the buttons on the screen. You do not need a keyboard. We tested this only in a phone simulation on a computer.
 - The browser keeps your saves. If you clear the browser data, you lose them.
 - On the first start, the game uses the language of the browser. To change it, use "Language" on the settings page.
+
+## Download and install
+
+Download a package at the top of the game page or from the GitHub release page. The release page also has `SHA256SUMS.txt` to check your download.
+
+### Browser
+
+- Play in the browser without an installation. The browser must support WebGL2.
+- `mojie-0.1.21-web.zip` holds the web files. Put them on a static web server.
+- We checked it only in Chrome on a computer. It was not checked on a real phone, Safari, or Firefox.
+
+### Windows
+
+1. Download `mojie-0.1.21-windows.zip` and unpack it.
+2. Run `project-2.exe`.
+3. The program is not signed. If SmartScreen shows, click "More info", then "Run anyway".
+
+We did not run it on a Windows computer before this release.
+
+### macOS
+
+1. Download `mojie-0.1.21-macos.zip` and unpack it.
+2. Open the app.
+3. The app is not signed or notarized. If macOS blocks it, open "System Settings", then "Privacy & Security", and click "Open Anyway".
+
+It supports Intel (macOS 10.13 or later) and Apple silicon (macOS 11 or later). It started on one Mac when it was built. The first launch after a download was not tested.
+
+### Linux
+
+Select the package for your processor.
+
+1. For x64 (Intel, AMD), download `mojie-0.1.21-linux.zip`. For ARM64, download `mojie-0.1.21-linux_arm64.zip`.
+2. Unpack it.
+3. Run `./project-2.x86_64`. For ARM64, run `./project-2.arm64`.
+4. The program is not signed. If it does not start, add the execute permission with `chmod +x`.
+
+We did not play it on a Linux desktop before this release.
+
+### Android
+
+1. Download `mojie-0.1.21-android.apk`.
+2. When the system asks, allow apps from unknown sources.
+3. Install it.
+
+You need Android 7.0 or later. A debug key signs the package. If the key changes later, you must remove the old version first. This also removes the saves, so export them first.
+
+This version was not tested on a real device. There is no iOS package.
 
 ## Controls
 
@@ -28,22 +75,26 @@ This site offers only the browser version. Packages for each platform come when 
 | Open the game menu, confirm | Enter, keypad Enter | Start | Menu button |
 | Go back. On a map, open the paid menu (free in this version) | Esc, X, Backspace | B | Back button |
 | Skills 1, 3, 7, 9 | Number keys 1, 3, 7, 9 (also on the keypad) | X, Y, left shoulder, right shoulder | Four skill buttons |
-| Quick item * | Q, * | Push the left stick | * button |
-| Quick item # | E, # | Push the right stick | # button |
+| Quick item 1 | Q, * | Push the left stick | * button |
+| Quick item 2 | E, # | Push the right stick | # button |
 | Speed (1× to 4×) | Tab | No default | Speed button |
-| Settings page of the port | F10 | Left trigger | Gear |
-| Quick save, save page, quick load | F5, F6, F9 | "Saves" on the settings page | Gear, then "Saves" |
-| Full screen | F11 | "Fullscreen" on the settings page | "Fullscreen" on the settings page |
+| Settings page of the port | F10 | Left trigger | "Settings" in the title menu or on the "System" tab |
+| Quick save, save page, quick load | F5, F6, F9 | "Saves" on the settings page | "Settings", then "Saves" |
+| Full screen | F11 | "Fullscreen" under "Display" | "Fullscreen" under "Display" |
 
-Mouse: the wheel moves the menu cursor. The right button goes back.
+Mouse (you can play with the mouse only):
+- Hold the left button to walk toward the pointer. Click twice to run.
+- Right-click, or click your hero, to attack and to talk.
+- Click a skill or item slot to use it. Click the icon at the bottom left to open the menu.
+- In menus and dialogue, left-click to choose, use the wheel to move, and right-click to go back. Slots and "System" options need two clicks.
 You can change the keyboard keys and gamepad buttons in "Key bindings..." on the settings page. On a phone, this item shows only after you use a physical keyboard or gamepad.
-"Controls" on the settings page lists the current keys.
+"How to play" on the settings page lists the current keys.
 "Touch controls" is "Auto" by default. A computer with no touch screen does not show the touch buttons. To show them, set it to "On".
 The gamepad controls were not tested with a real gamepad.
 
 ## Picture
 
-"Display" on the settings page has three choices:
+"Display mode", under "Display" on the settings page, has three choices:
 
 - "Classic": the 240×320 picture of the original.
 - "Widescreen": a wider window shows more of the map.
@@ -58,6 +109,13 @@ These two settings are off by default. Turn them on on the settings page.
 - Auto-attack: tap the attack button once to attack without a stop. When the hero stands still, tap again to stop.
 - Slow mode: the game runs at half speed.
 
+## Content packs and challenges
+
+- "Content packs" on the settings page has 4 switches, all off by default: extra gear and items, extra skills, elite monsters, and hard mode.
+- A switch takes effect from the next new game. A loaded save uses the packs that it recorded.
+- "Challenges and records" on the settings page has boss rematches, challenges, the bestiary, achievements, and the story recap.
+- Hard mode has no revival on the spot. Save often.
+
 ## Saves
 
 - "Continue" in the title menu loads the original save.
@@ -70,6 +128,7 @@ These two settings are off by default. Turn them on on the settings page.
 
 ## Known problems
 
+- The checks of the key mapping and the gamepad key changes are not complete. The last full play test is not done.
 - Phone browser: it is possible that the system keyboard does not show when you name the hero. You can keep the default name. This was not tried on a real phone.
 - Safari, iPhone, iPad, and real phones were not tested.
 - In chapter 31 you must carry three collection items, and the bag can be too small. Open "System" in the game menu, then "Game Cheats", then "Bigger Item Bag" (free in this version). The game shows a hint when the space is low.
@@ -77,6 +136,23 @@ These two settings are off by default. Turn them on on the settings page.
 - In some story scenes, the picture stops if a monster blocks the way. The original does this too. Set "Let stuck cutscenes continue" to on in the settings page.
 
 ## Changelog
+
+### 0.1.21 (2026-12-27)
+- The port is complete. From this version, this site offers Windows, macOS, Linux, and Android downloads.
+- Added 4 content packs that are off by default: extra gear and items, extra skills, elite monsters, and hard mode.
+- Added boss rematches, boss rush, story boss rush, wave challenges, and restrictions.
+- Added a bestiary, achievements, and a story recap.
+- On a computer, you can play with the mouse only.
+- The sound question at the start now shows which key to press.
+- The settings page now has categories. "Settings" in the title menu and on the "System" tab opens it. The screen corner has no button now.
+- On keyboard and gamepad, the two quick item slots show the key names of the device.
+- Reviewed the English text again.
+- The English title screen now shows the title in English: "Netherworld Chronicle: The Witch's Tale".
+- Fixed problems with music that starts again after a stop, and with its volume.
+- Fixed typing when you name the hero.
+- Fixed a language change while a page is open.
+- Fixed the hero walking on after you release the mouse button.
+- Save compatibility: not confirmed
 
 ### 0.1.20 (2026-12-26)
 - New English version. On the first start the game uses the system language. You can change it on the settings page.

@@ -275,7 +275,11 @@ def comparison(found: list[tuple], words: dict, source: Path) -> tuple[str, str,
 
 
 def progress_of(game: dict, version: str) -> tuple[int, int, int]:
-    """(done, total, required open) of the shown version. It must agree with the port status."""
+    """(done, total, required open) of the shown version. It must agree with the port status.
+
+    "done_by_user" is the date on which the user declared the port complete while the porting
+    project still had required items open. The counts stay as the porting project gives them.
+    """
     found = game.get("progress") or {}
     done, total, required = (found.get(key) for key in ("done", "total", "required_open"))
     if not (all(isinstance(n, int) for n in (done, total, required)) and 0 <= done <= total and total
@@ -283,7 +287,8 @@ def progress_of(game: dict, version: str) -> tuple[int, int, int]:
         stop(f"{game['slug']}: registry field \"progress\" needs done, total and required_open; see scan.py")
     if found.get("version") != version:
         stop(f"{game['slug']}: registry \"progress\" is for version {found.get('version')}, the page shows {version}")
-    if (game["status"] == "done") != (required == 0):
+    declared = game["status"] == "done" and game.get("done_by_user")
+    if (game["status"] == "done") != (required == 0) and not declared:
         stop(f"{game['slug']}: registry \"status\" {game['status']} does not agree with {required} required items open")
     return done, total, required
 
@@ -1119,7 +1124,8 @@ def build(preview: bool) -> None:
                 "category_links": tags(keys, config, strings, lang, f"../index{page_suffix}.html"),
                 "port_tags": tags({"port": keys.get("port", [])}, config, strings, lang, None),
             }
-            card_progress, game_progress = progress_blocks(done, total, required, words)
+            card_progress, game_progress = progress_blocks(done, total, 0 if game["status"] == "done" else required,
+                                                           words)
             keyboard = game.get("needs_keyboard", False)
             save = project_name(target / "play" / "game" / "index.pck") if has_play else ""
             saved = f' data-save="{html.escape(save)}" data-continue="{words["continue_play"]}"'

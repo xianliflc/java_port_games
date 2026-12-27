@@ -6,18 +6,65 @@ Ceci est un portage non officiel. Il n'a aucun lien avec le développeur ou l'é
 
 Le jeu existe en chinois et en anglais, pas en français. Le texte anglais vient du portage, et aucun locuteur natif ne l'a relu. Le titre et les noms français sont des traductions. Les noms de menus ci-dessous sont les noms anglais.
 
-Version : 0.1.20
+Version : 0.1.21
 
-État du portage : aperçu, portage en cours.
+État du portage : portage terminé (2026-12-27). La vérification des touches et le dernier test de jeu ne sont pas faits.
 
 ## Où jouer
 
-Ce site propose seulement la version navigateur. Les paquets pour chaque plateforme viendront quand le portage sera terminé.
+Jouez dans le navigateur, ou téléchargez la version pour Windows, macOS, Linux ou Android.
 
-- Ordinateur : utilisez un clavier ou une manette.
+- Ordinateur : utilisez un clavier, une manette ou la souris seule.
 - Téléphone et tablette : utilisez les boutons à l'écran. Vous n'avez pas besoin d'un clavier. Nous l'avons essayé seulement dans une simulation de téléphone sur ordinateur.
 - Le navigateur garde vos sauvegardes. Si vous effacez les données du navigateur, vous les perdez.
 - Au premier lancement, le jeu prend la langue du navigateur. Pour la changer, utilisez « Language » sur la page des réglages.
+
+## Téléchargement et installation
+
+Téléchargez un paquet en haut de la page du jeu ou sur la page de la version sur GitHub. Cette page a aussi `SHA256SUMS.txt` pour vérifier le fichier.
+
+### Navigateur
+
+- Jouez dans le navigateur, sans installation. Le navigateur doit prendre en charge WebGL2.
+- `mojie-0.1.21-web.zip` contient les fichiers web. Placez-les sur un serveur web statique.
+- Vérifié seulement dans Chrome sur un ordinateur. Pas vérifié sur un vrai téléphone, Safari ou Firefox.
+
+### Windows
+
+1. Téléchargez `mojie-0.1.21-windows.zip` et décompressez-le.
+2. Lancez `project-2.exe`.
+3. Le programme n'est pas signé. Si SmartScreen s'affiche, cliquez sur « Informations complémentaires », puis sur « Exécuter quand même ».
+
+Nous ne l'avons pas lancé sur un ordinateur Windows avant cette publication.
+
+### macOS
+
+1. Téléchargez `mojie-0.1.21-macos.zip` et décompressez-le.
+2. Ouvrez l'application.
+3. L'application n'est ni signée ni notariée. Si macOS la bloque, ouvrez « Réglages Système », puis « Confidentialité et sécurité », et cliquez sur « Ouvrir quand même ».
+
+Elle prend en charge Intel (macOS 10.13 ou plus récent) et les puces Apple (macOS 11 ou plus récent). Elle a démarré sur un Mac à la compilation. Le premier lancement après téléchargement n'a pas été testé.
+
+### Linux
+
+Choisissez le paquet selon votre processeur.
+
+1. Pour x64 (Intel, AMD), téléchargez `mojie-0.1.21-linux.zip`. Pour ARM64, téléchargez `mojie-0.1.21-linux_arm64.zip`.
+2. Décompressez-le.
+3. Lancez `./project-2.x86_64`. Pour ARM64, lancez `./project-2.arm64`.
+4. Le programme n'est pas signé. S'il ne démarre pas, ajoutez le droit d'exécution avec `chmod +x`.
+
+Nous n'y avons pas joué sur un bureau Linux avant cette publication.
+
+### Android
+
+1. Téléchargez `mojie-0.1.21-android.apk`.
+2. Quand le système le demande, autorisez les applications de sources inconnues.
+3. Installez-le.
+
+Il faut Android 7.0 ou plus récent. Le paquet est signé avec une clé de débogage. Si la clé change plus tard, vous devrez d'abord supprimer l'ancienne version. Cela supprime les sauvegardes : exportez-les avant.
+
+Cette version n'a pas été testée sur un appareil réel. Il n'y a pas de paquet iOS.
 
 ## Commandes
 
@@ -28,22 +75,26 @@ Ce site propose seulement la version navigateur. Les paquets pour chaque platefo
 | Ouvrir le menu du jeu, valider | Entrée, Entrée du pavé numérique | Start | Bouton menu |
 | Retour. Sur une carte, ouvre le menu payant (gratuit dans cette version) | Échap, X, Retour arrière | B | Bouton retour |
 | Compétences 1, 3, 7, 9 | Touches 1, 3, 7, 9 (aussi au pavé numérique) | X, Y, gâchettes hautes gauche et droite | Quatre boutons |
-| Objet rapide * | Q, * | Enfoncer le stick gauche | Bouton * |
-| Objet rapide # | E, # | Enfoncer le stick droit | Bouton # |
+| Objet rapide 1 | Q, * | Enfoncer le stick gauche | Bouton * |
+| Objet rapide 2 | E, # | Enfoncer le stick droit | Bouton # |
 | Vitesse (1× à 4×) | Tab | Aucune par défaut | Bouton vitesse |
-| Réglages du portage | F10 | Gâchette gauche | Engrenage |
-| Sauvegarde rapide, page des sauvegardes, chargement rapide | F5, F6, F9 | « Saves » sur la page des réglages | Engrenage, puis « Saves » |
-| Plein écran | F11 | « Fullscreen » sur la page des réglages | « Fullscreen » sur la page des réglages |
+| Réglages du portage | F10 | Gâchette gauche | « Settings » au menu titre ou dans l'onglet « System » |
+| Sauvegarde rapide, page des sauvegardes, chargement rapide | F5, F6, F9 | « Saves » sur la page des réglages | « Settings », puis « Saves » |
+| Plein écran | F11 | « Fullscreen » sous « Display » | « Fullscreen » sous « Display » |
 
-Souris : la molette déplace le curseur du menu. Le bouton droit revient en arrière.
+Souris (on peut jouer à la souris seule) :
+- Maintenez le bouton gauche pour marcher vers le pointeur. Cliquez deux fois pour courir.
+- Cliquez avec le bouton droit, ou sur votre héros, pour attaquer et parler.
+- Cliquez sur un emplacement de compétence ou d'objet pour l'utiliser. Cliquez sur l'icône en bas à gauche pour ouvrir le menu.
+- Dans les menus et les dialogues, le bouton gauche choisit, la molette déplace et le bouton droit revient. Les cases et les options de « System » demandent deux clics.
 Vous pouvez changer les touches et les boutons dans « Key bindings... », sur la page des réglages. Sur un téléphone, cet élément s'affiche seulement après l'usage d'un vrai clavier ou d'une manette.
-« Controls », sur la page des réglages, donne les touches actuelles.
+« How to play », sur la page des réglages, donne les touches actuelles.
 « Touch controls » est sur « Auto » par défaut. Un ordinateur sans écran tactile n'affiche pas les boutons tactiles. Pour les afficher, choisissez « On ».
 Les commandes à la manette n'ont pas été testées avec une vraie manette.
 
 ## Image
 
-« Display », sur la page des réglages, propose trois choix :
+« Display mode », sous « Display » sur la page des réglages, propose trois choix :
 
 - « Classic » : l'image 240×320 de l'original.
 - « Widescreen » : une fenêtre plus large montre plus de carte.
@@ -58,6 +109,13 @@ Ces deux réglages sont désactivés par défaut. Activez-les sur la page des r�
 - Attaque automatique : touchez une fois le bouton d'attaque pour attaquer sans arrêt. Quand le héros est immobile, touchez de nouveau pour arrêter.
 - Mode lent : le jeu tourne à la moitié de la vitesse.
 
+## Packs de contenu et défis
+
+- « Content packs », sur la page des réglages, a 4 réglages, tous désactivés par défaut : équipement et objets, compétences, monstres d'élite et mode difficile.
+- Un réglage prend effet à la prochaine nouvelle partie. Une sauvegarde chargée garde ses propres packs.
+- « Challenges and records », sur la page des réglages, contient les revanches, les défis, le bestiaire, les succès et le résumé de l'histoire.
+- Le mode difficile n'a pas de résurrection sur place. Sauvegardez souvent.
+
 ## Sauvegardes
 
 - « Continue », dans le menu titre, charge la sauvegarde d'origine.
@@ -70,6 +128,7 @@ Ces deux réglages sont désactivés par défaut. Activez-les sur la page des r�
 
 ## Problèmes connus
 
+- La vérification des touches et de leur modification à la manette n'est pas terminée. Le dernier test de jeu complet n'est pas fait.
 - Navigateur de téléphone : il est possible que le clavier du système ne s'affiche pas quand vous nommez le héros. Vous pouvez garder le nom par défaut. Cela n'a pas été essayé sur un vrai téléphone.
 - Safari, iPhone, iPad et les vrais téléphones n'ont pas été testés.
 - Au chapitre 31, vous devez porter trois objets de collection et le sac peut être trop petit. Ouvrez « System » dans le menu du jeu, puis « Game Cheats », puis « Bigger Item Bag » (gratuit dans cette version). Le jeu affiche un conseil quand la place manque.
@@ -77,6 +136,23 @@ Ces deux réglages sont désactivés par défaut. Activez-les sur la page des r�
 - Dans certaines scènes, l'image se fige si un monstre barre le chemin. L'original fait de même. Activez « Let stuck cutscenes continue » sur la page des réglages.
 
 ## Historique des versions
+
+### 0.1.21 (2026-12-27)
+- Portage terminé. À partir de cette version, ce site propose des téléchargements pour Windows, macOS, Linux et Android.
+- 4 packs de contenu désactivés par défaut : équipement et objets, compétences, monstres d'élite et mode difficile.
+- Revanches contre les boss, enchaînements de boss, défis par vagues et restrictions.
+- Bestiaire, succès et résumé de l'histoire.
+- Sur ordinateur, on peut jouer à la souris seule.
+- La question sur le son, au démarrage, indique la touche à presser.
+- La page des réglages a des catégories. « Settings », au menu titre et dans l'onglet « System », l'ouvre. Le coin de l'écran n'a plus de bouton.
+- Au clavier et à la manette, les deux objets rapides affichent les noms des touches de l'appareil.
+- Texte anglais relu.
+- En anglais, l'écran titre affiche le titre en anglais : « Netherworld Chronicle: The Witch's Tale ».
+- Corrections : musique relancée après un arrêt et son volume.
+- Correction de la saisie du nom du héros.
+- Correction du changement de langue avec une page ouverte.
+- Correction du héros qui continuait à marcher après le relâchement de la souris.
+- Compatibilité des sauvegardes : non confirmée
 
 ### 0.1.20 (2026-12-26)
 - Nouvelle version anglaise. Au premier lancement, le jeu prend la langue du système. Vous pouvez la changer sur la page des réglages.

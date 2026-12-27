@@ -30,7 +30,7 @@ Unofficial ports of old Java (J2ME) phone games, for the devices that you use to
 | **移植 Port** | 老手机游戏在浏览器里运行。移植完成的游戏还有下载版 | Old phone games run in the browser. A finished port also has downloads |
 | **修复 Fix** | 修复原版缺陷 | Bugs of the original games are fixed |
 | **优化 Improve** | 高清画面，键盘和手柄操作，加速 | HD graphics, keyboard and gamepad controls, faster speed |
-| **新内容 Add** | 《初唐风云录》有 12 个内容包，默认关闭 | *Chronicles of the Early Tang* has 12 content packs, off by default |
+| **新内容 Add** | 《初唐风云录》有 12 个内容包，《魔界战纪》有 4 个，默认关闭 | *Chronicles of the Early Tang* has 12 content packs and *Netherworld Chronicle* has 4, off by default |
 
 每个游戏做到哪一步不一样。游戏页的“原版和移植版对比”写明具体内容。<br>Each game is at a different stage. The comparison on each game page gives the details.
 
@@ -39,7 +39,7 @@ Unofficial ports of old Java (J2ME) phone games, for the devices that you use to
 | 游戏 / Game | 类型 / Genre | 状态 / Status | 游戏内语言 / Game language |
 |---|---|---|---|
 | [初唐风云录](https://xianliflc.github.io/java_port_games/chutang/)<br>[Chronicles of the Early Tang](https://xianliflc.github.io/java_port_games/chutang/index.en.html) | 回合制 RPG<br>Turn-based RPG | 移植完成<br>Port complete | 简体中文、English<br>Simplified Chinese, English |
-| [魔界战纪-魔女奇缘](https://xianliflc.github.io/java_port_games/mojie/)<br>[Netherworld Chronicle: The Witch's Fate](https://xianliflc.github.io/java_port_games/mojie/index.en.html) | 动作 RPG<br>Action RPG | 移植中（预览版）<br>Preview, port in progress | 简体中文、English<br>Simplified Chinese, English |
+| [魔界战纪-魔女奇缘](https://xianliflc.github.io/java_port_games/mojie/)<br>[Netherworld Chronicle: The Witch's Tale](https://xianliflc.github.io/java_port_games/mojie/index.en.html) | 动作 RPG<br>Action RPG | 移植完成<br>Port complete | 简体中文、English<br>Simplified Chinese, English |
 | [战神之锤-黑暗复苏](https://xianliflc.github.io/java_port_games/zhanshen/)<br>[Hammer of the War God: Darkness Revived](https://xianliflc.github.io/java_port_games/zhanshen/index.en.html) | 动作 RPG<br>Action RPG | 移植中（预览版）<br>Preview, port in progress | 简体中文<br>Simplified Chinese |
 | [时空英雄之穿越侠女传](https://xianliflc.github.io/java_port_games/chuanyue/)<br>[Heroes of Time and Space: The Time-Traveling Swordswoman](https://xianliflc.github.io/java_port_games/chuanyue/index.en.html) | 横版动作<br>Side-scrolling action | 移植中（预览版）<br>Preview, port in progress | 简体中文<br>Simplified Chinese |
 | [盗梦封神](https://xianliflc.github.io/java_port_games/daomeng/)<br>[Dream Thief: Investiture of the Gods](https://xianliflc.github.io/java_port_games/daomeng/index.en.html) | 回合制 RPG<br>Turn-based RPG | 起步阶段<br>Early work | 简体中文<br>Simplified Chinese |
@@ -48,6 +48,7 @@ Unofficial ports of old Java (J2ME) phone games, for the devices that you use to
 
 - [awesome-j2me](https://github.com/hstsethi/awesome-j2me)：J2ME 资源列表。本项目在它的游戏部分。<br>A list of J2ME resources. This project is in its games section.
 - [中国独立开发者项目列表](https://github.com/1c7/chinese-independent-developer/blob/master/.github/pages/README-Game.md)：游戏版面。<br>The games page of a list of projects by independent developers in China.
+- [chinese-indie-vibe-coding](https://github.com/DevEloLin/chinese-indie-vibe-coding)：中国独立开发者用 AI 编程做的作品清单。<br>A list of works that independent developers in China made with AI coding tools.
 
 ## 中文
 
@@ -59,7 +60,7 @@ Unofficial ports of old Java (J2ME) phone games, for the devices that you use to
 
 有发行版的游戏都可以在浏览器里玩。
 
-- 移植完成的游戏还可以下载各平台版本。《初唐风云录》有 Windows、macOS、Linux（x64 和 ARM64）和 Android 版。
+- 移植完成的游戏还可以下载各平台版本。《初唐风云录》和《魔界战纪》有 Windows、macOS、Linux（x64 和 ARM64）和 Android 版。
 - 移植中的游戏是预览版，只提供网页版。新版本可能读不了旧存档。
 - 起步阶段的游戏还不能玩，页面只有介绍。
 
@@ -87,7 +88,7 @@ Each game page has these items:
 
 You can play each game that has a release in the browser.
 
-- A finished port also has downloads. *Chronicles of the Early Tang* is available for Windows, macOS, Linux (x64 and ARM64), and Android.
+- A finished port also has downloads. *Chronicles of the Early Tang* and *Netherworld Chronicle* are available for Windows, macOS, Linux (x64 and ARM64), and Android.
 - A port in progress is a preview, available as a browser version only. A new version can fail to read old saves.
 - A port in early work is not playable yet. Its page has only an introduction.
 
