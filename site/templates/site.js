@@ -297,20 +297,55 @@
     if (event.key === "ArrowLeft") show(current - 1);
     if (event.key === "ArrowRight") show(current + 1);
   });
+
+  var start = null;
+  dialog.addEventListener("touchstart", function (event) {
+    start = event.touches.length === 1 ? event.touches[0].clientX : null;
+  }, {passive: true});
+  dialog.addEventListener("touchend", function (event) {
+    if (start === null) return;
+    var moved = event.changedTouches[0].clientX - start;
+    if (Math.abs(moved) > 40) show(current + (moved < 0 ? 1 : -1));
+  });
 })();
 
-// A game without touch buttons: on a touch device the play button is grey. A link under it still opens the
-// game, because a tablet can have a keyboard.
+// Share a game page: the sheet of the phone, or else a copy of the address.
 (function () {
-  if (!window.matchMedia("(hover: none) and (pointer: coarse)").matches) return;
-  Array.prototype.forEach.call(document.querySelectorAll("a[data-needs-keyboard]"), function (button) {
-    var label = button.getAttribute("data-needs-keyboard");
-    if (label) button.textContent = label;
-    button.removeAttribute("href");
-    button.setAttribute("aria-disabled", "true");
-    button.classList.add("disabled");
-  });
-  Array.prototype.forEach.call(document.querySelectorAll(".keyboard-override"), function (link) {
-    link.hidden = false;
+  var button = document.querySelector("button.share");
+  if (!button || !(navigator.share || (navigator.clipboard && navigator.clipboard.writeText))) return;
+  button.hidden = false;
+  var label = button.textContent;
+  button.addEventListener("click", function () {
+    var address = location.href.split("#")[0];
+    if (navigator.share) {
+      // Closing the sheet rejects the promise.
+      navigator.share({title: button.getAttribute("data-title"), url: address}).catch(function () {});
+      return;
+    }
+    navigator.clipboard.writeText(address).then(function () {
+      button.textContent = button.getAttribute("data-done");
+      setTimeout(function () { button.textContent = label; }, 2000);
+    });
   });
 })();
+
+// On a phone, a play button stays at the bottom after the reader scrolled past the one at the top.
+(function () {
+  var dock = document.querySelector(".play-dock");
+  var button = document.querySelector(".get .btn-primary");
+  if (!dock || !button || !window.IntersectionObserver) return;
+  var phone = window.matchMedia("(max-width: 767.98px)");
+  var passed = false;
+  function update() {
+    var show = passed && phone.matches;
+    dock.hidden = !show;
+    document.body.classList.toggle("docked", show);
+  }
+  new IntersectionObserver(function (entries) {
+    var entry = entries[entries.length - 1];
+    passed = !entry.isIntersecting && entry.boundingClientRect.top < 0;
+    update();
+  }).observe(button);
+  phone.addEventListener("change", update);
+})();
+

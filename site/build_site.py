@@ -49,6 +49,10 @@ CHANGES = ("added", "improved", "fixed", "changed", "removed", "same", "missing"
 PLATFORMS = {"windows": "Windows", "macos": "macOS", "linux": "Linux x64", "linux_arm64": "Linux ARM64",
              "android": "Android"}
 DOWNLOADS_SHOWN_FROM = 50  # a game page shows the download count from this number on
+MORE_GAMES = "<!-- more games -->"
+# The shortcut buttons of the play page: (code, key) of the keyboard event.
+TOOLS = {"saves": ("F6", "F6"), "save": ("F5", "F5"), "settings": ("F10", "F10"), "speed": ("Tab", "Tab"),
+         "menu": ("KeyM", "m")}
 
 
 def stop(message: str) -> None:
@@ -441,15 +445,80 @@ def project_name(pck: Path) -> str:
     return data[start + 12:start + 12 + size].decode("utf-8")
 
 
-def play_page(strings: dict, lang: str, preview: bool, *, entry: bool, name: str, controls: str, keyboard: bool,
-              save: str, site_url: str, folder: str) -> str:
-    """The bar over the browser game of one language. The game files are in play/game/."""
+def more_games(slug: str, games: list[dict], words: dict) -> str:
+    """Up to four other games, the ones that share the most type and theme first."""
+    this = next(game for game in games if game["slug"] == slug)
+    rest = sorted((game for game in games if game is not this), key=lambda game: -len(game["kinds"] & this["kinds"]))
+    if not rest:
+        return ""
+    items = "\n".join(
+        f'<li><a href="../{game["slug"]}/index{words["page_suffix"]}.html">'
+        f'<div class="ratio cover-ratio">{game["cover"]}</div>'
+        f'<strong>{html.escape(game["name"])}</strong><small>{html.escape(game["genre"])}</small></a></li>'
+        for game in rest[:4]
+    )
+    return (f'<section class="more-games mt-4" aria-labelledby="more-games">\n'
+            f'<h2 class="h5 mb-3" id="more-games">{words["more_games"]}</h2>\n<ul>\n{items}\n</ul>\n</section>')
+
+
+def picture_size(picture: Path) -> str:
+    """The width and height of a PNG file, so that the page keeps its place while the picture loads."""
+    width, height = struct.unpack(">II", picture.read_bytes()[16:24])
+    return f'width="{width}" height="{height}"'
+
+
+def key_button(code: str, key: str, inside: str, attributes: str) -> str:
+    """A button of the play page that sends one key to the game."""
+    return f'<button type="button" data-code="{code}" data-key="{key}" {attributes}>{inside}</button>'
+
+
+def play_tools(names: list[str], words: dict) -> str:
+    """The shortcut buttons beside the game. The registry names those that the game has."""
+    return "\n".join(
+        key_button(*TOOLS[name], f'{words["tool_" + name]} <small class="opacity-75">{TOOLS[name][1].upper()}</small>',
+                   'class="btn btn-sm btn-outline-secondary"')
+        for name in names
+    )
+
+
+def play_pad(skills: dict, words: dict) -> str:
+    """The buttons on the screen: the phone keys 2 4 6 8 5, the skill keys of the game, and back."""
+    def button(area: str, code: str, key: str, face: str, label: str) -> str:
+        return key_button(code, key, face, f'data-pad="{area}" aria-label="{html.escape(label)}"')
+
+    move = [button(area, f"Digit{key}", key, face, words["pad_" + area])
+            for area, key, face in (("up", "2", "&#9650;"), ("left", "4", "&#9664;"), ("right", "6", "&#9654;"),
+                                    ("down", "8", "&#9660;"))]
+    act = [button("skill", f"Digit{key}", key, f'{key}<small>{words["pad_" + skill]}</small>', words["pad_" + skill])
+           for key, skill in skills.items()]
+    back = button("back", "Escape", "Escape", f'&#8617;<small>{words["pad_back"]}</small>', words["pad_back"])
+    ok = button("ok", "Digit5", "5", f'OK<small>{words["pad_ok"]}</small>', words["pad_ok"])
+    # Three columns: the back button ends the first row and the confirm button ends the second.
+    act = [*act[:2], back, *act[2:], ok]
+    return ('<div class="pad pad-move">\n' + "\n".join(move) + '\n</div>\n'
+            '<div class="pad pad-act">\n' + "\n".join(act) + '\n</div>\n')
+
+
+def play_keys(controls: list[tuple], words: dict) -> str:
+    """The keyboard keys beside the game, and the whole controls section of the README, folded."""
+    if not controls:
+        return ""
+    table = next((block[1] for block in controls if block[0] == "table"), [])
+    rows = "\n".join(f'<tr><th scope="row" class="fw-normal">{inline(row[0])}</th><td>{inline(row[1])}</td></tr>'
+                     for row in table[1:])
+    whole = page_body([[("h", 2, words["controls_section"]), *controls]], words)[0]
+    return (f'<div class="keyboard-only">\n<h2>{words["table_heading"]}</h2>\n'
+            f'<table class="table table-sm">\n<tbody>\n{rows}\n</tbody>\n</table>\n</div>\n'
+            f'<details><summary>{words["all_controls"]}</summary>\n{whole}\n</details>')
+
+
+def play_page(strings: dict, lang: str, preview: bool, *, entry: bool, name: str, game: dict, controls: list[tuple],
+              save: str, repo_url: str, site_url: str, folder: str) -> str:
+    """The page around the browser game of one language. The game files are in play/game/."""
     words = strings[lang]
-    keys = (f'<details class="play-keys"><summary class="btn btn-sm btn-outline-secondary rounded-pill text-nowrap">'
-            f'{words["keys_label"]}</summary>\n<div class="play-panel border shadow">\n{controls}\n</div></details>'
-            if controls else "")
-    note = (f'<p class="play-keyboard alert alert-warning rounded-0 small mb-0 py-2" hidden>{words["keyboard_note"]}</p>\n'
-            if keyboard else "")
+    pad = game.get("needs_keyboard", False)
+    pad_button = (f'<button type="button" class="play-pad-toggle btn btn-sm btn-outline-secondary rounded-pill '
+                  f'text-nowrap" aria-pressed="false">{words["pad_button"]}</button>\n' if pad else "")
     return fill("play.html", {
         "lang": words["html_lang"], "auto": "true" if entry else "false",
         "title": html.escape(words["title_play_page"].replace("{name}", name)),
@@ -458,14 +527,20 @@ def play_page(strings: dict, lang: str, preview: bool, *, entry: bool, name: str
         "root": "../../", "asset_version": asset_version(),
         "banner": f'<div class="preview">{words["preview_banner"]}</div>\n' if preview else "",
         "back_href": f'../index{words["page_suffix"]}.html', "back_label": words["back_label"],
-        "name": html.escape(name), "keys": keys, "keyboard": note, "fullscreen_label": words["fullscreen_label"],
+        "name": html.escape(name), "fullscreen_label": words["fullscreen_label"],
         "save": html.escape(save), "safari_note": words["safari_save_note"], "dismiss_label": words["close_label"],
+        "pad_button": pad_button, "pad": play_pad(game.get("pad_skills", {}), words) if pad else "",
+        "tools": play_tools(game.get("play_tools", []), words), "keys": play_keys(controls, words),
+        "help_label": words["help_button"], "tools_heading": words["tools_heading"], "tools_note": words["tools_note"],
+        "tips_heading": words["tips_heading"], "tip_focus": words["tip_focus"], "tip_save": words["tip_save"],
+        "reload_label": words["reload_button"], "reload_confirm": html.escape(words["reload_confirm"]),
+        "report_label": words["report_label"], "report_href": f"{html.escape(repo_url)}/issues/new/choose",
     })
 
 
 def play_notes(porting: bool, keyboard: bool, web_size: int, words: dict) -> str:
-    """The lines under the play button."""
-    notes = [words["keyboard_note"]] if keyboard else []
+    """The lines under the play button. "keyboard": the game has no touch buttons of its own."""
+    notes = [words["pad_note"]] if keyboard else []
     if porting:
         notes.append(words["preview_play_note"])
     size = words["load_size"].replace("{size}", f"{web_size / 1e6:.0f}") if web_size else ""
@@ -475,17 +550,14 @@ def play_notes(porting: bool, keyboard: bool, web_size: int, words: dict) -> str
 
 
 def actions(release: dict | None, offered: list[tuple], sizes: dict, preview: bool, has_play: bool,
-            notes: str, keyboard: bool, saved: str, install: str, downloads: int, words: dict) -> str:
+            notes: str, saved: str, install: str, downloads: int, words: dict) -> str:
     """The box "download or play" of a game page. "offered" holds (order, platform key, file name)."""
     if not (has_play or offered):
         return f'<p class="alert alert-secondary d-inline-block py-2 px-3 mb-0">{words["no_download"]}</p>'
     parts = [f'<h2 class="h6 mb-2">{words["get_heading" if offered else "web_heading"]}</h2>']
     if has_play:
         target = f'play/index{words["page_suffix"]}.html'
-        mark = " data-needs-keyboard" if keyboard else ""
-        parts.append(f'<a class="btn btn-primary btn-lg" href="{target}"{mark}{saved}>&#9654; {words["play"]}</a>\n'
-                     + (f'<a class="keyboard-override small ms-2" href="{target}" hidden>{words["play_anyway"]}</a>\n'
-                        if keyboard else "") + notes)
+        parts.append(f'<a class="btn btn-primary btn-lg" href="{target}"{saved}>&#9654; {words["play"]}</a>\n' + notes)
     if offered:
         parts.append(platform_choice(release, offered, sizes, preview, install, words))
     if offered and downloads >= DOWNLOADS_SHOWN_FROM:
@@ -779,6 +851,8 @@ def build(preview: bool) -> None:
     cards: dict[str, list[str]] = {lang: [] for lang in LANGS}
     overview: dict[str, list[dict]] = {lang: [] for lang in LANGS}
     recent: dict[str, list[tuple[str, str]]] = {lang: [] for lang in LANGS}  # (release date, link)
+    listed: dict[str, list[dict]] = {lang: [] for lang in LANGS}  # what a game page shows of another game
+    game_pages: list[tuple] = []
     site_url = "" if preview else registry["site"].get("url", "")
     home_image: dict[str, str] = {}
     repo_url = f'https://github.com/{registry["site"]["repo"]}'
@@ -915,9 +989,9 @@ def build(preview: bool) -> None:
             # A single picture is the cover already.
             if len(shots) > 1:
                 figures = "\n".join(
-                    f'<li><a href="{pictured}{n}"><img src="{pictured}{n}" '
+                    f'<li><a href="{pictured}{n}"><img src="{pictured}{n}" {picture_size(target / pictured / n)} '
                     f'alt="{html.escape(name)} {i}" loading="lazy"></a></li>'
-                    for i, n in enumerate(shots, 1)
+                    for i, n in enumerate(shots[1:], 2)
                 )
                 gallery = f'<ul class="shots" aria-label="{words["screenshots_section"]}">\n{figures}\n</ul>'
             backdrop = f'<img class="backdrop" src="{pictured}{shots[0]}" alt="">\n' if shots else ""
@@ -934,28 +1008,38 @@ def build(preview: bool) -> None:
                 "actions": (f'<p class="early-note mb-0">{words["early_note"]}</p>'
                             if early else actions(release, offered, sizes, preview, has_play,
                                                   play_notes(porting, keyboard, web_size, words),
-                                                  keyboard, saved, install, downloads, words)),
+                                                  saved, install, downloads, words)),
                 "latest": latest,
                 "progress": game_progress,
                 "back_href": f"../index{page_suffix}.html", "back_label": words["back_label"],
+                "share_label": words["share_label"], "share_done": words["share_done"],
+                # Filled after the loop, when every game has its name and cover.
+                "more_games": MORE_GAMES,
+                "dock": (f'<div class="play-dock border-top shadow d-md-none" hidden>\n'
+                         f'<strong class="text-truncate">{html.escape(name)}</strong>\n'
+                         f'<a class="btn btn-primary" href="play/index{page_suffix}.html"{saved}>&#9654; {words["play_short"]}</a>\n'
+                         f'</div>') if has_play else "",
+            })
+            listed[lang].append({
+                "slug": slug, "kinds": set(keys.get("type", [])) | set(keys.get("theme", [])), "name": name,
+                "genre": game[genre_field],
+                "cover": (f'<img src="../{slug}/{pictured}{shots[0]}" alt="" loading="lazy">' if shots else drawn),
             })
             image = f"{site_url}{slug}/{pictured}{shots[0]}" if site_url and shots else ""
             home_image.setdefault(lang, image)
             kind = ("play" if offered else "web") if has_play else ""
             title = words[f"game_title_{kind}" if kind else "game_title"].replace("{name}", name)
             about = words["about_early" if early else f"about_{kind}" if kind else "about_info"]
-            write_page(target, strings, lang, preview, root="../", folder=f"{slug}/", base="index", site_url=site_url,
-                       repo_url=repo_url, title=title, description=summary + ("" if lang.startswith("zh") else " ") + about,
-                       page_class="game", content=content, image=image)
+            game_pages.append((lang, slug, target, dict(
+                root="../", folder=f"{slug}/", base="index", site_url=site_url, repo_url=repo_url, title=title,
+                description=summary + ("" if lang.startswith("zh") else " ") + about, page_class="game",
+                content=content, image=image)))
             card_play = ""
             if has_play:
-                wait = f' data-needs-keyboard="{html.escape(words["play_needs_keyboard"])}"' if keyboard else ""
-                card_play = (f'<a class="card-play btn btn-sm btn-primary" href="{slug}/play/index{page_suffix}.html"{wait}{saved}>'
+                card_play = (f'<a class="card-play btn btn-sm btn-primary" href="{slug}/play/index{page_suffix}.html"{saved}>'
                              f'&#9654; {words["play_short"]}</a>')
-                controls = section(manual, words["controls_section"])
-                controls_html = page_body([[("h", 2, words["controls_section"]), *controls]], words)[0] if controls else ""
-                options = {"name": name, "controls": controls_html, "keyboard": keyboard, "save": save,
-                           "site_url": site_url, "folder": f"{slug}/play/"}
+                options = {"name": name, "game": game, "controls": section(manual, words["controls_section"]),
+                           "save": save, "repo_url": repo_url, "site_url": site_url, "folder": f"{slug}/play/"}
                 write(target / "play" / f"index{page_suffix}.html", play_page(strings, lang, preview, entry=False, **options))
                 if lang == "zh":
                     write(target / "play" / "index.html", play_page(strings, lang, preview, entry=True, **options))
@@ -971,6 +1055,10 @@ def build(preview: bool) -> None:
                 "href": f"{slug}/index{page_suffix}.html", "cover": card_cover, "progress": card_progress,
                 "play": card_play,
             }))
+
+    for lang, slug, target, options in game_pages:
+        options["content"] = options["content"].replace(MORE_GAMES, more_games(slug, listed[lang], strings[lang]))
+        write_page(target, strings, lang, preview, **options)
 
     for lang in LANGS:
         words = strings[lang]

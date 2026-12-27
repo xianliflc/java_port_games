@@ -171,6 +171,46 @@ html:not(.js) .theme-menu { display: none; }
 
 .hero { isolation: isolate; }
 
+/* Wide screens: the cover at the left. Phones: a small cover beside the name, and the play button right below. */
+.hero-grid { display: grid; column-gap: 1.5rem; row-gap: 0.75rem; align-items: start;
+  grid-template-areas: "cover head" "cover about" "cover actions" "cover foot";
+  grid-template-columns: minmax(0, 1fr) minmax(0, 3fr); grid-template-rows: auto auto auto 1fr; }
+.hero-cover { grid-area: cover; }
+.hero-head { grid-area: head; min-width: 0; }
+.hero-about { grid-area: about; min-width: 0; }
+.hero-actions { grid-area: actions; min-width: 0; }
+.hero-foot { grid-area: foot; }
+@media (max-width: 767.98px) {
+  .hero-grid { grid-template-areas: "cover head" "actions actions" "about about" "foot foot";
+    grid-template-columns: 6.5rem minmax(0, 1fr); grid-template-rows: none; column-gap: 0.75rem; }
+  .hero-head { align-self: center; }
+  .hero-head h1 { font-size: 1.4rem; }
+  .hero-cover .default-cover-name { font-size: 1rem; }
+  .hero-cover .default-cover-note { display: none; }
+  .hero-actions .get .btn-primary { display: block; }
+}
+
+/* Other games, at the end of a game page. */
+.more-games ul { display: grid; grid-auto-flow: column; grid-auto-columns: calc((100% - 2.25rem) / 4); gap: 0.75rem;
+  overflow-x: auto; list-style: none; margin: 0; padding: 0 0 0.5rem; }
+.more-games a { display: block; color: inherit; text-decoration: none; }
+.more-games a:hover strong { color: var(--accent); }
+.more-games .ratio { border-radius: 0.6rem; overflow: hidden; }
+.more-games strong { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden;
+  margin-top: 0.4rem; font-size: 0.9rem; line-height: 1.3; }
+.more-games small { display: block; color: var(--bs-secondary-color); }
+.more-games .default-cover-name { font-size: 1rem; }
+@media (max-width: 575.98px) {
+  .more-games ul { grid-auto-columns: 8.5rem; }
+}
+
+/* A play button that stays at the bottom of a phone, after the reader scrolled past the first one. */
+.play-dock { position: fixed; right: 0; bottom: 0; left: 0; z-index: 1020; display: flex; align-items: center; gap: 0.75rem;
+  padding: 0.6rem 0.9rem calc(0.6rem + env(safe-area-inset-bottom)); background: var(--bs-body-bg); }
+.play-dock[hidden] { display: none; }
+.play-dock strong { flex: 1; min-width: 0; font-size: 0.9rem; }
+body.docked { padding-bottom: 4.5rem; }
+
 .backdrop {
   position: absolute;
   inset: -2rem;
@@ -189,20 +229,25 @@ html:not(.js) .theme-menu { display: none; }
 .default-cover-name { font-family: Georgia, "Songti SC", serif; font-size: 1.5rem; font-weight: 700; }
 .default-cover-note { font-size: 0.8rem; opacity: 0.8; }
 
+/* One low row of small pictures. A press opens the large view. */
 .shots {
   display: flex;
-  gap: 0.9rem;
+  gap: 0.6rem;
   overflow-x: auto;
-  scroll-snap-type: x mandatory;
+  scroll-snap-type: x proximity;
   list-style: none;
-  margin: 1.5rem 0 0;
-  padding: 0 0 0.75rem;
+  margin: 1rem 0 0;
+  padding: 0 0 0.5rem;
 }
 
-.shots li { flex: 0 0 11rem; scroll-snap-align: start; }
-.shots a { display: block; border-radius: 0.6rem; overflow: hidden; border: 1px solid var(--bs-border-color); background: #000; }
+.shots li { flex: none; scroll-snap-align: start; }
+.shots a { display: block; border-radius: 0.5rem; overflow: hidden; border: 1px solid var(--bs-border-color); background: #000;
+  cursor: zoom-in; }
 .shots a:hover { border-color: var(--accent); }
-.shots img { display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: contain; }
+.shots img { display: block; width: auto; height: 9.5rem; }
+@media (max-width: 575.98px) {
+  .shots img { height: 7.5rem; }
+}
 
 .viewer { border: 0; padding: 0; background: transparent; max-width: 96vw; max-height: 96vh; text-align: center; }
 .viewer::backdrop { background: rgba(8, 6, 10, 0.92); }
@@ -315,16 +360,17 @@ article .table { --bs-table-bg: transparent; }
   .game-card .card-title { min-height: 0; }
   .card-tags { display: none; }
   .js .game-card .intro.clamp { -webkit-line-clamp: 2; }
-  .recent a:nth-of-type(n+3) { display: none; }
 }
 
+/* The header of a phone has no room for the repository link. The footer has one. */
 @media (max-width: 419.98px) {
   .site-nav .navbar-brand { font-size: 1rem; }
+  .site-nav .nav-link.repo-link { display: none; }
 }
 
 /* The narrowest phones: the diamond alone is the home link, and the card text gets more room. */
 @media (max-width: 374.98px) {
-  .site-nav .navbar-brand { font-size: 0; }
+  .site-nav .navbar-brand { font-size: 0; min-width: 2rem; }
   .card-art { flex-basis: 30%; }
   .card-progress .progress { min-width: 1rem; }
 }
@@ -332,11 +378,39 @@ article .table { --bs-table-bg: transparent; }
 p.card-progress { white-space: normal; }
 .recent a > span { white-space: nowrap; }
 
-@media (min-width: 768px) {
-  .shots { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); overflow: visible; }
+.early-note { border-left: 3px solid var(--accent); padding: 0.25rem 0 0.25rem 0.75rem; }
+
+/* Phones: the first game card belongs on the first screen. */
+@media (max-width: 575.98px) {
+  .masthead { padding-top: 0.75rem !important; padding-bottom: 0.75rem !important; }
+  .masthead .kicker { display: none; }
+  .masthead h1 { font-size: 1.6rem; }
+  .masthead p { font-size: 0.9rem; }
+  .dashboard h2 { width: 100%; text-align: center; font-size: 0.85rem; }
+  .dashboard .card-body { column-gap: 0.9rem !important; }
+  .dashboard dl { column-gap: 0.9rem !important; font-size: 0.8rem; }
+  /* The cards show the version and date already. */
+  nav.recent { display: none; }
+  .toc .nav { flex-wrap: nowrap; overflow-x: auto; white-space: nowrap; }
 }
 
-.early-note { border-left: 3px solid var(--accent); padding: 0.25rem 0 0.25rem 0.75rem; }
+/* A finger needs more room than a mouse pointer. */
+@media (pointer: coarse) {
+  /* Padding, not a flex box: a flex box drops the space between the words and the small text of a button. */
+  .btn-sm, .menu > summary { min-width: 2.75rem; padding-top: 0.7rem; padding-bottom: 0.7rem; }
+  .navbar-brand { min-width: 2.75rem; min-height: 2.75rem; }
+  .site-nav .nav-link { display: inline-flex; align-items: center; justify-content: center; min-height: 2.75rem;
+    min-width: 2.25rem; }
+  a.badge { padding: 0.55em 0.85em; }
+  .toc .nav-link { display: flex; align-items: center; min-height: 2.5rem; }
+  .latest-more summary, .faq summary { padding-block: 0.6rem; }
+  .latest a.small, footer a, .play-side a { display: inline-block; padding-block: 0.6rem; }
+  .btn-close { padding: 0.9rem; }
+  .btn-link.more { min-height: 2.25rem; }
+  /* The key names mean nothing without a keyboard. The folded section below still has them. */
+  .play-side .keyboard-only, .play-tools small { display: none; }
+  .play-bar .btn, .play-side .btn, .share { touch-action: manipulation; }
+}
 
 @media (prefers-reduced-motion: reduce) {
   :root { scroll-behavior: auto; }
@@ -356,15 +430,46 @@ p.card-progress { white-space: normal; }
 body.play { display: flex; flex-direction: column; height: 100vh; height: 100dvh; margin: 0; overflow: hidden; }
 .play-bar { display: flex; align-items: center; gap: 0.5rem; padding: 0.3rem 0.5rem; }
 .play-name { flex: 1; min-width: 0; margin: 0; font-size: 1rem; }
-.play-keys summary { list-style: none; }
-.play-panel { position: absolute; right: 0.5rem; left: 0.5rem; max-width: 46rem; margin: 0.4rem 0 0 auto; max-height: 75vh;
-  overflow: auto; z-index: 5; background: var(--bs-body-bg); border-radius: 0.6rem; padding: 0.75rem 1rem; font-size: 0.875rem; }
-.play-panel h2 { font-size: 1.05rem; }
-.play-frame { flex: 1; width: 100%; min-height: 0; border: 0; background: #000; }
 .play-safari { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; }
 .play-safari[hidden] { display: none; }
 
-/* A keyboard game on a touch device: Bootstrap's own disabled colour is blue, not grey. */
-a.btn[data-needs-keyboard].disabled { --bs-btn-disabled-bg: var(--bs-secondary-bg); --bs-btn-disabled-color: var(--bs-secondary-color);
-  --bs-btn-disabled-border-color: var(--bs-border-color); }
-.keyboard-override:not([hidden]) { display: block; margin: 0.5rem 0 0; }
+.play-stage { position: relative; display: flex; flex: 1; min-height: 0; }
+.play-area { flex: 1; min-width: 0; display: grid; grid-template-areas: "frame frame" "move act";
+  grid-template-columns: auto auto; grid-template-rows: minmax(0, 1fr) auto; background: #000; }
+.play-frame { grid-area: frame; width: 100%; height: 100%; min-height: 0; border: 0; }
+
+.play-side { display: none; flex: 0 0 19rem; overflow-y: auto; padding: 0.75rem 1rem; background: var(--bs-body-bg); }
+body.with-side .play-side { display: block; }
+.play-side h2 { font-size: 1rem; margin: 0 0 0.5rem; }
+.play-side h2:not(:first-child) { margin-top: 1rem; }
+.play-side table { font-size: 0.8rem; --bs-table-bg: transparent; }
+.play-side details { font-size: 0.8rem; }
+.play-side details h2 { display: none; }
+.play-tools { display: grid; grid-template-columns: 1fr 1fr; gap: 0.4rem; margin-bottom: 0.4rem; }
+
+/* On a narrow screen the panel lies over the game. */
+@media (max-width: 991.98px) {
+  .play-side { position: absolute; top: 0; right: 0; bottom: 0; z-index: 5; width: min(20rem, 92vw); }
+}
+
+/* Buttons on the screen for a game that has no touch buttons of its own. */
+.pad { display: none; --key: min(3.4rem, 13.5vw); padding: 0.5rem; gap: 0.3rem; user-select: none; -webkit-user-select: none;
+  -webkit-touch-callout: none; touch-action: none; align-self: center; }
+body.with-pad .pad { display: grid; }
+.pad button { display: flex; flex-direction: column; align-items: center; justify-content: center; width: var(--key);
+  height: var(--key); padding: 0; border: 1px solid #ffffff40; border-radius: 0.8rem; background: #ffffff14; color: #fff;
+  font-size: 1.1rem; line-height: 1.1; touch-action: none; -webkit-tap-highlight-color: transparent; }
+.pad button small { font-size: 0.62rem; opacity: 0.75; }
+.pad button.held { background: var(--accent); border-color: var(--accent); }
+.pad-move { grid-area: move; justify-self: start; grid-template-columns: repeat(3, var(--key)); }
+.pad-act { grid-area: act; justify-self: end; grid-template-columns: repeat(3, var(--key)); }
+.pad [data-pad="up"] { grid-area: 1 / 2; }
+.pad [data-pad="left"] { grid-area: 2 / 1; }
+.pad [data-pad="right"] { grid-area: 2 / 3; }
+.pad [data-pad="down"] { grid-area: 3 / 2; }
+
+@media (orientation: landscape) {
+  body.with-pad .play-area { grid-template-areas: "move frame act"; grid-template-columns: auto minmax(0, 1fr) auto;
+    grid-template-rows: minmax(0, 1fr); }
+  .pad { --key: min(3.4rem, 13vh, 7vw); }
+}

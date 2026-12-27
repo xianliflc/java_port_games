@@ -13,7 +13,7 @@ Version : 0.14.1
 ## Comment jouer
 
 Tant que le portage n'est pas terminé, ce site propose seulement la version navigateur de ce jeu. Sur la page du jeu, choisissez « Jouer dans le navigateur ».
-Utilisez un ordinateur avec un clavier. Sur téléphone et tablette, toucher l'écran ne fait rien : vous ne pouvez pas jouer.
+Sur ordinateur, utilisez le clavier. Sur téléphone ou tablette, utilisez les touches d'écran de la page de jeu. Nous ne les avons pas essayées sur un appareil réel.
 
 ## Commandes
 
@@ -41,7 +41,7 @@ Au démarrage, le jeu pose une question sur le son. Cette version n'a pas de son
 - Certaines entrées de menu affichent 尚未移植. Dans le menu principal, ce sont Aide et Réglages. Dans le menu avant un niveau, ce sont le choix du héros (选择武将) et les attributs (人物属性).
 - Dans un niveau, Échap n'ouvre pas de menu.
 - Une manette n'a pas de touches numériques : les attaques à touches numériques sont impossibles.
-- Vous ne pouvez pas jouer sur téléphone ni sur tablette.
+- Le jeu n'a pas de touches tactiles : toucher le jeu ne fait rien. Sur téléphone ou tablette, utilisez les touches d'écran de la page de jeu.
 - Nous avons essayé la version navigateur seulement dans Chrome.
 
 ## Historique des versions

@@ -13,7 +13,7 @@ Port status: preview, porting in progress.
 ## How to play
 
 Until the port is complete, this site has only the browser version of this game. On the game page, select Play in the browser.
-Use a computer with a keyboard. On phones and tablets, a tap does nothing, so you cannot play.
+On a computer, use the keyboard. On a phone or tablet, use the screen keys of the play page. We did not try them on a real device.
 
 ## Controls
 
@@ -41,7 +41,7 @@ At start, the game asks you a question about sound. This version has no sound.
 - Some menu items show 尚未移植. In the main menu, these are Help and Settings. In the menu before a level, they are hero selection (选择武将) and hero attributes (人物属性).
 - In a level, Esc does not open a menu.
 - A gamepad has no number keys, so it cannot do the number-key attacks.
-- You cannot play on phones and tablets.
+- The game has no touch buttons, and a tap on the game does nothing. On a phone or tablet, use the screen keys of the play page.
 - We tried the browser version only in Chrome.
 
 ## Changelog

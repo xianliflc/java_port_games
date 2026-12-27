@@ -15,15 +15,34 @@
 </head>
 <body class="play" data-save="{{save}}">
 {{banner}}<header class="play-bar border-bottom">
-<a class="btn btn-sm btn-outline-secondary rounded-pill text-nowrap" href="{{back_href}}">&#8592; {{back_label}}</a>
+<a class="btn btn-sm btn-outline-secondary rounded-pill text-nowrap" href="{{back_href}}" aria-label="{{back_label}}">&#8592;<span class="d-none d-sm-inline"> {{back_label}}</span></a>
 <h1 class="play-name text-truncate">{{name}}</h1>
-{{keys}}
-<button type="button" class="play-full btn btn-sm btn-outline-secondary rounded-pill text-nowrap" hidden>{{fullscreen_label}}</button>
+{{pad_button}}<button type="button" class="play-help btn btn-sm btn-outline-secondary rounded-pill text-nowrap" aria-controls="play-side" aria-expanded="false">{{help_label}}</button>
+<button type="button" class="play-full btn btn-sm btn-outline-secondary rounded-pill text-nowrap" aria-label="{{fullscreen_label}}" title="{{fullscreen_label}}" hidden>&#9974;<span class="d-none d-sm-inline"> {{fullscreen_label}}</span></button>
 </header>
-{{keyboard}}<div class="play-safari alert alert-info rounded-0 small mb-0 py-2" hidden>
+<div class="play-safari alert alert-info rounded-0 small mb-0 py-2" hidden>
 <span>{{safari_note}}</span>
 <button type="button" class="btn-close flex-shrink-0" aria-label="{{dismiss_label}}"></button>
 </div>
+<div class="play-stage">
+<div class="play-area">
 <iframe class="play-frame" src="game/index.html" title="{{name}}" allow="autoplay; fullscreen; gamepad; clipboard-read; clipboard-write" allowfullscreen></iframe>
+{{pad}}</div>
+<aside class="play-side border-start" id="play-side" aria-label="{{help_label}}">
+<h2>{{tools_heading}}</h2>
+<div class="play-tools">
+{{tools}}
+</div>
+<p class="small text-body-secondary">{{tools_note}}</p>
+{{keys}}
+<h2>{{tips_heading}}</h2>
+<ul class="small ps-3">
+<li class="keyboard-only">{{tip_focus}}</li>
+<li>{{tip_save}}</li>
+</ul>
+<button type="button" class="play-reload btn btn-sm btn-outline-secondary rounded-pill" data-confirm="{{reload_confirm}}">&#8635; {{reload_label}}</button>
+<p class="small mt-3 mb-0"><a href="{{report_href}}">{{report_label}}</a></p>
+</aside>
+</div>
 </body>
 </html>

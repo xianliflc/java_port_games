@@ -1,29 +1,40 @@
-<a class="back btn btn-sm btn-outline-secondary rounded-pill mt-3" href="{{back_href}}">&#8592; {{back_label}}</a>
+<div class="d-flex justify-content-between align-items-center gap-2 mt-3">
+<a class="back btn btn-sm btn-outline-secondary rounded-pill" href="{{back_href}}">&#8592; {{back_label}}</a>
+<button type="button" class="share btn btn-sm btn-outline-secondary rounded-pill" data-title="{{name}}" data-done="{{share_done}}" hidden>{{share_label}}</button>
+</div>
 <section class="hero card border-0 shadow-sm overflow-hidden mt-3">
 {{backdrop}}<div class="card-body p-3 p-md-4">
-<div class="row g-4 align-items-center align-items-md-start">
-<div class="col-7 col-sm-5 col-md-4 col-lg-3 mx-auto">{{cover}}</div>
-<div class="col-md-8 col-lg-9">
+<div class="hero-grid">
+<div class="hero-cover">{{cover}}</div>
+<div class="hero-head">
 <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
 <a class="badge rounded-pill {{badge_class}} text-decoration-none" href="../{{home_query}}">{{status_label}}</a>
-{{category_links}}
 <span class="small text-body-secondary">{{version}}</span>
 </div>
-<h1 class="display-6 fw-bold">{{name}}</h1>
+<h1 class="display-6 fw-bold mb-0">{{name}}</h1>
+</div>
+<div class="hero-about">
+<div class="d-flex flex-wrap align-items-center gap-2 mb-2">
+{{category_links}}
+</div>
 <div class="intro">
 {{intro}}
 </div>
-<p class="mb-3"><span class="text-body-secondary">{{game_languages_label}}</span> <span class="fw-semibold">{{game_languages}}</span></p>
+<p class="mb-0"><span class="text-body-secondary">{{game_languages_label}}</span> <span class="fw-semibold">{{game_languages}}</span></p>
+</div>
+<div class="hero-actions">
 {{actions}}
 {{progress}}
-<p class="small text-body-secondary mt-3 mb-1">{{unofficial}}</p>
+</div>
+<div class="hero-foot">
+<p class="small text-body-secondary mb-1">{{unofficial}}</p>
 {{language_note}}
 </div>
 </div>
 </div>
 </section>
-{{latest}}
 {{gallery}}
+{{latest}}
 {{compare}}
 <div class="row g-4 mt-1">
 <div class="col-lg-3">
@@ -42,3 +53,5 @@
 </article>
 </div>
 </div>
+{{more_games}}
+{{dock}}

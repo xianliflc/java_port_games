@@ -8,12 +8,12 @@ This is an unofficial port, with no connection to the original developer or publ
 
 | Aspect | Original | Port | Change |
 |---|---|---|---|
-| Platforms | Java phones | Computer browser with a keyboard. Not playable on phones and tablets | Changed |
+| Platforms | Java phones | Computer browser with a keyboard. Phone or tablet browser with the screen keys of the play page, not tried on a real device | Changed |
 | Picture | 240×320 | The same resolution, enlarged by whole numbers | Same |
 | Text | Phone system font | Pixel font with different letter shapes | Changed |
 | Smoothness | Fixed steps, about 15 frames per second | The same steps | Same |
 | Sound | 12 MIDI tracks and 1 WAV sound | No sound yet | Not done |
-| Controls | Phone keys | Keyboard and gamepad. The gamepad has no number-key moves. No touch support | New |
+| Controls | Phone keys | Keyboard and gamepad. The gamepad has no number-key moves. The game itself has no touch support | New |
 | Saves | 1 record | 3 manual slots, autosave, quick save, and quick load | Better |
 | Language | Simplified Chinese | Simplified Chinese | Same |
 | Payment and ads | SMS payment, advertisement pages, a license check page | The advertisement pages, the check page, and the payment entries are removed. The paid boosts are not ported yet | Removed |

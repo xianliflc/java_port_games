@@ -35,8 +35,6 @@
       var label = button.getAttribute("data-label") || button.textContent;
       button.setAttribute("data-label", label);
       hasSave(button.getAttribute("data-save")).then(function (found) {
-        // A grey button for a game that needs a keyboard keeps its own text.
-        if (button.getAttribute("aria-disabled") === "true") return;
         button.textContent = found ? "\u25B6 " + button.getAttribute("data-continue") : label;
       });
     });

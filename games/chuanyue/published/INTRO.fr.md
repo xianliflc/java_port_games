@@ -37,9 +37,9 @@ L'original propose deux héros, plus de niveaux, des chemins multiples et plusie
 - Certaines entrées de menu affichent 尚未移植 (« pas encore porté »). Dans le menu principal, ce sont Aide et Réglages.
 - Dans le menu avant un niveau, le choix du héros (选择武将) et les attributs (人物属性) affichent aussi 尚未移植.
 - Une manette n'a pas de touches numériques : certaines attaques sont impossibles.
-- Vous ne pouvez pas jouer sur téléphone ni sur tablette.
+- Le jeu n'a pas de touches tactiles. Sur téléphone ou tablette, utilisez les touches d'écran de la page de jeu.
 
 ## Plateformes
 
-Tant que le portage n'est pas terminé, ce site propose seulement la version navigateur. Utilisez un navigateur d'ordinateur et un clavier.
-Vous ne pouvez pas jouer sur téléphone ni sur tablette. Nous avons essayé la version navigateur seulement dans Chrome.
+Tant que le portage n'est pas terminé, ce site propose seulement la version navigateur.
+Sur ordinateur, utilisez le clavier. Sur téléphone ou tablette, utilisez les touches d'écran de la page de jeu. Nous avons essayé seulement dans Chrome sur ordinateur, avec un téléphone simulé.

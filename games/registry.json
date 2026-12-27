@@ -43,6 +43,7 @@
       "status": "done",
       "progress": {"version": "0.20.71", "done": 74, "total": 89, "required_open": 0},
       "categories": ["rpg", "turn-based", "time-travel", "history", "hd", "fixes", "qol", "content"],
+      "play_tools": ["saves", "save", "settings", "speed"],
       "publish": "public",
       "releases": [
         {"version": "0.20.69", "build": 70, "source_hash": "8ad1742de89645ca", "tag": null, "repo": null, "date": "2026-12-25", "assets": {}, "withdrawn": null},
@@ -65,6 +66,7 @@
       "status": "porting",
       "progress": {"version": "0.1.20", "done": 62, "total": 86, "required_open": 8},
       "categories": ["rpg", "action", "fantasy", "hd", "fixes", "qol"],
+      "play_tools": ["saves", "save", "settings", "speed"],
       "publish": "public",
       "releases": [
         {"version": "0.1.17", "build": 18, "source_hash": "a398cdd460ffc304", "tag": null, "repo": null, "date": "2026-12-25", "assets": {}, "withdrawn": null},
@@ -88,6 +90,7 @@
       "status": "porting",
       "progress": {"version": "0.2.1", "done": 54, "total": 85, "required_open": 16},
       "categories": ["rpg", "action", "fantasy", "hd", "fixes", "qol"],
+      "play_tools": ["menu", "saves", "save", "settings", "speed"],
       "publish": "public",
       "releases": [
         {"version": "0.1.13", "build": 14, "source_hash": "ca2fe13ee444e366", "tag": null, "repo": null, "date": "2026-12-25", "assets": {}, "withdrawn": null},
@@ -112,6 +115,8 @@
       "progress": {"version": "0.14.1", "done": 16, "total": 87, "required_open": 45},
       "categories": ["action", "side-scrolling", "time-travel", "history", "qol"],
       "needs_keyboard": true,
+      "play_tools": ["saves", "save"],
+      "pad_skills": {"1": "ally", "3": "power", "7": "heal", "9": "ultimate"},
       "publish": "public",
       "releases": [
         {"version": "0.13.31", "build": 61, "source_hash": "265493507b6caad4", "tag": null, "repo": null, "date": "2026-12-25", "assets": {}, "withdrawn": null},
