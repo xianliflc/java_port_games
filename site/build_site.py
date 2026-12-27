@@ -1233,8 +1233,16 @@ def build(preview: bool) -> None:
         # Only lists that show the project now. A submission that waits for an answer is not a listing.
         links = " · ".join(f'<a href="{html.escape(entry["url"])}">{html.escape(entry["name"])}</a>'
                            for entry in registry.get("listed_in", []))
+        active = ""
+        if recent[lang]:
+            latest_date = max(date for date, _ in recent[lang])
+            follow = (f' <a class="text-nowrap" href="feed{page_suffix}.xml">{words["feed_label"]}</a>'
+                      if site_url else "")
+            active = (f'<p class="active-note small mt-2 mb-0"><span class="live" aria-hidden="true"></span> '
+                      f'{words["active_note"].replace("{date}", latest_date)}{follow}</p>')
         content = fill("home.html", {
-            "listed": (f'<p class="listed small text-center text-body-secondary mt-4 mb-0">{words["listed_label"]} '
+            "active": active,
+            "listed":(f'<p class="listed small text-center text-body-secondary mt-4 mb-0">{words["listed_label"]} '
                        f'{links}</p>') if links else "",
             "recent":(f'<nav class="recent small" aria-label="{words["recent_heading"]}">'
                        f'<span class="fw-semibold">{words["recent_heading"]}</span>\n' + "\n".join(newest)

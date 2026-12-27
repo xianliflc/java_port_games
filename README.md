@@ -4,6 +4,8 @@
 
 这里是老 Java (J2ME) 手机游戏的非官方移植版。本项目不只是移植，还修复原版缺陷、优化画面和操作、增加新内容。
 
+**我们正在积极移植游戏，每天都有更新。** We are actively porting games, and we post updates every day.
+
 Unofficial ports of old Java (J2ME) phone games, for the devices that you use today. The project does more than port the games: it fixes original bugs, improves graphics and controls, and adds new content.
 
 **[中文](#中文) · [English](#english)**

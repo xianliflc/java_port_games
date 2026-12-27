@@ -124,6 +124,7 @@ html:not(.js) .theme-menu { display: none; }
 /* Home */
 
 .kicker { color: var(--accent); letter-spacing: 0.18em; }
+.live { display: inline-block; width: 0.55rem; height: 0.55rem; border-radius: 50%; background: #2ea05a; }
 
 .filter { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; margin: 0.6rem 0 0; }
 .filter legend { float: left; width: 9rem; margin: 0; font-size: 0.8rem; color: var(--bs-secondary-color); }
@@ -435,7 +436,7 @@ p.card-progress { white-space: normal; }
   a.badge { padding: 0.55em 0.85em; }
   .toc .nav-link { display: flex; align-items: center; min-height: 2.5rem; }
   .latest-more summary, .faq summary { padding-block: 0.6rem; }
-  .latest a.small, footer a, .play-side a, .listed a { display: inline-block; padding-block: 0.6rem; }
+  .latest a.small, footer a, .play-side a, .listed a, .active-note a { display: inline-block; padding-block: 0.6rem; }
   .log summary { padding-block: 0.6rem; }
   .btn-close { padding: 0.9rem; }
   .btn-link.more { min-height: 2.25rem; }
