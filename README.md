@@ -43,6 +43,8 @@ Unofficial ports of old Java (J2ME) phone games, for the devices that you use to
 - 移植中的游戏是预览版，只提供网页版。新版本可能读不了旧存档。
 - 起步阶段的游戏还不能玩，页面只有介绍。
 
+移植代码大部分由 AI 工具（Claude 和 Grok）编写。
+
 ### 反馈问题
 
 如果你发现游戏或网站的问题，请[提一个 issue](https://github.com/xianliflc/java_port_games/issues/new/choose)。翻译错误和原游戏的资料也欢迎告诉我们。
@@ -68,6 +70,8 @@ You can play each game that has a release in the browser.
 - A finished port also has downloads. *Chronicles of the Early Tang* is available for Windows, macOS, Linux (x64 and ARM64), and Android.
 - A port in progress is a preview, available as a browser version only. A new version can fail to read old saves.
 - A port in early work is not playable yet. Its page has only an introduction.
+
+AI tools (Claude and Grok) wrote most of the port code.
 
 ### Report a problem
 
