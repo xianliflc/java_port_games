@@ -2,9 +2,9 @@
 
 [![Mentioned in Awesome J2ME](https://awesome.re/mentioned-badge.svg)](https://github.com/hstsethi/awesome-j2me)
 
-这里收录老 Java (J2ME) 手机游戏的非官方移植版，让你在现在的设备上重温这些游戏。
+这里是老 Java (J2ME) 手机游戏的非官方移植版。本项目不只是移植，还修复原版缺陷、优化画面和操作、增加新内容。
 
-Unofficial ports of old Java (J2ME) phone games, for the devices that you use today.
+Unofficial ports of old Java (J2ME) phone games, for the devices that you use today. The project does more than port the games: it fixes original bugs, improves graphics and controls, and adds new content.
 
 **[中文](#中文) · [English](#english)**
 
@@ -20,6 +20,17 @@ Unofficial ports of old Java (J2ME) phone games, for the devices that you use to
 <a href="https://xianliflc.github.io/java_port_games/zhanshen/"><img src="games/zhanshen/published/screenshots/1-title.png" alt="战神之锤-黑暗复苏 Hammer of the War God" width="23%"></a>
 <a href="https://xianliflc.github.io/java_port_games/chuanyue/"><img src="games/chuanyue/published/screenshots/01-title.png" alt="时空英雄之穿越侠女传 Heroes of Time and Space" width="23%"></a>
 </p>
+
+## 移植 · 修复 · 优化 · 新内容 / Port, fix, improve, add
+
+| | 中文 | English |
+|---|---|---|
+| **移植 Port** | 老手机游戏在浏览器里运行。移植完成的游戏还有下载版 | Old phone games run in the browser. A finished port also has downloads |
+| **修复 Fix** | 修复原版缺陷 | Bugs of the original games are fixed |
+| **优化 Improve** | 高清画面，键盘和手柄操作，加速 | HD graphics, keyboard and gamepad controls, faster speed |
+| **新内容 Add** | 《初唐风云录》有 12 个内容包，默认关闭 | *Chronicles of the Early Tang* has 12 content packs, off by default |
+
+每个游戏做到哪一步不一样。游戏页的“原版和移植版对比”写明具体内容。<br>Each game is at a different stage. The comparison on each game page gives the details.
 
 ## 游戏 / Games
 

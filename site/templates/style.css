@@ -454,7 +454,9 @@ p.card-progress { white-space: normal; }
 .game-card .card-body { display: flex; flex-direction: column; align-items: stretch; }
 .game-card .more { align-self: flex-start; }
 
-.recent { display: flex; flex-wrap: wrap; gap: 0.4rem 1.2rem; margin: 0.75rem 0; padding: 0 0.25rem; }
+/* One line: long French names took four and pushed the cards down. */
+.recent { display: flex; gap: 0.4rem 1.2rem; margin: 0.75rem 0; padding: 0 0.25rem; overflow-x: auto; white-space: nowrap; }
+.recent > * { flex: none; }
 .latest ul { padding-left: 1.2rem; }
 .latest-more summary { cursor: pointer; margin-bottom: 0.25rem; }
 

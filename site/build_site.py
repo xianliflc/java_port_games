@@ -392,7 +392,8 @@ def dashboard(entries: list[dict], words: dict) -> str:
     totals = [
         (words["stat_games"], len(entries)),
         (words["status_done"], sum(e["status"] == "done" for e in entries)),
-        (words["stat_porting"], sum(e["status"] == "porting" for e in entries)),
+        (words["stat_fixes"], sum(e["fixes"] for e in entries)),
+        (words["stat_better"], sum(e["better"] for e in entries)),
         (words["stat_content"], sum(e["content"] for e in entries)),
     ]
     stats = "\n".join(f'<div class="stat"><dt>{html.escape(name)}</dt><dd>{number}</dd></div>' for name, number in totals)
@@ -1122,7 +1123,9 @@ def build(preview: bool) -> None:
             keyboard = game.get("needs_keyboard", False)
             save = project_name(target / "play" / "game" / "index.pck") if has_play else ""
             saved = f' data-save="{html.escape(save)}" data-continue="{words["continue_play"]}"'
-            overview[lang].append({"status": game["status"], "content": "content" in keys.get("port", []),
+            port = set(keys.get("port", []))
+            overview[lang].append({"status": game["status"], "content": "content" in port,
+                                   "fixes": "fixes" in port, "better": bool(port & {"hd", "qol"}),
                                    "slug": slug, "name": name, "done": done, "total": total, "early": early})
             pictured = "screenshots/" + shot_folders[picture_language(game["game_languages"], lang)]
             gallery = ""
