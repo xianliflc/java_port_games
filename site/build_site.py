@@ -10,7 +10,8 @@ Usage:
 Real mode takes the games at level "intro" or "public" that have a release that is not
 withdrawn. Text and pictures come from games/<slug>/published/. A "public" game also needs
 the web zip of that release in staging/<slug>/<version>/assets/. The release of an "intro" game
-has no assets.
+has no assets. A "public" game in port status "porting" offers the browser version only; its
+release holds no install package. A "public" game with status "done" also offers the packages.
 
 Category names, port status, game languages and donation channels come from games/registry.json.
 The site has four languages. A translated document must agree with its source (translations.py).
@@ -392,15 +393,26 @@ def download_counts(repo: str) -> dict[str, int]:
     return counts
 
 
+def play_notes(porting: bool, keyboard: bool, web_size: int, words: dict) -> str:
+    """The lines under the play button."""
+    notes = [words["keyboard_note"]] if keyboard else []
+    if porting:
+        notes.append(words["preview_play_note"])
+    size = words["load_size"].replace("{size}", f"{web_size / 1e6:.0f}") if web_size else ""
+    gap = "" if size.endswith("。") or not size else " "
+    notes.append(size + gap + words["save_note"])
+    return "\n".join(f'<p class="small text-body-secondary mt-1 mb-2">{note}</p>' for note in notes)
+
+
 def actions(release: dict | None, offered: list[tuple], sizes: dict, preview: bool, has_play: bool,
-            install: str, downloads: int, words: dict) -> str:
+            notes: str, install: str, downloads: int, words: dict) -> str:
     """The box "download or play" of a game page. "offered" holds (order, platform key, file name)."""
     if not (has_play or offered):
         return f'<p class="alert alert-secondary d-inline-block py-2 px-3 mb-0">{words["no_download"]}</p>'
-    parts = [f'<h2 class="h6 mb-2">{words["get_heading"]}</h2>']
+    parts = [f'<h2 class="h6 mb-2">{words["get_heading" if offered else "web_heading"]}</h2>']
     if has_play:
         parts.append(f'<a class="btn btn-primary btn-lg" href="play/index.html">&#9654; {words["play"]}</a>\n'
-                     f'<p class="small text-body-secondary mt-1 mb-2">{words["save_note"]}</p>')
+                     + notes)
     if offered:
         parts.append(platform_choice(release, offered, sizes, preview, install, words))
     if offered and downloads >= DOWNLOADS_SHOWN_FROM:
@@ -726,7 +738,18 @@ def build(preview: bool) -> None:
                 if name in release["assets"]:
                     unpack(snapshot / "assets" / name, release["assets"][name], target / "play")
                     has_play = True
-        offered = packages(assets) if preview or game["publish"] == "public" else []
+        porting = game["status"] == "porting"
+        offered = packages(assets) if not porting and (preview or game["publish"] == "public") else []
+        if not preview and game["publish"] == "public":
+            if not has_play:
+                stop(f"{slug}: a public game needs the web zip in its release")
+            if porting and packages(assets):
+                stop(f"{slug}: the release of a porting game must hold the web version only")
+            if not porting and not offered:
+                stop(f"{slug}: the release of a finished game needs the install packages")
+        web = f"{slug}-{version}-web.zip"
+        web_size = ((snapshot / "assets" / web).stat().st_size if preview
+                    else release.get("sizes", {}).get(web, 0))
         sizes = ({name: (snapshot / "assets" / name).stat().st_size for _, _, name in offered} if preview
                  else release.get("sizes", {}))
         downloads = sum(counts.get(r["tag"], 0) for r in game["releases"] if r.get("tag"))
@@ -782,7 +805,8 @@ def build(preview: bool) -> None:
                 "game_languages_label": words["game_languages_label"],
                 "version": html.escape(version),
                 "version_line": html.escape(version if preview else f"{version} · {release['date']}"),
-                "public_badge": (f'<span class="badge rounded-pill text-bg-primary">&#9654; {words["badge_public"]}</span>'
+                "public_badge": (f'<span class="badge rounded-pill text-bg-primary">&#9654; '
+                                 f'{words["badge_public" if offered else "badge_web"]}</span>'
                                  if not preview and (has_play or offered) else ""),
                 "badge_class": badge,
                 "status_label": words[f"status_{game['status']}"],
@@ -815,14 +839,17 @@ def build(preview: bool) -> None:
                 "toc_label": words["toc"], "unofficial": words["unofficial"],
                 "language_note": (f'<p class="small text-body-secondary mb-0">{words["language_note"]}</p>'
                                   if words["language_note"] else ""),
-                "actions": actions(release, offered, sizes, preview, has_play, install, downloads, words),
+                "actions": actions(release, offered, sizes, preview, has_play,
+                                   play_notes(porting, game.get("needs_keyboard", False), web_size, words),
+                                   install, downloads, words),
                 "progress": game_progress,
                 "back_href": f"../index{page_suffix}.html", "back_label": words["back_label"],
             })
             image = f"{site_url}{slug}/{pictured}{shots[0]}" if site_url and shots else ""
             home_image.setdefault(lang, image)
-            title = words["game_title_play" if has_play and offered else "game_title"].replace("{name}", name)
-            about = words["about_play" if has_play and offered else "about_info"]
+            kind = ("play" if offered else "web") if has_play else ""
+            title = words[f"game_title_{kind}" if kind else "game_title"].replace("{name}", name)
+            about = words[f"about_{kind}" if kind else "about_info"]
             write_page(target, strings, lang, preview, root="../", folder=f"{slug}/", base="index", site_url=site_url,
                        repo_url=repo_url, title=title, description=summary + ("" if lang.startswith("zh") else " ") + about,
                        page_class="game", content=content, image=image)

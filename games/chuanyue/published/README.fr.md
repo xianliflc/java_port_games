@@ -6,9 +6,14 @@ Ceci est un portage non officiel. Il n'a aucun lien avec le développeur ou l'é
 
 Le titre et les noms français sont des traductions. Le titre original est 时空英雄之穿越侠女传.
 
-Version : 0.13.34
+Version : 0.14.1
 
 État du portage : aperçu, portage en cours.
+
+## Comment jouer
+
+Tant que le portage n'est pas terminé, ce site propose seulement la version navigateur de ce jeu. Sur la page du jeu, choisissez « Jouer dans le navigateur ».
+Utilisez un ordinateur avec un clavier. Sur téléphone et tablette, toucher l'écran ne fait rien : vous ne pouvez pas jouer.
 
 ## Commandes
 
@@ -17,9 +22,12 @@ Version : 0.13.34
 | Se déplacer, choisir dans les menus | Flèches, WASD, 2/4/6/8 | Croix, stick gauche | Non pris en charge |
 | Attaquer, valider, page de dialogue suivante | Entrée, Espace, Z, 5 | A, Start | Non pris en charge |
 | Retour, passer l'ouverture | Échap, X, Retour arrière | B | Non pris en charge |
+| Ruée rapide | Appuyer 2 fois sur 4 ou 6 | Non confirmé | Non pris en charge |
 | Renfort d'un clone (jauge de renfort pleine) | 1 | Non pris en charge | Non pris en charge |
 | Attaque puissante (utilise la jauge de rage) | 3 | Non pris en charge | Non pris en charge |
-| Réponse pour un coup final (général étourdi) | 1–9 | Non pris en charge | Non pris en charge |
+| Récupérer | 7 | Non pris en charge | Non pris en charge |
+| Attaque ultime | 9 | Non pris en charge | Non pris en charge |
+| Réponse pour un coup final (général étourdi) | 1–9 | Choisir un chiffre avec les directions, puis A | Non pris en charge |
 | Sauvegarde rapide | F5 | Non pris en charge | Non pris en charge |
 | Page des sauvegardes | F6 | Non pris en charge | Non pris en charge |
 | Chargement rapide | F9 | Non pris en charge | Non pris en charge |
@@ -29,18 +37,25 @@ Au démarrage, le jeu pose une question sur le son. Cette version n'a pas de son
 ## Problèmes connus
 
 - Il n'y a pas de son.
-- Seuls les niveaux 1 à 3 se terminent. Les niveaux suivants ne sont pas encore portés.
-- Certaines entrées de menu affichent 尚未移植 (« pas encore porté »). Dans le menu principal, ce sont Aide et Réglages.
-- Dans le menu avant un niveau, le choix du héros (选择武将) et les attributs (人物属性) affichent aussi 尚未移植.
-- Quand vous choisissez une nouvelle partie (新的征途), le jeu annonce qu'il efface les sauvegardes. Les 3 emplacements manuels restent.
-- Dans un niveau, Échap et les icônes du bas de l'écran n'ouvrent pas de menu.
-- Certains coups n'ont pas tous les effets de l'original. Par exemple, l'attaque ultime n'a ni éclair noir et rouge ni grande image.
-- La petite image de la sauvegarde automatique montre le menu avant le niveau, pas le champ de bataille.
-- Une manette n'a pas de touches numériques : ni coups finaux ni attaques à touches numériques.
-- Il n'y a pas de commandes tactiles. Vous ne pouvez pas vraiment jouer sur un téléphone.
-- Nous n'avons exécuté que la version web. Les versions Windows, Linux, macOS et Android ne sont pas testées sur du matériel réel.
+- Vous pouvez jouer le prologue (前言, un tutoriel), le chapitre 1, le chapitre 2 et deux étapes du chapitre 3 (进攻洛阳 et 洛阳大捷). Les autres routes affichent 尚未移植 (« pas encore porté »).
+- Certaines entrées de menu affichent 尚未移植. Dans le menu principal, ce sont Aide et Réglages. Dans le menu avant un niveau, ce sont le choix du héros (选择武将) et les attributs (人物属性).
+- Dans un niveau, Échap n'ouvre pas de menu.
+- Une manette n'a pas de touches numériques : les attaques à touches numériques sont impossibles.
+- Vous ne pouvez pas jouer sur téléphone ni sur tablette.
+- Nous avons essayé la version navigateur seulement dans Chrome.
 
 ## Historique des versions
+
+### 0.14.1 (2026-12-26)
+Cette partie inclut aussi les changements de la version 0.14.0. Les niveaux 1 à 3 des parties anciennes sont maintenant les chapitres 2 et 3.
+- Une nouvelle partie commence comme dans l'original : d'abord le prologue (前言, un tutoriel), puis le chapitre 1.
+- L'écran clignote en noir et rouge pendant l'attaque ultime.
+- Une manette peut répondre aux coups finaux.
+- Dans la version navigateur, Quitter (退出) revient au début.
+- Un problème qui pouvait écraser des sauvegardes est corrigé.
+- De nombreux détails sont maintenant conformes à l'original.
+- Ce site propose maintenant la version navigateur.
+- Compatibilité des sauvegardes : non confirmée
 
 ### 0.13.34 (2026-12-26)
 - Le renfort d'un clone (touche 1) fonctionne : l'écran s'assombrit, un clone arrive et attaque.
@@ -84,4 +99,4 @@ Cette partie inclut aussi les changements de la version 0.13.32.
 
 ## Licences tierces
 
-Godot (MIT) et la police en pixels Fusion Pixel 12px (SIL OFL 1.1). Le texte complet est dans le paquet. La page « À propos » (关于) du jeu permet de le lire.
+Godot (MIT) et la police en pixels Fusion Pixel 12px (SIL OFL 1.1). La page « À propos » (关于) du jeu permet de lire le texte complet.

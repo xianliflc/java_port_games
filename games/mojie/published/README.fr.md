@@ -4,11 +4,20 @@
 
 Ceci est un portage non officiel. Il n'a aucun lien avec le développeur ou l'éditeur d'origine. Les droits sur l'original appartiennent à leurs détenteurs.
 
-Le titre et les noms français sont des traductions. Tout le texte du jeu est en chinois.
+Le jeu existe en chinois et en anglais, pas en français. Le texte anglais vient du portage, et aucun locuteur natif ne l'a relu. Le titre et les noms français sont des traductions. Les noms de menus ci-dessous sont les noms anglais.
 
-Version : 0.1.19
+Version : 0.1.20
 
 État du portage : aperçu, portage en cours.
+
+## Où jouer
+
+Ce site propose seulement la version navigateur. Les paquets pour chaque plateforme viendront quand le portage sera terminé.
+
+- Ordinateur : utilisez un clavier ou une manette.
+- Téléphone et tablette : utilisez les boutons à l'écran. Vous n'avez pas besoin d'un clavier. Nous l'avons essayé seulement dans une simulation de téléphone sur ordinateur.
+- Le navigateur garde vos sauvegardes. Si vous effacez les données du navigateur, vous les perdez.
+- Au premier lancement, le jeu prend la langue du navigateur. Pour la changer, utilisez « Language » sur la page des réglages.
 
 ## Commandes
 
@@ -23,59 +32,75 @@ Version : 0.1.19
 | Objet rapide # | E, # | Enfoncer le stick droit | Bouton # |
 | Vitesse (1× à 4×) | Tab | Aucune par défaut | Bouton vitesse |
 | Réglages du portage | F10 | Gâchette gauche | Engrenage |
-| Sauvegarde rapide, page des sauvegardes, chargement rapide | F5, F6, F9 | « 存档 » (Sauvegarde) sur la page des réglages | Engrenage, puis « 存档 » (Sauvegarde) |
-| Plein écran | F11 | « 全屏 » (Plein écran) sur la page des réglages | « 全屏 » sur la page des réglages |
+| Sauvegarde rapide, page des sauvegardes, chargement rapide | F5, F6, F9 | « Saves » sur la page des réglages | Engrenage, puis « Saves » |
+| Plein écran | F11 | « Fullscreen » sur la page des réglages | « Fullscreen » sur la page des réglages |
 
 Souris : la molette déplace le curseur du menu. Le bouton droit revient en arrière.
-Vous pouvez changer les touches et les boutons dans « 按键设置…… » (Réglage des touches), sur la page des réglages.
-« 操作说明 » (Aide des commandes), sur la page des réglages, donne les touches actuelles.
-« 触屏操作 » (Commandes tactiles) est sur « 自动 » (Automatique) par défaut. Un ordinateur sans écran tactile n'affiche pas les boutons tactiles. Pour les afficher, choisissez « 开 » (Activé).
+Vous pouvez changer les touches et les boutons dans « Key bindings... », sur la page des réglages. Sur un téléphone, cet élément s'affiche seulement après l'usage d'un vrai clavier ou d'une manette.
+« Controls », sur la page des réglages, donne les touches actuelles.
+« Touch controls » est sur « Auto » par défaut. Un ordinateur sans écran tactile n'affiche pas les boutons tactiles. Pour les afficher, choisissez « On ».
 Les commandes à la manette n'ont pas été testées avec une vraie manette.
 
 ## Image
 
-« 画面 » (Image), sur la page des réglages, propose trois choix :
+« Display », sur la page des réglages, propose trois choix :
 
-- « 经典 » (Classique) : l'image 240×320 de l'original. C'est le choix par défaut.
-- « 宽屏 » (Écran large) : une fenêtre plus large montre plus de carte.
-- « 高清 » (HD) : la même vue que l'écran large, avec des images 4× et une police vectorielle.
+- « Classic » : l'image 240×320 de l'original.
+- « Widescreen » : une fenêtre plus large montre plus de carte.
+- « HD » : la même vue que l'écran large, avec des images 4× et une police vectorielle.
 
 Pendant les scènes de l'histoire, l'écran large et la HD montrent aussi l'image à la taille d'origine, entourée de noir.
 
+## Accessibilité
+
+Ces deux réglages sont désactivés par défaut. Activez-les sur la page des réglages.
+
+- Attaque automatique : touchez une fois le bouton d'attaque pour attaquer sans arrêt. Quand le héros est immobile, touchez de nouveau pour arrêter.
+- Mode lent : le jeu tourne à la moitié de la vitesse.
+
 ## Sauvegardes
 
-- « 继续游戏 » (Continuer), dans le menu titre, charge la sauvegarde d'origine.
-- Avant le premier usage de « 即时存储 » (Sauvegarde instantanée), dans l'onglet « 系统 » (Système), vous devez confirmer. C'est gratuit.
+- « Continue », dans le menu titre, charge la sauvegarde d'origine.
+- Avant le premier usage de « Quick Save », dans l'onglet « System », vous devez confirmer. C'est gratuit.
 - Le portage a aussi 3 emplacements manuels et 1 automatique. F6 ouvre la page des sauvegardes. Chaque emplacement montre une vignette, le nom de la carte, le niveau et le temps de jeu.
 - F5 sauvegarde dans l'emplacement actuel. F9 charge l'emplacement actuel.
 - Après un chargement, le héros est à l'endroit où vous êtes entré dans la carte actuelle.
-- Le portage sauvegarde seul quand vous entrez dans une nouvelle carte, à intervalles, et quand la fenêtre perd le focus. Vous pouvez désactiver « 自动存档 » (Sauvegarde automatique) sur la page des réglages.
+- Le portage sauvegarde seul quand vous entrez dans une nouvelle carte, à intervalles, et quand la fenêtre perd le focus. Vous pouvez désactiver « Autosave » sur la page des réglages.
 - Sur la page de chargement, vous pouvez exporter, importer et supprimer des sauvegardes. Validez une deuxième fois pour remplacer une sauvegarde sur la page de sauvegarde, pour importer dans un emplacement occupé ou pour supprimer.
 
 ## Problèmes connus
 
-- Version web : si vous tournez le téléphone ou changez la taille de la fenêtre pendant le jeu, certains boutons tactiles peuvent sortir de l'écran. Sauvegardez d'abord. Puis rechargez la page. Ce problème n'a été vu qu'en simulation sur ordinateur.
 - Navigateur de téléphone : il est possible que le clavier du système ne s'affiche pas quand vous nommez le héros. Vous pouvez garder le nom par défaut. Cela n'a pas été essayé sur un vrai téléphone.
-- Version Android : après une pression sur certaines touches multimédias d'un casque, la page des réglages peut encore montrer un bouton « 按键设置…… » (Réglage des touches) en plus.
-- Version Android : les boutons tactiles ne vibrent pas. L'interrupteur de vibration n'a aucun effet.
-- Téléphones : une encoche ou la barre de gestes peut couvrir le haut et le bas des pages des réglages, des touches, des sauvegardes et « À propos ».
-- Version web sur iPad : après avoir mis « 触屏操作 » (Commandes tactiles) sur « 关 » (Désactivé), il est possible que vous ne puissiez plus ouvrir la page des réglages.
-- Les quatre problèmes ci-dessus n'ont pas été essayés sur un vrai appareil.
-- La version Android reste en mode portrait.
-- Au chapitre 30, vous devez porter trois objets de collection et le sac peut être trop petit. Agrandissez d'abord le sac dans le menu payant (gratuit dans cette version).
-- Une sortie, vers la fin du jeu, mène à une carte que l'on ne peut pas quitter. L'original fait de même. Après l'entrée, la sauvegarde automatique est sur cette carte. Chargez un emplacement manuel. Sauvegardez souvent dans un emplacement manuel.
-- Dans certaines scènes, l'image se fige si un monstre barre le chemin. L'original fait de même. Activez « 过场卡住时放行 » (Laisser passer une scène bloquée) sur la page des réglages.
+- Safari, iPhone, iPad et les vrais téléphones n'ont pas été testés.
+- Au chapitre 31, vous devez porter trois objets de collection et le sac peut être trop petit. Ouvrez « System » dans le menu du jeu, puis « Game Cheats », puis « Bigger Item Bag » (gratuit dans cette version). Le jeu affiche un conseil quand la place manque.
+- Une sortie, vers la fin du jeu, mène à une carte que l'on ne peut pas quitter. L'original fait de même. Le portage n'écrit pas de sauvegarde automatique sur cette carte. Chargez une sauvegarde automatique antérieure ou un emplacement manuel.
+- Dans certaines scènes, l'image se fige si un monstre barre le chemin. L'original fait de même. Activez « Let stuck cutscenes continue » sur la page des réglages.
 
 ## Historique des versions
 
+### 0.1.20 (2026-12-26)
+- Nouvelle version anglaise. Au premier lancement, le jeu prend la langue du système. Vous pouvez la changer sur la page des réglages.
+- Nouvel élément « More Games » au menu titre. Il ouvre la page web de ce projet de portage.
+- Nouveau : attaque automatique et mode lent, désactivés par défaut.
+- Nouvelle option de limite d'images par seconde.
+- Dans la version web, « Exit » recharge maintenant la page.
+- Dans les navigateurs de téléphone et de tablette, les boutons de la page des réglages sont plus grands.
+- Corrigé : dans la version web, des boutons tactiles sortaient de l'écran après une rotation du téléphone ou un changement de taille de la fenêtre.
+- Corrigé : dans la version web sur iPad, la page des réglages ne s'ouvrait plus après la désactivation des commandes tactiles.
+- Corrigé : une encoche ou la barre de gestes couvrait des pages du portage.
+- Le portage n'écrit pas de sauvegarde automatique sur la carte que l'on ne peut pas quitter.
+- Le jeu affiche un conseil quand le sac est presque trop petit pour les objets de collection.
+- Ce site propose la version navigateur à partir de cette version.
+- Compatibilité des sauvegardes : non confirmée
+
 ### 0.1.19 (2026-12-25)
-- Corrigé : dans la version Android, une touche de volume, de sourdine, de lecture du casque ou la touche retour faisait apparaître le bouton « 按键设置…… » (Réglage des touches) sur la page des réglages.
+- Corrigé : dans la version Android, une touche de volume, de sourdine, de lecture du casque ou la touche retour faisait apparaître le bouton de réglage des touches sur la page des réglages.
 - Compatibilité des sauvegardes : non confirmée
 
 ### 0.1.18 (2026-12-25)
 - Nouvelles images : écran large et HD.
 - Nouveau : mouvement fluide, contraste élevé, suppression des sauvegardes, aide des commandes et page des licences.
-- Nouvelle option « 过场卡住时放行 » (Laisser passer une scène bloquée), désactivée par défaut.
+- Nouvelle option « Let stuck cutscenes continue », désactivée par défaut.
 - Volumes séparés pour la musique et les effets. Banque de sons en option pour la musique.
 - Avec une manette seule, la gâchette gauche ouvre la page des réglages, et les boutons des pages répondent.
 - Corrigé : dans la version web, une sauvegarde était perdue si la page était rechargée trop tôt.
@@ -116,4 +141,4 @@ Pendant les scènes de l'histoire, l'écran large et la HD montrent aussi l'imag
 
 ## Licences tierces
 
-Godot (MIT) et les composants tiers du moteur, les polices Fusion Pixel 12px et LXGW WenKai (SIL OFL 1.1), la banque de sons GeneralUser GS et des bibliothèques d'exécution (Apache 2.0, MIT). Le code écrit pour le portage est sous licence MIT. Le contenu d'origine ne l'est pas. Le texte complet est dans le paquet. Voir « 关于与许可 » (À propos et licences) sur la page des réglages.
+Godot (MIT) et les composants tiers du moteur, les polices Fusion Pixel 12px et LXGW WenKai (SIL OFL 1.1), la banque de sons GeneralUser GS et des bibliothèques d'exécution (Apache 2.0, MIT). Le code écrit pour le portage est sous licence MIT. Le contenu d'origine ne l'est pas. Le texte complet est dans le jeu. Voir « About and licenses » sur la page des réglages.

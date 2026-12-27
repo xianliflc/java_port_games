@@ -7,7 +7,7 @@ body:
       label: 游戏 / Game
       options:
         - 初唐风云录 / Chronicles of the Early Tang
-        - 魔界战纪-魔女奇缘 / Demon Realm Chronicle
+        - 魔界战纪-魔女奇缘 / Netherworld Chronicle
         - 战神之锤-黑暗复苏 / Hammer of the War God
         - 时空英雄之穿越侠女传 / Heroes of Time and Space
         - 网站 / Website
@@ -17,7 +17,7 @@ body:
     id: version
     attributes:
       label: 版本 / Version
-      description: 下载的文件名里有版本号。The name of the downloaded file has the version number.
+      description: 游戏页和下载的文件名里有版本号。The game page and the name of a downloaded file show the version number.
   - type: input
     id: system
     attributes:

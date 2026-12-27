@@ -11,7 +11,7 @@ Le titre et les noms français sont des traductions. Le titre original est 战�
 | Genre | Action-RPG |
 | Original | Jeu Java pour téléphone, écran 240×320, Dalian Sphinx Software (大连斯芬克斯), distribué par Sohu comme agent, 2009 |
 | Langue du jeu | Chinois simplifié |
-| Version décrite | 0.2.0 |
+| Version décrite | 0.2.1 |
 | État d'avancement | Version en développement. Des tests automatiques ont joué de l'écran titre à la fin. Aucune partie complète à la main n'est enregistrée. |
 
 ## À propos du jeu
@@ -33,7 +33,6 @@ Sur le continent d'Aolun, les humains vivent à la surface et le peuple Yaxin vi
 
 ## Plateformes
 
-Web, Windows, Linux (x64 et ARM64), macOS et Android.
-Les versions Windows et Linux ne sont pas testées sur du matériel réel.
-La version Android n'est testée que sur un émulateur, pas sur un vrai téléphone.
-Il n'y a pas de version iOS.
+Ce site ne propose pour l'instant que la version navigateur. Il proposera des paquets quand le portage sera terminé.
+Sur ordinateur, jouez au clavier. Sur téléphone ou tablette, jouez avec les boutons à l'écran.
+La version navigateur n'a été essayée que dans Chrome sur ordinateur. Le téléphone était simulé. Aucun essai sur un vrai téléphone ni dans Safari.

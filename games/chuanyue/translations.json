@@ -1,26 +1,26 @@
 {
   "COMPARE.fr.md": {
     "from": "COMPARE.en.md",
-    "sha256": "e63b493db9ed4639cf6f41dfb96aa68aaa9e75cf74d19c9c52ad233600786ce1"
+    "sha256": "cff631c4dde6047d9783646a60a7f250d82511bbcb12ca39a5bea6f1c55ad29f"
   },
   "COMPARE.zh-Hant.md": {
     "from": "COMPARE.md",
-    "sha256": "76e362bf9958595703f9d03cc0da3c8e9ae5b2489ecb1fcbc7eb728da82f364c"
+    "sha256": "3512d32e092d9a54aeaf59fbb22ab0e7b100c634216ab2603437e59f260b1876"
   },
   "INTRO.fr.md": {
     "from": "INTRO.en.md",
-    "sha256": "fb1d27a204369a1122256961295719555ce9d666d99fe439efba2bc3037c1f7f"
+    "sha256": "8aedf508828af02896a6e8c6134dee6adb951c85ca06a1f27a56222994b6fb31"
   },
   "INTRO.zh-Hant.md": {
     "from": "INTRO.md",
-    "sha256": "b13e80f9b34d92cfbad17b3cf8ae9410d76370e3e41488c9a892e5de9c1ef4b2"
+    "sha256": "b75129eda80f9762e57ba70f1bc252e32f2c7c1ec93a88a87ce8b251ff5f8450"
   },
   "README.fr.md": {
     "from": "README.en.md",
-    "sha256": "226183c2b4275c3e7023d41e0e22915a105a9f01ebeb92b44a7f926ccf50b68b"
+    "sha256": "f25ab5abb0e6fddebc4eb538fe45304b0b5d2221972d120f659e9bc434d0c50e"
   },
   "README.zh-Hant.md": {
     "from": "README.md",
-    "sha256": "93a7cc936f86db6cc1cccda499589e6035b6d982e8dc39dfff50c241c99cda45"
+    "sha256": "938ace4bb5674d489f7ae2fce84e23b80ac0938735659f4dda83c9c939a0c4c1"
   }
 }

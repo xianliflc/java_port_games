@@ -8,15 +8,15 @@ Ceci est un portage non officiel, sans lien avec le développeur ou l'éditeur d
 
 | Aspect | Original | Portage | Changement |
 |---|---|---|---|
-| Plateformes | Téléphones Java | Web, Windows, Linux (x64, ARM64), macOS, Android. Les versions Windows, Linux et Android n'ont pas été testées sur des appareils réels. La version Android reste en mode portrait | Nouveau |
+| Plateformes | Téléphones Java | Navigateurs sur ordinateur et téléphone. Ce site ne propose pour l'instant que la version navigateur. Les navigateurs de téléphone ne sont pas testés sur de vrais appareils | Nouveau |
 | Modes d'image | 240×320, vertical | Identique par défaut. Écran large et texte net au choix. Plein écran sur ordinateur | Amélioré |
 | Graphismes | Pixel art en basse résolution | Textures haute définition au choix : un script agrandit 4 fois l'interface et les personnages. Désactivées par défaut | Amélioré |
 | Fluidité | Pas fixes, environ 18 images par seconde | Mêmes pas | Identique |
 | Son | 6 musiques MIDI, sans effets sonores | Les mêmes 6 musiques avec des instruments synthétisés. Coupure et volume. Pas d'effets sonores | Amélioré |
 | Commandes | Touches du téléphone | Clavier, manette et tactile. Touches modifiables, boutons tactiles réglables, marche par simple appui | Nouveau |
-| Sauvegardes | Une sauvegarde à la statue de pierre | La statue reste. En plus : 3 emplacements manuels et une sauvegarde automatique au choix | Amélioré |
+| Sauvegardes | Une sauvegarde à la statue de pierre | La statue reste. En plus : 3 emplacements manuels, une sauvegarde rapide et une sauvegarde automatique au choix. Une sauvegarde peut être exportée dans un fichier | Amélioré |
 | Langue | Chinois simplifié | Chinois simplifié | Identique |
-| Vitesse et réglages | Pas d'accélération | Vitesse de 1× à 4×. Page de réglages du portage, avec contraste élevé et lecteur d'écran (désactivés par défaut) | Nouveau |
+| Vitesse et réglages | Pas d'accélération | Vitesse de 1× à 4×. Page de réglages du portage, avec contraste élevé et attaque automatique (désactivés par défaut) | Nouveau |
 | Paiement et publicité | 5 achats par SMS, page de publicité, « autres jeux » ouvrant un site d'opérateur | Les achats sont gratuits. « Acheter de l'argent », la boutique, la publicité et les contacts d'assistance sont retirés. « Autres jeux » ouvre désormais le site de ce projet de portage | Retiré |
 | Difficulté | Résurrection, expérience ×4 et magie illimitée étaient payantes | Les trois sont gratuites, toujours actives et non désactivables. Le jeu est plus facile que l'original. L'aide du jeu dit encore que les techniques coûtent de la magie | Modifié |
 | Bogues d'origine | Le héros pouvait rester bloqué au changement de carte. Vers la fin, les deux sorties d'une carte pouvaient être fermées | Les deux sont corrigés. Chaque correction se désactive dans les réglages | Corrigé |
@@ -30,9 +30,11 @@ Cette version n'ajoute ni niveau, ni monstre, ni équipement. Elle ajoute les fo
 - Écran large : plus de carte des deux côtés de l'image d'origine. Désactivé par défaut.
 - Texte net et textures haute définition. Désactivés par défaut.
 - 3 emplacements manuels et 1 automatique, avec vignettes. La sauvegarde automatique est désactivée par défaut.
+- Sauvegarde et chargement rapides. Exportation et importation du fichier de sauvegarde.
 - Vitesse de jeu de 1× à 4×.
 - Touches modifiables au clavier et à la manette, les gâchettes aussi. Taille, opacité et position des boutons tactiles, avec un mode gaucher.
-- Marche par simple appui, contraste élevé et lecteur d'écran. Désactivés par défaut. Personne n'a écouté le lecteur d'écran.
+- Plusieurs touches en même temps, activé par défaut.
+- Marche par simple appui, contraste élevé et attaque automatique. Désactivés par défaut.
 
 ## Problèmes restants
 

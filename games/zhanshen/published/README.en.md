@@ -6,9 +6,16 @@ This is an unofficial port. It has no connection with the original developer or 
 
 The English title and names are translations. The text in the game is Chinese only.
 
-Version: 0.2.0
+Version: 0.2.1
 
 Port status: preview, porting in progress.
+
+## Play in the browser
+
+- This site offers only the browser version now. It offers packages after the port is complete.
+- Computer: play with the keyboard.
+- Phone and tablet: play with the buttons below and beside the picture. A tap on text in the picture does nothing.
+- The browser version was tried only in Chrome on a computer. The phone was simulated. It was not tried on a real phone or in Safari.
 
 ## Controls
 
@@ -29,10 +36,12 @@ Port status: preview, porting in progress.
 | Settings page of the port | F10 | Left trigger | Icon at the top right |
 | Key settings | F2 | From the settings page | From the settings page |
 | Save list | F6 | From the settings page | From the settings page |
+| Quick save | F5 | None | None |
+| Quick load (press two times) | F9 | None | None |
 | Full screen | F11 | None | None |
 
 - In the game menu, press left or right to change the page: status, bag, equipment upgrade, quest, system.
-- At start, the game asks if you want music. The confirm key means yes. The back key means no.
+- At start, the game asks if you want music. The confirm key means yes. The back key means no. On a touch screen, "攻击" means yes and "返回" means no.
 - On the logo, story, and pause screens, press any key to continue.
 - "更多游戏" (more games) in the title menu shows the address of the web site of this porting project. Press confirm to open it.
 - You can change the keys, the gamepad buttons, and the two triggers on the key settings page. The table shows the defaults.
@@ -51,10 +60,11 @@ Press F10.
 | Autosave at a map change, timed autosave | Off by default |
 | High contrast | Off by default |
 | Tap to walk | Off by default. When on, press a direction once and the hero keeps walking |
-| Screen reader | Off by default |
+| Several keys at the same time | On by default |
+| Automatic attack | Off by default. When on, press confirm once to attack again and again, and press it again to stop |
 | Sound | Mute, music volume |
 | Display | Scaling, full screen, widescreen, clear text, high-definition textures |
-| Saves | Load a game. During play you can also save. You can import a save of the original |
+| Saves | Load and save. You can import a save of the original. You can export and import the save file of this game |
 | Key settings | Keyboard and gamepad |
 
 ## Saves
@@ -64,14 +74,33 @@ Press F10.
 - You cannot save in the prologue, before some story events, or while there is a boss to fight. The save page shows the reason.
 - To load, press F6 on the title screen and select a slot. During play, press F6 and then select "转到读取" (go to load).
 - To import a save of the original, select "导入原版存档" (import original save) on the save page. Select a slot. Then select the three record files at the same time. Their names start with cat2, HeroBag, and fast.
+- Quick save: press F5. To load it, press F9 two times. In the browser, F5 was tried only in a headless Chrome. If F5 reloads the page, save with F6.
+- The browser version keeps saves in this browser. If you clear the browser data, you lose them.
+- To move or back up a save, select "导出存档文件" (export save file) on the load page. The browser downloads a file. In the other place, select "导入存档文件" (import save file).
 
 ## Known problems
 
 - **The east exit of Ross village.** This occurs before the quest is done. If you attack toward the exit and then walk on, the hero can go off the map. He cannot walk back. Load a save to return.
 - Gamepads, touch screens, and phone browsers are not tested on real devices.
-- Nobody has listened to the screen reader. Its quality is not confirmed.
+- Nobody has listened to the sound.
 
 ## Changelog
+
+### 0.2.1 (2026-12-26)
+- On the load page, you can export a save to a file and import it.
+- F5 saves quickly. F9 loads quickly, after two presses.
+- New setting: several keys at the same time. On by default.
+- New setting: automatic attack. Off by default.
+- The large and extra large text is clearer.
+- If an autosave fails, the game shows a message.
+- Fixed: if the window lost focus while the save page was open, a save could fail.
+- Fixed: a save made on the pause page showed the pause page as its small picture.
+- Fixed: with tap to walk on, the hero kept walking after you released a key.
+- Fixed: the gamepad stick moved the focus while the key settings page waited for a key.
+- Fixed: in phone and iPad browsers, the picture could go off the screen, and buttons could cover it or be small.
+- In the browser, "退出游戏" (quit) reloads the page. The last picture does not stay.
+- The browser version no longer shows a screen reader switch that had no effect.
+- Saves are compatible: not confirmed
 
 ### 0.2.0 (2026-12-26)
 - "More games" is back in the title menu. It opens the web site of this porting project.
@@ -131,4 +160,4 @@ Press F10.
 
 ## Third-party licenses
 
-Godot (MIT), the fonts Fusion Pixel and LXGW WenKai (SIL Open Font License 1.1), and music rendered with the GeneralUser GS sound bank. The full texts are in the package.
+Godot (MIT), the fonts Fusion Pixel and LXGW WenKai (SIL Open Font License 1.1), and music rendered with the GeneralUser GS sound bank. The game files include the full license texts.

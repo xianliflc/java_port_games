@@ -6,9 +6,16 @@ Ceci est un portage non officiel. Il n'a aucun lien avec le développeur ou l'é
 
 Le titre et les noms français sont des traductions. Le texte du jeu est uniquement en chinois.
 
-Version : 0.2.0
+Version : 0.2.1
 
 État du portage : aperçu, portage en cours.
+
+## Jouer dans le navigateur
+
+- Ce site ne propose pour l'instant que la version navigateur. Il proposera des paquets quand le portage sera terminé.
+- Ordinateur : jouez au clavier.
+- Téléphone et tablette : jouez avec les boutons sous l'image et sur les côtés. Toucher un texte dans l'image n'a aucun effet.
+- La version navigateur n'a été essayée que dans Chrome sur ordinateur. Le téléphone était simulé. Aucun essai sur un vrai téléphone ni dans Safari.
 
 ## Commandes
 
@@ -29,10 +36,12 @@ Version : 0.2.0
 | Réglages du portage | F10 | Gâchette gauche | Icône en haut à droite |
 | Réglage des touches | F2 | Depuis les réglages | Depuis les réglages |
 | Liste des sauvegardes | F6 | Depuis les réglages | Depuis les réglages |
+| Sauvegarde rapide | F5 | Aucune | Aucune |
+| Chargement rapide (deux appuis) | F9 | Aucune | Aucune |
 | Plein écran | F11 | Aucune | Aucune |
 
 - Dans le menu du jeu, gauche et droite changent de page : état, sac, amélioration, quêtes, système.
-- Au démarrage, le jeu demande si vous voulez la musique. La touche de validation signifie oui, la touche retour signifie non.
+- Au démarrage, le jeu demande si vous voulez la musique. La touche de validation signifie oui, la touche retour signifie non. Sur écran tactile, « 攻击 » signifie oui et « 返回 » signifie non.
 - Sur les écrans de logo, d'histoire et de pause, une touche quelconque fait continuer.
 - « 更多游戏 » (autres jeux), au menu titre, affiche l'adresse du site de ce projet de portage. Validez pour l'ouvrir.
 - Vous pouvez changer les touches, les boutons et les deux gâchettes sur la page de réglage des touches. Le tableau donne les valeurs par défaut.
@@ -51,10 +60,11 @@ Appuyez sur F10.
 | Sauvegarde auto au changement de carte, sauvegarde auto périodique | Désactivées par défaut |
 | Contraste élevé | Désactivé par défaut |
 | Marche par simple appui | Désactivée par défaut. Activée, un appui sur une direction suffit et le héros continue de marcher |
-| Lecteur d'écran | Désactivé par défaut |
+| Plusieurs touches en même temps | Activé par défaut |
+| Attaque automatique | Désactivée par défaut. Activée, un appui sur la validation attaque sans arrêt, un second appui arrête |
 | Son | Muet, volume de la musique |
 | Affichage | Mise à l'échelle, plein écran, écran large, texte net, textures haute définition |
-| Sauvegardes | Charger une partie. En jeu, sauvegarder. Importer une sauvegarde d'origine |
+| Sauvegardes | Charger et sauvegarder. Importer une sauvegarde d'origine. Exporter et importer le fichier de sauvegarde de ce jeu |
 | Réglage des touches | Clavier et manette |
 
 ## Sauvegardes
@@ -64,14 +74,33 @@ Appuyez sur F10.
 - Vous ne pouvez pas sauvegarder pendant le prologue, avant certains événements ou quand un boss reste à combattre. La page indique la raison.
 - Pour charger, appuyez sur F6 à l'écran titre et choisissez un emplacement. En jeu, appuyez sur F6 puis choisissez « 转到读取 » (aller au chargement).
 - Pour importer une sauvegarde d'origine, choisissez « 导入原版存档 » (importer une sauvegarde d'origine) sur la page des sauvegardes. Choisissez un emplacement, puis les trois fichiers en même temps. Leurs noms commencent par cat2, HeroBag et fast.
+- Sauvegarde rapide : F5. Pour la charger, appuyez deux fois sur F9. Dans le navigateur, F5 n'a été essayé que dans un Chrome sans interface. Si F5 recharge la page, sauvegardez avec F6.
+- La version navigateur garde les sauvegardes dans ce navigateur. Effacer les données du navigateur les supprime.
+- Pour déplacer ou copier une sauvegarde, choisissez « 导出存档文件 » (exporter la sauvegarde) sur la page de chargement. Le navigateur télécharge un fichier. Ailleurs, choisissez « 导入存档文件 » (importer la sauvegarde).
 
 ## Problèmes connus
 
 - **La sortie est du village de Ross.** Cela arrive avant la fin de la quête. Si vous attaquez vers la sortie puis avancez, le héros peut sortir de la carte. Il ne peut pas revenir à pied. Chargez une sauvegarde pour revenir.
 - Les manettes, les écrans tactiles et les navigateurs de téléphone ne sont pas testés sur de vrais appareils.
-- Personne n'a écouté le lecteur d'écran. Sa qualité n'est pas confirmée.
+- Personne n'a écouté le son.
 
 ## Historique des versions
+
+### 0.2.1 (2026-12-26)
+- Sur la page de chargement, une sauvegarde peut être exportée dans un fichier puis importée.
+- F5 sauvegarde rapidement. F9 charge rapidement, après deux appuis.
+- Nouveau réglage : plusieurs touches en même temps, activé par défaut.
+- Nouveau réglage : attaque automatique, désactivé par défaut.
+- Les grands et très grands caractères sont plus nets.
+- Si une sauvegarde automatique échoue, le jeu affiche un message.
+- Corrigé : quand la fenêtre perdait le focus sur la page de sauvegarde, la sauvegarde pouvait échouer.
+- Corrigé : une sauvegarde faite sur la page de pause avait la page de pause pour vignette.
+- Corrigé : avec la marche par simple appui, le héros continuait après le relâchement d'une touche.
+- Corrigé : le stick de la manette déplaçait le focus pendant que la page des touches attendait une touche.
+- Corrigé : dans les navigateurs de téléphone et d'iPad, l'image pouvait sortir de l'écran, et les boutons la couvrir ou être petits.
+- Dans le navigateur, « 退出游戏 » (quitter) recharge la page. La dernière image ne reste plus.
+- La version navigateur n'affiche plus l'interrupteur du lecteur d'écran, qui n'avait pas d'effet.
+- Compatibilité des sauvegardes : non confirmée
 
 ### 0.2.0 (2026-12-26)
 - « Autres jeux » revient au menu titre et ouvre le site de ce projet de portage.
@@ -131,4 +160,4 @@ Appuyez sur F10.
 
 ## Licences tierces
 
-Godot (MIT), les polices Fusion Pixel et LXGW WenKai (SIL Open Font License 1.1) et la musique rendue avec la banque de sons GeneralUser GS. Les textes complets sont dans le paquet.
+Godot (MIT), les polices Fusion Pixel et LXGW WenKai (SIL Open Font License 1.1) et la musique rendue avec la banque de sons GeneralUser GS. Les fichiers du jeu contiennent les textes complets des licences.

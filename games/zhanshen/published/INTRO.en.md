@@ -11,7 +11,7 @@ The English title and names are translations. The original title is 战神之锤
 | Genre | Action RPG |
 | Original | Java phone game, 240×320 screen, Dalian Sphinx Software (大连斯芬克斯), distributed by Sohu as agent, 2009 |
 | Language in the game | Simplified Chinese |
-| Version described here | 0.2.0 |
+| Version described here | 0.2.1 |
 | Completeness | Version in development. Automated tests played from the title screen to the ending. There is no record of a complete playthrough by hand. |
 
 ## About the game
@@ -33,7 +33,6 @@ On the continent of Aolun, humans live on the ground and the Yaxin people live u
 
 ## Platforms
 
-Web, Windows, Linux (x64 and ARM64), macOS, and Android.
-The Windows and Linux versions are not tested on real hardware.
-The Android version is tested on an emulator only, not on a real phone.
-There is no iOS version.
+This site offers only the browser version now. It offers packages after the port is complete.
+On a computer, play with the keyboard. On a phone or tablet, play with the buttons on the screen.
+The browser version was tried only in Chrome on a computer. The phone was simulated. It was not tried on a real phone or in Safari.

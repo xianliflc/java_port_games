@@ -11,10 +11,8 @@ Le titre et les noms français sont des traductions. Le titre original est 时�
 | Genre | Action à défilement horizontal |
 | Original | Jeu Java pour téléphone, écran 240×320, éditeur indiqué comme BJWX |
 | Langue du jeu | Chinois simplifié |
-| Version décrite | 0.13.34 |
-| État d'avancement | **Version incomplète.** Vous pouvez jouer les 3 premiers niveaux d'une partie. La suite n'est pas encore là. Il n'y a pas de son. |
-
-Dans ce texte, « niveau 1 » désigne le premier niveau joué après le début d'une partie. Le jeu l'affiche comme le chapitre 2 (第二章).
+| Version décrite | 0.14.1 |
+| État d'avancement | **Version incomplète.** Vous pouvez jouer le prologue (un tutoriel), les chapitres 1 et 2 et deux étapes du chapitre 3. La suite n'est pas encore là. Il n'y a pas de son. |
 
 ## À propos du jeu
 
@@ -23,6 +21,7 @@ Un accident avec un canon à ions à la vitesse de la lumière envoie Yunwu du X
 ## Caractéristiques
 
 - Combats d'action en temps réel, vue de côté.
+- Le prologue (前言) est un tutoriel : déplacements, ruée et attaques.
 - Ruée, enchaînements et attaques qui utilisent la jauge de rage.
 - Quand la jauge de renfort est pleine, la touche 1 appelle un clone qui combat.
 - Quand un général ennemi est étourdi, répondez avec les touches numériques pour un coup final.
@@ -32,18 +31,15 @@ L'original propose deux héros, plus de niveaux, des chemins multiples et plusie
 
 ## Limites de cette version
 
-- Vous pouvez terminer les niveaux 1 à 3. Les niveaux suivants ne sont pas encore portés.
-- L'original a deux niveaux avant le niveau 1. Cette version ne les a pas. Une partie commence au chapitre 2.
+- Vous pouvez jouer le prologue, le chapitre 1, le chapitre 2 et deux étapes du chapitre 3 (进攻洛阳 et 洛阳大捷). La suite n'est pas encore portée.
 - Il n'y a pas de son.
 - Il n'y a pas de page de réglages.
 - Certaines entrées de menu affichent 尚未移植 (« pas encore porté »). Dans le menu principal, ce sont Aide et Réglages.
 - Dans le menu avant un niveau, le choix du héros (选择武将) et les attributs (人物属性) affichent aussi 尚未移植.
-- Une manette n'a pas de touches numériques : elle ne permet ni les coups finaux ni certaines attaques.
-- Il n'y a pas de boutons tactiles pour attaquer ou avancer. Vous ne pouvez pas vraiment jouer sur un téléphone.
+- Une manette n'a pas de touches numériques : certaines attaques sont impossibles.
+- Vous ne pouvez pas jouer sur téléphone ni sur tablette.
 
 ## Plateformes
 
-Web, Windows, Linux (x64 et ARM64) et macOS. Utilisez un clavier.
-Pour ce texte, nous n'avons exécuté que la version web. Les versions Windows, Linux et macOS ne sont pas testées sur du matériel réel.
-Le paquet contient aussi une version Android, mais vous ne pouvez pas vraiment y jouer pour l'instant.
-Il n'y a pas de version iOS.
+Tant que le portage n'est pas terminé, ce site propose seulement la version navigateur. Utilisez un navigateur d'ordinateur et un clavier.
+Vous ne pouvez pas jouer sur téléphone ni sur tablette. Nous avons essayé la version navigateur seulement dans Chrome.

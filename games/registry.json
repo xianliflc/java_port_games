@@ -56,20 +56,21 @@
       "title": "魔界战纪-魔女奇缘",
       "title_hant": "魔界戰紀-魔女奇緣",
       "title_fr": "Chronique du royaume démoniaque : le destin de la sorcière",
-      "title_en": "Demon Realm Chronicle: The Witch's Fate",
+      "title_en": "Netherworld Chronicle: The Witch's Fate",
       "genre": "动作 RPG",
       "genre_hant": "動作 RPG",
       "genre_fr": "Action-RPG",
-      "game_languages": ["zh-Hans"],
+      "game_languages": ["zh-Hans", "en"],
       "genre_en": "Action RPG",
       "status": "porting",
-      "progress": {"version": "0.1.19", "done": 55, "total": 86, "required_open": 13},
+      "progress": {"version": "0.1.20", "done": 62, "total": 86, "required_open": 8},
       "categories": ["rpg", "action", "fantasy", "hd", "fixes", "qol"],
-      "publish": "intro",
+      "publish": "public",
       "releases": [
         {"version": "0.1.17", "build": 18, "source_hash": "a398cdd460ffc304", "tag": null, "repo": null, "date": "2026-12-25", "assets": {}, "withdrawn": null},
         {"version": "0.1.18", "build": 19, "source_hash": "b46ac4dc6a27d542", "tag": null, "repo": null, "date": "2026-12-25", "assets": {}, "withdrawn": null},
-        {"version": "0.1.19", "build": 20, "source_hash": "4f48c034fff15b33", "tag": null, "repo": null, "date": "2026-12-25", "assets": {}, "withdrawn": null}
+        {"version": "0.1.19", "build": 20, "source_hash": "4f48c034fff15b33", "tag": null, "repo": null, "date": "2026-12-25", "assets": {}, "withdrawn": null},
+        {"version": "0.1.20", "build": 21, "source_hash": "20bd0dfa7e627963", "tag": "mojie-v0.1.20", "repo": "xianliflc/java_port_games", "date": "2026-12-26", "assets": {"SHA256SUMS.txt": "b217a8db0b80c49679007f07ed5b7859388efbcc0a9fddd3a9939a5c553e025b", "mojie-0.1.20-web.zip": "2436774ba9da84a45a7ff439f367388869303bdad1eef5e286cdc205a66866a4"}, "withdrawn": null, "sizes": {"SHA256SUMS.txt": 87, "mojie-0.1.20-web.zip": 22312594}}
       ]
     },
     {
@@ -85,13 +86,14 @@
       "game_languages": ["zh-Hans"],
       "genre_en": "Action RPG",
       "status": "porting",
-      "progress": {"version": "0.2.0", "done": 49, "total": 85, "required_open": 18},
+      "progress": {"version": "0.2.1", "done": 54, "total": 85, "required_open": 16},
       "categories": ["rpg", "action", "fantasy", "hd", "fixes", "qol"],
-      "publish": "intro",
+      "publish": "public",
       "releases": [
         {"version": "0.1.13", "build": 14, "source_hash": "ca2fe13ee444e366", "tag": null, "repo": null, "date": "2026-12-25", "assets": {}, "withdrawn": null},
         {"version": "0.1.14", "build": 15, "source_hash": "efa0e3f9cf44c3ee", "tag": null, "repo": null, "date": "2026-12-25", "assets": {}, "withdrawn": null},
-        {"version": "0.2.0", "build": 16, "source_hash": "176c32cffc30d944", "tag": null, "repo": null, "date": "2026-12-26", "assets": {}, "withdrawn": null}
+        {"version": "0.2.0", "build": 16, "source_hash": "176c32cffc30d944", "tag": null, "repo": null, "date": "2026-12-26", "assets": {}, "withdrawn": null},
+        {"version": "0.2.1", "build": 17, "source_hash": "6db6caec6620acc0", "tag": "zhanshen-v0.2.1", "repo": "xianliflc/java_port_games", "date": "2026-12-26", "assets": {"SHA256SUMS.txt": "aaa5ded228e430b641d3fba3df1b549d888086a9609bace0524b67d83e8cdaa4", "zhanshen-0.2.1-web.zip": "b8a2ec0b7af5928bea63824e3dad6d66dac84b02d2a56f23bf25b9d5941ed85b"}, "withdrawn": null, "sizes": {"SHA256SUMS.txt": 89, "zhanshen-0.2.1-web.zip": 25102633}}
       ]
     },
     {
@@ -107,13 +109,15 @@
       "game_languages": ["zh-Hans"],
       "genre_en": "Side-scrolling action",
       "status": "porting",
-      "progress": {"version": "0.13.34", "done": 16, "total": 87, "required_open": 45},
+      "progress": {"version": "0.14.1", "done": 16, "total": 87, "required_open": 45},
       "categories": ["action", "side-scrolling", "time-travel", "history", "qol"],
-      "publish": "intro",
+      "needs_keyboard": true,
+      "publish": "public",
       "releases": [
         {"version": "0.13.31", "build": 61, "source_hash": "265493507b6caad4", "tag": null, "repo": null, "date": "2026-12-25", "assets": {}, "withdrawn": null},
         {"version": "0.13.33", "build": 63, "source_hash": "3713e6a95911934a", "tag": null, "repo": null, "date": "2026-12-25", "assets": {}, "withdrawn": null},
-        {"version": "0.13.34", "build": 64, "source_hash": "7463892e96790b4a", "tag": null, "repo": null, "date": "2026-12-26", "assets": {}, "withdrawn": null}
+        {"version": "0.13.34", "build": 64, "source_hash": "7463892e96790b4a", "tag": null, "repo": null, "date": "2026-12-26", "assets": {}, "withdrawn": null},
+        {"version": "0.14.1", "build": 66, "source_hash": "1a42e8229dc5020c", "tag": "chuanyue-v0.14.1", "repo": "xianliflc/java_port_games", "date": "2026-12-26", "assets": {"SHA256SUMS.txt": "0be15efdc00321992514c480843d698a840702ffcbdbdf4846771b0de65d5419", "chuanyue-0.14.1-web.zip": "fc39b685fec582779eec2337d42fe6de484ced925e73767d559702da1e7388f0"}, "withdrawn": null, "sizes": {"SHA256SUMS.txt": 90, "chuanyue-0.14.1-web.zip": 18199839}}
       ]
     }
   ]
