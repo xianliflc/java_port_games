@@ -56,6 +56,7 @@
     "latest_more": "其余 {count} 条",
     "latest_all": "全部更新日志",
     "recent_heading": "最近更新",
+    "listed_label": "本项目收录于：",
     "title_play_page": "{name}：在线试玩 | 移植游戏",
     "card_porting": "预览版",
     "card_download": "提供下载版",
@@ -226,7 +227,11 @@
       "本站有广告或统计吗？",
       "没有。本站不放广告，也不使用统计脚本。",
       "本站不放广告。访问和游玩次数用 GoatCounter 统计，它不使用 cookie。"
-    ]
+    ],
+    "feed_title": "移植游戏的版本更新",
+    "feed_label": "订阅更新",
+    "not_found": "找不到这个页面。",
+    "not_found_home": "返回首页"
   },
   "zh-Hant": {
     "page_suffix": ".zh-Hant",
@@ -285,6 +290,7 @@
     "latest_more": "其餘 {count} 條",
     "latest_all": "全部更新日誌",
     "recent_heading": "最近更新",
+    "listed_label": "本專案收錄於：",
     "title_play_page": "{name}：線上試玩 | 移植遊戲",
     "card_porting": "預覽版",
     "card_download": "提供下載版",
@@ -455,7 +461,11 @@
       "本站有廣告或統計嗎？",
       "沒有。本站不放廣告，也不使用統計腳本。",
       "本站不放廣告。造訪和遊玩次數用 GoatCounter 統計，它不使用 cookie。"
-    ]
+    ],
+    "feed_title": "移植遊戲的版本更新",
+    "feed_label": "訂閱更新",
+    "not_found": "找不到這個頁面。",
+    "not_found_home": "返回首頁"
   },
   "en": {
     "page_suffix": ".en",
@@ -514,6 +524,7 @@
     "latest_more": "{count} more",
     "latest_all": "Full changelog",
     "recent_heading": "Recently updated",
+    "listed_label": "Listed in:",
     "title_play_page": "{name}: play online | Ported games",
     "card_porting": "Preview",
     "card_download": "Download available",
@@ -684,7 +695,11 @@
       "Does this site have ads or analytics?",
       "No. This site has no ads and no analytics scripts.",
       "This site has no ads. GoatCounter counts visits and plays, and it uses no cookies."
-    ]
+    ],
+    "feed_title": "Releases of the ported games",
+    "feed_label": "Updates feed",
+    "not_found": "This page does not exist.",
+    "not_found_home": "Go to the home page"
   },
   "fr": {
     "page_suffix": ".fr",
@@ -745,6 +760,7 @@
     "latest_more": "{count} de plus",
     "latest_all": "Historique complet",
     "recent_heading": "Mises à jour récentes",
+    "listed_label": "Répertorié dans :",
     "title_play_page": "{name} : jouer en ligne | Jeux portés",
     "card_porting": "Aperçu",
     "card_download": "Téléchargement disponible",
@@ -913,6 +929,10 @@
       "Ce site a-t-il de la publicité ou des statistiques ?",
       "Non. Ce site n'a ni publicité ni script de statistiques.",
       "Ce site n'a pas de publicité. GoatCounter compte les visites et les parties, sans cookies."
-    ]
+    ],
+    "feed_title": "Versions des jeux portés",
+    "feed_label": "Flux des mises à jour",
+    "not_found": "Cette page n'existe pas.",
+    "not_found_home": "Aller à l'accueil"
   }
 }

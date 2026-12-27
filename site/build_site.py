@@ -157,8 +157,12 @@ def page_body(documents: list[list[tuple]], words: dict) -> tuple[str, str, str]
     body, contents, used, intro = [], [], set(), []
     for number, document in enumerate(documents):
         heading_now, skip = "", False  # the lines before the first section of each document
+        folded, versions = False, 0  # each version of the changelog folds, only the newest starts open
         for block in document:
             kind = block[0]
+            if folded and kind == "h":
+                body.append("</details>")
+                folded = False
             if kind == "h" and block[1] == 2:
                 heading_now, skip = block[2], block[2] == words["screenshots_section"]
             if skip or kind == "image":
@@ -176,7 +180,12 @@ def page_body(documents: list[list[tuple]], words: dict) -> tuple[str, str, str]
                     count += 1
                     key = f"{base}-{count}"
                 used.add(key)
-                body.append(f'<h{block[1]} id="{html.escape(key)}">{inline(block[2])}</h{block[1]}>')
+                title = f'<h{block[1]} id="{html.escape(key)}">{inline(block[2])}</h{block[1]}>'
+                if block[1] == 3 and heading_now == words["changelog_section"]:
+                    versions += 1
+                    folded = True
+                    title = f'<details class="log"{" open" if versions == 1 else ""}>\n<summary>{title}</summary>'
+                body.append(title)
                 if block[1] == 2:
                     contents.append(f'<li class="nav-item"><a class="nav-link py-1 px-2" href="#{html.escape(key)}">'
                                     f'{inline(block[2])}</a></li>')
@@ -205,6 +214,8 @@ def page_body(documents: list[list[tuple]], words: dict) -> tuple[str, str, str]
             else:
                 items = "\n".join(f"<li>{inline(item)}</li>" for item in block[1])
                 body.append(f"<{kind}>\n{items}\n</{kind}>")
+        if folded:
+            body.append("</details>")
     return "\n".join(body), "\n".join(contents), intro
 
 
@@ -494,6 +505,53 @@ def latest_changes(readme: list[tuple], version: str, words: dict) -> str:
             f'{inline(entries[0][2])}</span></h2>\n<ul class="mb-1">\n' + "\n".join(shown) + "\n</ul>\n" + more
             + f'<a class="small" href="#{html.escape(anchor(words["changelog_section"]))}">{words["latest_all"]}</a>\n'
             "</div>\n</section>")
+
+
+def changelog_items(readme: list[tuple], version: str, words: dict) -> list[str]:
+    """The changes of one version as plain text. Empty if the changelog has no entry for it."""
+    items, found = [], False
+    for block in section(readme, words["changelog_section"]):
+        if block[0] == "h":
+            number = re.match(r"[0-9.]+", block[2])
+            found = bool(number) and number.group() == version
+        elif found and block[0] in ("ul", "ol"):
+            items += [plain(item) for item in block[1]]
+    return items
+
+
+def feed(updates: list[tuple], words: dict, address: str, home: str) -> str:
+    """The Atom feed of one language: the newest releases. "updates" holds (date, title, link, items)."""
+    newest = sorted(updates, key=lambda update: update[0], reverse=True)[:30]
+    entries = []
+    for date, title, link, items in newest:
+        listed = "".join(f"<li>{html.escape(item)}</li>" for item in items)
+        entries.append(f'<entry><title>{html.escape(title)}</title><id>{html.escape(link)}</id>'
+                       f'<link href="{html.escape(link)}"/><updated>{date}T00:00:00Z</updated>'
+                       f'<content type="html">{html.escape(f"<ul>{listed}</ul>")}</content></entry>')
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom">\n'
+            f'<title>{html.escape(words["feed_title"])}</title><id>{html.escape(address)}</id>\n'
+            f'<link rel="self" href="{html.escape(address)}"/><link href="{html.escape(home)}"/>\n'
+            f'<updated>{newest[0][0]}T00:00:00Z</updated><author><name>{html.escape(words["site_name"])}</name></author>\n'
+            + "\n".join(entries) + "\n</feed>\n")
+
+
+def game_data(values: dict) -> str:
+    """The description of a game for search engines (schema.org)."""
+    data = {"@context": "https://schema.org", "@type": "VideoGame", "applicationCategory": "Game",
+            "isAccessibleForFree": True} | {key: value for key, value in values.items() if value}
+    # "</" would end the script element.
+    text = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
+    return f'<script type="application/ld+json">{text}</script>'
+
+
+def not_found(strings: dict, site_url: str) -> str:
+    """The page GitHub Pages shows for a missing address. It is served at any depth: links are full."""
+    entries = "\n".join(
+        f'<li class="mb-4" lang="{strings[c]["html_lang"]}">\n<p class="mb-2">{strings[c]["not_found"]}</p>\n'
+        f'<a class="btn btn-outline-secondary rounded-pill" '
+        f'href="{html.escape(site_url)}index{strings[c]["page_suffix"]}.html">{strings[c]["not_found_home"]}</a>\n</li>'
+        for c in LANGS)
+    return fill("404.html", {"site_url": html.escape(site_url), "asset_version": asset_version(), "entries": entries})
 
 
 def project_name(pck: Path) -> str:
@@ -847,6 +905,11 @@ def page(strings: dict, lang: str, preview: bool, *, entry: bool, root: str, fol
         "repo_label": words["repo_label"], "report_label": words["report_label"],
         "counter_script": counter_script(code),
         "visits": counter(code, "TOTAL", words["count_visits"], "visits"),
+        # The feed holds full addresses, so it exists only where the site has one.
+        "feed_head": (f'<link rel="alternate" type="application/atom+xml" title="{html.escape(words["feed_title"])}" '
+                      f'href="{root}feed{words["page_suffix"]}.xml">\n') if site_url else "",
+        "feed_link": (f'<a class="link-secondary" href="{root}feed{words["page_suffix"]}.xml">'
+                      f'{words["feed_label"]}</a>') if site_url else "",
         "theme_label": words["theme_label"], "mode_label": words["mode_label"], "color_label": words["color_label"],
         "modes": "\n".join(
             f'<li><button type="button" class="dropdown-item" data-theme-key="mode" data-value="{key}" '
@@ -926,6 +989,7 @@ def build(preview: bool) -> None:
     overview: dict[str, list[dict]] = {lang: [] for lang in LANGS}
     recent: dict[str, list[tuple[str, str]]] = {lang: [] for lang in LANGS}  # (release date, link)
     listed: dict[str, list[dict]] = {lang: [] for lang in LANGS}  # what a game page shows of another game
+    updates: dict[str, list[tuple]] = {lang: [] for lang in LANGS}  # entries of the feed
     game_pages: list[tuple] = []
     site_url = "" if preview else registry["site"].get("url", "")
     home_image: dict[str, str] = {}
@@ -1105,6 +1169,17 @@ def build(preview: bool) -> None:
             })
             image = f"{site_url}{slug}/{pictured}{shots[0]}" if site_url and shots else ""
             home_image.setdefault(lang, image)
+            if site_url:
+                page_url = full_address(site_url, f"{slug}/", f"index{page_suffix}.html")
+                platforms = (["Web browser"] if has_play else []) + [PLATFORMS[key] for _, key, _ in sorted(offered)]
+                content += game_data({"name": name, "description": summary, "url": page_url, "image": image,
+                                      "inLanguage": game["game_languages"], "version": version,
+                                      "gamePlatform": platforms})
+                for r in game["releases"]:
+                    items = [] if r.get("withdrawn") else changelog_items(manual, r["version"], words)
+                    if items:
+                        updates[lang].append((r["date"], f"{name} {r['version']}",
+                                              f"{page_url}?release={r['version']}#latest", items))
             kind = ("play" if offered else "web") if has_play else ""
             title = words[f"game_title_{kind}" if kind else "game_title"].replace("{name}", name)
             about = words["about_early" if early else f"about_{kind}" if kind else "about_info"]
@@ -1126,7 +1201,9 @@ def build(preview: bool) -> None:
                 recent[lang].append((release["date"], f'<a href="{slug}/index{page_suffix}.html#latest">'
                                      f'{html.escape(name)} {html.escape(version)} '
                                      f'<span class="text-body-secondary">{release["date"][5:]}</span></a>'))
-            card_cover = f'<img src="{slug}/{pictured}{shots[0]}" alt="">' if shots else drawn
+            # The first row of a wide screen loads at once, the rest when the reader scrolls to it.
+            lazy = ' loading="lazy"' if len(cards[lang]) >= 4 else ""
+            card_cover = f'<img src="{slug}/{pictured}{shots[0]}" alt=""{lazy}>' if shots else drawn
             # A finished port has no progress bar; the download note takes that line.
             if offered and not preview and not card_progress:
                 card_progress = f'<p class="card-progress small text-body-secondary mb-2">&#8595; {words["card_download"]}</p>'
@@ -1150,8 +1227,13 @@ def build(preview: bool) -> None:
                    + "".join(cards[lang]) + "</ul>" if cards[lang]
                    else f'<p class="alert alert-secondary">{words["empty"]}</p>')
         newest = [link for _, link in sorted(recent[lang], key=lambda item: item[0], reverse=True)[:4]]
+        # Only lists that show the project now. A submission that waits for an answer is not a listing.
+        links = " · ".join(f'<a href="{html.escape(entry["url"])}">{html.escape(entry["name"])}</a>'
+                           for entry in registry.get("listed_in", []))
         content = fill("home.html", {
-            "recent": (f'<nav class="recent small" aria-label="{words["recent_heading"]}">'
+            "listed": (f'<p class="listed small text-center text-body-secondary mt-4 mb-0">{words["listed_label"]} '
+                       f'{links}</p>') if links else "",
+            "recent":(f'<nav class="recent small" aria-label="{words["recent_heading"]}">'
                        f'<span class="fw-semibold">{words["recent_heading"]}</span>\n' + "\n".join(newest)
                        + "\n</nav>") if newest else "",
             "kicker": words["kicker"], "heading": words["home_heading"],
@@ -1188,6 +1270,11 @@ def build(preview: bool) -> None:
 
     if site_url:
         write(out / "sitemap.xml", sitemap(strings, site_url, pages))
+        write(out / "404.html", not_found(strings, site_url))
+        for lang in LANGS:
+            name = f'feed{strings[lang]["page_suffix"]}.xml'
+            home = full_address(site_url, "", f'index{strings[lang]["page_suffix"]}.html')
+            write(out / name, feed(updates[lang], strings[lang], site_url + name, home))
     (out / "assets").mkdir(exist_ok=True)
     for name in ("style.css", "site.js", "lang.js", "play.js", "saves.js"):
         shutil.copyfile(TEMPLATES / name, out / "assets" / name)

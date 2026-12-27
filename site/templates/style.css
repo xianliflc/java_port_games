@@ -154,6 +154,37 @@ html:not(.js) .theme-menu { display: none; }
 
 .hero .intro p { margin-bottom: 0.5rem; }
 
+/* Search, filter and sort. One row where there is room, so that the cards start higher. */
+.finder-grid { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; column-gap: 0.5rem; align-items: center;
+  grid-template-areas: "search search filter" "filters filters filters" "result sort sort" "none none none"; }
+.finder-search { grid-area: search; }
+.filter-toggle { grid-area: filter; }
+.filters { grid-area: filters; }
+.result { grid-area: result; margin-top: 0.5rem; }
+.sort { grid-area: sort; justify-self: end; margin-top: 0.5rem; }
+.no-result { grid-area: none; }
+@media (min-width: 768px) {
+  .finder-grid { grid-template-columns: minmax(0, 1fr) auto auto auto; column-gap: 0.9rem;
+    grid-template-areas: "search filter result sort" "filters filters filters filters" "none none none none"; }
+  .result, .sort { margin-top: 0; }
+}
+
+@media (min-width: 576px) {
+  .masthead h1 { font-size: 2rem; }
+}
+
+/* Desktop: a shorter cover, so that the name of each game is on the first screen. The titles are at the top. */
+@media (min-width: 992px) {
+  .game-card .cover-ratio { --bs-aspect-ratio: 116%; }
+  .game-card .cover-ratio img { object-position: top; }
+}
+
+/* Older versions of the changelog are folded. */
+.log summary { padding: 0.35rem 0; }
+.log summary h3 { display: inline; margin: 0; }
+.log summary::marker { color: var(--accent); }
+.log ul { margin-top: 0.4rem; }
+
 /* Without JavaScript the intro is not cut. */
 .js .intro.clamp {
   display: -webkit-box;
@@ -404,7 +435,8 @@ p.card-progress { white-space: normal; }
   a.badge { padding: 0.55em 0.85em; }
   .toc .nav-link { display: flex; align-items: center; min-height: 2.5rem; }
   .latest-more summary, .faq summary { padding-block: 0.6rem; }
-  .latest a.small, footer a, .play-side a { display: inline-block; padding-block: 0.6rem; }
+  .latest a.small, footer a, .play-side a, .listed a { display: inline-block; padding-block: 0.6rem; }
+  .log summary { padding-block: 0.6rem; }
   .btn-close { padding: 0.9rem; }
   .btn-link.more { min-height: 2.25rem; }
   /* The key names mean nothing without a keyboard. The folded section below still has them. */

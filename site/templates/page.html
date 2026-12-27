@@ -16,7 +16,7 @@
 <link rel="stylesheet" href="{{root}}assets/style.css?v={{asset_version}}">
 <script src="{{root}}assets/site.js?v={{asset_version}}" defer></script>
 <script src="{{root}}assets/saves.js?v={{asset_version}}" defer></script>
-{{counter_script}}</head>
+{{counter_script}}{{feed_head}}</head>
 <body class="{{page_class}} d-flex flex-column min-vh-100">
 {{banner}}<header class="site-nav navbar sticky-top border-bottom">
 <div class="container flex-nowrap gap-2 gap-sm-3">
@@ -51,7 +51,7 @@
 <div class="container d-flex flex-wrap gap-3 justify-content-between">
 <span>{{footer}}</span>
 {{visits}}
-<span class="d-flex gap-3"><a class="link-secondary" href="{{repo_url}}">{{repo_label}}</a><a class="link-secondary" href="{{repo_url}}/issues/new/choose">{{report_label}}</a></span>
+<span class="d-flex flex-wrap gap-3">{{feed_link}}<a class="link-secondary" href="{{repo_url}}">{{repo_label}}</a><a class="link-secondary" href="{{repo_url}}/issues/new/choose">{{report_label}}</a></span>
 </div>
 </footer>
 </body>

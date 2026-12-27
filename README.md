@@ -1,5 +1,7 @@
 # 移植游戏 · Ported Java Phone Games
 
+[![Mentioned in Awesome J2ME](https://awesome.re/mentioned-badge.svg)](https://github.com/hstsethi/awesome-j2me)
+
 这里收录老 Java (J2ME) 手机游戏的非官方移植版，让你在现在的设备上重温这些游戏。
 
 Unofficial ports of old Java (J2ME) phone games, for the devices that you use today.
@@ -28,6 +30,11 @@ Unofficial ports of old Java (J2ME) phone games, for the devices that you use to
 | [战神之锤-黑暗复苏](https://xianliflc.github.io/java_port_games/zhanshen/)<br>[Hammer of the War God: Darkness Revived](https://xianliflc.github.io/java_port_games/zhanshen/index.en.html) | 动作 RPG<br>Action RPG | 移植中（预览版）<br>Preview, port in progress | 简体中文<br>Simplified Chinese |
 | [时空英雄之穿越侠女传](https://xianliflc.github.io/java_port_games/chuanyue/)<br>[Heroes of Time and Space: The Time-Traveling Swordswoman](https://xianliflc.github.io/java_port_games/chuanyue/index.en.html) | 横版动作<br>Side-scrolling action | 移植中（预览版）<br>Preview, port in progress | 简体中文<br>Simplified Chinese |
 | [盗梦封神](https://xianliflc.github.io/java_port_games/daomeng/)<br>[Dream Thief: Investiture of the Gods](https://xianliflc.github.io/java_port_games/daomeng/index.en.html) | 回合制 RPG<br>Turn-based RPG | 起步阶段<br>Early work | 简体中文<br>Simplified Chinese |
+
+## 收录 / Listed in
+
+- [awesome-j2me](https://github.com/hstsethi/awesome-j2me)：J2ME 资源列表。本项目在它的游戏部分。<br>A list of J2ME resources. This project is in its games section.
+- [中国独立开发者项目列表](https://github.com/1c7/chinese-independent-developer/blob/master/.github/pages/README-Game.md)：游戏版面。<br>The games page of a list of projects by independent developers in China.
 
 ## 中文
 

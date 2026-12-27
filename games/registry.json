@@ -2,6 +2,10 @@
   "work_repo": "xianliflc/java_port_games",
   "site": {"repo": "xianliflc/java_port_games", "branch": "master", "build": "actions", "url": "https://xianliflc.github.io/java_port_games/", "goatcounter": "kagurahun"},
   "donate": [],
+  "listed_in": [
+    {"name": "awesome-j2me", "url": "https://github.com/hstsethi/awesome-j2me"},
+    {"name": "chinese-independent-developer", "url": "https://github.com/1c7/chinese-independent-developer/blob/master/.github/pages/README-Game.md"}
+  ],
   "category_groups": {
     "type": {"zh": "类型", "zh-Hant": "類型", "en": "Type", "fr": "Genre"},
     "theme": {"zh": "题材", "zh-Hant": "題材", "en": "Theme", "fr": "Thème"},
