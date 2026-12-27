@@ -127,6 +127,15 @@
     focusGame();
   });
 
+  // One play for each load of this page. A reload of the game alone does not count again.
+  // "load" comes after the script of the counter; a content blocker leaves it out.
+  var play = document.body.getAttribute("data-count-play");
+  window.addEventListener("load", function () {
+    if (play && window.goatcounter && window.goatcounter.count) {
+      window.goatcounter.count({path: play, title: play, event: true});
+    }
+  });
+
   // The screen of a phone stays on while the game is in front.
   function keepAwake() {
     if (navigator.wakeLock && document.visibilityState === "visible") {

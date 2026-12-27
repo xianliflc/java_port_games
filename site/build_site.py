@@ -49,6 +49,8 @@ CHANGES = ("added", "improved", "fixed", "changed", "removed", "same", "missing"
 PLATFORMS = {"windows": "Windows", "macos": "macOS", "linux": "Linux x64", "linux_arm64": "Linux ARM64",
              "android": "Android"}
 DOWNLOADS_SHOWN_FROM = 50  # a game page shows the download count from this number on
+COUNTS_SHOWN_FROM = 50  # plays and visits are shown from this number on
+SORTS = ("default", "updated", "name", "progress")  # sort menu of the home page, read by site.js
 MORE_GAMES = "<!-- more games -->"
 # The shortcut buttons of the play page: (code, key) of the keyboard event.
 TOOLS = {"saves": ("F6", "F6"), "save": ("F5", "F5"), "settings": ("F10", "F10"), "speed": ("Tab", "Tab"),
@@ -308,6 +310,70 @@ def tags(keys: dict, config: dict, strings: dict, lang: str, href: str | None) -
     return "\n".join(out)
 
 
+def counter_code(registry: dict) -> str:
+    """The GoatCounter code of the site, or "" while the site counts nothing."""
+    code = registry["site"].get("goatcounter", "")
+    if code and not re.fullmatch(r"[a-z0-9-]+", code):
+        stop("registry field \"goatcounter\" is the code in https://CODE.goatcounter.com: a-z, 0-9 and -")
+    return code
+
+
+def counter_script(code: str) -> str:
+    if not code:
+        return ""
+    # A numbered version with its hash: the browser refuses a changed file. The pair is in
+    # https://www.goatcounter.com/help/countjs-versions
+    return (f'<script data-goatcounter="https://{code}.goatcounter.com/count" async '
+            f'src="https://gc.zgo.at/count.v5.js" crossorigin="anonymous" '
+            f'integrity="sha384-atnOLvQb9t+jTSipvd75X2yginT4PjVbqDdlJAmxMm+wYElFmeR6EmLP5bYeoRVQ"></script>\n')
+
+
+def counter(code: str, key: str, text: str, classes: str, tag: str = "span") -> str:
+    """A number that site.js reads from the counter. It stays hidden while it is small."""
+    if not code:
+        return ""
+    return (f'<{tag} class="{classes}" data-counter="https://{code}.goatcounter.com/counter/{key}.json" '
+            f'data-text="{html.escape(text)}" data-from="{COUNTS_SHOWN_FROM}" hidden></{tag}>')
+
+
+def donate_progress(entries: list[dict], words: dict, page_suffix: str) -> str:
+    """One row for each shown game: what the porting work is now."""
+    rows = []
+    for entry in entries:
+        bar = ""
+        if entry["status"] == "done":
+            state, share, colour = words["donate_done"], 100, "bg-success"
+        elif entry["early"]:
+            state, share, colour = words["donate_early"], 0, ""
+        else:
+            state = words["donate_porting"].replace("{done}", str(entry["done"])).replace("{total}", str(entry["total"]))
+            share, colour = 100 * entry["done"] / entry["total"], "bg-warning"
+        if colour:
+            bar = (f'<div class="progress mt-2" aria-hidden="true"><div class="progress-bar {colour}" '
+                   f'style="width: {share:.2f}%"></div></div>')
+        rows.append(f'<li class="list-group-item">\n<div class="d-flex justify-content-between align-items-baseline gap-3">'
+                    f'<a href="{entry["slug"]}/index{page_suffix}.html">{html.escape(entry["name"])}</a>'
+                    f'<span class="small text-body-secondary text-nowrap">{state}</span></div>\n{bar}</li>')
+    return "\n".join(rows)
+
+
+def donate_help(words: dict, targets: dict[str, str]) -> str:
+    """The ways to help without money. "targets": the address of each kind of card."""
+    cards = []
+    for title, text, button, kind in words["donate_cards"]:
+        if kind == "share":
+            action = (f'<button type="button" class="share btn btn-outline-secondary btn-sm mt-auto align-self-start" '
+                      f'data-title="{html.escape(words["site_name"])}" data-url="{html.escape(targets[kind])}" '
+                      f'data-done="{html.escape(words["share_done"])}" hidden>{button}</button>')
+        else:
+            action = (f'<a class="btn btn-outline-secondary btn-sm mt-auto align-self-start" '
+                      f'href="{html.escape(targets[kind])}" rel="noopener">{button}</a>')
+        cards.append(f'<div class="col"><div class="card border-0 shadow-sm h-100"><div class="card-body d-flex flex-column">'
+                     f'\n<h3 class="h6">{title}</h3>\n<p class="small text-body-secondary">{text}</p>\n{action}\n'
+                     f'</div></div></div>')
+    return "\n".join(cards)
+
+
 def dashboard(entries: list[dict], words: dict) -> str:
     """The totals of all shown ports."""
     if not entries:
@@ -513,7 +579,7 @@ def play_keys(controls: list[tuple], words: dict) -> str:
 
 
 def play_page(strings: dict, lang: str, preview: bool, *, entry: bool, name: str, game: dict, controls: list[tuple],
-              save: str, repo_url: str, site_url: str, folder: str) -> str:
+              save: str, repo_url: str, site_url: str, folder: str, code: str) -> str:
     """The page around the browser game of one language. The game files are in play/game/."""
     words = strings[lang]
     pad = game.get("needs_keyboard", False)
@@ -535,6 +601,7 @@ def play_page(strings: dict, lang: str, preview: bool, *, entry: bool, name: str
         "tips_heading": words["tips_heading"], "tip_focus": words["tip_focus"], "tip_save": words["tip_save"],
         "reload_label": words["reload_button"], "reload_confirm": html.escape(words["reload_confirm"]),
         "report_label": words["report_label"], "report_href": f"{html.escape(repo_url)}/issues/new/choose",
+        "counter_script": counter_script(code), "count_play": f'play-{game["slug"]}' if code else "",
     })
 
 
@@ -550,7 +617,7 @@ def play_notes(porting: bool, keyboard: bool, web_size: int, words: dict) -> str
 
 
 def actions(release: dict | None, offered: list[tuple], sizes: dict, preview: bool, has_play: bool,
-            notes: str, saved: str, install: str, downloads: int, words: dict) -> str:
+            notes: str, saved: str, install: str, downloads: int, plays: str, words: dict) -> str:
     """The box "download or play" of a game page. "offered" holds (order, platform key, file name)."""
     if not (has_play or offered):
         return f'<p class="alert alert-secondary d-inline-block py-2 px-3 mb-0">{words["no_download"]}</p>'
@@ -563,6 +630,8 @@ def actions(release: dict | None, offered: list[tuple], sizes: dict, preview: bo
     if offered and downloads >= DOWNLOADS_SHOWN_FROM:
         count = words["downloads"].replace("{count}", str(downloads))
         parts.append(f'<p class="downloads small text-body-secondary mt-2 mb-0">{count}</p>')
+    if has_play and plays:
+        parts.append(plays)
     return '<div class="get border rounded-3 p-3">\n' + "\n".join(parts) + "\n</div>"
 
 
@@ -687,7 +756,8 @@ def finder(shown: list[dict], config: dict, strings: dict, lang: str) -> str:
         "search_label": words["search_label"], "search_hint": words["search_hint"],
         "filter_label": words["filter_label"],
         "count_text": words["count_text"], "clear_label": words["clear_label"],
-        "no_result": words["no_result"], "filters": "\n".join(rows),
+        "no_result": words["no_result"], "filters": "\n".join(rows), "sort_label": words["sort_label"],
+        "sort_options": "".join(f'<option value="{key}">{words[f"sort_{key}"]}</option>' for key in SORTS),
     })
 
 
@@ -750,7 +820,8 @@ def alternates(strings: dict, site_url: str, folder: str, base: str, own: str) -
 
 
 def page(strings: dict, lang: str, preview: bool, *, entry: bool, root: str, folder: str, base: str, site_url: str,
-         repo_url: str, title: str, description: str, page_class: str, content: str, image: str = "") -> str:
+         repo_url: str, title: str, description: str, page_class: str, content: str, code: str,
+         image: str = "") -> str:
     """One page. "base" is the file name without the language: the other languages are its neighbours.
 
     An entry page has no language in its name. It moves the reader to their language.
@@ -774,6 +845,8 @@ def page(strings: dict, lang: str, preview: bool, *, entry: bool, root: str, fol
         "donate_file": f'donate{words["page_suffix"]}.html', "donate_label": words["donate_label"],
         "footer": words["footer"], "repo_url": html.escape(repo_url),
         "repo_label": words["repo_label"], "report_label": words["report_label"],
+        "counter_script": counter_script(code),
+        "visits": counter(code, "TOTAL", words["count_visits"], "visits"),
         "theme_label": words["theme_label"], "mode_label": words["mode_label"], "color_label": words["color_label"],
         "modes": "\n".join(
             f'<li><button type="button" class="dropdown-item" data-theme-key="mode" data-value="{key}" '
@@ -831,8 +904,9 @@ def donation(channels: list[dict], words: dict, lang: str, out: Path) -> str:
         items.append('<div class="col"><div class="card h-100 shadow-sm border-0"><div class="card-body">'
                      + "\n".join(parts) + "</div></div></div>")
     if not items:
-        return f'<p class="alert alert-secondary">{words["donate_none"]}</p>'
-    return '<div class="row row-cols-1 row-cols-md-3 g-3 mb-4">\n' + "\n".join(items) + "\n</div>"
+        return f'<p class="alert alert-secondary mt-4 mb-0">{words["donate_none"]}</p>'
+    return (f'<h2 class="h4 mb-3">{words["donate_channels_heading"]}</h2>\n'
+            '<div class="row row-cols-1 row-cols-md-3 g-3 mb-4">\n' + "\n".join(items) + "\n</div>")
 
 
 def build(preview: bool) -> None:
@@ -856,6 +930,7 @@ def build(preview: bool) -> None:
     site_url = "" if preview else registry["site"].get("url", "")
     home_image: dict[str, str] = {}
     repo_url = f'https://github.com/{registry["site"]["repo"]}'
+    code = "" if preview else counter_code(registry)
     counts = download_counts(registry["site"]["repo"])
     pages =[("", "index"), ("", "donate")]
     for game in registry["games"]:
@@ -983,7 +1058,8 @@ def build(preview: bool) -> None:
             keyboard = game.get("needs_keyboard", False)
             save = project_name(target / "play" / "game" / "index.pck") if has_play else ""
             saved = f' data-save="{html.escape(save)}" data-continue="{words["continue_play"]}"'
-            overview[lang].append({"status": game["status"], "content": "content" in keys.get("port", [])})
+            overview[lang].append({"status": game["status"], "content": "content" in keys.get("port", []),
+                                   "slug": slug, "name": name, "done": done, "total": total, "early": early})
             pictured = "screenshots/" + shot_folders[picture_language(game["game_languages"], lang)]
             gallery = ""
             # A single picture is the cover already.
@@ -1008,7 +1084,9 @@ def build(preview: bool) -> None:
                 "actions": (f'<p class="early-note mb-0">{words["early_note"]}</p>'
                             if early else actions(release, offered, sizes, preview, has_play,
                                                   play_notes(porting, keyboard, web_size, words),
-                                                  saved, install, downloads, words)),
+                                                  saved, install, downloads,
+                                                  counter(code, f"play-{slug}", words["count_plays"],
+                                                          "plays small text-body-secondary mt-2 mb-0", "p"), words)),
                 "latest": latest,
                 "progress": game_progress,
                 "back_href": f"../index{page_suffix}.html", "back_label": words["back_label"],
@@ -1033,13 +1111,14 @@ def build(preview: bool) -> None:
             game_pages.append((lang, slug, target, dict(
                 root="../", folder=f"{slug}/", base="index", site_url=site_url, repo_url=repo_url, title=title,
                 description=summary + ("" if lang.startswith("zh") else " ") + about, page_class="game",
-                content=content, image=image)))
+                content=content, image=image, code=code)))
             card_play = ""
             if has_play:
                 card_play = (f'<a class="card-play btn btn-sm btn-primary" href="{slug}/play/index{page_suffix}.html"{saved}>'
                              f'&#9654; {words["play_short"]}</a>')
                 options = {"name": name, "game": game, "controls": section(manual, words["controls_section"]),
-                           "save": save, "repo_url": repo_url, "site_url": site_url, "folder": f"{slug}/play/"}
+                           "save": save, "repo_url": repo_url, "site_url": site_url, "folder": f"{slug}/play/",
+                           "code": code}
                 write(target / "play" / f"index{page_suffix}.html", play_page(strings, lang, preview, entry=False, **options))
                 if lang == "zh":
                     write(target / "play" / "index.html", play_page(strings, lang, preview, entry=True, **options))
@@ -1051,9 +1130,13 @@ def build(preview: bool) -> None:
             # A finished port has no progress bar; the download note takes that line.
             if offered and not preview and not card_progress:
                 card_progress = f'<p class="card-progress small text-body-secondary mb-2">&#8595; {words["card_download"]}</p>'
+            # "done" sorts by progress: a finished port first, a port without a release last.
+            sort_done = 101 if game["status"] == "done" else -1 if early else 100 * done / total
+            plays = counter(code, f"play-{slug}", " · " + words["count_plays"], "plays") if has_play else ""
             cards[lang].append(fill("card.html", values | {
                 "href": f"{slug}/index{page_suffix}.html", "cover": card_cover, "progress": card_progress,
-                "play": card_play,
+                "play": card_play, "plays": plays, "order": str(len(cards[lang])),
+                "date": release["date"] if release else "", "done": f"{sort_done:.2f}",
             }))
 
     for lang, slug, target, options in game_pages:
@@ -1078,24 +1161,30 @@ def build(preview: bool) -> None:
         })
         write_page(out, strings, lang, preview, root="", folder="", base="index", site_url=site_url,
                    repo_url=repo_url, title=words["home_title"], description=words["home_description"], page_class="home",
-                   content=content, image=home_image.get(lang, ""))
-        issues = f"{repo_url}/issues/new/choose"
+                   content=content, image=home_image.get(lang, ""), code=code)
+        channels = registry.get("donate", [])
+        ways = donation(channels, words, lang, out)
+        question, without_counter, with_counter = words["donate_faq_stats"]
+        faq = words["donate_faq"][:-1] + [[question, with_counter if code else without_counter]] + words["donate_faq"][-1:]
+        targets = {"issues": f"{repo_url}/issues/new/choose", "repo": repo_url,
+                   "share": f"index{page_suffix}.html"}
         content = fill("donate.html", {
             "heading": words["donate_heading"], "intro": words["donate_intro"],
             "back_href": f"index{page_suffix}.html", "back_label": words["back_label"],
-            "channels_heading": words["donate_channels_heading"],
-            "channels": donation(registry.get("donate", []), words, lang, out),
+            # Without a channel the page starts with the work, and the note follows the other ways to help.
+            "channels_first": ways if channels else "", "channels_last": "" if channels else ways,
+            "progress_heading": words["donate_progress_heading"], "dashboard": dashboard(overview[lang], words),
+            "progress": donate_progress(overview[lang], words, page_suffix),
             "work_heading": words["donate_work_heading"], "work": words["donate_work"],
-            "help_heading": words["donate_help_heading"], "help": words["donate_help"],
-            "issues_url": issues, "issues_label": words["donate_issues_label"],
+            "help_heading": words["donate_help_heading"], "help": donate_help(words, targets),
             "faq_heading": words["donate_faq_heading"],
             "faq": "\n".join(f'<details class="faq">\n<summary>{q}</summary>\n<p>{a}</p>\n</details>'
-                             for q, a in words["donate_faq"]),
+                             for q, a in faq),
             "unofficial": words["donate_unofficial"],
         })
         write_page(out, strings, lang, preview, root="", folder="", base="donate", site_url=site_url,
                    repo_url=repo_url, title=f'{words["donate_heading"]} | {words["site_name"]}', description=words["donate_intro"],
-                   page_class="donate", content=content)
+                   page_class="donate", content=content, code=code)
 
     if site_url:
         write(out / "sitemap.xml", sitemap(strings, site_url, pages))

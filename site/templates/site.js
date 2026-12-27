@@ -187,9 +187,28 @@
 
   toggle.addEventListener("click", function () { setOpen(panel.hidden); });
 
+  // Cards without a date, a port without a release, come after the dated ones.
+  var sort = finder.querySelector("select");
+  function order(card) { return Number(card.getAttribute("data-order")); }
+  var compare = {
+    default: function (a, b) { return order(a) - order(b); },
+    updated: function (a, b) {
+      return b.getAttribute("data-date").localeCompare(a.getAttribute("data-date")) || order(a) - order(b);
+    },
+    name: function (a, b) {
+      // The language of the page decides: pinyin for Simplified Chinese, strokes for Traditional Chinese.
+      return a.getAttribute("data-name").localeCompare(b.getAttribute("data-name"), document.documentElement.lang);
+    },
+    progress: function (a, b) { return b.getAttribute("data-done") - a.getAttribute("data-done") || order(a) - order(b); }
+  };
+  function arrange() {
+    cards.slice().sort(compare[sort.value]).forEach(function (card) { card.parentNode.appendChild(card); });
+  }
+
   // The address holds the search, so a link or the other language keeps it.
   var params = new URLSearchParams(location.search);
   input.value = params.get("q") || "";
+  if (Object.prototype.hasOwnProperty.call(compare, params.get("sort"))) sort.value = params.get("sort");
   chips.forEach(function (chip) {
     var group = chip.getAttribute("data-group");
     if (params.get(group) === chip.getAttribute("data-value")) chosen[group] = params.get(group);
@@ -217,6 +236,9 @@
     var next = new URLSearchParams();
     if (input.value.trim()) next.set("q", input.value.trim());
     Object.keys(chosen).forEach(function (group) { next.set(group, chosen[group]); });
+    // "Clear" removes the search and the categories. The sort order stays.
+    var filtered = next.toString() !== "";
+    if (sort.value !== "default") next.set("sort", sort.value);
     var query = next.toString() ? "?" + next.toString() : "";
     history.replaceState(null, "", location.pathname + query + location.hash);
     languages.forEach(function (other) { other.link.setAttribute("href", other.page + query); });
@@ -225,7 +247,7 @@
     badge.textContent = active;
     badge.hidden = !active;
     count.textContent = finder.getAttribute("data-count").replace("{n}", shown);
-    clear.hidden = !query;
+    clear.hidden = !filtered;
     empty.hidden = shown > 0;
   }
 
@@ -253,9 +275,15 @@
     }
   });
 
+  sort.addEventListener("change", function () {
+    arrange();
+    apply();
+  });
+
   finder.hidden = false;
   // A link from a game page chooses a category: show which one.
   setOpen(Object.keys(chosen).length > 0);
+  arrange();
   apply();
 })();
 
@@ -316,7 +344,8 @@
   button.hidden = false;
   var label = button.textContent;
   button.addEventListener("click", function () {
-    var address = location.href.split("#")[0];
+    // "data-url" names another page than this one: the donation page shares the home page.
+    var address = new URL(button.getAttribute("data-url") || location.href, location.href).href.split("#")[0];
     if (navigator.share) {
       // Closing the sheet rejects the promise.
       navigator.share({title: button.getAttribute("data-title"), url: address}).catch(function () {});
@@ -347,5 +376,23 @@
     update();
   }).observe(button);
   phone.addEventListener("change", update);
+})();
+
+// Visits and plays from the counter. A blocked or failed request leaves the number hidden.
+(function () {
+  if (!window.fetch) return;
+  Array.prototype.forEach.call(document.querySelectorAll("[data-counter]"), function (element) {
+    fetch(element.getAttribute("data-counter"))
+      .then(function (answer) { return answer.ok ? answer.json() : null; })
+      .then(function (body) {
+        // The counter sends a text with separators, such as "1 234".
+        var number = body ? Number(String(body.count).replace(/\D/g, "")) : 0;
+        if (number < Number(element.getAttribute("data-from"))) return;
+        element.textContent = element.getAttribute("data-text")
+          .replace("{count}", number.toLocaleString(document.documentElement.lang));
+        element.hidden = false;
+      })
+      .catch(function () {});
+  });
 })();
 

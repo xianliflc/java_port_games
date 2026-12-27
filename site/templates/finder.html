@@ -8,7 +8,12 @@
 <button type="button" class="filter-toggle btn btn-outline-secondary rounded-pill text-nowrap" aria-expanded="false" aria-controls="filters">{{filter_label}} <span class="filter-count badge rounded-pill" hidden></span></button>
 </div>
 <div class="filters" id="filters" hidden>{{filters}}</div>
-<p class="result small text-body-secondary mb-0 mt-2"><span aria-live="polite"></span> <button type="button" class="clear btn btn-link btn-sm py-0 align-baseline" hidden>{{clear_label}}</button></p>
+<div class="d-flex flex-wrap align-items-center justify-content-between column-gap-3 row-gap-2 mt-2">
+<p class="result small text-body-secondary mb-0"><span aria-live="polite"></span> <button type="button" class="clear btn btn-link btn-sm py-0 align-baseline" hidden>{{clear_label}}</button></p>
+<label class="sort d-flex align-items-center gap-2 small text-body-secondary mb-0 ms-auto">{{sort_label}}
+<select name="sort" class="form-select form-select-sm w-auto">{{sort_options}}</select>
+</label>
+</div>
 <p class="no-result alert alert-warning mt-3 mb-0" hidden>{{no_result}}</p>
 </div>
 </section>

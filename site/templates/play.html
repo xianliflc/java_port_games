@@ -12,8 +12,9 @@
 <link rel="stylesheet" href="{{root}}assets/style.css?v={{asset_version}}">
 <script src="{{root}}assets/saves.js?v={{asset_version}}" defer></script>
 <script src="{{root}}assets/play.js?v={{asset_version}}" defer></script>
+{{counter_script}}
 </head>
-<body class="play" data-save="{{save}}">
+<body class="play" data-save="{{save}}" data-count-play="{{count_play}}">
 {{banner}}<header class="play-bar border-bottom">
 <a class="btn btn-sm btn-outline-secondary rounded-pill text-nowrap" href="{{back_href}}" aria-label="{{back_label}}">&#8592;<span class="d-none d-sm-inline"> {{back_label}}</span></a>
 <h1 class="play-name text-truncate">{{name}}</h1>

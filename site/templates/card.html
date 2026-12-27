@@ -1,4 +1,4 @@
-<li class="col" {{filter_data}} data-search="{{search_text}}">
+<li class="col" {{filter_data}} data-search="{{search_text}}" data-order="{{order}}" data-date="{{date}}" data-done="{{done}}" data-name="{{name}}">
 <div class="card game-card h-100">
 <div class="card-art">
 <div class="ratio cover-ratio">{{cover}}</div>
@@ -14,7 +14,7 @@
 {{progress}}
 <div class="card-action">
 {{play}}
-<span class="small text-body-secondary">{{version_line}}</span>
+<span class="small text-body-secondary">{{version_line}}{{plays}}</span>
 </div>
 </div>
 </div>
