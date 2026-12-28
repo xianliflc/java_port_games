@@ -13,6 +13,7 @@
     "theme": {"zh": "题材", "zh-Hant": "題材", "en": "Theme", "fr": "Thème", "ja": "題材", "es": "Temática"},
     "port": {"zh": "移植方式", "zh-Hant": "移植方式", "en": "Port type", "fr": "Type de portage", "ja": "移植内容", "es": "Tipo de port"},
     "language": {"zh": "游戏语言", "zh-Hant": "遊戲語言", "en": "Game language", "fr": "Langue du jeu", "ja": "ゲーム内の言語", "es": "Idioma del juego"},
+    "platform": {"zh": "在哪里玩", "zh-Hant": "在哪裡玩", "en": "Where to play", "fr": "Où jouer", "ja": "遊べる環境", "es": "Dónde jugar"},
     "status": {"zh": "移植状态", "zh-Hant": "移植狀態", "en": "Port status", "fr": "État du portage", "ja": "移植状況", "es": "Estado del port"}
   },
   "categories": {

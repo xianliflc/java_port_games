@@ -49,6 +49,7 @@ COLORS = ("red", "blue", "green", "purple")  # accent colours, defined in style.
 CHANGES = ("added", "improved", "fixed", "changed", "removed", "same", "missing")  # comparison of original and port
 PLATFORMS = {"windows": "Windows", "macos": "macOS", "linux": "Linux x64", "linux_arm64": "Linux ARM64",
              "android": "Android"}
+PLAY_ON = {"windows": "Windows", "macos": "macOS", "linux": "Linux", "android": "Android"}  # filter "Where to play"
 DOWNLOADS_SHOWN_FROM = 50  # a game page shows the download count from this number on
 COUNTS_SHOWN_FROM = 50  # plays and visits are shown from this number on
 SORTS = ("default", "updated", "name", "progress")  # sort menu of the home page, read by site.js
@@ -716,7 +717,7 @@ def play_notes(porting: bool, keyboard: bool, web_size: int, words: dict) -> str
 
 
 def actions(release: dict | None, offered: list[tuple], sizes: dict, preview: bool, has_play: bool,
-            notes: str, saved: str, install: str, downloads: int, plays: str, words: dict) -> str:
+            notes: str, saved: str, install: str, downloads: int, plays: str, report: str, words: dict) -> str:
     """The box "download or play" of a game page. "offered" holds (order, platform key, file name)."""
     if not (has_play or offered):
         return f'<p class="alert alert-secondary d-inline-block py-2 px-3 mb-0">{words["no_download"]}</p>'
@@ -731,6 +732,7 @@ def actions(release: dict | None, offered: list[tuple], sizes: dict, preview: bo
         parts.append(f'<p class="downloads small text-body-secondary mt-2 mb-0">{count}</p>')
     if has_play and plays:
         parts.append(plays)
+    parts.append(report)
     return '<div class="get border rounded-3 p-3">\n' + "\n".join(parts) + "\n</div>"
 
 
@@ -816,7 +818,20 @@ def label(config: dict, strings: dict, group: str, key: str, lang: str) -> str:
     """The name of one filter value in one site language."""
     if group == "status":
         return strings[lang][f"status_{key}"]
+    if group == "platform":
+        return strings[lang]["platform_web"] if key == "web" else PLAY_ON[key]
     return config["languages" if group == "language" else "categories"][key][lang]
+
+
+def report_link(game: dict, version: str, repo_url: str, words: dict) -> str:
+    """A link that opens the problem form with the game and the version filled in."""
+    option = f'{game["title"]} / {game["title_en"]}'
+    form = ROOT / ".github" / "ISSUE_TEMPLATE" / "problem.yml"
+    if json.dumps(option, ensure_ascii=False) not in form.read_text(encoding="utf-8"):
+        stop(f"{game['slug']}: add the option \"{option}\" to {form.relative_to(ROOT)}")
+    query = urllib.parse.urlencode({"template": "problem.yml", "game": option, "version": version})
+    return (f'<p class="small mt-2 mb-0"><a class="link-secondary" '
+            f'href="{html.escape(f"{repo_url}/issues/new?{query}")}">{words["report_game"]}</a></p>')
 
 
 def search_text(game: dict, keys: dict, config: dict, strings: dict, documents: list[str]) -> str:
@@ -838,6 +853,8 @@ def finder(shown: list[dict], config: dict, strings: dict, lang: str) -> str:
             keys_of_group = list(STATUSES)
         elif group == "language":
             keys_of_group = list(config["languages"])
+        elif group == "platform":
+            keys_of_group = ["web", *PLAY_ON]
         else:
             keys_of_group = [key for key, c in config["categories"].items() if c["group"] == group]
         buttons = []
@@ -1109,8 +1126,10 @@ def build(preview: bool) -> None:
                 stop(f"{slug}: the release of a porting game must hold the web version only")
             if not porting and not offered:
                 stop(f"{slug}: the release of a finished game needs the install packages")
+        systems = {key.split("_")[0] for _, key, _ in offered}  # both Linux packages count as "linux"
+        keys["platform"] = (["web"] if has_play else []) + [key for key in PLAY_ON if key in systems]
         web = f"{slug}-{version}-web.zip"
-        web_size = (0 if early else (snapshot / "assets" / web).stat().st_size if preview
+        web_size =(0 if early else (snapshot / "assets" / web).stat().st_size if preview
                     else release.get("sizes", {}).get(web, 0))
         sizes = ({name: (snapshot / "assets" / name).stat().st_size for _, _, name in offered} if preview
                  else {} if early else release.get("sizes", {}))
@@ -1221,7 +1240,8 @@ def build(preview: bool) -> None:
                                                   play_notes(porting, keyboard, web_size, words),
                                                   saved, install, downloads,
                                                   counter(code, f"play-{slug}", words["count_plays"],
-                                                          "plays small text-body-secondary mt-2 mb-0", "p"), words)),
+                                                          "plays small text-body-secondary mt-2 mb-0", "p"),
+                                                  "" if early else report_link(game, version, repo_url, words), words)),
                 "latest": latest,
                 "progress": game_progress,
                 "back_href": f"../index{page_suffix}.html", "back_label": words["back_label"],
