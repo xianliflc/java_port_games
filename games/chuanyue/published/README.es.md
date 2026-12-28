@@ -1,0 +1,102 @@
+# Héroes del tiempo y el espacio: la espadachina que viajó en el tiempo
+
+[中文](README.md) · [Presentación y características](INTRO.es.md) · [Original y port](COMPARE.es.md)
+
+Este es un port no oficial. No tiene relación con el desarrollador ni la distribuidora originales. Los derechos sobre el original pertenecen a sus titulares.
+
+El título y los nombres en español son traducciones. El título original es 时空英雄之穿越侠女传.
+
+Versión: 0.14.1
+
+Estado del port: versión preliminar, port en curso.
+
+## Cómo jugar
+
+Hasta que el port esté completo, este sitio solo tiene la versión de navegador de este juego. En la página del juego, elige «Jugar en el navegador».
+En un ordenador, usa el teclado. En un teléfono o una tableta, usa las teclas en pantalla de la página de juego. No las probamos en un dispositivo real.
+
+## Controles
+
+| Acción | Teclado | Mando | Táctil |
+|---|---|---|---|
+| Moverse, seleccionar en menús | Flechas, WASD, 2/4/6/8 | Cruceta, stick izquierdo | No admitido |
+| Atacar, confirmar, siguiente página de diálogo | Intro, Espacio, Z, 5 | A, Start | No admitido |
+| Atrás, saltar la escena inicial | Esc, X, Retroceso | B | No admitido |
+| Carrera rápida | Pulsa 4 o 6 dos veces | No confirmado | No admitido |
+| Ayuda del clon (con la barra de ayuda llena) | 1 | No admitido | No admitido |
+| Ataque potente (usa la barra de furia) | 3 | No admitido | No admitido |
+| Recuperarse | 7 | No admitido | No admitido |
+| Ataque definitivo | 9 | No admitido | No admitido |
+| Respuesta para un remate (con un general aturdido) | 1–9 | Elige un número con las direcciones y después A | No admitido |
+| Guardado rápido | F5 | No admitido | No admitido |
+| Página de partidas | F6 | No admitido | No admitido |
+| Carga rápida | F9 | No admitido | No admitido |
+
+Al empezar, el juego te hace una pregunta sobre el sonido. Esta versión no tiene sonido.
+
+## Problemas conocidos
+
+- No hay sonido.
+- Puedes jugar el prólogo (前言, un tutorial), el capítulo 1, el capítulo 2 y dos fases del capítulo 3 (进攻洛阳 y 洛阳大捷). Las demás rutas muestran 尚未移植 («aún sin portar»).
+- Algunas opciones de menú muestran 尚未移植. En el menú principal son Ayuda y Ajustes. En el menú anterior a un nivel son la selección de héroe (选择武将) y los atributos del héroe (人物属性).
+- En un nivel, Esc no abre un menú.
+- Un mando no tiene teclas numéricas, así que no puede hacer los ataques de teclas numéricas.
+- El juego no tiene botones táctiles y tocar el juego no hace nada. En un teléfono o una tableta, usa las teclas en pantalla de la página de juego.
+- Solo probamos la versión de navegador en Chrome.
+
+## Registro de cambios
+
+### 0.14.1 (2026-12-26)
+Este apartado incluye también los cambios de 0.14.0. Los niveles 1 a 3 de los apartados anteriores son ahora los capítulos 2 y 3.
+- Una partida nueva empieza como en el original: primero el prólogo (前言, un tutorial) y después el capítulo 1.
+- La pantalla parpadea en negro y rojo durante el ataque definitivo.
+- Un mando puede responder a los remates.
+- En la versión de navegador, Salir (退出) vuelve al inicio.
+- Se ha corregido un problema que podía sobrescribir partidas.
+- Muchos detalles coinciden ahora con el original.
+- Este sitio ahora tiene la versión de navegador.
+- Partidas compatibles: no confirmado
+
+### 0.13.34 (2026-12-26)
+- La ayuda del clon en la tecla numérica 1 ya funciona: la pantalla se oscurece y un clon llega y ataca.
+- El poder de ataque del héroe vuelve a ser el valor original. Es más alto que en la última versión.
+- El ritmo de los diálogos, los portales, la cámara y las pistas de inactividad se acerca más al original.
+- Se añade un paquete para Linux ARM64.
+- Partidas compatibles: no confirmado
+
+### 0.13.33 (2026-12-25)
+Este apartado incluye también los cambios de 0.13.32.
+- Ya puedes completar el nivel 3. Los generales atacan y la salida funciona.
+- Los generales, los objetos voladores, los portales y la lluvia del nivel 3 ahora coinciden con el original.
+- El movimiento del héroe se ha rehecho a partir del original. Los portales, las arenas, la forma de andar de los enemigos y los ataques definitivos se acercan más al original.
+- La entrada «Acerca de» (关于) del menú principal ahora se abre. Tiene los textos completos de las licencias.
+- Partidas compatibles: no confirmado
+
+### 0.13.31 (2026-12-25)
+- Ya puedes ir al nivel 3.
+- Esta versión añade la escena inicial, la pantalla de título y el menú principal.
+- La pantalla de combate muestra ahora las barras de salud de los enemigos, el contador de combos, la flecha de avance y las pistas de desplazamiento.
+- La pantalla de combate muestra también el efecto de subida de nivel y la marca sobre un general enemigo aturdido.
+- Partidas compatibles: no confirmado
+
+### 0.13.30 (2026-12-25)
+- Puedes jugar el nivel 1 desde el principio hasta la página de victoria solo con teclas.
+- Nuevos portales, interruptores, arena, carrera rápida, combos y remates contra los generales.
+
+### 0.13.27 a 0.13.29 (2026-12-24)
+- Después del nivel 1, el juego continúa en el nivel 2 con sus escenas de la historia.
+- El diálogo de las escenas se muestra, pasa de página y se cierra.
+- Se han quitado dos páginas de publicidad de terceros al inicio.
+- Intro, Espacio, Z y los botones A y Start del mando atacan y confirman el diálogo.
+
+### 0.10.0 a 0.13.26 (2026-12-20 a 2026-12-24)
+- Nuevos guardado rápido, carga rápida, autoguardado y miniaturas de las partidas.
+- Puedes completar el nivel 2 siguiendo su ruta.
+- Nuevo indicador de estado en la pantalla de combate.
+
+### 0.1.0 a 0.9.0 (2026-12-19 a 2026-12-20)
+- Primeros paquetes. Las pantallas de inicio, la vista del mapa, el movimiento, los enemigos y el combate cuerpo a cuerpo llegaron paso a paso.
+
+## Licencias de terceros
+
+Godot (MIT) y la fuente pixelada Fusion Pixel 12px (SIL OFL 1.1). Puedes leer los textos completos en la página «Acerca de» (关于) del juego.

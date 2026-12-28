@@ -1,0 +1,45 @@
+# Héroes del tiempo y el espacio: la espadachina que viajó en el tiempo: presentación y características
+
+[中文](INTRO.md) · [Original y port](COMPARE.es.md)
+
+Este es un port no oficial. No tiene relación con el desarrollador ni la distribuidora originales.
+
+El título y los nombres en español son traducciones. El título original es 时空英雄之穿越侠女传.
+
+| Dato | Contenido |
+|---|---|
+| Género | Acción de desplazamiento lateral |
+| Original | Juego Java para móvil, pantalla de 240×320, distribuidora registrada como BJWX |
+| Idioma del juego | Chino simplificado |
+| Versión descrita aquí | 0.14.1 |
+| Grado de finalización | **Versión incompleta.** Puedes jugar el prólogo (un tutorial), los capítulos 1 y 2 y dos fases del capítulo 3. Los niveles posteriores todavía no están. No hay sonido. |
+
+## Sobre el juego
+
+Un accidente con un cañón de iones a la velocidad de la luz envía a Yunwu del siglo XXI al pasado. Llega a la época entre los Song del Norte y los Song del Sur. Conoce a Yue Fei y a Zong Ze y lucha contra el ejército Jin. Tú la haces avanzar por campos de batalla vistos de lado.
+
+## Características
+
+- Combates de acción en tiempo real con vista lateral.
+- El prólogo (前言) es un tutorial de movimiento, carrera rápida y ataques.
+- Carrera rápida, ataques combinados y ataques que usan la barra de furia.
+- Cuando la barra de ayuda está llena, pulsa la tecla numérica 1 para llamar a un clon que lucha.
+- Cuando un general enemigo está aturdido, responde con las teclas numéricas para hacer un remate.
+- Los niveles tienen diálogos de la historia, interruptores, portales y arenas.
+
+El original tiene dos héroes a elegir, más niveles, rutas ramificadas y varios finales. En esta versión solo puedes usar a Yunwu. Esta versión todavía no tiene el resto del contenido.
+
+## Limitaciones de esta versión
+
+- Puedes jugar el prólogo, el capítulo 1, el capítulo 2 y dos fases del capítulo 3 (进攻洛阳 y 洛阳大捷). Los niveles posteriores aún no están portados.
+- No hay sonido.
+- No hay página de ajustes.
+- Algunas opciones de menú muestran 尚未移植 («aún sin portar»). En el menú principal son Ayuda y Ajustes.
+- En el menú anterior a un nivel, la selección de héroe (选择武将) y los atributos del héroe (人物属性) también muestran 尚未移植.
+- Un mando no tiene teclas numéricas, así que no puede hacer algunos ataques.
+- El juego no tiene botones táctiles propios. En un teléfono o una tableta, usa las teclas en pantalla de la página de juego.
+
+## Plataformas
+
+Hasta que el port esté completo, este sitio solo tiene la versión de navegador.
+En un ordenador, usa el teclado. En un teléfono o una tableta, usa las teclas en pantalla de la página de juego. Solo lo probamos en Chrome en un ordenador, con un teléfono simulado.

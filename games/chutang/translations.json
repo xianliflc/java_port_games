@@ -1,5 +1,13 @@
 {
+  "COMPARE.es.md": {
+    "from": "COMPARE.en.md",
+    "sha256": "959d38b66dae49faf7ade98a470e0473bea38a72880059896dce0dae1709171e"
+  },
   "COMPARE.fr.md": {
+    "from": "COMPARE.en.md",
+    "sha256": "959d38b66dae49faf7ade98a470e0473bea38a72880059896dce0dae1709171e"
+  },
+  "COMPARE.ja.md": {
     "from": "COMPARE.en.md",
     "sha256": "959d38b66dae49faf7ade98a470e0473bea38a72880059896dce0dae1709171e"
   },
@@ -7,7 +15,15 @@
     "from": "COMPARE.md",
     "sha256": "4b00955e777d6b1f316066c79c0f0f912c463df4ddaf355d20cc0de930b32627"
   },
+  "INTRO.es.md": {
+    "from": "INTRO.en.md",
+    "sha256": "e14a9e2fb3746e77780882ed4ba0beec9244dd32b645af72759572d98712222d"
+  },
   "INTRO.fr.md": {
+    "from": "INTRO.en.md",
+    "sha256": "e14a9e2fb3746e77780882ed4ba0beec9244dd32b645af72759572d98712222d"
+  },
+  "INTRO.ja.md": {
     "from": "INTRO.en.md",
     "sha256": "e14a9e2fb3746e77780882ed4ba0beec9244dd32b645af72759572d98712222d"
   },
@@ -15,7 +31,15 @@
     "from": "INTRO.md",
     "sha256": "30d58d98194992e303e7074248fd4c523139158ea4741734d28ab72bda59eb0d"
   },
+  "README.es.md": {
+    "from": "README.en.md",
+    "sha256": "e0f63cf0057205dbf2b4bebab86ae8ecf8fdd8066428f144275c07e4d9e49d8f"
+  },
   "README.fr.md": {
+    "from": "README.en.md",
+    "sha256": "e0f63cf0057205dbf2b4bebab86ae8ecf8fdd8066428f144275c07e4d9e49d8f"
+  },
+  "README.ja.md": {
     "from": "README.en.md",
     "sha256": "e0f63cf0057205dbf2b4bebab86ae8ecf8fdd8066428f144275c07e4d9e49d8f"
   },

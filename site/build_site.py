@@ -38,10 +38,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 TEMPLATES = Path(__file__).resolve().parent / "templates"
-LANGS = ("zh", "zh-Hant", "en", "fr")  # "zh" is Simplified Chinese
+LANGS = ("zh", "zh-Hant", "en", "ja", "fr", "es")  # "zh" is Simplified Chinese
 FIELDS = {"zh": ("title", "genre"), "zh-Hant": ("title_hant", "genre_hant"),
-          "en": ("title_en", "genre_en"), "fr": ("title_fr", "genre_fr")}  # registry fields by language
-SOURCES = {"zh-Hant": "", "fr": ".en"}  # translated language: suffix of the source documents
+          "en": ("title_en", "genre_en"), "fr": ("title_fr", "genre_fr"),
+          "ja": ("title_ja", "genre_ja"), "es": ("title_es", "genre_es")}  # registry fields by language
+SOURCES = {"zh-Hant": "", "ja": ".en", "fr": ".en", "es": ".en"}  # translated language: suffix of the source documents
 STATUSES = ("done", "porting")  # registry field "status", also the CSS class of the badge
 MODES = ("auto", "light", "dark")  # theme menu, read by lang.js
 COLORS = ("red", "blue", "green", "purple")  # accent colours, defined in style.css
@@ -86,7 +87,7 @@ def inline(text: str) -> str:
         label, target = match.group(1), match.group(2)
         if target.startswith(("https://", "http://")):
             return f'<a href="{target.replace(chr(34), "%22")}">{label}</a>'
-        section = re.match(r"(?:(?:README|INTRO|COMPARE)(?:\.(?:en|fr|zh-Hant))?\.md)?#(.+)", target)
+        section = re.match(r"(?:(?:README|INTRO|COMPARE)(?:\.(?:en|fr|ja|es|zh-Hant))?\.md)?#(.+)", target)
         if section:
             return f'<a href="#{html.escape(anchor(urllib.parse.unquote(section.group(1))))}">{label}</a>'
         return label
@@ -199,8 +200,8 @@ def page_body(documents: list[list[tuple]], words: dict) -> tuple[str, str, str]
                 head, *rows = block[1]
                 if head == words["facts_header"] and number == 0:
                     facts = [
-                        f'<div class="list-group-item"><div class="row gx-3"><dt class="col-4 col-xl-3 fw-normal '
-                        f'text-body-secondary">{inline(r[0])}</dt><dd class="col-8 col-xl-9 mb-0">{inline(r[1])}</dd>'
+                        f'<div class="list-group-item"><div class="row gx-3"><dt class="col-12 col-sm-4 col-xl-3 fw-normal '
+                        f'text-body-secondary">{inline(r[0])}</dt><dd class="col-12 col-sm-8 col-xl-9 mb-0">{inline(r[1])}</dd>'
                         f'</div></div>'
                         for r in rows
                     ]
@@ -382,7 +383,7 @@ def donate_progress(entries: list[dict], words: dict, page_suffix: str) -> str:
                    f'style="width: {share:.2f}%"></div></div>')
         rows.append(f'<li class="list-group-item">\n<div class="d-flex justify-content-between align-items-baseline gap-3">'
                     f'<a href="{entry["slug"]}/index{page_suffix}.html">{html.escape(entry["name"])}</a>'
-                    f'<span class="small text-body-secondary text-nowrap">{state}</span></div>\n{bar}</li>')
+                    f'<span class="small text-body-secondary text-end">{state}</span></div>\n{bar}</li>')
     return "\n".join(rows)
 
 
@@ -1212,7 +1213,7 @@ def build(preview: bool) -> None:
             about = words["about_early" if early else f"about_{kind}" if kind else "about_info"]
             game_pages.append((lang, slug, target, dict(
                 root="../", folder=f"{slug}/", base="index", site_url=site_url, repo_url=repo_url, title=title,
-                description=summary + ("" if lang.startswith("zh") else " ") + about, page_class="game",
+                description=summary + ("" if lang.startswith("zh") or lang == "ja" else " ") + about, page_class="game",
                 content=content, code=code,
                 image=(f"{site_url}assets/{GAME_PREVIEWS}/{slug}.jpg"
                        if site_url and (TEMPLATES / GAME_PREVIEWS / f"{slug}.jpg").is_file() else image))))

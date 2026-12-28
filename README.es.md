@@ -1,0 +1,80 @@
+[中文・English](README.md) · [日本語](README.ja.md)
+
+# Ports de juegos Java para móvil
+
+[![Mentioned in Awesome J2ME](https://awesome.re/mentioned-badge.svg)](https://github.com/hstsethi/awesome-j2me)
+
+Ports no oficiales de juegos Java (J2ME) antiguos para móvil, para los dispositivos que usas hoy. El proyecto hace más que portar los juegos: corrige errores originales, mejora los gráficos y los controles, y añade contenido nuevo.
+
+**Estamos portando juegos de forma activa y publicamos novedades cada día.**
+
+**Sitio web: <https://xianliflc.github.io/java_port_games/index.es.html>**
+
+[简体中文](https://xianliflc.github.io/java_port_games/index.zh-Hans.html) · [繁體中文](https://xianliflc.github.io/java_port_games/index.zh-Hant.html) · [English](https://xianliflc.github.io/java_port_games/index.en.html) · [Français](https://xianliflc.github.io/java_port_games/index.fr.html) · [日本語](https://xianliflc.github.io/java_port_games/index.ja.html) · [Español](https://xianliflc.github.io/java_port_games/index.es.html)
+
+Los juegos no tienen textos en español: el sitio y los documentos sí.
+
+**▶ Juega en tu navegador:** [Crónicas de los inicios de los Tang](https://xianliflc.github.io/java_port_games/chutang/play/index.es.html) · [Crónica del reino demoníaco: el destino de la bruja](https://xianliflc.github.io/java_port_games/mojie/play/index.es.html) · [El martillo del dios de la guerra: las tinieblas renacen](https://xianliflc.github.io/java_port_games/zhanshen/play/index.es.html) · [Héroes del tiempo y el espacio: la espadachina que viajó en el tiempo](https://xianliflc.github.io/java_port_games/chuanyue/play/index.es.html)
+
+<p align="center">
+<a href="https://xianliflc.github.io/java_port_games/chutang/index.es.html"><img src="games/chutang/published/screenshots/en/1-title.png" alt="初唐风云录 Crónicas de los inicios de los Tang" width="23%"></a>
+<a href="https://xianliflc.github.io/java_port_games/mojie/index.es.html"><img src="games/mojie/published/screenshots/en/01-title.png" alt="魔界战纪-魔女奇缘 Crónica del reino demoníaco" width="23%"></a>
+<a href="https://xianliflc.github.io/java_port_games/zhanshen/index.es.html"><img src="games/zhanshen/published/screenshots/1-title.png" alt="战神之锤-黑暗复苏 El martillo del dios de la guerra" width="23%"></a>
+<a href="https://xianliflc.github.io/java_port_games/chuanyue/index.es.html"><img src="games/chuanyue/published/screenshots/01-title.png" alt="时空英雄之穿越侠女传 Héroes del tiempo y el espacio" width="23%"></a>
+</p>
+
+## Portar, corregir, mejorar, añadir
+
+| | Qué significa |
+|---|---|
+| **Portar** | Los juegos antiguos para móvil funcionan en el navegador. Un port terminado también tiene descargas |
+| **Corregir** | Se corrigen errores de los juegos originales |
+| **Mejorar** | Gráficos HD, controles de teclado y mando, más velocidad |
+| **Añadir** | *Crónicas de los inicios de los Tang* tiene 12 paquetes de contenido y *Crónica del reino demoníaco* tiene 4, desactivados de forma predeterminada |
+
+Cada juego está en una fase distinta. La comparación de la página de cada juego da los detalles.
+
+## Juegos
+
+| Juego | Género | Estado | Idioma del juego |
+|---|---|---|---|
+| [初唐风云录](https://xianliflc.github.io/java_port_games/chutang/)<br>[Crónicas de los inicios de los Tang](https://xianliflc.github.io/java_port_games/chutang/index.es.html) | RPG por turnos | Port completo | Chino simplificado, inglés |
+| [魔界战纪-魔女奇缘](https://xianliflc.github.io/java_port_games/mojie/)<br>[Crónica del reino demoníaco: el destino de la bruja](https://xianliflc.github.io/java_port_games/mojie/index.es.html) | RPG de acción | Port completo | Chino simplificado, inglés |
+| [战神之锤-黑暗复苏](https://xianliflc.github.io/java_port_games/zhanshen/)<br>[El martillo del dios de la guerra: las tinieblas renacen](https://xianliflc.github.io/java_port_games/zhanshen/index.es.html) | RPG de acción | Versión preliminar, port en curso | Chino simplificado |
+| [时空英雄之穿越侠女传](https://xianliflc.github.io/java_port_games/chuanyue/)<br>[Héroes del tiempo y el espacio: la espadachina que viajó en el tiempo](https://xianliflc.github.io/java_port_games/chuanyue/index.es.html) | Acción de desplazamiento lateral | Versión preliminar, port en curso | Chino simplificado |
+| [盗梦封神](https://xianliflc.github.io/java_port_games/daomeng/)<br>[Ladrón de sueños: la investidura de los dioses](https://xianliflc.github.io/java_port_games/daomeng/index.es.html) | RPG por turnos | Fase inicial | Chino simplificado |
+
+## Aparece en
+
+- [awesome-j2me](https://github.com/hstsethi/awesome-j2me): una lista de recursos de J2ME. Este proyecto está en su sección de juegos.
+- [中国独立开发者项目列表](https://github.com/1c7/chinese-independent-developer/blob/master/.github/pages/README-Game.md): la página de juegos de una lista de proyectos de desarrolladores independientes de China.
+- [chinese-indie-vibe-coding](https://github.com/DevEloLin/chinese-indie-vibe-coding): una lista de obras que desarrolladores independientes de China crearon con herramientas de programación con IA.
+- [quick-rss](https://wangchujiang.com/quick-rss/issue/494.html): fuente predeterminada de un lector RSS; publica cada envío de forma automática.
+
+## Sobre el proyecto
+
+Cada página de juego tiene estos elementos:
+
+- Una presentación y capturas de pantalla.
+- Una comparación del juego original y el port.
+- Los controles y los problemas conocidos.
+
+Puedes jugar en el navegador a todos los juegos que tienen una versión publicada.
+
+- Un port terminado también tiene descargas. *Crónicas de los inicios de los Tang* y *Crónica del reino demoníaco* están disponibles para Windows, macOS, Linux (x64 y ARM64) y Android.
+- Un port en curso es una versión preliminar, disponible solo en versión de navegador. Una versión nueva puede no leer las partidas antiguas.
+- Un port en fase inicial todavía no se puede jugar. Su página solo tiene una presentación.
+
+Herramientas de IA (Claude y Grok) escribieron la mayor parte del código de los ports.
+
+### Informar de un problema
+
+Si encuentras un problema en un juego o en el sitio web, [abre un issue](https://github.com/xianliflc/java_port_games/issues/new/choose). También agradecemos los avisos de errores de traducción y la información sobre los juegos originales.
+
+### Donar
+
+Las donaciones son opcionales. Sirven para portar más juegos. Consulta la [página de donaciones](https://xianliflc.github.io/java_port_games/donate.es.html).
+
+### Derechos de autor
+
+Estos juegos son ports no oficiales. No tienen relación con los desarrolladores ni las distribuidoras originales. Los recursos de los juegos pertenecen a sus titulares. Si eres titular de los derechos y quieres que se retire un juego, abre un issue.

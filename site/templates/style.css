@@ -57,6 +57,11 @@
   --serif: "Iowan Old Style", "Palatino Linotype", Georgia, "Songti TC", "Noto Serif CJK TC", serif;
 }
 
+:root:lang(ja) {
+  --bs-body-font-family: system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Yu Gothic UI", "Meiryo", sans-serif;
+  --serif: "Iowan Old Style", "Palatino Linotype", Georgia, "Hiragino Mincho ProN", "Yu Mincho", serif;
+}
+
 body { line-height: 1.7; overflow-wrap: break-word; }
 h1, h2, h3, .navbar-brand { font-family: var(--serif); }
 a:focus-visible, summary:focus-visible, .btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
@@ -362,6 +367,8 @@ body.docked { padding-bottom: 4.5rem; }
 .change-group dt { flex: 0 0 6.5rem; font-weight: 400; }
 .change-group dd { margin: 0; }
 .change-group dd span { white-space: nowrap; }
+/* A long aspect name does not fit beside the badge on a phone. */
+@media (max-width: 575.98px) { .change-group dd span { white-space: normal; } }
 .compare-full summary { list-style: none; }
 .compare-full summary::-webkit-details-marker { display: none; }
 .compare-full:not([open]) .when-open, .compare-full[open] .when-closed { display: none; }

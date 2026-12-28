@@ -1,5 +1,13 @@
 {
+  "INTRO.es.md": {
+    "from": "INTRO.en.md",
+    "sha256": "b5407bf2f9d5fc23367bd2beeaa231b36c3b9be87f0f22db058abaa41e50d526"
+  },
   "INTRO.fr.md": {
+    "from": "INTRO.en.md",
+    "sha256": "b5407bf2f9d5fc23367bd2beeaa231b36c3b9be87f0f22db058abaa41e50d526"
+  },
+  "INTRO.ja.md": {
     "from": "INTRO.en.md",
     "sha256": "b5407bf2f9d5fc23367bd2beeaa231b36c3b9be87f0f22db058abaa41e50d526"
   },

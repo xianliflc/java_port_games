@@ -42,7 +42,7 @@
         (parts.indexOf("hans") < 0 && /^(tw|hk|mo)$/.test(parts[1]));
       return traditional ? "zh-Hant" : "zh-Hans";
     }
-    return parts[0] === "fr" || parts[0] === "en" ? parts[0] : "";
+    return ["en", "ja", "fr", "es"].indexOf(parts[0]) >= 0 ? parts[0] : "";
   }
 
   // A language chosen in the menu wins over the browser setting.

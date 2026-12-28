@@ -1,0 +1,78 @@
+# 移植ゲーム · Ported Java Phone Games
+
+[中文・English](README.md) · [Español](README.es.md)
+
+[![Mentioned in Awesome J2ME](https://awesome.re/mentioned-badge.svg)](https://github.com/hstsethi/awesome-j2me)
+
+昔のJava（J2ME）携帯ゲームを、今使っている端末で遊べるようにした非公式の移植版です。移植するだけでなく、原作の不具合を修正し、画面や操作を改良して、新しいコンテンツも加えています。
+
+**ゲームの移植を続けていて、毎日更新しています。**
+
+**ウェブサイト：<https://xianliflc.github.io/java_port_games/index.ja.html>**
+
+**▶ ブラウザでプレイ：** [初唐風雲録](https://xianliflc.github.io/java_port_games/chutang/play/index.ja.html) · [魔界戦紀－魔女との奇縁](https://xianliflc.github.io/java_port_games/mojie/play/index.ja.html) · [戦神のハンマー：闇の復活](https://xianliflc.github.io/java_port_games/zhanshen/play/index.ja.html) · [時空英雄：時を越えた女剣士伝](https://xianliflc.github.io/java_port_games/chuanyue/play/index.ja.html)
+
+ゲーム内に日本語のテキストはありません。サイトと説明文が日本語です。
+
+<p align="center">
+<a href="https://xianliflc.github.io/java_port_games/chutang/index.ja.html"><img src="games/chutang/published/screenshots/en/1-title.png" alt="初唐風雲録" width="23%"></a>
+<a href="https://xianliflc.github.io/java_port_games/mojie/index.ja.html"><img src="games/mojie/published/screenshots/en/01-title.png" alt="魔界戦紀－魔女との奇縁" width="23%"></a>
+<a href="https://xianliflc.github.io/java_port_games/zhanshen/index.ja.html"><img src="games/zhanshen/published/screenshots/1-title.png" alt="戦神のハンマー：闇の復活" width="23%"></a>
+<a href="https://xianliflc.github.io/java_port_games/chuanyue/index.ja.html"><img src="games/chuanyue/published/screenshots/01-title.png" alt="時空英雄：時を越えた女剣士伝" width="23%"></a>
+</p>
+
+## 移植・修正・改良・追加
+
+| | 内容 |
+|---|---|
+| **移植** | 昔の携帯ゲームがブラウザで動きます。移植が完了したゲームにはダウンロード版もあります |
+| **修正** | 原作の不具合を修正しています |
+| **改良** | 高画質、キーボードとゲームパッドでの操作、倍速 |
+| **追加** | 『初唐風雲録』には12個、『魔界戦紀』には4個のコンテンツパックがあります。初期状態はオフです |
+
+どこまで進んでいるかはゲームごとに異なります。詳しくは、各ゲームページの「原作と移植版」の比較をご覧ください。
+
+## ゲーム
+
+| ゲーム | ジャンル | 状況 | ゲーム内の言語 |
+|---|---|---|---|
+| [初唐風雲録](https://xianliflc.github.io/java_port_games/chutang/index.ja.html) | ターン制RPG | 移植完了 | 中国語（簡体字）、英語 |
+| [魔界戦紀－魔女との奇縁](https://xianliflc.github.io/java_port_games/mojie/index.ja.html) | アクションRPG | 移植完了 | 中国語（簡体字）、英語 |
+| [戦神のハンマー：闇の復活](https://xianliflc.github.io/java_port_games/zhanshen/index.ja.html) | アクションRPG | プレビュー版（移植中） | 中国語（簡体字） |
+| [時空英雄：時を越えた女剣士伝](https://xianliflc.github.io/java_port_games/chuanyue/index.ja.html) | 横スクロールアクション | プレビュー版（移植中） | 中国語（簡体字） |
+| [夢盗みの封神伝](https://xianliflc.github.io/java_port_games/daomeng/index.ja.html) | ターン制RPG | 着手したばかり | 中国語（簡体字） |
+
+## 掲載先
+
+- [awesome-j2me](https://github.com/hstsethi/awesome-j2me)：J2ME関連のリソース一覧です。本プロジェクトはゲームの項目に掲載されています。
+- [中国独立开发者项目列表](https://github.com/1c7/chinese-independent-developer/blob/master/.github/pages/README-Game.md)：中国の独立系開発者のプロジェクト一覧の、ゲームのページです。
+- [chinese-indie-vibe-coding](https://github.com/DevEloLin/chinese-indie-vibe-coding)：中国の独立系開発者がAIコーディングツールで作った作品の一覧です。
+- [quick-rss](https://wangchujiang.com/quick-rss/issue/494.html)：RSSリーダーの標準フィード。投稿は自動で公開されます。
+
+## ゲームページの内容
+
+各ゲームページには、次の内容があります。
+
+- ゲームの紹介とスクリーンショット。
+- 原作と移植版の比較。
+- 操作説明と既知の問題。
+
+リリースがあるゲームは、すべてブラウザで遊べます。
+
+- 移植が完了したゲームには、ダウンロード版もあります。『初唐風雲録』と『魔界戦紀』は、Windows、macOS、Linux（x64とARM64）、Android版があります。
+- 移植中のゲームはプレビュー版で、ブラウザ版だけを提供します。新しいバージョンでは、古いセーブが読み込めなくなることがあります。
+- 着手したばかりのゲームは、まだ遊べません。ページには紹介だけがあります。
+
+移植版のコードの大部分は、AIツール（ClaudeとGrok）が書いています。
+
+### 不具合の報告
+
+ゲームやウェブサイトに問題を見つけたら、[issueを作成してください](https://github.com/xianliflc/java_port_games/issues/new/choose)。翻訳の誤りや、原作ゲームの情報も歓迎します。
+
+### 寄付
+
+寄付は任意です。さらに多くのゲームを移植するために使います。詳しくは[寄付ページ](https://xianliflc.github.io/java_port_games/donate.ja.html)をご覧ください。
+
+### 著作権
+
+これらのゲームは非公式の移植版で、原作の開発元・発売元とは関係ありません。ゲーム素材の権利は、それぞれの権利者にあります。権利者の方で削除を希望される場合は、issueを作成してください。

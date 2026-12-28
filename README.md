@@ -8,11 +8,11 @@
 
 Unofficial ports of old Java (J2ME) phone games, for the devices that you use today. The project does more than port the games: it fixes original bugs, improves graphics and controls, and adds new content.
 
-**[中文](#中文) · [English](#english)**
+**[中文](#中文) · [English](#english) · [日本語](README.ja.md) · [Español](README.es.md)**
 
 **网站 / Website: <https://xianliflc.github.io/java_port_games/>**
 
-[简体中文](https://xianliflc.github.io/java_port_games/index.zh-Hans.html) · [繁體中文](https://xianliflc.github.io/java_port_games/index.zh-Hant.html) · [English](https://xianliflc.github.io/java_port_games/index.en.html) · [Français](https://xianliflc.github.io/java_port_games/index.fr.html)
+[简体中文](https://xianliflc.github.io/java_port_games/index.zh-Hans.html) · [繁體中文](https://xianliflc.github.io/java_port_games/index.zh-Hant.html) · [English](https://xianliflc.github.io/java_port_games/index.en.html) · [日本語](https://xianliflc.github.io/java_port_games/index.ja.html) · [Español](https://xianliflc.github.io/java_port_games/index.es.html) · [Français](https://xianliflc.github.io/java_port_games/index.fr.html)
 
 **▶ 在浏览器里玩 / Play in your browser:** [初唐风云录](https://xianliflc.github.io/java_port_games/chutang/play/index.html) · [魔界战纪-魔女奇缘](https://xianliflc.github.io/java_port_games/mojie/play/index.html) · [战神之锤-黑暗复苏](https://xianliflc.github.io/java_port_games/zhanshen/play/index.html) · [时空英雄之穿越侠女传](https://xianliflc.github.io/java_port_games/chuanyue/play/index.html)
 
@@ -49,6 +49,7 @@ Unofficial ports of old Java (J2ME) phone games, for the devices that you use to
 - [awesome-j2me](https://github.com/hstsethi/awesome-j2me)：J2ME 资源列表。本项目在它的游戏部分。<br>A list of J2ME resources. This project is in its games section.
 - [中国独立开发者项目列表](https://github.com/1c7/chinese-independent-developer/blob/master/.github/pages/README-Game.md)：游戏版面。<br>The games page of a list of projects by independent developers in China.
 - [chinese-indie-vibe-coding](https://github.com/DevEloLin/chinese-indie-vibe-coding)：中国独立开发者用 AI 编程做的作品清单。<br>A list of works that independent developers in China made with AI coding tools.
+- [quick-rss](https://wangchujiang.com/quick-rss/issue/494.html)：RSS 阅读器的默认订阅源，投稿自动发布。<br>The default feed of an RSS reader. It publishes each submission automatically.
 
 ## 中文
 
