@@ -494,6 +494,8 @@ p.card-progress { white-space: normal; }
 /* One line: long French names took four and pushed the cards down. */
 .recent { display: flex; gap: 0.4rem 1.2rem; margin: 0.75rem 0; padding: 0 0.25rem; overflow-x: auto; white-space: nowrap; }
 .recent > * { flex: none; }
+/* A mouse cannot swipe the line. A wide screen shows the newest whole links that fit: the rest wraps out of sight. */
+@media (min-width: 992px) { .recent { flex-wrap: wrap; row-gap: 1rem; height: 1.5em; overflow: hidden; } }
 .latest ul { padding-left: 1.2rem; }
 .latest-more summary { cursor: pointer; margin-bottom: 0.25rem; }
 

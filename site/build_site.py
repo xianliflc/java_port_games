@@ -865,6 +865,7 @@ def asset_version() -> str:
 
 
 SOCIAL_PREVIEW = "social-preview.png"  # made by the skill script social_preview.py
+GAME_PREVIEWS = "previews"  # a folder of <slug>.jpg from the same script
 
 
 def social(address: str, image: str) -> str:
@@ -873,8 +874,8 @@ def social(address: str, image: str) -> str:
         return ""
     tags = [f'<meta property="og:url" content="{html.escape(address)}">']
     if image:
-        # A cover is upright, so it gets the small card. The site picture is wide.
-        card = "summary_large_image" if image.endswith(SOCIAL_PREVIEW) else "summary"
+        # A cover is upright, so it gets the small card. The pictures under assets/ are wide.
+        card = "summary_large_image" if "/assets/" in image else "summary"
         tags += [f'<meta property="og:image" content="{html.escape(image)}">',
                  f'<meta name="twitter:card" content="{card}">']
     return "\n".join(tags)
@@ -1213,7 +1214,9 @@ def build(preview: bool) -> None:
             game_pages.append((lang, slug, target, dict(
                 root="../", folder=f"{slug}/", base="index", site_url=site_url, repo_url=repo_url, title=title,
                 description=summary + ("" if lang.startswith("zh") else " ") + about, page_class="game",
-                content=content, image=image, code=code)))
+                content=content, code=code,
+                image=(f"{site_url}assets/{GAME_PREVIEWS}/{slug}.jpg"
+                       if site_url and (TEMPLATES / GAME_PREVIEWS / f"{slug}.jpg").is_file() else image))))
             card_play = ""
             if has_play:
                 card_play = (f'<a class="card-play btn btn-sm btn-primary" href="{slug}/play/index{page_suffix}.html"{saved}>'
@@ -1313,6 +1316,7 @@ def build(preview: bool) -> None:
     (out / "assets").mkdir(exist_ok=True)
     for name in ("style.css", "site.js", "lang.js", "play.js", "saves.js", SOCIAL_PREVIEW):
         shutil.copyfile(TEMPLATES / name, out / "assets" / name)
+    shutil.copytree(TEMPLATES / GAME_PREVIEWS, out / "assets" / GAME_PREVIEWS, dirs_exist_ok=True)
     bootstrap = TEMPLATES / "vendor" / "bootstrap"
     shutil.copyfile(bootstrap / "bootstrap.min.css", out / "assets" / "bootstrap.min.css")
     shutil.copyfile(bootstrap / "LICENSE", out / "assets" / "bootstrap-LICENSE.txt")
