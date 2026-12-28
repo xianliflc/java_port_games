@@ -12,22 +12,32 @@
 <link rel="stylesheet" href="{{root}}assets/style.css?v={{asset_version}}">
 <script src="{{root}}assets/saves.js?v={{asset_version}}" defer></script>
 <script src="{{root}}assets/play.js?v={{asset_version}}" defer></script>
+<meta name="site-build" content="{{build}}" data-source="{{root}}version.json">
+<script src="{{root}}assets/update.js?v={{asset_version}}" defer></script>
 {{counter_script}}
 </head>
 <body class="play" data-save="{{save}}" data-count-play="{{count_play}}">
 {{banner}}<header class="play-bar border-bottom">
 <a class="btn btn-sm btn-outline-secondary rounded-pill text-nowrap" href="{{back_href}}" aria-label="{{back_label}}">&#8592;<span class="d-none d-sm-inline"> {{back_label}}</span></a>
-<h1 class="play-name text-truncate">{{name}}</h1>
+<h1 class="play-name text-truncate">{{name}} <small class="text-body-secondary fw-normal" title="{{version_word}}">{{version}}</small></h1>
 {{pad_button}}<button type="button" class="play-help btn btn-sm btn-outline-secondary rounded-pill text-nowrap" aria-controls="play-side" aria-expanded="false">{{help_label}}</button>
 <button type="button" class="play-full btn btn-sm btn-outline-secondary rounded-pill text-nowrap" aria-label="{{fullscreen_label}}" title="{{fullscreen_label}}" hidden>&#9974;<span class="d-none d-sm-inline"> {{fullscreen_label}}</span></button>
 </header>
+<div class="update-notice alert alert-warning rounded-0 small mb-0 py-2" hidden>
+<span>{{new_version}}</span>
+<button type="button" class="btn btn-sm btn-primary rounded-pill">{{reload_now}}</button>
+</div>
+<div class="play-note alert alert-secondary rounded-0 small mb-0 py-2" data-version="{{version}}" data-found="{{save_found}}" data-updated="{{game_updated}}" hidden>
+<span></span>
+<button type="button" class="btn-close flex-shrink-0" aria-label="{{dismiss_label}}"></button>
+</div>
 <div class="play-safari alert alert-info rounded-0 small mb-0 py-2" hidden>
 <span>{{safari_note}}</span>
 <button type="button" class="btn-close flex-shrink-0" aria-label="{{dismiss_label}}"></button>
 </div>
 <div class="play-stage">
 <div class="play-area">
-<iframe class="play-frame" src="game/index.html" title="{{name}}" allow="autoplay; fullscreen; gamepad; clipboard-read; clipboard-write" allowfullscreen></iframe>
+<iframe class="play-frame" src="{{version}}/index.html" title="{{name}}" allow="autoplay; fullscreen; gamepad; clipboard-read; clipboard-write" allowfullscreen></iframe>
 {{pad}}</div>
 <aside class="play-side border-start" id="play-side" aria-label="{{help_label}}">
 <h2>{{tools_heading}}</h2>
@@ -42,7 +52,9 @@
 <li>{{tip_save}}</li>
 </ul>
 <button type="button" class="play-reload btn btn-sm btn-outline-secondary rounded-pill" data-confirm="{{reload_confirm}}">&#8635; {{reload_label}}</button>
-<p class="small mt-3 mb-0"><a href="{{report_href}}">{{report_label}}</a></p>
+<button type="button" class="check-update btn btn-sm btn-outline-secondary rounded-pill" data-current="{{up_to_date}}" hidden>{{check_update}}</button>
+<p class="small text-body-secondary mt-2 mb-0">{{version_word}} {{version}}</p>
+<p class="small mb-0"><a href="{{report_href}}">{{report_label}}</a></p>
 </aside>
 </div>
 </body>

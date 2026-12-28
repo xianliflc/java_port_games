@@ -158,13 +158,51 @@
     askToKeep();
   }
   function askToKeep() {
-    window.hasSave(game).then(function (found) {
-      if (!found) return;
+    window.lastSave(game).then(function (time) {
+      if (!time) return;
       clearInterval(timer);
       return navigator.storage.persisted().then(function (kept) {
         if (!kept) return navigator.storage.persist();
       });
     });
+  }
+
+  // What this browser already holds: a save, and the version that was played last.
+  var note = document.querySelector(".play-note");
+  var version = note.getAttribute("data-version");
+  var seenKey = "ported-games-version-" + game;
+  var seen = read(seenKey);
+  store(seenKey, version);
+  window.lastSave(game).then(function (time) {
+    var lines = [];
+    if (seen && seen !== version) {
+      lines.push(note.getAttribute("data-updated").replace("{old}", seen).replace("{new}", version));
+    }
+    if (time) lines.push(note.getAttribute("data-found").replace("{time}", window.saveTime(time)));
+    if (!lines.length) return;
+    note.querySelector("span").textContent = lines.join(" ");
+    note.hidden = false;
+  });
+  note.querySelector("button").addEventListener("click", function () {
+    note.hidden = true;
+    focusGame();
+  });
+
+  // Some versions of a game installed a worker that serves its old files first. Remove it and its cache.
+  if (navigator.serviceWorker && navigator.serviceWorker.getRegistrations) {
+    var folder = new URL("game/", location.href).href;
+    navigator.serviceWorker.getRegistrations().then(function (list) {
+      list.forEach(function (entry) {
+        if (entry.scope === folder) entry.unregister();
+      });
+    }).catch(function () {});
+  }
+  if (window.caches) {
+    caches.keys().then(function (names) {
+      names.forEach(function (name) {
+        if (name.indexOf("-sw-cache-") >= 0) caches.delete(name);
+      });
+    }).catch(function () {});
   }
 
   // Safari deletes the data of a site that the reader did not use for some days.

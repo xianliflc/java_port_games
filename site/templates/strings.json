@@ -242,7 +242,14 @@
     "feed_copy": "复制地址",
     "feed_copied": "已复制",
     "feed_open": "打开订阅源",
-    "updates_button": "订阅和更新记录"
+    "updates_button": "订阅和更新记录",
+    "check_update": "检查新版本",
+    "up_to_date": "已是最新版本",
+    "new_version": "网站或游戏有新版本。",
+    "reload_now": "刷新",
+    "save_found": "这个浏览器里有存档（{time}）。进游戏后在标题菜单里读取。",
+    "game_updated": "游戏已从 {old} 更新到 {new}。",
+    "version_word": "版本"
   },
   "zh-Hant": {
     "page_suffix": ".zh-Hant",
@@ -487,7 +494,14 @@
     "feed_copy": "複製網址",
     "feed_copied": "已複製",
     "feed_open": "開啟訂閱源",
-    "updates_button": "訂閱和更新記錄"
+    "updates_button": "訂閱和更新記錄",
+    "check_update": "檢查新版本",
+    "up_to_date": "已是最新版本",
+    "new_version": "網站或遊戲有新版本。",
+    "reload_now": "重新整理",
+    "save_found": "這個瀏覽器裡有存檔（{time}）。進遊戲後在標題選單裡讀取。",
+    "game_updated": "遊戲已從 {old} 更新到 {new}。",
+    "version_word": "版本"
   },
   "en": {
     "page_suffix": ".en",
@@ -732,7 +746,14 @@
     "feed_copy": "Copy address",
     "feed_copied": "Copied",
     "feed_open": "Open the feed",
-    "updates_button": "Updates and feed"
+    "updates_button": "Updates and feed",
+    "check_update": "Check for a new version",
+    "up_to_date": "This is the newest version",
+    "new_version": "The site or a game has a new version.",
+    "reload_now": "Reload",
+    "save_found": "This browser holds a save ({time}). Load it from the title menu of the game.",
+    "game_updated": "The game changed from {old} to {new}.",
+    "version_word": "Version"
   },
   "fr": {
     "page_suffix": ".fr",
@@ -977,7 +998,14 @@
     "feed_copy": "Copier l’adresse",
     "feed_copied": "Copié",
     "feed_open": "Ouvrir le flux",
-    "updates_button": "Nouveautés et flux"
+    "updates_button": "Nouveautés et flux",
+    "check_update": "Chercher une nouvelle version",
+    "up_to_date": "Version à jour",
+    "new_version": "Une nouvelle version du site ou d’un jeu existe.",
+    "reload_now": "Recharger",
+    "save_found": "Ce navigateur contient une sauvegarde ({time}). Chargez-la depuis le menu titre du jeu.",
+    "game_updated": "Le jeu est passé de la version {old} à {new}.",
+    "version_word": "Version"
   },
   "ja": {
     "page_suffix": ".ja",
@@ -1222,7 +1250,14 @@
     "feed_copy": "アドレスをコピー",
     "feed_copied": "コピーしました",
     "feed_open": "フィードを開く",
-    "updates_button": "更新履歴とフィード"
+    "updates_button": "更新履歴とフィード",
+    "check_update": "新しい版を確認",
+    "up_to_date": "最新版です",
+    "new_version": "サイトかゲームに新しい版があります。",
+    "reload_now": "再読み込み",
+    "save_found": "このブラウザーにセーブデータがあります（{time}）。ゲームのタイトルメニューから読み込んでください。",
+    "game_updated": "ゲームは {old} から {new} に更新されました。",
+    "version_word": "バージョン"
   },
   "es": {
     "page_suffix": ".es",
@@ -1467,6 +1502,13 @@
     "feed_copy": "Copiar dirección",
     "feed_copied": "Copiado",
     "feed_open": "Abrir la fuente",
-    "updates_button": "Novedades y fuente RSS"
+    "updates_button": "Novedades y fuente RSS",
+    "check_update": "Buscar una versión nueva",
+    "up_to_date": "Es la versión más reciente",
+    "new_version": "Hay una versión nueva del sitio o de un juego.",
+    "reload_now": "Recargar",
+    "save_found": "Este navegador tiene una partida guardada ({time}). Cárguela desde el menú de título del juego.",
+    "game_updated": "El juego pasó de la versión {old} a la {new}.",
+    "version_word": "Versión"
   }
 }

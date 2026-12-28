@@ -524,6 +524,8 @@ body.play { display: flex; flex-direction: column; height: 100vh; height: 100dvh
 .play-name { flex: 1; min-width: 0; margin: 0; font-size: 1rem; }
 .play-safari { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; }
 .play-safari[hidden] { display: none; }
+.update-notice, .play-note { display: flex; align-items: center; justify-content: center; gap: 0.75rem; }
+.update-notice[hidden], .play-note[hidden] { display: none; }
 
 .play-stage { position: relative; display: flex; flex: 1; min-height: 0; }
 .play-area { flex: 1; min-width: 0; display: grid; grid-template-areas: "frame frame" "move act";

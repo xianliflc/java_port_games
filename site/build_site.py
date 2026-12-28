@@ -671,8 +671,11 @@ def play_keys(controls: list[tuple], words: dict) -> str:
 
 
 def play_page(strings: dict, lang: str, preview: bool, *, entry: bool, name: str, game: dict, controls: list[tuple],
-              save: str, repo_url: str, site_url: str, folder: str, code: str) -> str:
-    """The page around the browser game of one language. The game files are in play/game/."""
+              save: str, repo_url: str, site_url: str, folder: str, code: str, version: str) -> str:
+    """The page around the browser game of one language. The game files are in play/<version>/.
+
+    A new folder for each version: a browser cannot mix or keep the files of an older one.
+    """
     words = strings[lang]
     pad = game.get("needs_keyboard", False)
     pad_button = (f'<button type="button" class="play-pad-toggle btn btn-sm btn-outline-secondary rounded-pill '
@@ -683,6 +686,10 @@ def play_page(strings: dict, lang: str, preview: bool, *, entry: bool, name: str
         "description": html.escape(words["about_web"]),
         "alternates": alternates(strings, site_url, folder, "index", "" if entry else f'index{words["page_suffix"]}.html'),
         "root": "../../", "asset_version": asset_version(),
+        "version": html.escape(version), "version_word": words["version_word"], "build": build_id(),
+        "new_version": words["new_version"], "reload_now": words["reload_now"],
+        "check_update": words["check_update"], "up_to_date": words["up_to_date"],
+        "save_found": html.escape(words["save_found"]), "game_updated": html.escape(words["game_updated"]),
         "banner": f'<div class="preview">{words["preview_banner"]}</div>\n' if preview else "",
         "back_href": f'../index{words["page_suffix"]}.html', "back_label": words["back_label"],
         "name": html.escape(name), "fullscreen_label": words["fullscreen_label"],
@@ -873,9 +880,23 @@ def write(path: Path, text: str) -> None:
 def asset_version() -> str:
     """Part of each asset address. A browser must not use a cached old stylesheet with a new page."""
     files = [TEMPLATES / "style.css", TEMPLATES / "lang.js", TEMPLATES / "site.js", TEMPLATES / "play.js",
-             TEMPLATES / "saves.js",
+             TEMPLATES / "saves.js", TEMPLATES / "update.js",
              TEMPLATES / "vendor" / "bootstrap" / "bootstrap.min.css"]
     return hashlib.sha256(b"".join(f.read_bytes() for f in files)).hexdigest()[:10]
+
+
+def build_id() -> str:
+    """Changes with each release and each change of an asset. Pages compare theirs with version.json."""
+    registry = json.loads((ROOT / "games" / "registry.json").read_text(encoding="utf-8"))
+    releases = [f'{game["slug"]} {(latest_release(game) or {}).get("version", "")}' for game in registry["games"]]
+    return hashlib.sha256("\n".join(releases + [asset_version()]).encode()).hexdigest()[:10]
+
+
+def without_worker(folder: Path) -> None:
+    """Some Godot exports install a worker that serves the old files after an update. Turn it off."""
+    page = folder / "index.html"
+    text = page.read_text(encoding="utf-8")
+    write(page, text.replace('"serviceWorker":"index.service.worker.js"', '"serviceWorker":""'))
 
 
 SOCIAL_PREVIEW = "social-preview.png"  # made by the skill script social_preview.py
@@ -939,6 +960,8 @@ def page(strings: dict, lang: str, preview: bool, *, entry: bool, root: str, fol
             for c in LANGS),
         "lang_name": words["lang_name"], "language_label": words["language_label"],
         "root": root, "page_class": page_class, "content": content, "asset_version": asset_version(),
+        "build": build_id(), "new_version": words["new_version"], "reload_now": words["reload_now"],
+        "check_update": words["check_update"], "up_to_date": words["up_to_date"],
         "banner": f'<div class="preview">{words["preview_banner"]}</div>\n' if preview else "",
         "home_file": f'index{words["page_suffix"]}.html', "site_name": words["site_name"],
         "donate_file": f'donate{words["page_suffix"]}.html', "donate_label": words["donate_label"],
@@ -1065,7 +1088,8 @@ def build(preview: bool) -> None:
         if early:
             assets = []
         elif preview:
-            shutil.copytree(snapshot / "raw" / "web", target / "play" / "game")
+            shutil.copytree(snapshot / "raw" / "web", target / "play" / version)
+            without_worker(target / "play" / version)
             has_play = True
             assets = sorted(p.name for p in (snapshot / "assets").iterdir())
         else:
@@ -1073,7 +1097,8 @@ def build(preview: bool) -> None:
             if game["publish"] == "public":
                 name = f"{slug}-{version}-web.zip"
                 if name in release["assets"]:
-                    unpack(snapshot / "assets" / name, release["assets"][name], target / "play" / "game")
+                    unpack(snapshot / "assets" / name, release["assets"][name], target / "play" / version)
+                    without_worker(target / "play" / version)
                     has_play = True
         porting = game["status"] == "porting"
         offered = packages(assets) if not porting and (preview or game["publish"] == "public") else []
@@ -1164,7 +1189,7 @@ def build(preview: bool) -> None:
             card_progress, game_progress = progress_blocks(done, total, 0 if game["status"] == "done" else required,
                                                            words)
             keyboard = game.get("needs_keyboard", False)
-            save = project_name(target / "play" / "game" / "index.pck") if has_play else ""
+            save = project_name(target / "play" / version / "index.pck") if has_play else ""
             saved = f' data-save="{html.escape(save)}" data-continue="{words["continue_play"]}"'
             port = set(keys.get("port", []))
             overview[lang].append({"status": game["status"], "content": "content" in port,
@@ -1243,7 +1268,7 @@ def build(preview: bool) -> None:
                              f'&#9654; {words["play_short"]}</a>')
                 options = {"name": name, "game": game, "controls": section(manual, words["controls_section"]),
                            "save": save, "repo_url": repo_url, "site_url": site_url, "folder": f"{slug}/play/",
-                           "code": code}
+                           "code": code, "version": version}
                 write(target / "play" / f"index{page_suffix}.html", play_page(strings, lang, preview, entry=False, **options))
                 if lang == "zh":
                     write(target / "play" / "index.html", play_page(strings, lang, preview, entry=True, **options))
@@ -1354,7 +1379,8 @@ def build(preview: bool) -> None:
             home = full_address(site_url, "", f'index{strings[lang]["page_suffix"]}.html')
             write(out / name, feed(updates[lang], strings[lang], site_url + name, home))
     (out / "assets").mkdir(exist_ok=True)
-    for name in ("style.css", "site.js", "lang.js", "play.js", "saves.js", SOCIAL_PREVIEW):
+    write(out / "version.json", json.dumps({"build": build_id()}) + "\n")
+    for name in ("style.css", "site.js", "lang.js", "play.js", "saves.js", "update.js", SOCIAL_PREVIEW):
         shutil.copyfile(TEMPLATES / name, out / "assets" / name)
     shutil.copytree(TEMPLATES / GAME_PREVIEWS, out / "assets" / GAME_PREVIEWS, dirs_exist_ok=True)
     bootstrap = TEMPLATES / "vendor" / "bootstrap"
