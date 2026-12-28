@@ -339,6 +339,67 @@
   });
 })();
 
+// Arrows for the row of screenshots: a mouse wheel does not scroll it sideways.
+// A keyboard reaches each picture without them, so the arrows are not focus stops.
+(function () {
+  var row = document.querySelector(".shots");
+  if (!row) return;
+  var strip = document.createElement("div");
+  strip.className = "strip";
+  row.parentNode.insertBefore(strip, row);
+  strip.appendChild(row);
+  var arrows = [-1, 1].map(function (step) {
+    var arrow = document.createElement("button");
+    arrow.type = "button";
+    arrow.className = "strip-arrow " + (step < 0 ? "back" : "forward");
+    arrow.tabIndex = -1;
+    arrow.setAttribute("aria-hidden", "true");
+    arrow.textContent = step < 0 ? "\u2039" : "\u203a";
+    arrow.addEventListener("click", function () {
+      row.scrollBy({left: step * row.clientWidth * 0.8, behavior: "smooth"});
+    });
+    strip.appendChild(arrow);
+    return arrow;
+  });
+  function update() {
+    arrows[0].hidden = row.scrollLeft < 2;
+    arrows[1].hidden = row.scrollLeft + row.clientWidth > row.scrollWidth - 2;
+  }
+  row.addEventListener("scroll", update, {passive: true});
+  window.addEventListener("resize", update);
+  window.addEventListener("load", update);
+  update();
+})();
+
+// The list of contents marks the section that the reader is in.
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll(".toc a[href^='#']"));
+  if (!links.length) return;
+  var targets = links.map(function (link) {
+    return document.getElementById(decodeURIComponent(link.hash.slice(1)));
+  });
+  var waiting = false;
+  function mark() {
+    waiting = false;
+    var current = -1;
+    targets.forEach(function (target, index) {
+      // 100px: the heading is at the top of the window, below the space that a jump leaves.
+      if (target && target.getBoundingClientRect().top <= 100) current = index;
+    });
+    links.forEach(function (link, index) {
+      link.classList.toggle("active", index === current);
+      if (index === current) link.setAttribute("aria-current", "true");
+      else link.removeAttribute("aria-current");
+    });
+  }
+  window.addEventListener("scroll", function () {
+    if (waiting) return;
+    waiting = true;
+    window.requestAnimationFrame(mark);
+  }, {passive: true});
+  mark();
+})();
+
 // Share a game page: the sheet of the phone, or else a copy of the address.
 (function () {
   var button = document.querySelector("button.share");

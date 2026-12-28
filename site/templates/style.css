@@ -290,6 +290,16 @@ body.docked { padding-bottom: 4.5rem; }
   .shots img { height: 7.5rem; }
 }
 
+.strip { position: relative; }
+.strip-arrow { position: absolute; top: calc(50% - 1rem); width: 2.5rem; height: 2.5rem; border: 1px solid #777;
+  border-radius: 50%; background: #1c1921; color: #fff; font-size: 1.4rem; line-height: 1; }
+.strip-arrow.back { left: -0.75rem; }
+.strip-arrow.forward { right: -0.75rem; }
+/* A finger swipes the row. */
+@media not all and (hover: hover) and (pointer: fine) {
+  .strip-arrow { display: none; }
+}
+
 .viewer { border: 0; padding: 0; background: transparent; max-width: 96vw; max-height: 96vh; text-align: center; }
 .viewer::backdrop { background: rgba(8, 6, 10, 0.92); }
 .viewer img { display: block; margin: 0 auto; max-width: 96vw; max-height: 84vh; border-radius: 0.5rem; }
@@ -307,6 +317,7 @@ body.docked { padding-bottom: 4.5rem; }
 
 .toc .nav-link { --bs-nav-link-color: var(--bs-body-color); border-radius: 0.5rem; font-size: 0.9rem; }
 .toc .nav-link:hover { background: var(--panel); }
+.toc .nav-link.active { background: var(--panel); color: var(--accent); font-weight: 600; }
 
 .facts { --bs-list-group-bg: transparent; }
 

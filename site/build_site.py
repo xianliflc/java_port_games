@@ -864,14 +864,19 @@ def asset_version() -> str:
     return hashlib.sha256(b"".join(f.read_bytes() for f in files)).hexdigest()[:10]
 
 
+SOCIAL_PREVIEW = "social-preview.png"  # made by the skill script social_preview.py
+
+
 def social(address: str, image: str) -> str:
     """The address and picture that a shared link shows. They must be full addresses."""
     if not address:
         return ""
     tags = [f'<meta property="og:url" content="{html.escape(address)}">']
     if image:
+        # A cover is upright, so it gets the small card. The site picture is wide.
+        card = "summary_large_image" if image.endswith(SOCIAL_PREVIEW) else "summary"
         tags += [f'<meta property="og:image" content="{html.escape(image)}">',
-                 '<meta name="twitter:card" content="summary">']
+                 f'<meta name="twitter:card" content="{card}">']
     return "\n".join(tags)
 
 
@@ -907,6 +912,7 @@ def page(strings: dict, lang: str, preview: bool, *, entry: bool, root: str, fol
     words = strings[lang]
     files = {code: f'{base}{strings[code]["page_suffix"]}.html' for code in LANGS}
     name = f"{base}.html" if entry else files[lang]
+    image = image or (f"{site_url}assets/{SOCIAL_PREVIEW}" if site_url else "")
     return fill("page.html", {
         "lang": words["html_lang"], "title": html.escape(title), "description": html.escape(description),
         "social": social(full_address(site_url, folder, name) if site_url else "", image),
@@ -1012,7 +1018,6 @@ def build(preview: bool) -> None:
     updates: dict[str, list[tuple]] = {lang: [] for lang in LANGS}  # entries of the feed
     game_pages: list[tuple] = []
     site_url = "" if preview else registry["site"].get("url", "")
-    home_image: dict[str, str] = {}
     repo_url = f'https://github.com/{registry["site"]["repo"]}'
     code = "" if preview else counter_code(registry)
     counts = download_counts(registry["site"]["repo"])
@@ -1191,7 +1196,6 @@ def build(preview: bool) -> None:
                 "cover": (f'<img src="../{slug}/{pictured}{shots[0]}" alt="" loading="lazy">' if shots else drawn),
             })
             image = f"{site_url}{slug}/{pictured}{shots[0]}" if site_url and shots else ""
-            home_image.setdefault(lang, image)
             if site_url:
                 page_url = full_address(site_url, f"{slug}/", f"index{page_suffix}.html")
                 platforms = (["Web browser"] if has_play else []) + [PLATFORMS[key] for _, key, _ in sorted(offered)]
@@ -1274,7 +1278,7 @@ def build(preview: bool) -> None:
         })
         write_page(out, strings, lang, preview, root="", folder="", base="index", site_url=site_url,
                    repo_url=repo_url, title=words["home_title"], description=words["home_description"], page_class="home",
-                   content=content, image=home_image.get(lang, ""), code=code)
+                   content=content, code=code)
         channels = registry.get("donate", [])
         ways = donation(channels, words, lang, out)
         question, without_counter, with_counter = words["donate_faq_stats"]
@@ -1307,7 +1311,7 @@ def build(preview: bool) -> None:
             home = full_address(site_url, "", f'index{strings[lang]["page_suffix"]}.html')
             write(out / name, feed(updates[lang], strings[lang], site_url + name, home))
     (out / "assets").mkdir(exist_ok=True)
-    for name in ("style.css", "site.js", "lang.js", "play.js", "saves.js"):
+    for name in ("style.css", "site.js", "lang.js", "play.js", "saves.js", SOCIAL_PREVIEW):
         shutil.copyfile(TEMPLATES / name, out / "assets" / name)
     bootstrap = TEMPLATES / "vendor" / "bootstrap"
     shutil.copyfile(bootstrap / "bootstrap.min.css", out / "assets" / "bootstrap.min.css")
