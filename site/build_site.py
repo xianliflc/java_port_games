@@ -289,16 +289,16 @@ def comparison(found: list[tuple], words: dict, source: Path) -> tuple[str, str,
 
 
 def progress_of(game: dict, version: str) -> tuple[int, int, int]:
-    """(done, total, required open) of the shown version. It must agree with the port status.
+    """(done, total, open) of the required items of the shown version. It must agree with the port status.
 
     "done_by_user" is the date on which the user declared the port complete while the porting
     project still had required items open. The counts stay as the porting project gives them.
     """
     found = game.get("progress") or {}
-    done, total, required = (found.get(key) for key in ("done", "total", "required_open"))
-    if not (all(isinstance(n, int) for n in (done, total, required)) and 0 <= done <= total and total
-            and 0 <= required <= total - done):
-        stop(f"{game['slug']}: registry field \"progress\" needs done, total and required_open; see scan.py")
+    done, total = found.get("done"), found.get("total")
+    if not (isinstance(done, int) and isinstance(total, int) and 0 <= done <= total and total):
+        stop(f"{game['slug']}: registry field \"progress\" needs done and total; see scan.py")
+    required = total - done
     if found.get("version") != version:
         stop(f"{game['slug']}: registry \"progress\" is for version {found.get('version')}, the page shows {version}")
     declared = game["status"] == "done" and game.get("done_by_user")
@@ -315,7 +315,6 @@ def progress_blocks(done: int, total: int, required: int, words: dict) -> tuple[
     values = {
         "progress_label": words["progress_label"], "card_progress": words["card_progress"],
         "progress_note": html.escape(words["progress_note"]), "progress_count": f"{done} / {total}",
-        "progress_required": words["required_open"].replace("{count}", str(required)),
         "progress_bar": (f'<div class="progress" role="progressbar" aria-label="{name}" aria-valuenow="{done}" '
                          f'aria-valuemin="0" aria-valuemax="{total}"><div class="progress-bar bg-warning" '
                          f'style="width: {100 * done / total:.2f}%"></div></div>'),
