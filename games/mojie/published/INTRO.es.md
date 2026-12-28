@@ -11,8 +11,8 @@ El título en español es una traducción; la versión en inglés del juego mues
 | Género | RPG de acción |
 | Original | Juego Java para móvil, pantalla de 240×320, LEVEL-9, 2010 |
 | Idioma del juego | Chino simplificado, inglés |
-| Versión descrita aquí | 0.1.21 |
-| Grado de finalización | Port completo. La comprobación de la asignación de teclas y la última prueba de juego no están hechas. Una prueba automatizada del proyecto de portado llegó desde el título hasta el final solo con pulsaciones de teclas. No hay registro de una partida completa jugada por una persona. La comprobación de la publicación solo jugó hasta el primer mapa de campo después del inicio. |
+| Versión descrita aquí | 0.1.22 |
+| Grado de finalización | Port completo. La última prueba de juego no está hecha. Una prueba automatizada del proyecto de portado llegó desde el título hasta el final solo con pulsaciones de teclas. No hay registro de una partida completa jugada por una persona. La comprobación de la publicación solo jugó hasta el primer mapa de campo después del inicio. |
 
 ## Sobre el juego
 

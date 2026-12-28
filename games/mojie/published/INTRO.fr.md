@@ -11,8 +11,8 @@ Le titre et les noms français sont des traductions. Le titre original est 魔�
 | Genre | Action-RPG |
 | Original | Jeu Java pour téléphone, écran 240×320, LEVEL-9, 2010 |
 | Langue du jeu | Chinois simplifié, anglais |
-| Version décrite | 0.1.21 |
-| État d'avancement | Portage terminé. La vérification des touches et le dernier test de jeu ne sont pas faits. Un test automatique du projet de portage est allé du titre jusqu'à la fin avec les touches seules. Aucune partie complète jouée par une personne n'est consignée. La vérification pour la publication n'a joué que jusqu'à la première carte après l'ouverture. |
+| Version décrite | 0.1.22 |
+| État d'avancement | Portage terminé. Le dernier test de jeu n'est pas fait. Un test automatique du projet de portage est allé du titre jusqu'à la fin avec les touches seules. Aucune partie complète jouée par une personne n'est consignée. La vérification pour la publication n'a joué que jusqu'à la première carte après l'ouverture. |
 
 ## À propos du jeu
 
