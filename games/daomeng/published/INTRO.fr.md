@@ -29,7 +29,7 @@ Voici le contenu du jeu d'origine. Le portage ne permet pas encore d'y jouer.
 
 ## État du portage
 
-Le portage affiche l'invite de démarrage, l'écran de chargement, l'écran titre et la première carte d'une nouvelle partie. Le code des déplacements, des dialogues et des quêtes n'est pas terminé. L'image de cette page est l'écran titre de l'original. Le portage sait afficher le même écran.
+Le portage affiche l'invite de démarrage, l'écran de chargement, l'écran titre et la première carte d'une nouvelle partie. Une partie du code existe pour les déplacements, les dialogues, une quête et les combats au tour par tour. L'original compte 38 cartes. Seules 2 sont vérifiées pour le moment. L'image de cette page est l'écran titre de l'original. Le portage sait afficher le même écran.
 
 ## Plateformes
 

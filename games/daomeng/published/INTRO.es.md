@@ -29,7 +29,7 @@ Este es el contenido del juego original. Todavía no puedes jugarlo en el port.
 
 ## Estado del port
 
-El port muestra el aviso inicial, la pantalla de carga, la pantalla de título y el primer mapa de una partida nueva. El código del movimiento, los diálogos y las misiones no está completo. La imagen de esta página es la pantalla de título del original. El port puede mostrar la misma pantalla.
+El port muestra el aviso inicial, la pantalla de carga, la pantalla de título y el primer mapa de una partida nueva. Existe una parte del código del movimiento, los diálogos, una misión y los combates por turnos. El original tiene 38 mapas. Por ahora solo 2 están verificados. La imagen de esta página es la pantalla de título del original. El port puede mostrar la misma pantalla.
 
 ## Plataformas
 

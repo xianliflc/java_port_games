@@ -171,6 +171,27 @@
       "categories": ["rpg", "turn-based", "fantasy"],
       "publish": "intro",
       "releases": []
+    },
+    {
+      "slug": "xijian",
+      "project": "project_6",
+      "title": "弑血洗剑",
+      "title_hant": "弒血洗劍",
+      "title_fr": "L'Épée lavée dans le sang",
+      "title_ja": "血洗いの剣",
+      "title_es": "La espada lavada en sangre",
+      "title_en": "Blood-Washed Sword",
+      "genre": "回合制 RPG",
+      "genre_hant": "回合制 RPG",
+      "genre_fr": "RPG au tour par tour",
+      "genre_ja": "ターン制RPG",
+      "genre_es": "RPG por turnos",
+      "game_languages": ["zh-Hans"],
+      "genre_en": "Turn-based RPG",
+      "status": "porting",
+      "categories": ["rpg", "turn-based", "fantasy"],
+      "publish": "intro",
+      "releases": []
     }
   ]
 }

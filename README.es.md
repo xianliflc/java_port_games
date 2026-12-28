@@ -43,6 +43,7 @@ Cada juego está en una fase distinta. La comparación de la página de cada jue
 | [战神之锤-黑暗复苏](https://xianliflc.github.io/java_port_games/zhanshen/)<br>[El martillo del dios de la guerra: las tinieblas renacen](https://xianliflc.github.io/java_port_games/zhanshen/index.es.html) | RPG de acción | Versión preliminar, port en curso | Chino simplificado |
 | [时空英雄之穿越侠女传](https://xianliflc.github.io/java_port_games/chuanyue/)<br>[Héroes del tiempo y el espacio: la espadachina que viajó en el tiempo](https://xianliflc.github.io/java_port_games/chuanyue/index.es.html) | Acción de desplazamiento lateral | Versión preliminar, port en curso | Chino simplificado |
 | [盗梦封神](https://xianliflc.github.io/java_port_games/daomeng/)<br>[Ladrón de sueños: la investidura de los dioses](https://xianliflc.github.io/java_port_games/daomeng/index.es.html) | RPG por turnos | Fase inicial | Chino simplificado |
+| [弑血洗剑](https://xianliflc.github.io/java_port_games/xijian/)<br>[La espada lavada en sangre](https://xianliflc.github.io/java_port_games/xijian/index.es.html) | RPG por turnos | Fase inicial | Chino simplificado |
 
 ## Aparece en
 

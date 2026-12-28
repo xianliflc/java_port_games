@@ -43,6 +43,7 @@ Unofficial ports of old Java (J2ME) phone games, for the devices that you use to
 | [战神之锤-黑暗复苏](https://xianliflc.github.io/java_port_games/zhanshen/)<br>[Hammer of the War God: Darkness Revived](https://xianliflc.github.io/java_port_games/zhanshen/index.en.html) | 动作 RPG<br>Action RPG | 移植中（预览版）<br>Preview, port in progress | 简体中文<br>Simplified Chinese |
 | [时空英雄之穿越侠女传](https://xianliflc.github.io/java_port_games/chuanyue/)<br>[Heroes of Time and Space: The Time-Traveling Swordswoman](https://xianliflc.github.io/java_port_games/chuanyue/index.en.html) | 横版动作<br>Side-scrolling action | 移植中（预览版）<br>Preview, port in progress | 简体中文<br>Simplified Chinese |
 | [盗梦封神](https://xianliflc.github.io/java_port_games/daomeng/)<br>[Dream Thief: Investiture of the Gods](https://xianliflc.github.io/java_port_games/daomeng/index.en.html) | 回合制 RPG<br>Turn-based RPG | 起步阶段<br>Early work | 简体中文<br>Simplified Chinese |
+| [弑血洗剑](https://xianliflc.github.io/java_port_games/xijian/)<br>[Blood-Washed Sword](https://xianliflc.github.io/java_port_games/xijian/index.en.html) | 回合制 RPG<br>Turn-based RPG | 起步阶段<br>Early work | 简体中文<br>Simplified Chinese |
 
 ## 收录 / Listed in
 

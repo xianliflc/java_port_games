@@ -29,7 +29,7 @@ This is the content of the original game. You cannot play it in the port yet.
 
 ## State of the port
 
-The port shows the start prompt, the loading screen, the title screen and the first map of a new game. The code for movement, dialogue and quests is not complete. The picture on this page is the title screen of the original. The port can show the same screen.
+The port shows the start prompt, the loading screen, the title screen and the first map of a new game. Part of the code exists for movement, talking to characters, one quest and turn-based battles. The original has 38 maps. Only 2 are verified so far. The picture on this page is the title screen of the original. The port can show the same screen.
 
 ## Platforms
 
