@@ -440,7 +440,8 @@ article .table { --bs-table-bg: transparent; }
   .card-progress .progress { min-width: 1rem; }
 }
 
-p.card-progress { white-space: normal; }
+/* The download line is running text: flex would set the arrow apart from the list of systems. */
+p.card-progress { display: block; white-space: normal; font-size: 0.8rem; }
 .recent a > span { white-space: nowrap; }
 
 .early-note { border-left: 3px solid var(--accent); padding: 0.25rem 0 0.25rem 0.75rem; }

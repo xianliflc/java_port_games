@@ -1235,7 +1235,13 @@ def build(preview: bool) -> None:
             card_cover = f'<img src="{slug}/{pictured}{shots[0]}" alt=""{lazy}>' if shots else drawn
             # A finished port has no progress bar; the download note takes that line.
             if offered and not preview and not card_progress:
-                card_progress = f'<p class="card-progress small text-body-secondary mb-2">&#8595; {words["card_download"]}</p>'
+                # A card of a four-column page is narrow: short names keep the list on one line. "Linux x64"
+                # and "Linux ARM64" are one system to a reader of a card.
+                short = {"Windows": "Win", "macOS": "Mac"}
+                names = (PLATFORMS[key].split()[0] for _, key, _ in sorted(offered))
+                systems = " · ".join(dict.fromkeys(short.get(system, system) for system in names))
+                card_progress = (f'<p class="card-progress small text-body-secondary mb-2">&#8595; '
+                                 f'<span class="visually-hidden">{words["card_download"]}: </span>{systems}</p>')
             # "done" sorts by progress: a finished port first, a port without a release last.
             sort_done = 101 if game["status"] == "done" else -1 if early else 100 * done / total
             plays = counter(code, f"play-{slug}", " · " + words["count_plays"], "plays") if has_play else ""
