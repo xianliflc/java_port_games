@@ -328,7 +328,7 @@ def tags(keys: dict, config: dict, strings: dict, lang: str, href: str | None) -
     """The category tags of one game: links to the filtered list, or plain tags for a card."""
     out = []
     for group, values in keys.items():
-        if group in ("language", "status"):
+        if group in ("language", "status", "platform"):
             continue
         extra = " tag-port" if group == "port" else ""
         for key in values:
@@ -561,12 +561,21 @@ RSS_ICON = ('<svg class="rss" width="{size}" height="{size}" viewBox="0 0 16 16"
             '<path d="M1 1v2.2A11.8 11.8 0 0 1 12.8 15H15A14 14 0 0 0 1 1z"/></svg>')
 
 
-def release_list(updates: list[tuple]) -> str:
+def release_list(updates: list[tuple], words: dict) -> str:
     """The releases of the updates page, newest first. "updates" is the same list as the feed's."""
+    def changes(items: list[str]) -> str:
+        return '<ul class="small mb-0">' + "".join(f"<li>{html.escape(item)}</li>" for item in items) + "</ul>"
+
+    def more(items: list[str]) -> str:
+        if not items:
+            return ""
+        summary = words["latest_more"].replace("{count}", str(len(items)))
+        return f'<details class="latest-more small"><summary>{summary}</summary>{changes(items)}</details>'
+
     return "\n".join(
         f'<li><h2 class="h6 mb-0"><a href="{html.escape(link)}">{html.escape(title)}</a></h2>\n'
         f'<p class="small text-body-secondary mb-1"><time datetime="{date}">{date}</time></p>\n'
-        '<ul class="small mb-0">' + "".join(f"<li>{html.escape(item)}</li>" for item in items) + "</ul></li>"
+        f'{changes(items[:4])}{more(items[4:])}</li>'
         for date, title, link, items in sorted(updates, key=lambda update: update[0], reverse=True))
 
 
@@ -1362,7 +1371,7 @@ def build(preview: bool) -> None:
                 "address_label": words["feed_address"], "address": html.escape(site_url + feed_file),
                 "copy_label": words["feed_copy"], "copied": words["feed_copied"],
                 "feed_file": feed_file, "open_label": words["feed_open"],
-                "releases": release_list(updates[lang]),
+                "releases": release_list(updates[lang], words),
             })
             write_page(out, strings, lang, preview, root="", folder="", base="updates", site_url=site_url,
                        repo_url=repo_url, title=f'{words["updates_heading"]} | {words["site_name"]}',
