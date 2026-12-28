@@ -161,13 +161,13 @@ html:not(.js) .theme-menu { display: none; }
 .hero .intro p { margin-bottom: 0.5rem; }
 
 /* Search, filter and sort. One row where there is room, so that the cards start higher. */
-.finder-grid { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; column-gap: 0.5rem; align-items: center;
+.finder-grid { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; column-gap: 0.5rem; align-items: center;
   grid-template-areas: "search search filter" "filters filters filters" "result sort sort" "none none none"; }
 .finder-search { grid-area: search; }
 .filter-toggle { grid-area: filter; }
 .filters { grid-area: filters; }
 .result { grid-area: result; margin-top: 0.5rem; white-space: nowrap; }
-.sort { grid-area: sort; justify-self: end; min-width: 0; margin-top: 0.5rem; }
+.sort { grid-area: sort; justify-self: end; min-width: 0; max-width: 100%; margin-top: 0.5rem; }
 .sort select { min-width: 0; max-width: 10rem; }
 .no-result { grid-area: none; }
 @media (min-width: 768px) {
@@ -505,6 +505,17 @@ p.card-progress { display: block; white-space: normal; font-size: 0.8rem; }
 /* A mouse cannot swipe the line. A wide screen shows the newest whole links that fit: the rest wraps out of sight. */
 @media (min-width: 992px) { .recent { flex-wrap: wrap; row-gap: 1rem; height: 1.5em; overflow: hidden; } }
 .latest ul { padding-left: 1.2rem; }
+
+/* The updates page: a line of dates on the left, one release after the other. */
+.rss { vertical-align: -0.125em; }
+html:not(.js) .subscribe button { display: none; }
+body.updates main > * { max-width: 48rem; width: 100%; margin-inline: auto; }
+.subscribe { background: var(--panel); border: 1px solid var(--bs-border-color); }
+@media (pointer: coarse) { .releases h2 a { display: inline-block; padding-block: 0.6rem; } }
+.releases > li { border-left: 2px solid var(--bs-border-color); padding: 0 0 1.25rem 1rem; position: relative; }
+.releases > li::before { content: ""; position: absolute; left: -0.375rem; top: 0.4rem; width: 0.625rem; height: 0.625rem;
+  border-radius: 50%; background: var(--accent); }
+.releases ul { padding-left: 1.1rem; }
 .latest-more summary { cursor: pointer; margin-bottom: 0.25rem; }
 
 /* The page over a browser game. */

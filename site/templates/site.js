@@ -441,6 +441,23 @@
   phone.addEventListener("change", update);
 })();
 
+// Copy buttons. A browser without a clipboard gets no button: the text beside it can be selected.
+(function () {
+  Array.prototype.forEach.call(document.querySelectorAll("button[data-copy]"), function (button) {
+    if (!navigator.clipboard) {
+      button.hidden = true;
+      return;
+    }
+    var label = button.textContent;
+    button.addEventListener("click", function () {
+      navigator.clipboard.writeText(button.getAttribute("data-copy")).then(function () {
+        button.textContent = button.getAttribute("data-done");
+        setTimeout(function () { button.textContent = label; }, 2000);
+      }).catch(function () {});
+    });
+  });
+})();
+
 // Visits and plays from the counter. A blocked or failed request leaves the number hidden.
 (function () {
   if (!window.fetch) return;

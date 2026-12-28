@@ -555,6 +555,20 @@ def feed(updates: list[tuple], words: dict, address: str, home: str) -> str:
             + "\n".join(entries) + "\n</feed>\n")
 
 
+RSS_ICON = ('<svg class="rss" width="{size}" height="{size}" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">'
+            '<circle cx="3" cy="13" r="2"/><path d="M1 6.5v2.2A6.3 6.3 0 0 1 7.3 15h2.2A8.5 8.5 0 0 0 1 6.5z"/>'
+            '<path d="M1 1v2.2A11.8 11.8 0 0 1 12.8 15H15A14 14 0 0 0 1 1z"/></svg>')
+
+
+def release_list(updates: list[tuple]) -> str:
+    """The releases of the updates page, newest first. "updates" is the same list as the feed's."""
+    return "\n".join(
+        f'<li><h2 class="h6 mb-0"><a href="{html.escape(link)}">{html.escape(title)}</a></h2>\n'
+        f'<p class="small text-body-secondary mb-1"><time datetime="{date}">{date}</time></p>\n'
+        '<ul class="small mb-0">' + "".join(f"<li>{html.escape(item)}</li>" for item in items) + "</ul></li>"
+        for date, title, link, items in sorted(updates, key=lambda update: update[0], reverse=True))
+
+
 def game_data(values: dict) -> str:
     """The description of a game for search engines (schema.org)."""
     data = {"@context": "https://schema.org", "@type": "VideoGame", "applicationCategory": "Game",
@@ -932,6 +946,9 @@ def page(strings: dict, lang: str, preview: bool, *, entry: bool, root: str, fol
         "repo_label": words["repo_label"], "report_label": words["report_label"],
         "counter_script": counter_script(code),
         "visits": counter(code, "TOTAL", words["count_visits"], "visits"),
+        "updates_link": (f'<a class="nav-link" href="{root}updates{words["page_suffix"]}.html" '
+                         f'aria-label="{words["updates_button"]}" title="{words["updates_button"]}">'
+                         f'{RSS_ICON.format(size=18)}</a>\n') if site_url else "",
         # The feed holds full addresses, so it exists only where the site has one.
         "feed_head": (f'<link rel="alternate" type="application/atom+xml" title="{html.escape(words["feed_title"])}" '
                       f'href="{root}feed{words["page_suffix"]}.xml">\n') if site_url else "",
@@ -1022,7 +1039,7 @@ def build(preview: bool) -> None:
     repo_url = f'https://github.com/{registry["site"]["repo"]}'
     code = "" if preview else counter_code(registry)
     counts = download_counts(registry["site"]["repo"])
-    pages =[("", "index"), ("", "donate")]
+    pages = [("", "index"), ("", "donate")] + ([("", "updates")] if site_url else [])
     for game in registry["games"]:
         slug = game["slug"]
         release = latest_release(game)
@@ -1205,6 +1222,9 @@ def build(preview: bool) -> None:
                                       "gamePlatform": platforms})
                 for r in game["releases"]:
                     items = [] if r.get("withdrawn") else changelog_items(manual, r["version"], words)
+                    # A subscriber learns of a release from the feed only.
+                    if not items and r["version"] == version:
+                        stop(f"{slug}: the feed needs a changelog list for {version} in README{suffix}.md")
                     if items:
                         updates[lang].append((r["date"], f"{name} {r['version']}",
                                               f"{page_url}?release={r['version']}#latest", items))
@@ -1269,7 +1289,8 @@ def build(preview: bool) -> None:
         active = ""
         if recent[lang]:
             latest_date = max(date for date, _ in recent[lang])
-            follow = (f' <a class="text-nowrap" href="feed{page_suffix}.xml">{words["feed_label"]}</a>'
+            follow = (f' <a class="follow btn btn-sm btn-outline-secondary rounded-pill text-nowrap ms-1" '
+                      f'href="updates{page_suffix}.html">{RSS_ICON.format(size=13)} {words["updates_button"]}</a>'
                       if site_url else "")
             active = (f'<p class="active-note small mt-2 mb-0"><span class="live" aria-hidden="true"></span> '
                       f'{words["active_note"].replace("{date}", latest_date)}{follow}</p>')
@@ -1288,6 +1309,19 @@ def build(preview: bool) -> None:
         write_page(out, strings, lang, preview, root="", folder="", base="index", site_url=site_url,
                    repo_url=repo_url, title=words["home_title"], description=words["home_description"], page_class="home",
                    content=content, code=code)
+        if site_url:
+            feed_file = f"feed{page_suffix}.xml"
+            content = fill("updates.html", {
+                "heading": words["updates_heading"], "intro": words["updates_intro"],
+                "back_href": f"index{page_suffix}.html", "back_label": words["back_label"],
+                "address_label": words["feed_address"], "address": html.escape(site_url + feed_file),
+                "copy_label": words["feed_copy"], "copied": words["feed_copied"],
+                "feed_file": feed_file, "open_label": words["feed_open"],
+                "releases": release_list(updates[lang]),
+            })
+            write_page(out, strings, lang, preview, root="", folder="", base="updates", site_url=site_url,
+                       repo_url=repo_url, title=f'{words["updates_heading"]} | {words["site_name"]}',
+                       description=words["updates_intro"], page_class="updates", content=content, code=code)
         channels = registry.get("donate", [])
         ways = donation(channels, words, lang, out)
         question, without_counter, with_counter = words["donate_faq_stats"]

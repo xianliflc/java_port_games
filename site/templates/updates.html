@@ -1,0 +1,16 @@
+<section class="masthead py-3">
+<a class="btn btn-sm btn-outline-secondary rounded-pill" href="{{back_href}}">&#8592; {{back_label}}</a>
+<h1 class="h2 fw-bold mt-2 mb-1">{{heading}}</h1>
+<p class="text-body-secondary mb-0">{{intro}}</p>
+</section>
+<div class="subscribe rounded-4 p-3 mb-4">
+<p class="small fw-semibold mb-1">{{address_label}}</p>
+<p class="feed-address small text-break user-select-all mb-2">{{address}}</p>
+<p class="d-flex flex-wrap gap-2 mb-0">
+<button type="button" class="btn btn-sm btn-primary rounded-pill" data-copy="{{address}}" data-done="{{copied}}">{{copy_label}}</button>
+<a class="btn btn-sm btn-outline-secondary rounded-pill" href="{{feed_file}}">{{open_label}}</a>
+</p>
+</div>
+<ol class="releases list-unstyled mb-0">
+{{releases}}
+</ol>
