@@ -6,7 +6,7 @@ This is an unofficial port. It has no connection with the original developer or 
 
 The original title is 初唐风云录. The English title is the one that the game shows in its English interface.
 
-Version: 0.20.71
+Version: 0.20.72
 
 ## Screenshots
 
@@ -25,7 +25,7 @@ Version: 0.20.71
 | Game menu (on a map) | Esc, X, Backspace | B | Back |
 | Pause menu (on a map) | Enter, Space, Z | A, Start | OK |
 | Speed up | Tab | Right shoulder button | » |
-| Port settings | F10 | — | ≡ |
+| Port settings | F10 | — | — |
 | Quick save, quick load | F5, F9 | — | — |
 | Save list | F6 | — | — |
 | Picture mode, smooth movement, full screen | F1, F2, F11 | — | — |
@@ -35,6 +35,14 @@ Version: 0.20.71
 You can change the keyboard keys and gamepad buttons in the settings. The gamepad and touch controls are not tested on real hardware.
 
 You can also open the settings without F10. Select Settings in the title menu, or in the pause menu.
+
+You can play the whole game with the mouse only:
+
+- Walk: hold the left button to walk toward the pointer. The hero stops when the pointer is on the hero.
+- Speak, or open the pause menu: click a character, right-click, or click the lower left corner.
+- Open the game menu: click the lower right corner.
+- Menus: click a row to move the cursor, then click it again to confirm. Right-click goes back. The wheel moves the cursor.
+- In battle, if free revival is available, click a fallen companion to revive them.
 
 On the first start, the game follows the system language. A Chinese system shows Chinese, and all other systems show English. A language that you select in the settings has priority.
 
@@ -49,12 +57,12 @@ Get the packages from the top of the game web page, or from the GitHub release p
 - Play in the browser. You do not install anything. The browser must support WebGL2. Sound starts after your first click.
 - Saves stay in this browser only. If you clear the browser data, you lose them. Another browser or device does not have them.
 - To back up a save, select Export save file on the load page. To put it back, select Import save file.
-- `chutang-0.20.71-web.zip` has the files of the web version. Put them on a static web server.
+- `chutang-0.20.72-web.zip` has the files of the web version. Put them on a static web server.
 - It was checked only in Chrome on a computer. It is not tested on a real phone, in Safari, or in Firefox.
 
 ### Windows
 
-1. Download `chutang-0.20.71-windows.zip` and unzip it.
+1. Download `chutang-0.20.72-windows.zip` and unzip it.
 2. Start `chutang.exe`.
 3. The program is not signed. If SmartScreen stops it, click More info, then Run anyway.
 
@@ -62,7 +70,7 @@ This version was never run on Windows.
 
 ### macOS
 
-1. Download `chutang-0.20.71-macos.zip` and unzip it.
+1. Download `chutang-0.20.72-macos.zip` and unzip it.
 2. Open the app.
 3. The app is not signed or notarized. If macOS blocks it, open System Settings, then Privacy & Security, then Open Anyway.
 
@@ -72,30 +80,40 @@ It works on Intel (macOS 10.13 or later) and Apple chips (macOS 11 or later). It
 
 Select the package for your processor.
 
-1. For x64 (Intel, AMD), download `chutang-0.20.71-linux.zip`. For ARM64, download `chutang-0.20.71-linux_arm64.zip`.
+1. For x64 (Intel, AMD), download `chutang-0.20.72-linux.zip`. For ARM64, download `chutang-0.20.72-linux_arm64.zip`.
 2. Unzip it.
 3. Run `./chutang.x86_64`. For ARM64, run `./chutang.arm64`.
 4. The program is not signed. If it does not start, use `chmod +x` to make the file executable.
 
-Both versions started without a screen in a Linux container when the packages were made. No person played them on a Linux desktop. The ARM64 version was never run on a real ARM device.
+No person played this version on a Linux desktop. The ARM64 version was never run on a real ARM device.
 
 ### Android
 
-1. Download `chutang-0.20.71-android.apk`.
+1. Download `chutang-0.20.72-android.apk`.
 2. Allow apps from unknown sources when the system asks.
 3. Install it.
 
 It needs Android 7.0 or later. A debug key signs the package. If a later version has a new key, you must uninstall the old one first. That deletes your saves, so export them first.
 
-On an Android emulator, only the settings page, the start language, and More Games were tested. This version is not tested on a real device.
+This version passed the automated tests on an Android emulator. It is not tested on a real device.
 
 ## Known problems
 
 - In the web version, Import Original Save cannot select a file on your computer. The window is larger than the screen. Press "Cancel" to close it.
 - In the web version, the picture stops after you select Quit Game. Reload the page to start again.
-- The full phone emulator tests were not run for this version.
 
 ## Changelog
+
+### 0.20.72 (2026-12-27)
+
+- You can play the whole game with the mouse only. You can click the "✓" and "✕" marks on menu pages. Right-click goes back on port pages.
+- There is one settings entry: the settings item of the original menu opens the port settings. The screen corner has no settings button now.
+- The settings page has categories.
+- A new game shows how to move. The key list in Help has one key on each line.
+- Key names on screen follow the input device that you use.
+- Fixed black bars in an 800×500 window, buttons over the picture on screens with a notch, and missing characters on the content pack page.
+- A second model reviewed the English text. No native speaker checked it.
+- Saves are compatible: not confirmed
 
 ### 0.20.71 (2026-12-26)
 

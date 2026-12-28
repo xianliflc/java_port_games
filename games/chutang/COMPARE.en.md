@@ -13,15 +13,15 @@ This is an unofficial port, with no connection to the original developer or publ
 | Art | Low-resolution pixel art | In high definition, an algorithm makes characters, portraits, and maps 4× larger. Text is sharper | Better |
 | Smoothness | Movement in fixed steps | The hero and the camera move more smoothly | Better |
 | Sound | MIDI music, no sound effects | The same tunes with a choice of sound sets. New sound effects and separate volumes | Better |
-| Controls | Phone keys | Keyboard, gamepad, and touch. You can change the keys and tap to walk. You can move the touch buttons and click the title menu | New |
+| Controls | Phone keys | Keyboard, gamepad, and touch. You can also play the whole game with the mouse only. You can change the keys and move the touch buttons | New |
 | Saves | 3 slots | Also autosave, small pictures, quick save, export, and import | Better |
-| Language | Simplified Chinese | Simplified Chinese and English. The first start follows the system language. AI translated the English, and no person proofread it. Signs and flags in the scenes stay in Chinese | New |
+| Language | Simplified Chinese | Simplified Chinese and English. The first start follows the system language. AI translated and reviewed the English, and no native speaker checked it. Signs and flags in the scenes stay in Chinese | New |
 | Speed and display settings | No speed-up | Up to 4× speed. Text size and contrast settings | New |
 | Payment and ads | Paid items by SMS, a trial limit, advertisement pages at start | Paid content is free. The trial limit, the advertisement pages, and the advertisement link are removed. The title menu entry More Games now opens the web page of the porting project | Removed |
 | Difficulty | Revival and instant victory cost money | The base numbers do not change. You can select revival, instant victory, level-ups, gold, and a higher level limit without payment | Changed |
 | Original bugs | Several bugs | Fixed, see the list below | Fixed |
 | New content | None | 12 content packs, all off by default | New |
-| Story | Full story | Full story with no paid part. Version 0.20.71 has no record of a full playthrough | Same |
+| Story | Full story | Full story with no paid part. Version 0.20.72 has no record of a full playthrough | Same |
 
 ## Added content
 
@@ -45,7 +45,7 @@ This version has 12 content packs. All packs are off by default.
 To turn on a content pack:
 
 1. Press F10. You can also select Settings in the title menu or in the pause menu.
-2. Turn on the pack.
+2. Open the content pack category and turn on the pack.
 3. Start a new game.
 
 Before you use content packs:

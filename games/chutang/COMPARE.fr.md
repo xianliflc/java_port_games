@@ -13,15 +13,15 @@ Ceci est un portage non officiel, sans lien avec le développeur ou l'éditeur d
 | Graphismes | Pixel art en basse résolution | En haute définition, un algorithme agrandit 4 fois personnages, portraits et cartes. Le texte est plus net | Amélioré |
 | Fluidité | Mouvement par pas fixes | Le héros et la caméra se déplacent avec plus de fluidité | Amélioré |
 | Son | Musique MIDI, sans effets sonores | Les mêmes airs avec un choix de sonorités. Nouveaux effets et volumes séparés | Amélioré |
-| Commandes | Touches du téléphone | Clavier, manette et tactile. Touches modifiables et marche par pression. Boutons tactiles déplaçables, menu titre cliquable | Nouveau |
+| Commandes | Touches du téléphone | Clavier, manette et tactile. Tout le jeu se joue aussi à la souris seule. Touches modifiables, boutons tactiles déplaçables | Nouveau |
 | Sauvegardes | 3 emplacements | En plus : sauvegarde automatique, vignettes, sauvegarde rapide, export et import | Amélioré |
-| Langue | Chinois simplifié | Chinois simplifié et anglais. Le premier démarrage suit la langue du système. L'anglais est traduit par IA, sans relecture humaine. Les panneaux et drapeaux des décors restent en chinois | Nouveau |
+| Langue | Chinois simplifié | Chinois simplifié et anglais. Le premier démarrage suit la langue du système. L'anglais est traduit et relu par IA, sans vérification par un locuteur natif. Les panneaux et drapeaux des décors restent en chinois | Nouveau |
 | Vitesse et affichage | Pas d'accélération | Vitesse jusqu'à 4×. Réglages de taille du texte et de contraste | Nouveau |
 | Paiement et publicité | Achats par SMS, limite d'essai, pages de publicité au démarrage | Le contenu payant est gratuit. La limite d'essai, les pages et le lien de publicité sont retirés. L'entrée More Games du menu titre ouvre maintenant la page web du projet de portage | Retiré |
 | Difficulté | La résurrection et la victoire instantanée étaient payantes | Les valeurs de base ne changent pas. Résurrection, victoire instantanée, montée de niveau, or et niveau maximal plus élevé sont au choix, sans paiement | Modifié |
 | Bogues d'origine | Plusieurs bogues | Corrigés, voir la liste ci-dessous | Corrigé |
 | Nouveau contenu | Aucun | 12 packs de contenu, désactivés par défaut | Nouveau |
-| Histoire | Histoire complète | Histoire complète sans partie payante. La version 0.20.71 n'a pas de partie complète enregistrée | Identique |
+| Histoire | Histoire complète | Histoire complète sans partie payante. La version 0.20.72 n'a pas de partie complète enregistrée | Identique |
 
 ## Contenu ajouté
 
@@ -45,7 +45,7 @@ Cette version a 12 packs de contenu. Tous sont désactivés par défaut.
 Pour activer un pack :
 
 1. Appuyez sur F10. Vous pouvez aussi choisir Settings (réglages) dans le menu titre ou dans le menu pause.
-2. Activez le pack.
+2. Ouvrez la catégorie des packs de contenu et activez le pack.
 3. Commencez une nouvelle partie.
 
 Avant d'utiliser les packs :

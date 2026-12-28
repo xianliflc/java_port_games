@@ -6,7 +6,7 @@ Ceci est un portage non officiel. Il n'a aucun lien avec le développeur ou l'é
 
 Le titre original est 初唐风云录. Le titre français est une traduction.
 
-Version : 0.20.71
+Version : 0.20.72
 
 ## Captures d'écran
 
@@ -25,7 +25,7 @@ Version : 0.20.71
 | Menu du jeu (sur une carte) | Échap, X, Retour arrière | B | Back |
 | Menu pause (sur une carte) | Entrée, Espace, Z | A, Start | OK |
 | Accélérer | Tab | Gâchette haute droite | » |
-| Réglages du portage | F10 | — | ≡ |
+| Réglages du portage | F10 | — | — |
 | Sauvegarde rapide, chargement rapide | F5, F9 | — | — |
 | Liste des sauvegardes | F6 | — | — |
 | Mode d'image, mouvement fluide, plein écran | F1, F2, F11 | — | — |
@@ -35,6 +35,14 @@ Version : 0.20.71
 Vous pouvez changer les touches et les boutons de manette dans les réglages. La manette et le tactile ne sont pas testés sur du matériel réel.
 
 Vous pouvez aussi ouvrir les réglages sans F10. Choisissez Settings dans le menu titre ou dans le menu pause.
+
+Vous pouvez jouer tout le jeu avec la souris seule :
+
+- Marcher : maintenez le bouton gauche pour aller vers le pointeur. Le héros s'arrête quand le pointeur est sur lui.
+- Parler ou ouvrir le menu pause : cliquez sur un personnage, faites un clic droit ou cliquez en bas à gauche.
+- Ouvrir le menu du jeu : cliquez en bas à droite.
+- Menus : cliquez sur une ligne pour y placer le curseur, puis cliquez encore pour valider. Le clic droit revient en arrière. La molette déplace le curseur.
+- En combat, si la résurrection gratuite est disponible, cliquez sur un compagnon tombé pour le relever.
 
 Au premier démarrage, le jeu suit la langue du système : chinois sur un système en chinois, anglais sur les autres. Il n'est pas traduit en français. La langue choisie dans les réglages est prioritaire.
 
@@ -49,12 +57,12 @@ Téléchargez les paquets en haut de la page web du jeu, ou sur la page de la ve
 - Jouez dans le navigateur, sans installation. Le navigateur doit prendre en charge WebGL2. Le son démarre après votre premier clic.
 - Les sauvegardes restent dans ce navigateur seulement. Si vous effacez les données du navigateur, vous les perdez. Un autre navigateur ou appareil ne les a pas.
 - Pour copier une sauvegarde, choisissez Export save file sur la page de chargement. Pour la remettre, choisissez Import save file.
-- `chutang-0.20.71-web.zip` contient les fichiers de la version web. Placez-les sur un serveur web statique.
+- `chutang-0.20.72-web.zip` contient les fichiers de la version web. Placez-les sur un serveur web statique.
 - Elle a été vérifiée seulement dans Chrome sur un ordinateur. Elle n'est pas testée sur un vrai téléphone, ni dans Safari ou Firefox.
 
 ### Windows
 
-1. Téléchargez `chutang-0.20.71-windows.zip` et décompressez-le.
+1. Téléchargez `chutang-0.20.72-windows.zip` et décompressez-le.
 2. Lancez `chutang.exe`.
 3. Le programme n'est pas signé. Si SmartScreen le bloque, cliquez sur « Informations complémentaires », puis « Exécuter quand même ».
 
@@ -62,7 +70,7 @@ Cette version n'a jamais été lancée sous Windows.
 
 ### macOS
 
-1. Téléchargez `chutang-0.20.71-macos.zip` et décompressez-le.
+1. Téléchargez `chutang-0.20.72-macos.zip` et décompressez-le.
 2. Ouvrez l'application.
 3. L'application n'est ni signée ni notariée. Si macOS la bloque, ouvrez Réglages Système, puis Confidentialité et sécurité, puis « Ouvrir quand même ».
 
@@ -72,30 +80,40 @@ Elle fonctionne sur Intel (macOS 10.13 ou plus) et sur puces Apple (macOS 11 ou 
 
 Choisissez le paquet selon votre processeur.
 
-1. Pour x64 (Intel, AMD), téléchargez `chutang-0.20.71-linux.zip`. Pour ARM64, téléchargez `chutang-0.20.71-linux_arm64.zip`.
+1. Pour x64 (Intel, AMD), téléchargez `chutang-0.20.72-linux.zip`. Pour ARM64, téléchargez `chutang-0.20.72-linux_arm64.zip`.
 2. Décompressez-le.
 3. Lancez `./chutang.x86_64`. Pour ARM64, lancez `./chutang.arm64`.
 4. Le programme n'est pas signé. S'il ne démarre pas, rendez le fichier exécutable avec `chmod +x`.
 
-Les deux versions ont démarré sans écran dans un conteneur Linux lors de la création des paquets. Personne n'y a joué sur un bureau Linux. La version ARM64 n'a jamais été lancée sur un vrai appareil ARM.
+Personne n'a joué à cette version sur un bureau Linux. La version ARM64 n'a jamais été lancée sur un vrai appareil ARM.
 
 ### Android
 
-1. Téléchargez `chutang-0.20.71-android.apk`.
+1. Téléchargez `chutang-0.20.72-android.apk`.
 2. Autorisez les sources inconnues quand le système le demande.
 3. Installez l'application.
 
 Il faut Android 7.0 ou plus. Une clé de débogage signe le paquet. Si une version future a une autre clé, désinstallez d'abord l'ancienne. Cela efface vos sauvegardes : exportez-les avant.
 
-Sur un émulateur Android, seuls la page des réglages, la langue de démarrage et More Games ont été testés. Cette version n'est pas testée sur un vrai appareil.
+Cette version a réussi les tests automatiques sur un émulateur Android. Elle n'est pas testée sur un vrai appareil.
 
 ## Problèmes connus
 
 - Dans la version web, Import Original Save ne peut pas choisir un fichier sur votre ordinateur. La fenêtre dépasse l'écran. Appuyez sur « Cancel » pour la fermer.
 - Dans la version web, l'image se fige après le choix de Quit Game (quitter). Rechargez la page pour recommencer.
-- Les tests complets sur émulateur de téléphone n'ont pas été lancés pour cette version.
 
 ## Historique des versions
+
+### 0.20.72 (2026-12-27)
+
+- Vous pouvez jouer tout le jeu avec la souris seule. Les marques « ✓ » et « ✕ » des menus sont cliquables. Le clic droit revient en arrière sur les pages du portage.
+- Il y a une seule entrée de réglages : celle du menu d'origine ouvre les réglages du portage. Le coin de l'écran n'a plus de bouton de réglages.
+- La page des réglages est classée par catégories.
+- Une nouvelle partie explique comment se déplacer. La liste des touches de l'aide a une touche par ligne.
+- Les noms de touches à l'écran suivent le périphérique utilisé.
+- Corrections : bandes noires dans une fenêtre de 800×500, boutons sur l'image des écrans à encoche, caractères manquants sur la page des packs de contenu.
+- Un second modèle a relu le texte anglais. Aucun locuteur natif ne l'a vérifié.
+- Compatibilité des sauvegardes : non confirmée
 
 ### 0.20.71 (2026-12-26)
 

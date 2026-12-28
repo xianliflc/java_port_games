@@ -11,8 +11,8 @@ Le titre original est 初唐风云录. Le titre français est une traduction.
 | Genre | RPG au tour par tour |
 | Original | Jeu Java pour téléphone, écran 240×320, publié par 家天下 (Jiatianxia) |
 | Langue du jeu | Chinois simplifié, anglais |
-| Version décrite | 0.20.71 |
-| État d'avancement | Le portage est terminé. Des tests automatiques ont joué de l'écran titre à la fin, mais avec une version plus ancienne et des valeurs d'équipe augmentées. La version 0.20.71 n'a pas de partie complète enregistrée. Aucun test sur un appareil réel n'est consigné. |
+| Version décrite | 0.20.72 |
+| État d'avancement | Le portage est terminé. Des tests automatiques ont joué de l'écran titre à la fin, mais avec une version plus ancienne et des valeurs d'équipe augmentées. La version 0.20.72 n'a pas de partie complète enregistrée. Aucun test sur un appareil réel n'est consigné. |
 
 ## À propos du jeu
 
