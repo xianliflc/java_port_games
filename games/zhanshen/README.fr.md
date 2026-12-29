@@ -6,14 +6,14 @@ Ceci est un portage non officiel. Il n'a aucun lien avec le développeur ou l'é
 
 Le titre et les noms français sont des traductions. Le texte du jeu est uniquement en chinois.
 
-Version : 0.2.1
+Version : 0.3.0
 
 État du portage : aperçu, portage en cours.
 
 ## Jouer dans le navigateur
 
 - Ce site ne propose pour l'instant que la version navigateur. Il proposera des paquets quand le portage sera terminé.
-- Ordinateur : jouez au clavier.
+- Ordinateur : jouez au clavier ou à la souris.
 - Téléphone et tablette : jouez avec les boutons sous l'image et sur les côtés. Toucher un texte dans l'image n'a aucun effet.
 - La version navigateur n'a été essayée que dans Chrome sur ordinateur. Le téléphone était simulé. Aucun essai sur un vrai téléphone ni dans Safari.
 
@@ -33,7 +33,7 @@ Version : 0.2.1
 | Objet rapide 9 | 9 | Clic du stick droit | « 9 » |
 | Objet rapide # | E, # | Back / Select | « # » |
 | Vitesse (1× à 4×) | Tab | Gâchette droite | Bouton d'avance rapide |
-| Réglages du portage | F10 | Gâchette gauche | Icône en haut à droite |
+| Réglages du portage | F10 | Gâchette gauche | « 游戏设置 » dans le menu |
 | Réglage des touches | F2 | Depuis les réglages | Depuis les réglages |
 | Liste des sauvegardes | F6 | Depuis les réglages | Depuis les réglages |
 | Sauvegarde rapide | F5 | Aucune | Aucune |
@@ -45,10 +45,11 @@ Version : 0.2.1
 - Sur les écrans de logo, d'histoire et de pause, une touche quelconque fait continuer.
 - « 更多游戏 » (autres jeux), au menu titre, affiche l'adresse du site de ce projet de portage. Validez pour l'ouvrir.
 - Vous pouvez changer les touches, les boutons et les deux gâchettes sur la page de réglage des touches. Le tableau donne les valeurs par défaut.
+- Souris : maintenez le bouton gauche pour marcher vers le pointeur. Un clic droit, ou un clic sur le héros, attaque et parle. Dans un menu, un premier clic déplace le curseur et un second valide. Le clic droit revient en arrière. Cliquez sur la barre du bas pour changer d'arme, utiliser objets et techniques ou ouvrir le menu. À la question sur la musique, le coin en bas à gauche signifie oui et le coin en bas à droite non.
 
 ## Page des réglages du portage
 
-Appuyez sur F10.
+Appuyez sur F10, ou choisissez « 游戏设置 » (réglages du jeu) dans le menu titre ou sur la page système du menu du jeu. La première page liste les catégories : affichage, son, commandes, jeu, sauvegardes, à propos et licences.
 
 | Élément | Contenu |
 |---|---|
@@ -66,6 +67,7 @@ Appuyez sur F10.
 | Affichage | Mise à l'échelle, plein écran, écran large, texte net, textures haute définition |
 | Sauvegardes | Charger et sauvegarder. Importer une sauvegarde d'origine. Exporter et importer le fichier de sauvegarde de ce jeu |
 | Réglage des touches | Clavier et manette |
+| À propos et licences | Version, développeur d'origine et textes des licences |
 
 ## Sauvegardes
 
@@ -85,6 +87,15 @@ Appuyez sur F10.
 - Personne n'a écouté le son.
 
 ## Historique des versions
+
+### 0.3.0 (2026-12-29)
+- Sur ordinateur, la souris suffit pour jouer.
+- Les noms des touches dans les messages suivent le clavier, la manette ou le tactile. La question sur la musique indique la touche à presser.
+- Les réglages sont classés par catégorie, avec une nouvelle page « à propos et licences ».
+- Les réglages s'ouvrent par « 游戏设置 » dans le menu. L'icône dans le coin de l'image a disparu.
+- Nouvelle icône d'application.
+- Corrigé : problèmes de chargement, de glissement à deux doigts et de touches par défaut.
+- Compatibilité des sauvegardes : non confirmée
 
 ### 0.2.1 (2026-12-26)
 - Sur la page de chargement, une sauvegarde peut être exportée dans un fichier puis importée.

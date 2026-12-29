@@ -13,7 +13,7 @@ Este es un port no oficial, sin relación con el desarrollador ni la distribuido
 | Gráficos | Pixel art de baja resolución | Puedes activar texturas de alta definición: un script hace 4× más grandes las imágenes de la interfaz y de los personajes. Desactivado de forma predeterminada | Mejorado |
 | Fluidez | Ritmo fijo, unos 18 fotogramas por segundo | El mismo ritmo | Igual |
 | Sonido | 6 pistas MIDI, sin efectos de sonido | Las mismas 6 pistas con instrumentos generados por ordenador. Silencio y volumen. Sin efectos de sonido | Mejorado |
-| Controles | Teclas del teléfono | Teclado, mando y control táctil. Puedes cambiar las teclas, ajustar los botones táctiles y tocar para caminar | Nuevo |
+| Controles | Teclas del teléfono | Teclado, ratón, mando y control táctil. Puedes cambiar las teclas, ajustar los botones táctiles y tocar para caminar | Nuevo |
 | Partidas guardadas | Un guardado en una estatua de piedra | El guardado en la estatua se mantiene. Además, 3 ranuras manuales, un guardado rápido y un autoguardado opcional. Puedes exportar una partida a un archivo | Mejorado |
 | Idioma | Chino simplificado | Chino simplificado | Igual |
 | Velocidad y ajustes | Sin aceleración | Velocidad de 1× a 4×. Una página de ajustes del port, con alto contraste y ataque automático (desactivado de forma predeterminada) | Nuevo |

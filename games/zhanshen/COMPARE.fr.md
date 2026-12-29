@@ -13,7 +13,7 @@ Ceci est un portage non officiel, sans lien avec le développeur ou l'éditeur d
 | Graphismes | Pixel art en basse résolution | Textures haute définition au choix : un script agrandit 4 fois l'interface et les personnages. Désactivées par défaut | Amélioré |
 | Fluidité | Pas fixes, environ 18 images par seconde | Même cadence | Identique |
 | Son | 6 musiques MIDI, sans effets sonores | Les mêmes 6 musiques avec des instruments synthétisés. Son désactivable, volume réglable. Pas d'effets sonores | Amélioré |
-| Commandes | Touches du téléphone | Clavier, manette et tactile. Touches modifiables, boutons tactiles réglables, déplacement d'un simple appui | Nouveau |
+| Commandes | Touches du téléphone | Clavier, souris, manette et tactile. Touches modifiables, boutons tactiles réglables, déplacement d'un simple appui | Nouveau |
 | Sauvegardes | Une sauvegarde à la statue de pierre | La statue reste. En plus : 3 emplacements manuels, une sauvegarde rapide et une sauvegarde automatique au choix. Une sauvegarde peut être exportée dans un fichier | Amélioré |
 | Langue | Chinois simplifié | Chinois simplifié | Identique |
 | Vitesse et réglages | Pas d'accélération | Vitesse de 1× à 4×. Page de réglages du portage, avec contraste élevé et attaque automatique (désactivés par défaut) | Nouveau |

@@ -6,14 +6,14 @@ Este es un port no oficial. No tiene relación con el desarrollador ni la distri
 
 El título y los nombres en español son traducciones. El texto del juego está solo en chino.
 
-Versión: 0.2.1
+Versión: 0.3.0
 
 Estado del port: versión preliminar, port en curso.
 
 ## Jugar en el navegador
 
 - Este sitio solo ofrece ahora la versión de navegador. Ofrecerá paquetes cuando el port esté completo.
-- Ordenador: juega con el teclado.
+- Ordenador: juega con el teclado o el ratón.
 - Teléfono y tableta: juega con los botones situados debajo y al lado de la imagen. Tocar un texto dentro de la imagen no hace nada.
 - La versión de navegador solo se probó en Chrome en un ordenador. El teléfono fue simulado. No se probó en un teléfono real ni en Safari.
 
@@ -33,7 +33,7 @@ Estado del port: versión preliminar, port en curso.
 | Objeto rápido 9 | 9 | Botón del stick derecho | «9» |
 | Objeto rápido # | E, # | Back / Select | «#» |
 | Velocidad del juego (1× a 4×) | Tab | Gatillo derecho | Botón de avance rápido |
-| Página de ajustes del port | F10 | Gatillo izquierdo | Icono arriba a la derecha |
+| Página de ajustes del port | F10 | Gatillo izquierdo | «游戏设置» en el menú |
 | Ajustes de teclas | F2 | Desde la página de ajustes | Desde la página de ajustes |
 | Lista de partidas | F6 | Desde la página de ajustes | Desde la página de ajustes |
 | Guardado rápido | F5 | Ninguno | Ninguno |
@@ -45,10 +45,11 @@ Estado del port: versión preliminar, port en curso.
 - En las pantallas de logotipo, historia y pausa, pulsa cualquier tecla para continuar.
 - «更多游戏» (más juegos), en el menú de título, muestra la dirección del sitio web de este proyecto de portado. Pulsa confirmar para abrirlo.
 - Puedes cambiar las teclas, los botones del mando y los dos gatillos en la página de ajustes de teclas. La tabla muestra los valores predeterminados.
+- Ratón: mantén el botón izquierdo para caminar hacia el puntero. Un clic derecho, o un clic en el héroe, ataca y habla. En un menú, un clic mueve el cursor y otro confirma. El clic derecho vuelve atrás. Pulsa la barra inferior para cambiar de arma, usar objetos y habilidades o abrir el menú. En la pregunta sobre la música, la esquina inferior izquierda es sí y la derecha es no.
 
 ## Página de ajustes del port
 
-Pulsa F10.
+Pulsa F10, o elige «游戏设置» (ajustes del juego) en el menú de título o en la página de sistema del menú del juego. La primera página muestra los grupos: pantalla, sonido, controles, juego, partidas, y acerca de y licencias.
 
 | Elemento | Contenido |
 |---|---|
@@ -66,6 +67,7 @@ Pulsa F10.
 | Pantalla | Escalado, pantalla completa, vista panorámica, texto nítido, texturas de alta definición |
 | Partidas guardadas | Cargar y guardar. Puedes importar una partida del original. Puedes exportar e importar el archivo de guardado de este juego |
 | Ajustes de teclas | Teclado y mando |
+| Acerca de y licencias | Versión, desarrollador original y textos de las licencias |
 
 ## Partidas guardadas
 
@@ -85,6 +87,15 @@ Pulsa F10.
 - Nadie ha escuchado el sonido.
 
 ## Registro de cambios
+
+### 0.3.0 (2026-12-29)
+- En un ordenador puedes jugar solo con el ratón.
+- Los nombres de las teclas en los mensajes siguen al teclado, al mando o a la pantalla táctil. La pregunta sobre la música indica qué tecla pulsar.
+- Los ajustes se agrupan por categorías, con una página nueva de «acerca de y licencias».
+- Los ajustes se abren desde «游戏设置» en el menú. El icono de la esquina de la imagen ya no está.
+- Nuevo icono de la aplicación.
+- Corregido: problemas al cargar, al arrastrar con dos dedos y con las teclas predeterminadas.
+- Partidas compatibles: sin confirmar
 
 ### 0.2.1 (2026-12-26)
 - En la página de carga, puedes exportar una partida a un archivo e importarla.

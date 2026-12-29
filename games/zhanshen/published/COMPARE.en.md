@@ -13,7 +13,7 @@ This is an unofficial port, with no connection to the original developer or publ
 | Art | Low-resolution pixel art | You can turn on high-definition textures: a script makes interface and character pictures 4× larger. Off by default | Better |
 | Smoothness | Fixed steps, about 18 frames per second | The same steps | Same |
 | Sound | 6 MIDI tracks, no sound effects | The same 6 tracks with computer-made instruments. Mute and volume. No sound effects | Better |
-| Controls | Phone keys | Keyboard, gamepad, and touch. You can change keys, adjust the touch buttons, and tap to walk | New |
+| Controls | Phone keys | Keyboard, mouse, gamepad, and touch. You can change keys, adjust the touch buttons, and tap to walk | New |
 | Saves | One save at a stone statue | The statue save stays. Also 3 manual slots, a quick save, and an optional autosave. You can export a save to a file | Better |
 | Language | Simplified Chinese | Simplified Chinese | Same |
 | Speed and settings | No speed-up | 1× to 4× speed. A settings page of the port, with high contrast and automatic attack (off by default) | New |

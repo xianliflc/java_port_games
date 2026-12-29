@@ -6,14 +6,14 @@ This is an unofficial port. It has no connection with the original developer or 
 
 The English title and names are translations. The text in the game is Chinese only.
 
-Version: 0.2.1
+Version: 0.3.0
 
 Port status: preview, porting in progress.
 
 ## Play in the browser
 
 - This site offers only the browser version now. It offers packages after the port is complete.
-- Computer: play with the keyboard.
+- Computer: play with the keyboard or the mouse.
 - Phone and tablet: play with the buttons below and beside the picture. A tap on text in the picture does nothing.
 - The browser version was tried only in Chrome on a computer. The phone was simulated. It was not tried on a real phone or in Safari.
 
@@ -33,7 +33,7 @@ Port status: preview, porting in progress.
 | Quick item 9 | 9 | Right stick button | "9" |
 | Quick item # | E, # | Back / Select | "#" |
 | Game speed (1× to 4×) | Tab | Right trigger | Fast-forward button |
-| Settings page of the port | F10 | Left trigger | Icon at the top right |
+| Settings page of the port | F10 | Left trigger | "游戏设置" in the menu |
 | Key settings | F2 | From the settings page | From the settings page |
 | Save list | F6 | From the settings page | From the settings page |
 | Quick save | F5 | None | None |
@@ -45,10 +45,11 @@ Port status: preview, porting in progress.
 - On the logo, story, and pause screens, press any key to continue.
 - "更多游戏" (more games) in the title menu shows the address of the web site of this porting project. Press confirm to open it.
 - You can change the keys, the gamepad buttons, and the two triggers on the key settings page. The table shows the defaults.
+- Mouse: hold the left button to walk toward the pointer. Right-click, or click the hero, to attack and talk. In a menu, one click moves the cursor and a second click confirms. Right-click goes back. Click the bottom bar to change weapons, use items and skills, or open the menu. At the music question, the bottom left corner means yes and the bottom right corner means no.
 
 ## Settings page of the port
 
-Press F10.
+Press F10, or select "游戏设置" (game settings) in the title menu or on the system page of the game menu. The first page lists the groups: display, sound, controls, game, saves, and about and licenses.
 
 | Item | Content |
 |---|---|
@@ -66,6 +67,7 @@ Press F10.
 | Display | Scaling, full screen, widescreen, clear text, high-definition textures |
 | Saves | Load and save. You can import a save of the original. You can export and import the save file of this game |
 | Key settings | Keyboard and gamepad |
+| About and licenses | Version, original developer, and license texts |
 
 ## Saves
 
@@ -85,6 +87,15 @@ Press F10.
 - Nobody has listened to the sound.
 
 ## Changelog
+
+### 0.3.0 (2026-12-29)
+- On a computer, you can play with the mouse only.
+- Key names in messages now match the keyboard, gamepad, or touch screen. The music question shows which key to press.
+- The settings are in groups, with a new "about and licenses" page.
+- You open the settings from "游戏设置" in the menu. The icon in the corner of the picture is gone.
+- New application icon.
+- Fixed: problems with loading, two-finger drags, and default keys.
+- Saves are compatible: not confirmed
 
 ### 0.2.1 (2026-12-26)
 - On the load page, you can export a save to a file and import it.
