@@ -6,6 +6,8 @@
 
 **我们正在积极移植游戏，每天都有更新。** We are actively porting games, and we post updates every day.
 
+**移植版游戏会陆续翻译成多种语言，让说不同语言的玩家都能玩到。** We will translate the games into more languages, so that players who speak different languages can play them.
+
 Unofficial ports of old Java (J2ME) phone games, for the devices that you use today. The project does more than port the games: it fixes original bugs, improves graphics and controls, and adds new content.
 
 **[中文](#中文) · [English](#english) · [日本語](README.ja.md) · [Español](README.es.md) · [Русский](README.ru.md)**
@@ -31,6 +33,7 @@ Unofficial ports of old Java (J2ME) phone games, for the devices that you use to
 | **修复 Fix** | 修复原版缺陷 | Bugs of the original games are fixed |
 | **优化 Improve** | 高清画面，键盘和手柄操作，加速 | HD graphics, keyboard and gamepad controls, a speed-up option |
 | **新内容 Add** | 《初唐风云录》有 12 个内容包，《魔界战纪》有 4 个，默认关闭 | *Chronicles of the Early Tang* has 12 content packs and *Netherworld Chronicle* has 4, off by default |
+| **翻译 Translate** | 游戏内文字会陆续翻译成多种语言 | Game text will be translated into more languages |
 
 每个游戏做到哪一步不一样。游戏页的“原版和移植版对比”写明具体内容。<br>Each game is at a different stage. The comparison on each game page gives the details.
 
@@ -53,6 +56,7 @@ Unofficial ports of old Java (J2ME) phone games, for the devices that you use to
 - [quick-rss](https://wangchujiang.com/quick-rss/issue/494.html)：RSS 阅读器的默认订阅源，投稿自动发布。<br>The default feed of an RSS reader. It publishes each submission automatically.
 - [ai-made-games](https://github.com/shyboy/ai-made-games)：AI 制作游戏清单，收录了初唐风云录和魔界战纪。<br>A list of games made with AI. It links Chronicles of the Early Tang and Netherworld Chronicle.
 - [indie-app-directory](https://github.com/ad-o-matic/indie-app-directory)：独立应用和网站目录，收录在项目表中。<br>A directory of indie apps and websites. It lists this project in its table.
+- [awesome-useless-websites](https://github.com/scriptex/awesome-useless-websites)：有趣网站清单。<br>A list of fun websites.
 
 ## 中文
 

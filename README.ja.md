@@ -8,6 +8,8 @@
 
 **ゲームの移植を続けていて、毎日更新しています。**
 
+**移植版のゲームは順次、複数の言語に翻訳します。さまざまな言語を話す人が遊べるようにします。**
+
 **ウェブサイト：<https://xianliflc.github.io/java_port_games/index.ja.html>**
 
 **▶ ブラウザでプレイ：** [初唐風雲録](https://xianliflc.github.io/java_port_games/chutang/play/index.ja.html) · [魔界戦紀－魔女との奇縁](https://xianliflc.github.io/java_port_games/mojie/play/index.ja.html) · [戦神のハンマー：闇の復活](https://xianliflc.github.io/java_port_games/zhanshen/play/index.ja.html) · [時空英雄：時を越えた女剣士伝](https://xianliflc.github.io/java_port_games/chuanyue/play/index.ja.html)
@@ -29,6 +31,7 @@
 | **修正** | 原作の不具合を修正しています |
 | **改良** | 高画質、キーボードとゲームパッドでの操作、倍速 |
 | **追加** | 『初唐風雲録』には12個、『魔界戦紀』には4個のコンテンツパックがあります。初期状態はオフです |
+| **翻訳** | ゲーム内の文章を順次、複数の言語に翻訳します |
 
 どこまで進んでいるかはゲームごとに異なります。詳しくは、各ゲームページの「原作と移植版」の比較をご覧ください。
 
@@ -51,6 +54,7 @@
 - [quick-rss](https://wangchujiang.com/quick-rss/issue/494.html)：RSSリーダーの標準フィード。投稿は自動で公開されます。
 - [ai-made-games](https://github.com/shyboy/ai-made-games)：AIで作られたゲームの一覧。『初唐風雲録』と『魔界戦紀』を掲載しています。
 - [indie-app-directory](https://github.com/ad-o-matic/indie-app-directory)：個人開発のアプリとサイトの一覧。表に本プロジェクトを掲載しています。
+- [awesome-useless-websites](https://github.com/scriptex/awesome-useless-websites)：遊べるサイトの一覧。
 
 ## ゲームページの内容
 

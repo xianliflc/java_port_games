@@ -8,6 +8,8 @@ Ports no oficiales de juegos Java (J2ME) antiguos para móvil, para los disposit
 
 **Estamos portando juegos de forma activa y publicamos novedades cada día.**
 
+**Traduciremos los juegos a más idiomas, para que puedan jugarlos personas que hablan distintas lenguas.**
+
 **Sitio web: <https://xianliflc.github.io/java_port_games/index.es.html>**
 
 [简体中文](https://xianliflc.github.io/java_port_games/index.zh-Hans.html) · [繁體中文](https://xianliflc.github.io/java_port_games/index.zh-Hant.html) · [English](https://xianliflc.github.io/java_port_games/index.en.html) · [Français](https://xianliflc.github.io/java_port_games/index.fr.html) · [日本語](https://xianliflc.github.io/java_port_games/index.ja.html) · [Español](https://xianliflc.github.io/java_port_games/index.es.html) · [Русский](https://xianliflc.github.io/java_port_games/index.ru.html)
@@ -31,6 +33,7 @@ Los juegos no tienen textos en español: el sitio y los documentos sí.
 | **Corregir** | Se corrigen errores de los juegos originales |
 | **Mejorar** | Gráficos HD, controles de teclado y mando, más velocidad |
 | **Añadir** | *Crónicas de los inicios de los Tang* tiene 12 paquetes de contenido y *Crónica del reino demoníaco* tiene 4, desactivados de forma predeterminada |
+| **Traducir** | El texto de los juegos se traducirá a más idiomas |
 
 Cada juego está en una fase distinta. La comparación de la página de cada juego da los detalles.
 
@@ -53,6 +56,7 @@ Cada juego está en una fase distinta. La comparación de la página de cada jue
 - [quick-rss](https://wangchujiang.com/quick-rss/issue/494.html): fuente predeterminada de un lector RSS; publica cada envío de forma automática.
 - [ai-made-games](https://github.com/shyboy/ai-made-games): lista de juegos hechos con IA; enlaza 初唐风云录 y 魔界战纪.
 - [indie-app-directory](https://github.com/ad-o-matic/indie-app-directory): directorio de aplicaciones y sitios independientes; este proyecto está en su tabla.
+- [awesome-useless-websites](https://github.com/scriptex/awesome-useless-websites): lista de sitios web curiosos.
 
 ## Sobre el proyecto
 

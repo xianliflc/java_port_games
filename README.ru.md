@@ -8,6 +8,8 @@
 
 **Мы активно портируем игры и каждый день публикуем обновления.**
 
+**Мы будем переводить игры на разные языки, чтобы в них могли играть люди, говорящие на разных языках.**
+
 **Сайт: <https://xianliflc.github.io/java_port_games/index.ru.html>**
 
 [简体中文](https://xianliflc.github.io/java_port_games/index.zh-Hans.html) · [繁體中文](https://xianliflc.github.io/java_port_games/index.zh-Hant.html) · [English](https://xianliflc.github.io/java_port_games/index.en.html) · [Français](https://xianliflc.github.io/java_port_games/index.fr.html) · [日本語](https://xianliflc.github.io/java_port_games/index.ja.html) · [Español](https://xianliflc.github.io/java_port_games/index.es.html) · [Русский](https://xianliflc.github.io/java_port_games/index.ru.html)
@@ -31,6 +33,7 @@
 | **Исправляем** | Исправляем ошибки оригинальных игр |
 | **Улучшаем** | HD-графика, управление с клавиатуры и геймпада, ускорение |
 | **Добавляем** | В *Хрониках ранней Тан* есть 12 дополнительных наборов контента, в *Хрониках преисподней* — 4; по умолчанию они выключены |
+| **Переводим** | Тексты игр будут переведены на разные языки |
 
 Каждая игра находится на своей стадии. Подробности — в сравнении на странице каждой игры.
 
@@ -53,6 +56,7 @@
 - [quick-rss](https://wangchujiang.com/quick-rss/issue/494.html): лента по умолчанию в RSS-ридере; публикует каждую заявку автоматически.
 - [ai-made-games](https://github.com/shyboy/ai-made-games): список игр, сделанных с помощью ИИ; в нём есть ссылки на 初唐风云录 и 魔界战纪.
 - [indie-app-directory](https://github.com/ad-o-matic/indie-app-directory): каталог независимых приложений и сайтов; этот проект есть в его таблице.
+- [awesome-useless-websites](https://github.com/scriptex/awesome-useless-websites): список занятных сайтов.
 
 ## О проекте
 
