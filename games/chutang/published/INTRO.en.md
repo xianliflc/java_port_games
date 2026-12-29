@@ -10,9 +10,9 @@ The original title is 初唐风云录. The English title is the one that the gam
 |---|---|
 | Genre | Turn-based RPG |
 | Original | Java phone game, 240×320 screen, published by 家天下 (Jiatianxia) |
-| Language in the game | Simplified Chinese, English |
-| Version described here | 0.20.72 |
-| Completeness | The port is complete. Automated tests played from the title screen to the ending, but they used an earlier version and increased the party values. Version 0.20.72 has no record of a full playthrough. No record of a test on a real device. |
+| Language in the game | Simplified Chinese, Traditional Chinese, English, Japanese, French, Russian, Spanish |
+| Version described here | 0.20.73 |
+| Completeness | The port is complete. Automated tests played from the title screen to the ending, but they used an earlier version and increased the party values. Version 0.20.73 has no record of a full playthrough. No record of a test on a real device. |
 
 ## About the game
 

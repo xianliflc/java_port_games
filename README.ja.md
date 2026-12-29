@@ -14,7 +14,7 @@
 
 **▶ ブラウザでプレイ：** [初唐風雲録](https://xianliflc.github.io/java_port_games/chutang/play/index.ja.html) · [魔界戦紀－魔女との奇縁](https://xianliflc.github.io/java_port_games/mojie/play/index.ja.html) · [戦神のハンマー：闇の復活](https://xianliflc.github.io/java_port_games/zhanshen/play/index.ja.html) · [時空英雄：時を越えた女剣士伝](https://xianliflc.github.io/java_port_games/chuanyue/play/index.ja.html)
 
-ゲーム内に日本語のテキストはありません。サイトと説明文が日本語です。
+ゲーム内に日本語のテキストがあるのは『初唐風雲録』だけです。サイトと説明文は日本語です。
 
 <p align="center">
 <a href="https://xianliflc.github.io/java_port_games/chutang/index.ja.html"><img src="games/chutang/published/screenshots/en/1-title.png" alt="初唐風雲録" width="23%"></a>
@@ -39,7 +39,7 @@
 
 | ゲーム | ジャンル | 状況 | ゲーム内の言語 |
 |---|---|---|---|
-| [初唐風雲録](https://xianliflc.github.io/java_port_games/chutang/index.ja.html) | ターン制RPG | 移植完了 | 中国語（簡体字）、英語 |
+| [初唐風雲録](https://xianliflc.github.io/java_port_games/chutang/index.ja.html) | ターン制RPG | 移植完了 | 中国語（簡体字・繁体字）、英語、日本語、フランス語、ロシア語、スペイン語 |
 | [魔界戦紀－魔女との奇縁](https://xianliflc.github.io/java_port_games/mojie/index.ja.html) | アクションRPG | 移植完了 | 中国語（簡体字）、英語 |
 | [戦神のハンマー：闇の復活](https://xianliflc.github.io/java_port_games/zhanshen/index.ja.html) | アクションRPG | プレビュー版（移植中） | 中国語（簡体字） |
 | [時空英雄：時を越えた女剣士伝](https://xianliflc.github.io/java_port_games/chuanyue/index.ja.html) | 横スクロールアクション | プレビュー版（移植中） | 中国語（簡体字） |

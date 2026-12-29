@@ -1,18 +1,18 @@
-# Chroniques du début des Tang : présentation et caractéristiques
+# Chroniques des débuts des Tang : présentation et caractéristiques
 
 [中文](INTRO.md) · [Original et portage](COMPARE.fr.md)
 
 Ceci est un portage non officiel. Il n'a aucun lien avec le développeur ou l'éditeur d'origine.
 
-Le titre original est 初唐风云录. Le titre français est une traduction.
+Le titre original est 初唐风云录. Le titre français est celui que le jeu affiche dans son interface en français.
 
 | Élément | Contenu |
 |---|---|
 | Genre | RPG au tour par tour |
 | Original | Jeu Java pour téléphone, écran 240×320, publié par 家天下 (Jiatianxia) |
-| Langue du jeu | Chinois simplifié, anglais |
-| Version décrite | 0.20.72 |
-| État d'avancement | Le portage est terminé. Des tests automatiques ont joué de l'écran titre à la fin, mais avec une version plus ancienne et des valeurs d'équipe augmentées. La version 0.20.72 n'a pas de partie complète enregistrée. Aucun test sur un appareil réel n'est consigné. |
+| Langues du jeu | Chinois simplifié, chinois traditionnel, anglais, japonais, français, russe, espagnol |
+| Version décrite | 0.20.73 |
+| État d'avancement | Le portage est terminé. Des tests automatiques ont joué de l'écran titre à la fin, mais avec une version plus ancienne et des valeurs d'équipe augmentées. La version 0.20.73 n'a pas de partie complète enregistrée. Aucun test sur un appareil réel n'est consigné. |
 
 ## À propos du jeu
 

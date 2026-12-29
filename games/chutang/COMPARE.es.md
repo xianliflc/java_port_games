@@ -1,4 +1,4 @@
-# Crónicas de los inicios de los Tang: original y port
+# Crónicas del alba de los Tang: original y port
 
 [中文](COMPARE.md) · [Sobre el juego](INTRO.es.md) · [Controles](README.es.md)
 
@@ -15,13 +15,13 @@ Este es un port no oficial, sin relación con el desarrollador ni la distribuido
 | Sonido | Música MIDI, sin efectos de sonido | Las mismas melodías con varios bancos de sonidos a elegir. Efectos de sonido nuevos y volúmenes separados | Mejorado |
 | Controles | Teclas del teléfono | Teclado, mando y control táctil. También puedes jugar todo el juego solo con el ratón. Puedes cambiar las teclas y mover los botones táctiles | Nuevo |
 | Partidas guardadas | 3 ranuras | Además, autoguardado, miniaturas, guardado rápido, exportación e importación | Mejorado |
-| Idioma | Chino simplificado | Chino simplificado e inglés. El primer inicio sigue el idioma del sistema. Una IA tradujo y revisó el inglés, y ningún hablante nativo lo comprobó. Los carteles y banderas de las escenas siguen en chino | Nuevo |
+| Idioma | Chino simplificado | Siete idiomas: chino simplificado, chino tradicional, inglés, japonés, francés, ruso y español. El primer inicio sigue el idioma del sistema. Una IA tradujo y revisó el inglés, japonés, francés, ruso y español, un programa convirtió el chino tradicional, y ningún hablante nativo lo comprobó. Los carteles y banderas de las escenas siguen en chino | Nuevo |
 | Ajustes de velocidad y pantalla | Sin aceleración | Velocidad de hasta 4×. Ajustes de tamaño del texto y contraste | Nuevo |
 | Pagos y publicidad | Objetos de pago por SMS, un límite de prueba, páginas de publicidad al iniciar | El contenido de pago es gratis. Se han quitado el límite de prueba, las páginas de publicidad y el enlace publicitario. La entrada More Games del menú de título abre ahora la página web del proyecto de portado | Eliminado |
 | Dificultad | Revivir y la victoria instantánea cuestan dinero | Los valores base no cambian. Puedes elegir revivir, victoria instantánea, subidas de nivel, oro y un nivel máximo más alto sin pagar | Cambiado |
 | Errores originales | Varios errores | Corregidos, ver la lista de abajo | Corregido |
 | Contenido nuevo | Ninguno | 12 paquetes de contenido, todos desactivados de forma predeterminada | Nuevo |
-| Historia | Historia completa | Historia completa sin ninguna parte de pago. De la versión 0.20.72 no hay registro de una partida completa | Igual |
+| Historia | Historia completa | Historia completa sin ninguna parte de pago. De la versión 0.20.73 no hay registro de una partida completa | Igual |
 
 ## Contenido añadido
 

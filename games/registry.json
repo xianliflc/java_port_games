@@ -35,7 +35,12 @@
   },
   "languages": {
     "zh-Hans": {"zh": "简体中文", "zh-Hant": "簡體中文", "en": "Simplified Chinese", "fr": "Chinois simplifié", "ja": "中国語（簡体字）", "es": "Chino simplificado", "ru": "Упрощённый китайский"},
-    "en": {"zh": "English", "zh-Hant": "English", "en": "English", "fr": "Anglais", "ja": "英語", "es": "Inglés", "ru": "Английский"}
+    "en": {"zh": "English", "zh-Hant": "English", "en": "English", "fr": "Anglais", "ja": "英語", "es": "Inglés", "ru": "Английский"},
+    "zh-Hant": {"zh": "繁体中文", "zh-Hant": "繁體中文", "en": "Traditional Chinese", "fr": "Chinois traditionnel", "ja": "中国語（繁体字）", "es": "Chino tradicional", "ru": "Традиционный китайский"},
+    "ja": {"zh": "日语", "zh-Hant": "日語", "en": "Japanese", "fr": "Japonais", "ja": "日本語", "es": "Japonés", "ru": "Японский"},
+    "fr": {"zh": "法语", "zh-Hant": "法語", "en": "French", "fr": "Français", "ja": "フランス語", "es": "Francés", "ru": "Французский"},
+    "ru": {"zh": "俄语", "zh-Hant": "俄語", "en": "Russian", "fr": "Russe", "ja": "ロシア語", "es": "Ruso", "ru": "Русский"},
+    "es": {"zh": "西班牙语", "zh-Hant": "西班牙語", "en": "Spanish", "fr": "Espagnol", "ja": "スペイン語", "es": "Español", "ru": "Испанский"}
   },
   "games": [
     {
@@ -43,21 +48,21 @@
       "project": "project_1",
       "title": "初唐风云录",
       "title_hant": "初唐風雲錄",
-      "title_fr": "Chroniques du début des Tang",
+      "title_fr": "Chroniques des débuts des Tang",
       "title_ja": "初唐風雲録",
-      "title_es": "Crónicas de los inicios de los Tang",
-      "title_ru": "Хроники ранней Тан",
+      "title_es": "Crónicas del alba de los Tang",
+      "title_ru": "Хроники начала эпохи Тан",
       "title_en": "Chronicles of the Early Tang",
       "genre": "回合制 RPG",
       "genre_hant": "回合制 RPG",
       "genre_fr": "RPG au tour par tour",
       "genre_ja": "ターン制RPG",
       "genre_es": "RPG por turnos",
-      "game_languages": ["zh-Hans", "en"],
+      "game_languages": ["zh-Hans", "en", "zh-Hant", "ja", "fr", "ru", "es"],
       "genre_ru": "Пошаговая RPG",
       "genre_en": "Turn-based RPG",
       "status": "done",
-      "progress": {"version": "0.20.72", "done": 70, "total": 70},
+      "progress": {"version": "0.20.73", "done": 70, "total": 70},
       "categories": ["rpg", "turn-based", "time-travel", "history", "hd", "fixes", "qol", "content"],
       "play_tools": ["saves", "save", "settings", "speed"],
       "publish": "public",
@@ -65,7 +70,8 @@
         {"version": "0.20.69", "build": 70, "source_hash": "8ad1742de89645ca", "tag": null, "repo": null, "date": "2026-12-25", "assets": {}, "withdrawn": null},
         {"version": "0.20.70", "build": 71, "source_hash": "5b99a2f15ccf90a7", "tag": "chutang-v0.20.70", "repo": "xianliflc/java_port_games", "date": "2026-12-25", "assets": {"SHA256SUMS.txt": "12001f7069684377404ebcea28c04c3a7531f154a017436e4a3b0abfa847f607", "chutang-0.20.70-android.apk": "3e2eb609f19da10b15e9c78760cab25823f337f732ed4da2537f014cc94abfc7", "chutang-0.20.70-linux.zip": "f919126c0bcc7d0dbca86bde454fb584272806e77200f8a3eed196f105251b7c", "chutang-0.20.70-macos.zip": "e6412fa28a67c51aa2c292abfc0004b3f382541cccd7de0166e378020573baa8", "chutang-0.20.70-web.zip": "1a7ee6e6d853fa70fc8fe1a8149b595e7893fd5169f551c885c940af3b5e8af0", "chutang-0.20.70-windows.zip": "c3210e040d65dab9ae4f2c1b9e4d8cf7db2c5e4a54eca85eea1de832739560ab"}, "withdrawn": null, "sizes": {"SHA256SUMS.txt": 462, "chutang-0.20.70-android.apk": 67021842, "chutang-0.20.70-linux.zip": 36139094, "chutang-0.20.70-macos.zip": 69835817, "chutang-0.20.70-web.zip": 19072996, "chutang-0.20.70-windows.zip": 45792090}},
         {"version": "0.20.71", "build": 72, "source_hash": "1f6d8aa7bca00e20", "tag": "chutang-v0.20.71", "repo": "xianliflc/java_port_games", "date": "2026-12-26", "assets": {"SHA256SUMS.txt": "1eb2ac5770a57e1d517ed8a61f5f58779570db4a353690b3dd4fc732d928a1a0", "chutang-0.20.71-android.apk": "73929f9c7d126e0ffa514b47ba38ebd0003303bdf520f1e23bff51f9389ed47f", "chutang-0.20.71-linux.zip": "d38cda7c39b69b09e33cd54d3a66bd6545338b7b9c33bdce90134136cfda7ab3", "chutang-0.20.71-linux_arm64.zip": "67d318ad11a29be9dd9b74811b833ddbff1a17634d56f492ecedd8380f9502f0", "chutang-0.20.71-macos.zip": "d0f1220882bf0a5c3752145e62b0b55c92c0b335ab540cede147dce82e479abc", "chutang-0.20.71-web.zip": "7a282b7bce0cfcb73e8045614085d3499e3a583caf448ba3c322f17e12de7f38", "chutang-0.20.71-windows.zip": "150130a4e9a888ffc2c40b84fff4a4020165262a9cea66bcf296fffec859621c"}, "withdrawn": null, "sizes": {"SHA256SUMS.txt": 560, "chutang-0.20.71-android.apk": 67026299, "chutang-0.20.71-linux.zip": 36140619, "chutang-0.20.71-linux_arm64.zip": 35293410, "chutang-0.20.71-macos.zip": 69838145, "chutang-0.20.71-web.zip": 19075322, "chutang-0.20.71-windows.zip": 45792880}},
-        {"version": "0.20.72", "build": 73, "source_hash": "32fda6dc204cf532", "tag": "chutang-v0.20.72", "repo": "xianliflc/java_port_games", "date": "2026-12-27", "assets": {"SHA256SUMS.txt": "22c6310549247ffb66ca16a7451313eda36955f52119660846ead9ec0a0b40d2", "chutang-0.20.72-android.apk": "3d47df8272b27e142ba6bedf774a78055b4bc809c32223c80da8393c14f981ea", "chutang-0.20.72-linux.zip": "fd6e7652c0ad2e9b49526f7155b2cd247508b773c72b21ec35f230a43bb5ba85", "chutang-0.20.72-linux_arm64.zip": "f6eeaaf27fb462311dcdc774b867b62bcba7cc55a8ab96def1bbaaf3bf97fcdf", "chutang-0.20.72-macos.zip": "83d2e26f6ae2f9b991afb442304e04f90098e6c8731908d3ecffb4564daa85ce", "chutang-0.20.72-web.zip": "2bdffcd1438f5850ffaae112ca57cf449a53bd73eae39785a96998eee80f6d28", "chutang-0.20.72-windows.zip": "ae073c2af0d034d1b3348e8cf4e7ba23475b21aad28df2072425414ae0010f5c"}, "withdrawn": null, "sizes": {"SHA256SUMS.txt": 560, "chutang-0.20.72-android.apk": 67089458, "chutang-0.20.72-linux.zip": 36195701, "chutang-0.20.72-linux_arm64.zip": 35348446, "chutang-0.20.72-macos.zip": 69893373, "chutang-0.20.72-web.zip": 19130551, "chutang-0.20.72-windows.zip": 45848867}}
+        {"version": "0.20.72", "build": 73, "source_hash": "32fda6dc204cf532", "tag": "chutang-v0.20.72", "repo": "xianliflc/java_port_games", "date": "2026-12-27", "assets": {"SHA256SUMS.txt": "22c6310549247ffb66ca16a7451313eda36955f52119660846ead9ec0a0b40d2", "chutang-0.20.72-android.apk": "3d47df8272b27e142ba6bedf774a78055b4bc809c32223c80da8393c14f981ea", "chutang-0.20.72-linux.zip": "fd6e7652c0ad2e9b49526f7155b2cd247508b773c72b21ec35f230a43bb5ba85", "chutang-0.20.72-linux_arm64.zip": "f6eeaaf27fb462311dcdc774b867b62bcba7cc55a8ab96def1bbaaf3bf97fcdf", "chutang-0.20.72-macos.zip": "83d2e26f6ae2f9b991afb442304e04f90098e6c8731908d3ecffb4564daa85ce", "chutang-0.20.72-web.zip": "2bdffcd1438f5850ffaae112ca57cf449a53bd73eae39785a96998eee80f6d28", "chutang-0.20.72-windows.zip": "ae073c2af0d034d1b3348e8cf4e7ba23475b21aad28df2072425414ae0010f5c"}, "withdrawn": null, "sizes": {"SHA256SUMS.txt": 560, "chutang-0.20.72-android.apk": 67089458, "chutang-0.20.72-linux.zip": 36195701, "chutang-0.20.72-linux_arm64.zip": 35348446, "chutang-0.20.72-macos.zip": 69893373, "chutang-0.20.72-web.zip": 19130551, "chutang-0.20.72-windows.zip": 45848867}},
+        {"version": "0.20.73", "build": 74, "source_hash": "ed8e662bb3e1d927", "tag": "chutang-v0.20.73", "repo": "xianliflc/java_port_games", "date": "2026-12-29", "assets": {"SHA256SUMS.txt": "eaf8c48acb7f4b84dc79aafbf85f9d0ed7e3220a754d8d4fd7e60a13d5fa9321", "chutang-0.20.73-android.apk": "b2c261beefda7794323a85c180dc2d1956f44bc312194fab29c9b3fd354c0799", "chutang-0.20.73-linux.zip": "75eaa37b27e1b2d814596bbd39c160d490e03755890b4e73852f228a1f56cdf1", "chutang-0.20.73-linux_arm64.zip": "f1b9f877d449f9e1e0ecf3b6047badffc44fbc6cedbc6f9f4aab5c2b0c787a66", "chutang-0.20.73-macos.zip": "0ccbda14ae9694e3ddfe4a03935a2dfaff8e52099f64eac263af65d54db93644", "chutang-0.20.73-web.zip": "03c4549af814742e4a678d2098334cd6688c50b148b23a42f46a459395a1d61d", "chutang-0.20.73-windows.zip": "d157b4838a220b0fb098afb6b94f2c75e5b893cedd0b712d520bb4d83ffd5561"}, "sizes": {"SHA256SUMS.txt": 560, "chutang-0.20.73-android.apk": 69523838, "chutang-0.20.73-linux.zip": 38411983, "chutang-0.20.73-linux_arm64.zip": 37562952, "chutang-0.20.73-macos.zip": 72111100, "chutang-0.20.73-web.zip": 21348279, "chutang-0.20.73-windows.zip": 48063000}, "withdrawn": null}
       ]
     },
     {

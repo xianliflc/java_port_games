@@ -1,18 +1,18 @@
-# Crónicas de los inicios de los Tang: presentación y características
+# Crónicas del alba de los Tang: presentación y características
 
 [中文](INTRO.md) · [Original y port](COMPARE.es.md)
 
 Este es un port no oficial. No tiene relación con el desarrollador ni la distribuidora originales.
 
-El título original es 初唐风云录. El título en español es una traducción. El juego no tiene textos en español.
+El título original es 初唐风云录. El título en español es el que el juego muestra en su interfaz en español.
 
 | Dato | Contenido |
 |---|---|
 | Género | RPG por turnos |
 | Original | Juego Java para móvil, pantalla de 240×320, publicado por 家天下 (Jiatianxia) |
-| Idioma del juego | Chino simplificado, inglés |
-| Versión descrita aquí | 0.20.72 |
-| Grado de finalización | El port está completo. Unas pruebas automatizadas jugaron desde la pantalla de título hasta el final, pero usaron una versión anterior y aumentaron las estadísticas del grupo. De la versión 0.20.72 no hay registro de una partida completa. No hay registro de ninguna prueba en un dispositivo real. |
+| Idiomas del juego | Chino simplificado, chino tradicional, inglés, japonés, francés, ruso, español |
+| Versión descrita aquí | 0.20.73 |
+| Grado de finalización | El port está completo. Unas pruebas automatizadas jugaron desde la pantalla de título hasta el final, pero usaron una versión anterior y aumentaron las estadísticas del grupo. De la versión 0.20.73 no hay registro de una partida completa. No hay registro de ninguna prueba en un dispositivo real. |
 
 ## Sobre el juego
 

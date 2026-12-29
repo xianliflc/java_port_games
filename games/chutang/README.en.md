@@ -6,7 +6,7 @@ This is an unofficial port. It has no connection with the original developer or 
 
 The original title is 初唐风云录. The English title is the one that the game shows in its English interface.
 
-Version: 0.20.72
+Version: 0.20.73
 
 ## Screenshots
 
@@ -44,7 +44,7 @@ You can play the whole game with the mouse only:
 - Menus: click a row to move the cursor, then click it again to confirm. Right-click goes back. The wheel moves the cursor.
 - In battle, if free revival is available, click a fallen companion to revive them.
 
-On the first start, the game follows the system language. A Chinese system shows Chinese, and all other systems show English. A language that you select in the settings has priority.
+On the first start, the game follows the system language. The game has Simplified Chinese, Traditional Chinese, English, Japanese, French, Russian and Spanish. Other system languages show English. A language that you select in the settings has priority.
 
 The title menu entry More Games opens the web page of this porting project.
 
@@ -57,12 +57,12 @@ Get the packages from the top of the game web page, or from the GitHub release p
 - Play in the browser. You do not install anything. The browser must support WebGL2. Sound starts after your first click.
 - Saves stay in this browser only. If you clear the browser data, you lose them. Another browser or device does not have them.
 - To back up a save, select Export save file on the load page. To put it back, select Import save file.
-- `chutang-0.20.72-web.zip` has the files of the web version. Put them on a static web server.
+- `chutang-0.20.73-web.zip` has the files of the web version. Put them on a static web server.
 - It was checked only in Chrome on a computer. It is not tested on a real phone, in Safari, or in Firefox.
 
 ### Windows
 
-1. Download `chutang-0.20.72-windows.zip` and unzip it.
+1. Download `chutang-0.20.73-windows.zip` and unzip it.
 2. Start `chutang.exe`.
 3. The program is not signed. If SmartScreen stops it, click More info, then Run anyway.
 
@@ -70,7 +70,7 @@ This version was never run on Windows.
 
 ### macOS
 
-1. Download `chutang-0.20.72-macos.zip` and unzip it.
+1. Download `chutang-0.20.73-macos.zip` and unzip it.
 2. Open the app.
 3. The app is not signed or notarized. If macOS blocks it, open System Settings, then Privacy & Security, then Open Anyway.
 
@@ -80,7 +80,7 @@ It works on Intel (macOS 10.13 or later) and Apple chips (macOS 11 or later). It
 
 Select the package for your processor.
 
-1. For x64 (Intel, AMD), download `chutang-0.20.72-linux.zip`. For ARM64, download `chutang-0.20.72-linux_arm64.zip`.
+1. For x64 (Intel, AMD), download `chutang-0.20.73-linux.zip`. For ARM64, download `chutang-0.20.73-linux_arm64.zip`.
 2. Unzip it.
 3. Run `./chutang.x86_64`. For ARM64, run `./chutang.arm64`.
 4. The program is not signed. If it does not start, use `chmod +x` to make the file executable.
@@ -89,7 +89,7 @@ No person played this version on a Linux desktop. The ARM64 version was never ru
 
 ### Android
 
-1. Download `chutang-0.20.72-android.apk`.
+1. Download `chutang-0.20.73-android.apk`.
 2. Allow apps from unknown sources when the system asks.
 3. Install it.
 
@@ -103,6 +103,12 @@ This version passed the automated tests on an Android emulator. It is not tested
 - In the web version, the screen freezes after you select Quit Game. Reload the page to start again.
 
 ## Changelog
+
+### 0.20.73 (2026-12-29)
+- The game now has Japanese, French, Russian, Spanish and Traditional Chinese, so it has seven languages.
+- AI translated and reviewed the Japanese, French, Russian and Spanish. A program converted the Traditional Chinese. No native speaker checked them.
+- The porting project did not run its full release checks this time.
+- Saves are compatible: not confirmed
 
 ### 0.20.72 (2026-12-27)
 
