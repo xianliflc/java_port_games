@@ -14,13 +14,13 @@
 
 [简体中文](https://xianliflc.github.io/java_port_games/index.zh-Hans.html) · [繁體中文](https://xianliflc.github.io/java_port_games/index.zh-Hant.html) · [English](https://xianliflc.github.io/java_port_games/index.en.html) · [Français](https://xianliflc.github.io/java_port_games/index.fr.html) · [日本語](https://xianliflc.github.io/java_port_games/index.ja.html) · [Español](https://xianliflc.github.io/java_port_games/index.es.html) · [Русский](https://xianliflc.github.io/java_port_games/index.ru.html)
 
-Текст на русском есть только в игре *Хроники начала эпохи Тан*. Сайт и документы — на русском.
+Текст на русском есть в играх *Хроники начала эпохи Тан* и *Хроники Преисподней*. Сайт и документы — на русском.
 
-**▶ Играть в браузере:** [Хроники начала эпохи Тан](https://xianliflc.github.io/java_port_games/chutang/play/index.ru.html) · [Хроники преисподней: история ведьмы](https://xianliflc.github.io/java_port_games/mojie/play/index.ru.html) · [Молот бога войны: пробуждение тьмы](https://xianliflc.github.io/java_port_games/zhanshen/play/index.ru.html) · [Герои времени и пространства: путешественница во времени](https://xianliflc.github.io/java_port_games/chuanyue/play/index.ru.html)
+**▶ Играть в браузере:** [Хроники начала эпохи Тан](https://xianliflc.github.io/java_port_games/chutang/play/index.ru.html) · [Хроники Преисподней: Судьба ведьмы](https://xianliflc.github.io/java_port_games/mojie/play/index.ru.html) · [Молот бога войны: пробуждение тьмы](https://xianliflc.github.io/java_port_games/zhanshen/play/index.ru.html) · [Герои времени и пространства: путешественница во времени](https://xianliflc.github.io/java_port_games/chuanyue/play/index.ru.html)
 
 <p align="center">
 <a href="https://xianliflc.github.io/java_port_games/chutang/index.ru.html"><img src="games/chutang/published/screenshots/en/1-title.png" alt="初唐风云录 Хроники начала эпохи Тан" width="23%"></a>
-<a href="https://xianliflc.github.io/java_port_games/mojie/index.ru.html"><img src="games/mojie/published/screenshots/en/01-title.png" alt="魔界战纪-魔女奇缘 Хроники преисподней: история ведьмы" width="23%"></a>
+<a href="https://xianliflc.github.io/java_port_games/mojie/index.ru.html"><img src="games/mojie/published/screenshots/en/01-title.png" alt="魔界战纪-魔女奇缘 Хроники Преисподней: Судьба ведьмы" width="23%"></a>
 <a href="https://xianliflc.github.io/java_port_games/zhanshen/index.ru.html"><img src="games/zhanshen/published/screenshots/1-title.png" alt="战神之锤-黑暗复苏 Молот бога войны: пробуждение тьмы" width="23%"></a>
 <a href="https://xianliflc.github.io/java_port_games/chuanyue/index.ru.html"><img src="games/chuanyue/published/screenshots/01-title.png" alt="时空英雄之穿越侠女传 Герои времени и пространства: путешественница во времени" width="23%"></a>
 </p>
@@ -32,7 +32,7 @@
 | **Портируем** | Старые игры для телефонов работают в браузере. У завершённого порта есть и версии для скачивания |
 | **Исправляем** | Исправляем ошибки оригинальных игр |
 | **Улучшаем** | HD-графика, управление с клавиатуры и геймпада, ускорение |
-| **Добавляем** | В *Хрониках начала эпохи Тан* есть 12 дополнительных наборов контента, в *Хрониках преисподней* — 4; по умолчанию они выключены |
+| **Добавляем** | В *Хрониках начала эпохи Тан* есть 12 дополнительных наборов контента, в *Хрониках Преисподней* — 4; по умолчанию они выключены |
 | **Переводим** | Тексты игр будут переведены на разные языки |
 
 Каждая игра находится на своей стадии. Подробности — в сравнении на странице каждой игры.
@@ -42,7 +42,7 @@
 | Игра | Жанр | Статус | Язык игры |
 |---|---|---|---|
 | [初唐风云录](https://xianliflc.github.io/java_port_games/chutang/)<br>[Хроники начала эпохи Тан](https://xianliflc.github.io/java_port_games/chutang/index.ru.html) | Пошаговая RPG | Порт завершён | упрощённый и традиционный китайский, английский, японский, французский, русский, испанский |
-| [魔界战纪-魔女奇缘](https://xianliflc.github.io/java_port_games/mojie/)<br>[Хроники преисподней: история ведьмы](https://xianliflc.github.io/java_port_games/mojie/index.ru.html) | Экшен-RPG | Порт завершён | упрощённый китайский, английский |
+| [魔界战纪-魔女奇缘](https://xianliflc.github.io/java_port_games/mojie/)<br>[Хроники Преисподней: Судьба ведьмы](https://xianliflc.github.io/java_port_games/mojie/index.ru.html) | Экшен-RPG | Порт завершён | упрощённый и традиционный китайский, английский, японский, французский, русский, испанский |
 | [战神之锤-黑暗复苏](https://xianliflc.github.io/java_port_games/zhanshen/)<br>[Молот бога войны: пробуждение тьмы](https://xianliflc.github.io/java_port_games/zhanshen/index.ru.html) | Экшен-RPG | Предварительная версия, порт в разработке | упрощённый китайский |
 | [时空英雄之穿越侠女传](https://xianliflc.github.io/java_port_games/chuanyue/)<br>[Герои времени и пространства: путешественница во времени](https://xianliflc.github.io/java_port_games/chuanyue/index.ru.html) | Экшен с боковой прокруткой | Предварительная версия, порт в разработке | упрощённый китайский |
 | [盗梦封神](https://xianliflc.github.io/java_port_games/daomeng/)<br>[Похититель снов: возведение в боги](https://xianliflc.github.io/java_port_games/daomeng/index.ru.html) | Пошаговая RPG | Начальная стадия | упрощённый китайский |
@@ -69,7 +69,7 @@
 
 Во все игры, у которых есть выпущенная версия, можно играть в браузере.
 
-- У завершённого порта есть и версии для скачивания. *Хроники начала эпохи Тан* и *Хроники преисподней* доступны для Windows, macOS, Linux (x64 и ARM64) и Android.
+- У завершённого порта есть и версии для скачивания. *Хроники начала эпохи Тан* и *Хроники Преисподней* доступны для Windows, macOS, Linux (x64 и ARM64) и Android.
 - Порт в разработке — это предварительная версия, доступная только в браузере. Новая версия может не прочитать старые сохранения.
 - В порт на начальной стадии пока нельзя играть. На его странице есть только описание.
 

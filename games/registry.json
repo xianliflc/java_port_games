@@ -80,22 +80,30 @@
       "project": "project_2",
       "title": "魔界战纪-魔女奇缘",
       "title_hant": "魔界戰紀-魔女奇緣",
-      "title_fr": "Chronique du royaume démoniaque : le destin de la sorcière",
-      "title_ja": "魔界戦紀－魔女との奇縁",
-      "title_es": "Crónica del reino demoníaco: el destino de la bruja",
-      "title_ru": "Хроники преисподней: история ведьмы",
+      "title_fr": "Chronique des Enfers : le conte de la sorcière",
+      "title_ja": "魔界戦記－魔女奇縁",
+      "title_es": "Crónica del Inframundo: el cuento de la bruja",
+      "title_ru": "Хроники Преисподней: Судьба ведьмы",
       "title_en": "Netherworld Chronicle: The Witch's Tale",
       "genre": "动作 RPG",
       "genre_hant": "動作 RPG",
       "genre_fr": "Action-RPG",
       "genre_ja": "アクションRPG",
       "genre_es": "RPG de acción",
-      "game_languages": ["zh-Hans", "en"],
+      "game_languages": [
+        "zh-Hans",
+        "en",
+        "zh-Hant",
+        "ja",
+        "fr",
+        "ru",
+        "es"
+      ],
       "genre_ru": "Экшен-RPG",
       "genre_en": "Action RPG",
       "status": "done",
       "done_by_user": "2026-12-27",
-      "progress": {"version": "0.1.22", "done": 66, "total": 68},
+      "progress": {"version": "0.1.23", "done": 67, "total": 70},
       "categories": ["rpg", "action", "fantasy", "hd", "fixes", "qol", "content"],
       "play_tools": ["saves", "save", "settings", "speed"],
       "publish": "public",
@@ -105,7 +113,34 @@
         {"version": "0.1.19", "build": 20, "source_hash": "4f48c034fff15b33", "tag": null, "repo": null, "date": "2026-12-25", "assets": {}, "withdrawn": null},
         {"version": "0.1.20", "build": 21, "source_hash": "20bd0dfa7e627963", "tag": "mojie-v0.1.20", "repo": "xianliflc/java_port_games", "date": "2026-12-26", "assets": {"SHA256SUMS.txt": "b217a8db0b80c49679007f07ed5b7859388efbcc0a9fddd3a9939a5c553e025b", "mojie-0.1.20-web.zip": "2436774ba9da84a45a7ff439f367388869303bdad1eef5e286cdc205a66866a4"}, "withdrawn": null, "sizes": {"SHA256SUMS.txt": 87, "mojie-0.1.20-web.zip": 22312594}},
         {"version": "0.1.21", "build": 22, "source_hash": "716d7d04e71ce9b6", "tag": "mojie-v0.1.21", "repo": "xianliflc/java_port_games", "date": "2026-12-27", "assets": {"SHA256SUMS.txt": "aae7cb3cc1d7da3c205ce56c1beb6006fd203247515ce3e177290d9dfd60a244", "mojie-0.1.21-android.apk": "80290c291547e56f89093d7753ca46878f9cbe77aa7dc52c3c6a5c23619e3dcb", "mojie-0.1.21-linux.zip": "b3213196b19a67bb9d2030068c9468fd344e1641596a32ac156de27b49f1fe38", "mojie-0.1.21-linux_arm64.zip": "7056fa5735a5d71eda3a9ea27429f4aa9643cb14cb04fa6e3f4a618726cdfe9d", "mojie-0.1.21-macos.zip": "86c9b9e64a8763107cbead47bec5af3c9fc2b0b7f788cd52ef1c2ba8fcd228e1", "mojie-0.1.21-web.zip": "8852ce52fcca31d994a162dd043d920ea4377f88927e7e6fe881ee2b63c840be", "mojie-0.1.21-windows.zip": "01fb0e880033b480e4224caba99e17f69549dc7b31bc27796dcc1293fd1800b9"}, "withdrawn": null, "sizes": {"SHA256SUMS.txt": 542, "mojie-0.1.21-android.apk": 67782781, "mojie-0.1.21-linux.zip": 37086910, "mojie-0.1.21-linux_arm64.zip": 36240351, "mojie-0.1.21-macos.zip": 71450297, "mojie-0.1.21-web.zip": 22427177, "mojie-0.1.21-windows.zip": 46739884}},
-        {"version": "0.1.22", "build": 23, "source_hash": "3429d0bf04efd9f7", "tag": "mojie-v0.1.22", "repo": "xianliflc/java_port_games", "date": "2026-12-28", "assets": {"SHA256SUMS.txt": "c6d4945780b0f2a3ecc0ddb0a0f97a3c94882ccd2bd92a2113390aa734514cf1", "mojie-0.1.22-android.apk": "fe982e1a84552b4ddcc7e19d55cf2f6f466b31240026ba76235550740d4bdc6f", "mojie-0.1.22-linux.zip": "15667da0fbeca52e12b7fb2a6e9a5c4f571ea91704ace5b7b5b6b44b5e64245e", "mojie-0.1.22-linux_arm64.zip": "c09e9df33211cdef7bc74e7da0ca2975a2e38fa50d8a3c4591355c74973c8dbe", "mojie-0.1.22-macos.zip": "1a54de1488a5a5105867ab91e36f1abd9f0804f82f8e973dce805919b73d4a25", "mojie-0.1.22-web.zip": "86281de9692616f82bdf12d0171142573a14c45e916e54849f8f6df21b0eeeed", "mojie-0.1.22-windows.zip": "e03e8548eae85d79c0ae75bfd833836ea9ee7a6aae5e1ebd28398dbfbd4dadc6"}, "sizes": {"SHA256SUMS.txt": 542, "mojie-0.1.22-android.apk": 67672682, "mojie-0.1.22-linux.zip": 36975313, "mojie-0.1.22-linux_arm64.zip": 36127824, "mojie-0.1.22-macos.zip": 71337205, "mojie-0.1.22-web.zip": 22314085, "mojie-0.1.22-windows.zip": 46627383}, "withdrawn": null}
+        {"version": "0.1.22", "build": 23, "source_hash": "3429d0bf04efd9f7", "tag": "mojie-v0.1.22", "repo": "xianliflc/java_port_games", "date": "2026-12-28", "assets": {"SHA256SUMS.txt": "c6d4945780b0f2a3ecc0ddb0a0f97a3c94882ccd2bd92a2113390aa734514cf1", "mojie-0.1.22-android.apk": "fe982e1a84552b4ddcc7e19d55cf2f6f466b31240026ba76235550740d4bdc6f", "mojie-0.1.22-linux.zip": "15667da0fbeca52e12b7fb2a6e9a5c4f571ea91704ace5b7b5b6b44b5e64245e", "mojie-0.1.22-linux_arm64.zip": "c09e9df33211cdef7bc74e7da0ca2975a2e38fa50d8a3c4591355c74973c8dbe", "mojie-0.1.22-macos.zip": "1a54de1488a5a5105867ab91e36f1abd9f0804f82f8e973dce805919b73d4a25", "mojie-0.1.22-web.zip": "86281de9692616f82bdf12d0171142573a14c45e916e54849f8f6df21b0eeeed", "mojie-0.1.22-windows.zip": "e03e8548eae85d79c0ae75bfd833836ea9ee7a6aae5e1ebd28398dbfbd4dadc6"}, "sizes": {"SHA256SUMS.txt": 542, "mojie-0.1.22-android.apk": 67672682, "mojie-0.1.22-linux.zip": 36975313, "mojie-0.1.22-linux_arm64.zip": 36127824, "mojie-0.1.22-macos.zip": 71337205, "mojie-0.1.22-web.zip": 22314085, "mojie-0.1.22-windows.zip": 46627383}, "withdrawn": null},
+        {
+          "version": "0.1.23",
+          "build": 24,
+          "source_hash": "103fefc891f7a6f5",
+          "tag": "mojie-v0.1.23",
+          "repo": "xianliflc/java_port_games",
+          "date": "2026-12-29",
+          "assets": {
+            "SHA256SUMS.txt": "4f2e2875835247646da597c761e77aeb2db172564d40745e477057ec8a0644fd",
+            "mojie-0.1.23-android.apk": "b920a877ed0da5f94e047acc25b9fcdd9c8238e6cb23411980f0acdc2209cd6d",
+            "mojie-0.1.23-linux.zip": "f41f001e9c3efe0ae3b73447dced30a6adcdf90d7448c09fdebb2606dde5f7b6",
+            "mojie-0.1.23-linux_arm64.zip": "c3150216852a6e61b97ebd77feb5c7eb781dd552dcd6a7a9c49bcda857776b26",
+            "mojie-0.1.23-macos.zip": "8d73a6a028fa1923ab13f66e603200eb86ac53a6cbb8ffddaa061b72dc106060",
+            "mojie-0.1.23-web.zip": "3357ec35fd208db7d4abdd087a7fcf40a3bfac5e685cb4d595599b1bb4a6fb7d",
+            "mojie-0.1.23-windows.zip": "3c96d2cd89202b27693eef1182dc88857ac06a5daf703beeb7a6af5ada086d46"
+          },
+          "sizes": {
+            "SHA256SUMS.txt": 542,
+            "mojie-0.1.23-android.apk": 69243133,
+            "mojie-0.1.23-linux.zip": 38500009,
+            "mojie-0.1.23-linux_arm64.zip": 37652557,
+            "mojie-0.1.23-macos.zip": 72864187,
+            "mojie-0.1.23-web.zip": 23841069,
+            "mojie-0.1.23-windows.zip": 48151851
+          },
+          "withdrawn": null
+        }
       ]
     },
     {

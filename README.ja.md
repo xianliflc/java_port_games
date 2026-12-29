@@ -12,13 +12,13 @@
 
 **ウェブサイト：<https://xianliflc.github.io/java_port_games/index.ja.html>**
 
-**▶ ブラウザでプレイ：** [初唐風雲録](https://xianliflc.github.io/java_port_games/chutang/play/index.ja.html) · [魔界戦紀－魔女との奇縁](https://xianliflc.github.io/java_port_games/mojie/play/index.ja.html) · [戦神のハンマー：闇の復活](https://xianliflc.github.io/java_port_games/zhanshen/play/index.ja.html) · [時空英雄：時を越えた女剣士伝](https://xianliflc.github.io/java_port_games/chuanyue/play/index.ja.html)
+**▶ ブラウザでプレイ：** [初唐風雲録](https://xianliflc.github.io/java_port_games/chutang/play/index.ja.html) · [魔界戦記－魔女奇縁](https://xianliflc.github.io/java_port_games/mojie/play/index.ja.html) · [戦神のハンマー：闇の復活](https://xianliflc.github.io/java_port_games/zhanshen/play/index.ja.html) · [時空英雄：時を越えた女剣士伝](https://xianliflc.github.io/java_port_games/chuanyue/play/index.ja.html)
 
-ゲーム内に日本語のテキストがあるのは『初唐風雲録』だけです。サイトと説明文は日本語です。
+『初唐風雲録』と『魔界戦記』には日本語のテキストがあります。サイトと説明文は日本語です。
 
 <p align="center">
 <a href="https://xianliflc.github.io/java_port_games/chutang/index.ja.html"><img src="games/chutang/published/screenshots/en/1-title.png" alt="初唐風雲録" width="23%"></a>
-<a href="https://xianliflc.github.io/java_port_games/mojie/index.ja.html"><img src="games/mojie/published/screenshots/en/01-title.png" alt="魔界戦紀－魔女との奇縁" width="23%"></a>
+<a href="https://xianliflc.github.io/java_port_games/mojie/index.ja.html"><img src="games/mojie/published/screenshots/en/01-title.png" alt="魔界戦記－魔女奇縁" width="23%"></a>
 <a href="https://xianliflc.github.io/java_port_games/zhanshen/index.ja.html"><img src="games/zhanshen/published/screenshots/1-title.png" alt="戦神のハンマー：闇の復活" width="23%"></a>
 <a href="https://xianliflc.github.io/java_port_games/chuanyue/index.ja.html"><img src="games/chuanyue/published/screenshots/01-title.png" alt="時空英雄：時を越えた女剣士伝" width="23%"></a>
 </p>
@@ -30,7 +30,7 @@
 | **移植** | 昔の携帯ゲームがブラウザで動きます。移植が完了したゲームにはダウンロード版もあります |
 | **修正** | 原作の不具合を修正しています |
 | **改良** | 高画質、キーボードとゲームパッドでの操作、倍速 |
-| **追加** | 『初唐風雲録』には12個、『魔界戦紀』には4個のコンテンツパックがあります。初期状態はオフです |
+| **追加** | 『初唐風雲録』には12個、『魔界戦記』には4個のコンテンツパックがあります。初期状態はオフです |
 | **翻訳** | ゲーム内の文章を順次、複数の言語に翻訳します |
 
 どこまで進んでいるかはゲームごとに異なります。詳しくは、各ゲームページの「原作と移植版」の比較をご覧ください。
@@ -40,7 +40,7 @@
 | ゲーム | ジャンル | 状況 | ゲーム内の言語 |
 |---|---|---|---|
 | [初唐風雲録](https://xianliflc.github.io/java_port_games/chutang/index.ja.html) | ターン制RPG | 移植完了 | 中国語（簡体字・繁体字）、英語、日本語、フランス語、ロシア語、スペイン語 |
-| [魔界戦紀－魔女との奇縁](https://xianliflc.github.io/java_port_games/mojie/index.ja.html) | アクションRPG | 移植完了 | 中国語（簡体字）、英語 |
+| [魔界戦記－魔女奇縁](https://xianliflc.github.io/java_port_games/mojie/index.ja.html) | アクションRPG | 移植完了 | 中国語（簡体字・繁体字）、英語、日本語、フランス語、ロシア語、スペイン語 |
 | [戦神のハンマー：闇の復活](https://xianliflc.github.io/java_port_games/zhanshen/index.ja.html) | アクションRPG | プレビュー版（移植中） | 中国語（簡体字） |
 | [時空英雄：時を越えた女剣士伝](https://xianliflc.github.io/java_port_games/chuanyue/index.ja.html) | 横スクロールアクション | プレビュー版（移植中） | 中国語（簡体字） |
 | [夢盗みの封神伝](https://xianliflc.github.io/java_port_games/daomeng/index.ja.html) | ターン制RPG | 着手したばかり | 中国語（簡体字） |
@@ -52,7 +52,7 @@
 - [中国独立开发者项目列表](https://github.com/1c7/chinese-independent-developer/blob/master/.github/pages/README-Game.md)：中国の独立系開発者のプロジェクト一覧の、ゲームのページです。
 - [chinese-indie-vibe-coding](https://github.com/DevEloLin/chinese-indie-vibe-coding)：中国の独立系開発者がAIコーディングツールで作った作品の一覧です。
 - [quick-rss](https://wangchujiang.com/quick-rss/issue/494.html)：RSSリーダーの標準フィード。投稿は自動で公開されます。
-- [ai-made-games](https://github.com/shyboy/ai-made-games)：AIで作られたゲームの一覧。『初唐風雲録』と『魔界戦紀』を掲載しています。
+- [ai-made-games](https://github.com/shyboy/ai-made-games)：AIで作られたゲームの一覧。『初唐風雲録』と『魔界戦記』を掲載しています。
 - [indie-app-directory](https://github.com/ad-o-matic/indie-app-directory)：個人開発のアプリとサイトの一覧。表に本プロジェクトを掲載しています。
 - [awesome-useless-websites](https://github.com/scriptex/awesome-useless-websites)：遊べるサイトの一覧。
 - [Awesome-WebAssembly-Applications](https://github.com/mcuking/Awesome-WebAssembly-Applications)：WebAssembly アプリの一覧。
@@ -67,7 +67,7 @@
 
 リリースがあるゲームは、すべてブラウザで遊べます。
 
-- 移植が完了したゲームには、ダウンロード版もあります。『初唐風雲録』と『魔界戦紀』は、Windows、macOS、Linux（x64とARM64）、Android版があります。
+- 移植が完了したゲームには、ダウンロード版もあります。『初唐風雲録』と『魔界戦記』は、Windows、macOS、Linux（x64とARM64）、Android版があります。
 - 移植中のゲームはプレビュー版で、ブラウザ版だけを提供します。新しいバージョンでは、古いセーブが読み込めなくなることがあります。
 - 着手したばかりのゲームは、まだ遊べません。ページには紹介だけがあります。
 

@@ -14,13 +14,13 @@ Ports no oficiales de juegos Java (J2ME) antiguos para móvil, para los disposit
 
 [简体中文](https://xianliflc.github.io/java_port_games/index.zh-Hans.html) · [繁體中文](https://xianliflc.github.io/java_port_games/index.zh-Hant.html) · [English](https://xianliflc.github.io/java_port_games/index.en.html) · [Français](https://xianliflc.github.io/java_port_games/index.fr.html) · [日本語](https://xianliflc.github.io/java_port_games/index.ja.html) · [Español](https://xianliflc.github.io/java_port_games/index.es.html) · [Русский](https://xianliflc.github.io/java_port_games/index.ru.html)
 
-Solo *Crónicas del alba de los Tang* tiene textos en español. El sitio y los documentos están en español.
+*Crónicas del alba de los Tang* y *Crónica del Inframundo* tienen textos en español. El sitio y los documentos están en español.
 
-**▶ Juega en tu navegador:** [Crónicas del alba de los Tang](https://xianliflc.github.io/java_port_games/chutang/play/index.es.html) · [Crónica del reino demoníaco: el destino de la bruja](https://xianliflc.github.io/java_port_games/mojie/play/index.es.html) · [El martillo del dios de la guerra: las tinieblas renacen](https://xianliflc.github.io/java_port_games/zhanshen/play/index.es.html) · [Héroes del tiempo y el espacio: la espadachina que viajó en el tiempo](https://xianliflc.github.io/java_port_games/chuanyue/play/index.es.html)
+**▶ Juega en tu navegador:** [Crónicas del alba de los Tang](https://xianliflc.github.io/java_port_games/chutang/play/index.es.html) · [Crónica del Inframundo: el cuento de la bruja](https://xianliflc.github.io/java_port_games/mojie/play/index.es.html) · [El martillo del dios de la guerra: las tinieblas renacen](https://xianliflc.github.io/java_port_games/zhanshen/play/index.es.html) · [Héroes del tiempo y el espacio: la espadachina que viajó en el tiempo](https://xianliflc.github.io/java_port_games/chuanyue/play/index.es.html)
 
 <p align="center">
 <a href="https://xianliflc.github.io/java_port_games/chutang/index.es.html"><img src="games/chutang/published/screenshots/en/1-title.png" alt="初唐风云录 Crónicas del alba de los Tang" width="23%"></a>
-<a href="https://xianliflc.github.io/java_port_games/mojie/index.es.html"><img src="games/mojie/published/screenshots/en/01-title.png" alt="魔界战纪-魔女奇缘 Crónica del reino demoníaco" width="23%"></a>
+<a href="https://xianliflc.github.io/java_port_games/mojie/index.es.html"><img src="games/mojie/published/screenshots/en/01-title.png" alt="魔界战纪-魔女奇缘 Crónica del Inframundo" width="23%"></a>
 <a href="https://xianliflc.github.io/java_port_games/zhanshen/index.es.html"><img src="games/zhanshen/published/screenshots/1-title.png" alt="战神之锤-黑暗复苏 El martillo del dios de la guerra" width="23%"></a>
 <a href="https://xianliflc.github.io/java_port_games/chuanyue/index.es.html"><img src="games/chuanyue/published/screenshots/01-title.png" alt="时空英雄之穿越侠女传 Héroes del tiempo y el espacio" width="23%"></a>
 </p>
@@ -32,7 +32,7 @@ Solo *Crónicas del alba de los Tang* tiene textos en español. El sitio y los d
 | **Portar** | Los juegos antiguos para móvil funcionan en el navegador. Un port terminado también tiene descargas |
 | **Corregir** | Se corrigen errores de los juegos originales |
 | **Mejorar** | Gráficos HD, controles de teclado y mando, más velocidad |
-| **Añadir** | *Crónicas del alba de los Tang* tiene 12 paquetes de contenido y *Crónica del reino demoníaco* tiene 4, desactivados de forma predeterminada |
+| **Añadir** | *Crónicas del alba de los Tang* tiene 12 paquetes de contenido y *Crónica del Inframundo* tiene 4, desactivados de forma predeterminada |
 | **Traducir** | El texto de los juegos se traducirá a más idiomas |
 
 Cada juego está en una fase distinta. La comparación de la página de cada juego da los detalles.
@@ -42,7 +42,7 @@ Cada juego está en una fase distinta. La comparación de la página de cada jue
 | Juego | Género | Estado | Idioma del juego |
 |---|---|---|---|
 | [初唐风云录](https://xianliflc.github.io/java_port_games/chutang/)<br>[Crónicas del alba de los Tang](https://xianliflc.github.io/java_port_games/chutang/index.es.html) | RPG por turnos | Port completo | Chino simplificado y tradicional, inglés, japonés, francés, ruso, español |
-| [魔界战纪-魔女奇缘](https://xianliflc.github.io/java_port_games/mojie/)<br>[Crónica del reino demoníaco: el destino de la bruja](https://xianliflc.github.io/java_port_games/mojie/index.es.html) | RPG de acción | Port completo | Chino simplificado, inglés |
+| [魔界战纪-魔女奇缘](https://xianliflc.github.io/java_port_games/mojie/)<br>[Crónica del Inframundo: el cuento de la bruja](https://xianliflc.github.io/java_port_games/mojie/index.es.html) | RPG de acción | Port completo | Chino simplificado y tradicional, inglés, japonés, francés, ruso y español |
 | [战神之锤-黑暗复苏](https://xianliflc.github.io/java_port_games/zhanshen/)<br>[El martillo del dios de la guerra: las tinieblas renacen](https://xianliflc.github.io/java_port_games/zhanshen/index.es.html) | RPG de acción | Versión preliminar, port en curso | Chino simplificado |
 | [时空英雄之穿越侠女传](https://xianliflc.github.io/java_port_games/chuanyue/)<br>[Héroes del tiempo y el espacio: la espadachina que viajó en el tiempo](https://xianliflc.github.io/java_port_games/chuanyue/index.es.html) | Acción de desplazamiento lateral | Versión preliminar, port en curso | Chino simplificado |
 | [盗梦封神](https://xianliflc.github.io/java_port_games/daomeng/)<br>[Ladrón de sueños: la investidura de los dioses](https://xianliflc.github.io/java_port_games/daomeng/index.es.html) | RPG por turnos | Fase inicial | Chino simplificado |
@@ -69,7 +69,7 @@ Cada página de juego tiene estos elementos:
 
 Puedes jugar en el navegador a todos los juegos que tienen una versión publicada.
 
-- Un port terminado también tiene descargas. *Crónicas del alba de los Tang* y *Crónica del reino demoníaco* están disponibles para Windows, macOS, Linux (x64 y ARM64) y Android.
+- Un port terminado también tiene descargas. *Crónicas del alba de los Tang* y *Crónica del Inframundo* están disponibles para Windows, macOS, Linux (x64 y ARM64) y Android.
 - Un port en curso es una versión preliminar, disponible solo en versión de navegador. Una versión nueva puede no leer las partidas antiguas.
 - Un port en fase inicial todavía no se puede jugar. Su página solo tiene una presentación.
 

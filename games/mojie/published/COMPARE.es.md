@@ -1,4 +1,4 @@
-# Crónica del reino demoníaco: el destino de la bruja: original y port
+# Crónica del Inframundo: el cuento de la bruja: original y port
 
 [中文](COMPARE.md) · [Sobre el juego](INTRO.es.md) · [Controles](README.es.md)
 
@@ -14,7 +14,7 @@ Este es un port no oficial, sin relación con el desarrollador ni la distribuido
 | Sonido | 1 pista de música y 1 sonido de golpe | Los mismos dos. El ordenador genera el sonido, así que suena distinto. Opción de SoundFont para la música. Volumen separado para música y efectos | Cambiado |
 | Controles | Teclas del teléfono | Teclado, mando y control táctil. En un ordenador, también puedes jugar solo con el ratón. Cambio de teclas, disposición de los botones táctiles y tocar para caminar | Nuevo |
 | Partidas guardadas | La partida guardada original. El guardado instantáneo costaba dinero | Se mantiene la opción original de continuar. Además, 3 ranuras manuales y 1 de autoguardado, con exportación, importación y borrado | Mejorado |
-| Idioma | Chino simplificado | Chino simplificado e inglés. El port creó el texto en inglés y ningún hablante nativo lo comprobó | Nuevo |
+| Idioma | Chino simplificado | Chino simplificado y tradicional, inglés, japonés, francés, ruso y español. El port creó todo salvo el chino simplificado, sin revisión de hablantes nativos | Nuevo |
 | Velocidad y ajustes | Sin aceleración | Velocidad de 1× a 4× y un modo lento a media velocidad. Una página de ajustes del port con categorías, una guía de controles y las licencias | Nuevo |
 | Pagos | Mensajes de pago con precios | Todo gratis. Sin precios, sin números de teléfono, sin SMS | Eliminado |
 | Dificultad | Reglas originales | Las mismas reglas de forma predeterminada. Puedes usar los antiguos objetos y funciones de pago una y otra vez sin pagar. Hay un paquete de contenido opcional de modo difícil | Cambiado |
@@ -57,7 +57,7 @@ Todos están desactivados de forma predeterminada. Un cambio se aplica desde la 
 - Tocar para caminar, repetición de teclas en los menús y varias teclas a la vez. Las tres están desactivadas de forma predeterminada.
 - Opción de SoundFont para la música. Volumen separado para música y efectos.
 - La versión web se pausa y guarda si la ventana pierde el foco.
-- Una versión en inglés. En el primer inicio, el juego usa el idioma del sistema. Puedes cambiarlo en la página de ajustes.
+- Seis idiomas más. En el primer inicio, el juego usa el idioma del sistema. Puedes cambiarlo en la página de ajustes.
 - «More Games» en el menú de título abre la página web de este proyecto de portado.
 
 ## Errores del original corregidos

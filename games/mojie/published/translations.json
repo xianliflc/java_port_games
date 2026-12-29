@@ -1,62 +1,62 @@
 {
   "COMPARE.es.md": {
     "from": "COMPARE.en.md",
-    "sha256": "b5377a520a92db79dd6ffa446b61af679d8e6d503ef185ed2a28537e4aa4bab6"
+    "sha256": "ae837b6efb751d779c425488414d6fe004079cc5dc1f910a50008b00ed8617a5"
   },
   "COMPARE.fr.md": {
     "from": "COMPARE.en.md",
-    "sha256": "b5377a520a92db79dd6ffa446b61af679d8e6d503ef185ed2a28537e4aa4bab6"
+    "sha256": "ae837b6efb751d779c425488414d6fe004079cc5dc1f910a50008b00ed8617a5"
   },
   "COMPARE.ja.md": {
     "from": "COMPARE.en.md",
-    "sha256": "b5377a520a92db79dd6ffa446b61af679d8e6d503ef185ed2a28537e4aa4bab6"
+    "sha256": "ae837b6efb751d779c425488414d6fe004079cc5dc1f910a50008b00ed8617a5"
   },
   "COMPARE.ru.md": {
     "from": "COMPARE.en.md",
-    "sha256": "b5377a520a92db79dd6ffa446b61af679d8e6d503ef185ed2a28537e4aa4bab6"
+    "sha256": "ae837b6efb751d779c425488414d6fe004079cc5dc1f910a50008b00ed8617a5"
   },
   "COMPARE.zh-Hant.md": {
     "from": "COMPARE.md",
-    "sha256": "d995bff6cb4f3604022e93cc51771ed3f76ec772abbd0de4f7694da3d1ca9386"
+    "sha256": "f73611536f6b9c093fe63706bc224985ffe3a03c155b0eeed881477fac917f00"
   },
   "INTRO.es.md": {
     "from": "INTRO.en.md",
-    "sha256": "83572c2f89b1a90dde88d567cbe41ff63a2b0613997cddba7afee6e62dc624ea"
+    "sha256": "f68c4a9dd788223f9f2cf6ece402db1cf5df3c1534f55cba7076028d65293386"
   },
   "INTRO.fr.md": {
     "from": "INTRO.en.md",
-    "sha256": "83572c2f89b1a90dde88d567cbe41ff63a2b0613997cddba7afee6e62dc624ea"
+    "sha256": "f68c4a9dd788223f9f2cf6ece402db1cf5df3c1534f55cba7076028d65293386"
   },
   "INTRO.ja.md": {
     "from": "INTRO.en.md",
-    "sha256": "83572c2f89b1a90dde88d567cbe41ff63a2b0613997cddba7afee6e62dc624ea"
+    "sha256": "f68c4a9dd788223f9f2cf6ece402db1cf5df3c1534f55cba7076028d65293386"
   },
   "INTRO.ru.md": {
     "from": "INTRO.en.md",
-    "sha256": "83572c2f89b1a90dde88d567cbe41ff63a2b0613997cddba7afee6e62dc624ea"
+    "sha256": "f68c4a9dd788223f9f2cf6ece402db1cf5df3c1534f55cba7076028d65293386"
   },
   "INTRO.zh-Hant.md": {
     "from": "INTRO.md",
-    "sha256": "87a7ccff8b03d5dfa7401c51f78c04bf672797d19b689c6fc5f5da62b42fa2d4"
+    "sha256": "b04cde582c51c5c0219083a76b99edd528ac6872aa21f9de6bf39aba6d802df7"
   },
   "README.es.md": {
     "from": "README.en.md",
-    "sha256": "139af96ebcc230b6c5cccb2b710d73bca0c043f377349883155b3b912b81fe10"
+    "sha256": "2b07c535831c2a668012640688a4707cded0b09f7ff1b82b89567c8983f8693b"
   },
   "README.fr.md": {
     "from": "README.en.md",
-    "sha256": "139af96ebcc230b6c5cccb2b710d73bca0c043f377349883155b3b912b81fe10"
+    "sha256": "2b07c535831c2a668012640688a4707cded0b09f7ff1b82b89567c8983f8693b"
   },
   "README.ja.md": {
     "from": "README.en.md",
-    "sha256": "139af96ebcc230b6c5cccb2b710d73bca0c043f377349883155b3b912b81fe10"
+    "sha256": "2b07c535831c2a668012640688a4707cded0b09f7ff1b82b89567c8983f8693b"
   },
   "README.ru.md": {
     "from": "README.en.md",
-    "sha256": "139af96ebcc230b6c5cccb2b710d73bca0c043f377349883155b3b912b81fe10"
+    "sha256": "2b07c535831c2a668012640688a4707cded0b09f7ff1b82b89567c8983f8693b"
   },
   "README.zh-Hant.md": {
     "from": "README.md",
-    "sha256": "18021b4beef4fcc9f569dbad041900c0096494f13a4ce1b30b9391ce9f2181c6"
+    "sha256": "852531d794772ff05f0c9b615ef0f9a12451ac583a81394e117c85bdd026f40a"
   }
 }

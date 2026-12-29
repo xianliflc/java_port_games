@@ -1,17 +1,17 @@
-# Crónica del reino demoníaco: el destino de la bruja: presentación y características
+# Crónica del Inframundo: el cuento de la bruja: presentación y características
 
 [中文](INTRO.md) · [Original y port](COMPARE.es.md)
 
 Este es un port no oficial. No tiene relación con el desarrollador ni la distribuidora originales.
 
-El título en español es una traducción; la versión en inglés del juego muestra «Netherworld Chronicle: The Witch's Tale». El título original es 魔界战纪-魔女奇缘.
+El título original es 魔界战纪-魔女奇缘.
 
 | Dato | Contenido |
 |---|---|
 | Género | RPG de acción |
 | Original | Juego Java para móvil, pantalla de 240×320, LEVEL-9, 2010 |
-| Idioma del juego | Chino simplificado, inglés |
-| Versión descrita aquí | 0.1.22 |
+| Idioma del juego | Chino simplificado y tradicional, inglés, japonés, francés, ruso, español |
+| Versión descrita aquí | 0.1.23 |
 | Grado de finalización | Port completo. La ronda final de pruebas de juego aún no se ha hecho. Una prueba automatizada del proyecto de portado llegó desde el título hasta el final solo con pulsaciones de teclas. No hay registro de una partida completa jugada por una persona. La comprobación de la publicación solo jugó hasta el primer mapa de campo después del inicio. |
 
 ## Sobre el juego

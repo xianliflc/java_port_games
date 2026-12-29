@@ -1,12 +1,12 @@
-# Crónica del reino demoníaco: el destino de la bruja
+# Crónica del Inframundo: el cuento de la bruja
 
 [中文](README.md) · [Presentación y características](INTRO.es.md) · [Original y port](COMPARE.es.md)
 
 Este es un port no oficial. No tiene relación con el desarrollador ni la distribuidora originales. Los derechos sobre el original pertenecen a sus titulares.
 
-El juego tiene chino e inglés. El port creó el texto en inglés y ningún hablante nativo lo comprobó. El título en español es una traducción; la versión en inglés del juego muestra «Netherworld Chronicle: The Witch's Tale».
+El juego tiene chino simplificado, chino tradicional, inglés, japonés, francés, ruso y español. El port creó todo el texto salvo el chino simplificado, y ningún hablante nativo lo comprobó. Los nombres de menú de abajo son los de la versión en inglés.
 
-Versión: 0.1.22
+Versión: 0.1.23
 
 Estado del port: port completo (2026-12-27). La ronda final de pruebas de juego aún no se ha hecho.
 
@@ -26,12 +26,12 @@ Descarga un paquete en la parte superior de la página del juego o en la página
 ### Navegador
 
 - Juega en el navegador sin instalar nada. El navegador debe admitir WebGL2.
-- `mojie-0.1.22-web.zip` contiene los archivos web. Ponlos en un servidor web estático.
+- `mojie-0.1.23-web.zip` contiene los archivos web. Ponlos en un servidor web estático.
 - Solo lo comprobamos en Chrome en un ordenador. No se comprobó en un teléfono real, en Safari ni en Firefox.
 
 ### Windows
 
-1. Descarga `mojie-0.1.22-windows.zip` y descomprímelo.
+1. Descarga `mojie-0.1.23-windows.zip` y descomprímelo.
 2. Ejecuta `project-2.exe`.
 3. El programa no está firmado. Si aparece SmartScreen, haz clic en «More info» y después en «Run anyway».
 
@@ -39,7 +39,7 @@ No lo ejecutamos en un ordenador con Windows antes de esta publicación.
 
 ### macOS
 
-1. Descarga `mojie-0.1.22-macos.zip` y descomprímelo.
+1. Descarga `mojie-0.1.23-macos.zip` y descomprímelo.
 2. Abre la aplicación.
 3. La aplicación no está firmada ni notarizada. Si macOS la bloquea, abre «Ajustes del Sistema», después «Privacidad y seguridad» y haz clic en «Abrir igualmente».
 
@@ -49,7 +49,7 @@ Admite Intel (macOS 10.13 o posterior) y Apple silicon (macOS 11 o posterior). A
 
 Elige el paquete para tu procesador.
 
-1. Para x64 (Intel, AMD), descarga `mojie-0.1.22-linux.zip`. Para ARM64, descarga `mojie-0.1.22-linux_arm64.zip`.
+1. Para x64 (Intel, AMD), descarga `mojie-0.1.23-linux.zip`. Para ARM64, descarga `mojie-0.1.23-linux_arm64.zip`.
 2. Descomprímelo.
 3. Ejecuta `./project-2.x86_64`. Para ARM64, ejecuta `./project-2.arm64`.
 4. El programa no está firmado. Si no arranca, añade el permiso de ejecución con `chmod +x`.
@@ -58,7 +58,7 @@ No lo jugamos en un escritorio Linux antes de esta publicación.
 
 ### Android
 
-1. Descarga `mojie-0.1.22-android.apk`.
+1. Descarga `mojie-0.1.23-android.apk`.
 2. Cuando el sistema lo pida, permite las aplicaciones de orígenes desconocidos.
 3. Instálalo.
 
@@ -129,6 +129,7 @@ Estos dos ajustes están desactivados de forma predeterminada. Actívalos en la 
 ## Problemas conocidos
 
 - La última prueba de juego completa no está hecha.
+- La pregunta sobre el sonido al inicio aparece en chino. Lo vimos en un navegador en japonés.
 - Navegador de teléfono: es posible que el teclado del sistema no aparezca al poner nombre al héroe. Puedes mantener el nombre predeterminado. Esto no se probó en un teléfono real.
 - No se probaron Safari, iPhone, iPad ni teléfonos reales.
 - En el capítulo 31 debes llevar tres objetos de colección, y la bolsa puede quedarse pequeña. Abre «System» en el menú del juego, después «Game Cheats» y luego «Bigger Item Bag» (gratis en esta versión). El juego muestra un aviso cuando queda poco espacio.
@@ -136,6 +137,11 @@ Estos dos ajustes están desactivados de forma predeterminada. Actívalos en la 
 - En algunas escenas de la historia, la imagen se detiene si un monstruo bloquea el paso. El original también lo hace. Activa «Let stuck cutscenes continue» en la página de ajustes.
 
 ## Registro de cambios
+
+### 0.1.23 (2026-12-29)
+- Se han añadido chino tradicional, japonés, francés, ruso y español. El juego tiene ahora siete idiomas.
+- Se ha vuelto a generar la música de fondo.
+- Compatibilidad de partidas: no confirmada
 
 ### 0.1.22 (2026-12-28)
 - La pantalla de título muestra el número de versión arriba a la derecha.

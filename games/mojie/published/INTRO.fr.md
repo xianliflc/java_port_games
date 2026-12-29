@@ -1,17 +1,17 @@
-# Chronique du royaume démoniaque : le destin de la sorcière : présentation et caractéristiques
+# Chronique des Enfers : le conte de la sorcière : présentation et caractéristiques
 
 [中文](INTRO.md) · [Original et portage](COMPARE.fr.md)
 
 Ceci est un portage non officiel. Il n'a aucun lien avec le développeur ou l'éditeur d'origine.
 
-Le titre et les noms français sont des traductions. Le titre original est 魔界战纪-魔女奇缘.
+Le titre original est 魔界战纪-魔女奇缘.
 
 | Élément | Contenu |
 |---|---|
 | Genre | Action-RPG |
 | Original | Jeu Java pour téléphone, écran 240×320, LEVEL-9, 2010 |
-| Langue du jeu | Chinois simplifié, anglais |
-| Version décrite | 0.1.22 |
+| Langue du jeu | Chinois simplifié et traditionnel, anglais, japonais, français, russe, espagnol |
+| Version décrite | 0.1.23 |
 | État d'avancement | Portage terminé. Le dernier test de jeu n'est pas fait. Un test automatique du projet de portage est allé du titre jusqu'à la fin avec les touches seules. Aucune partie complète jouée par une personne n'est consignée. La vérification pour la publication n'a joué que jusqu'à la première carte après l'ouverture. |
 
 ## À propos du jeu

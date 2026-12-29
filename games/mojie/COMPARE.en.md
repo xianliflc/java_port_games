@@ -14,7 +14,7 @@ This is an unofficial port, with no connection to the original developer or publ
 | Sound | 1 music track and 1 hit sound | The same two. The sound is synthesized by computer, so it sounds different. A SoundFont option for the music. Separate volume for music and sound effects | Changed |
 | Controls | Phone keys | Keyboard, gamepad, and touch. On a computer, you can also play with the mouse only. Key changes, touch button layout, and tap to walk | New |
 | Saves | The original record. Quick Save cost money | The original continue option stays. Also 3 manual slots and 1 autosave slot, with export, import, and delete | Better |
-| Language | Simplified Chinese | Simplified Chinese and English. The port made the English text, and no native speaker checked it | New |
+| Language | Simplified Chinese | Simplified and Traditional Chinese, English, Japanese, French, Russian, and Spanish. The port made all but the Simplified Chinese text, and no native speaker checked it | New |
 | Speed and settings | No speed-up | 1× to 4× speed, and a slow mode at half speed. A settings page of the port with categories, a controls guide, and the licenses | New |
 | Payment | Payment messages with prices | All free. No prices, no telephone numbers, no SMS | Removed |
 | Difficulty | Original rules | The same rules by default. You can use the former paid items and functions again and again without payment. A hard mode content pack is optional | Changed |
@@ -57,7 +57,7 @@ All are off by default. A switch takes effect from the next new game. No person 
 - Tap to walk, key repeat in menus, and more than one key at the same time. All three are off by default.
 - A SoundFont option for the music. Separate volume for music and sound effects.
 - The web version pauses and saves if the window loses focus.
-- An English version. On the first start the game uses the system language. You can change it on the settings page.
+- Six more languages. On the first start the game uses the system language. You can change it on the settings page.
 - "More Games" in the title menu opens the web page of this porting project.
 
 ## Fixed bugs of the original
