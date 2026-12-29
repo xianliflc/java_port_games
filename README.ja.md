@@ -1,6 +1,6 @@
 # Keypad Era · Ported Java Phone Games
 
-[中文・English](README.md) · [Español](README.es.md) · [Русский](README.ru.md)
+[中文・English](README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Русский](README.ru.md)
 
 [![Mentioned in Awesome J2ME](https://awesome.re/mentioned-badge.svg)](https://github.com/hstsethi/awesome-j2me)
 
@@ -56,6 +56,7 @@
 - [indie-app-directory](https://github.com/ad-o-matic/indie-app-directory)：個人開発のアプリとサイトの一覧。表に本プロジェクトを掲載しています。
 - [awesome-useless-websites](https://github.com/scriptex/awesome-useless-websites)：遊べるサイトの一覧。
 - [Awesome-WebAssembly-Applications](https://github.com/mcuking/Awesome-WebAssembly-Applications)：WebAssembly アプリの一覧。
+- [linktre-tools](https://github.com/PennyJoly/linktre-tools)：ツールとサイトのディレクトリ。
 
 ## ゲームページの内容
 

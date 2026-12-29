@@ -10,7 +10,8 @@
     {"name": "ai-made-games", "url": "https://github.com/shyboy/ai-made-games"},
     {"name": "indie-app-directory", "url": "https://github.com/ad-o-matic/indie-app-directory"},
     {"name": "awesome-useless-websites", "url": "https://github.com/scriptex/awesome-useless-websites"},
-    {"name": "Awesome-WebAssembly-Applications", "url": "https://github.com/mcuking/Awesome-WebAssembly-Applications"}
+    {"name": "Awesome-WebAssembly-Applications", "url": "https://github.com/mcuking/Awesome-WebAssembly-Applications"},
+    {"name": "linktre-tools", "url": "https://github.com/PennyJoly/linktre-tools"}
   ],
   "category_groups": {
     "type": {"zh": "类型", "zh-Hant": "類型", "en": "Type", "fr": "Genre", "ja": "ジャンル", "es": "Tipo", "ru": "Тип"},

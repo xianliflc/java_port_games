@@ -1,4 +1,4 @@
-[中文・English](README.md) · [日本語](README.ja.md) · [Español](README.es.md)
+[中文・English](README.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Español](README.es.md)
 
 # Keypad Era · Порты Java-игр для телефонов
 
@@ -58,6 +58,7 @@
 - [indie-app-directory](https://github.com/ad-o-matic/indie-app-directory): каталог независимых приложений и сайтов; этот проект есть в его таблице.
 - [awesome-useless-websites](https://github.com/scriptex/awesome-useless-websites): список занятных сайтов.
 - [Awesome-WebAssembly-Applications](https://github.com/mcuking/Awesome-WebAssembly-Applications): список приложений на WebAssembly.
+- [linktre-tools](https://github.com/PennyJoly/linktre-tools): каталог инструментов и сайтов.
 
 ## О проекте
 

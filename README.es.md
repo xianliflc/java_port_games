@@ -1,4 +1,4 @@
-[中文・English](README.md) · [日本語](README.ja.md) · [Русский](README.ru.md)
+[中文・English](README.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Русский](README.ru.md)
 
 # Keypad Era · Ports de juegos Java para móvil
 
@@ -58,6 +58,7 @@ Cada juego está en una fase distinta. La comparación de la página de cada jue
 - [indie-app-directory](https://github.com/ad-o-matic/indie-app-directory): directorio de aplicaciones y sitios independientes; este proyecto está en su tabla.
 - [awesome-useless-websites](https://github.com/scriptex/awesome-useless-websites): lista de sitios web curiosos.
 - [Awesome-WebAssembly-Applications](https://github.com/mcuking/Awesome-WebAssembly-Applications): lista de aplicaciones WebAssembly.
+- [linktre-tools](https://github.com/PennyJoly/linktre-tools): directorio de herramientas y sitios.
 
 ## Sobre el proyecto
 

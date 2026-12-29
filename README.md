@@ -10,7 +10,7 @@
 
 Unofficial ports of old Java (J2ME) phone games, for the devices that you use today. The project does more than port the games: it fixes original bugs, improves graphics and controls, and adds new content.
 
-**[中文](#中文) · [English](#english) · [日本語](README.ja.md) · [Español](README.es.md) · [Русский](README.ru.md)**
+**[中文](#中文) · [English](#english) · [Français](README.fr.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Русский](README.ru.md)**
 
 **网站 / Website: <https://xianliflc.github.io/java_port_games/>**
 
@@ -58,6 +58,7 @@ Unofficial ports of old Java (J2ME) phone games, for the devices that you use to
 - [indie-app-directory](https://github.com/ad-o-matic/indie-app-directory)：独立应用和网站目录，收录在项目表中。<br>A directory of indie apps and websites. It lists this project in its table.
 - [awesome-useless-websites](https://github.com/scriptex/awesome-useless-websites)：有趣网站清单。<br>A list of fun websites.
 - [Awesome-WebAssembly-Applications](https://github.com/mcuking/Awesome-WebAssembly-Applications)：WebAssembly 应用清单。<br>A list of WebAssembly applications.
+- [linktre-tools](https://github.com/PennyJoly/linktre-tools)：节点导航站。<br>A directory of tools and sites.
 
 ## 中文
 
