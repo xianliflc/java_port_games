@@ -59,6 +59,8 @@
 - [awesome-useless-websites](https://github.com/scriptex/awesome-useless-websites): список занятных сайтов.
 - [Awesome-WebAssembly-Applications](https://github.com/mcuking/Awesome-WebAssembly-Applications): список приложений на WebAssembly.
 - [linktre-tools](https://github.com/PennyJoly/linktre-tools): каталог инструментов и сайтов.
+- [Greates-Games-Decompilations-List](https://github.com/Carter54git/Greates-Games-Decompilations-List): список декомпиляций и портов, в разделе мобильных игр.
+- [Ultimate-Catalog-Of-Web-Game-Ports](https://github.com/Carter54git/Ultimate-Catalog-Of-Web-Game-Ports): каталог веб-портов игр.
 
 ## О проекте
 

@@ -59,6 +59,8 @@ Cada juego está en una fase distinta. La comparación de la página de cada jue
 - [awesome-useless-websites](https://github.com/scriptex/awesome-useless-websites): lista de sitios web curiosos.
 - [Awesome-WebAssembly-Applications](https://github.com/mcuking/Awesome-WebAssembly-Applications): lista de aplicaciones WebAssembly.
 - [linktre-tools](https://github.com/PennyJoly/linktre-tools): directorio de herramientas y sitios.
+- [Greates-Games-Decompilations-List](https://github.com/Carter54git/Greates-Games-Decompilations-List): lista de descompilaciones y ports, en su sección de móviles.
+- [Ultimate-Catalog-Of-Web-Game-Ports](https://github.com/Carter54git/Ultimate-Catalog-Of-Web-Game-Ports): catálogo de ports de juegos para la web.
 
 ## Sobre el proyecto
 

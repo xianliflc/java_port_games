@@ -59,6 +59,8 @@ Unofficial ports of old Java (J2ME) phone games, for the devices that you use to
 - [awesome-useless-websites](https://github.com/scriptex/awesome-useless-websites)：有趣网站清单。<br>A list of fun websites.
 - [Awesome-WebAssembly-Applications](https://github.com/mcuking/Awesome-WebAssembly-Applications)：WebAssembly 应用清单。<br>A list of WebAssembly applications.
 - [linktre-tools](https://github.com/PennyJoly/linktre-tools)：节点导航站。<br>A directory of tools and sites.
+- [Greates-Games-Decompilations-List](https://github.com/Carter54git/Greates-Games-Decompilations-List)：反编译和移植项目清单，手机游戏部分。<br>A list of decompilations and ports, in its mobile section.
+- [Ultimate-Catalog-Of-Web-Game-Ports](https://github.com/Carter54git/Ultimate-Catalog-Of-Web-Game-Ports)：网页游戏移植清单。<br>A catalog of web game ports.
 
 ## 中文
 

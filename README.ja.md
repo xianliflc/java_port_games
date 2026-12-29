@@ -57,6 +57,8 @@
 - [awesome-useless-websites](https://github.com/scriptex/awesome-useless-websites)：遊べるサイトの一覧。
 - [Awesome-WebAssembly-Applications](https://github.com/mcuking/Awesome-WebAssembly-Applications)：WebAssembly アプリの一覧。
 - [linktre-tools](https://github.com/PennyJoly/linktre-tools)：ツールとサイトのディレクトリ。
+- [Greates-Games-Decompilations-List](https://github.com/Carter54git/Greates-Games-Decompilations-List)：逆コンパイルと移植の一覧。モバイルの項目に掲載されています。
+- [Ultimate-Catalog-Of-Web-Game-Ports](https://github.com/Carter54git/Ultimate-Catalog-Of-Web-Game-Ports)：ウェブ版ゲーム移植の一覧。
 
 ## ゲームページの内容
 

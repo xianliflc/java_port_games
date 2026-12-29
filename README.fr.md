@@ -59,6 +59,8 @@ Les jeux n'en sont pas tous à la même étape. La comparaison sur la page de ch
 - [awesome-useless-websites](https://github.com/scriptex/awesome-useless-websites) : une liste de sites web curieux.
 - [Awesome-WebAssembly-Applications](https://github.com/mcuking/Awesome-WebAssembly-Applications) : une liste d'applications WebAssembly.
 - [linktre-tools](https://github.com/PennyJoly/linktre-tools) : un annuaire d'outils et de sites.
+- [Greates-Games-Decompilations-List](https://github.com/Carter54git/Greates-Games-Decompilations-List) : une liste de décompilations et de portages, dans la section mobile.
+- [Ultimate-Catalog-Of-Web-Game-Ports](https://github.com/Carter54git/Ultimate-Catalog-Of-Web-Game-Ports) : un catalogue de portages de jeux pour le web.
 
 ## À propos du projet
 
