@@ -52,6 +52,7 @@ Cada juego está en una fase distinta. La comparación de la página de cada jue
 - [chinese-indie-vibe-coding](https://github.com/DevEloLin/chinese-indie-vibe-coding): una lista de obras que desarrolladores independientes de China crearon con herramientas de programación con IA.
 - [quick-rss](https://wangchujiang.com/quick-rss/issue/494.html): fuente predeterminada de un lector RSS; publica cada envío de forma automática.
 - [ai-made-games](https://github.com/shyboy/ai-made-games): lista de juegos hechos con IA; enlaza 初唐风云录 y 魔界战纪.
+- [indie-app-directory](https://github.com/ad-o-matic/indie-app-directory): directorio de aplicaciones y sitios independientes; este proyecto está en su tabla.
 
 ## Sobre el proyecto
 

@@ -52,6 +52,7 @@ Unofficial ports of old Java (J2ME) phone games, for the devices that you use to
 - [chinese-indie-vibe-coding](https://github.com/DevEloLin/chinese-indie-vibe-coding)：中国独立开发者用 AI 编程做的作品清单。<br>A list of works that independent developers in China made with AI coding tools.
 - [quick-rss](https://wangchujiang.com/quick-rss/issue/494.html)：RSS 阅读器的默认订阅源，投稿自动发布。<br>The default feed of an RSS reader. It publishes each submission automatically.
 - [ai-made-games](https://github.com/shyboy/ai-made-games)：AI 制作游戏清单，收录了初唐风云录和魔界战纪。<br>A list of games made with AI. It links Chronicles of the Early Tang and Netherworld Chronicle.
+- [indie-app-directory](https://github.com/ad-o-matic/indie-app-directory)：独立应用和网站目录，收录在项目表中。<br>A directory of indie apps and websites. It lists this project in its table.
 
 ## 中文
 

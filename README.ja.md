@@ -50,6 +50,7 @@
 - [chinese-indie-vibe-coding](https://github.com/DevEloLin/chinese-indie-vibe-coding)：中国の独立系開発者がAIコーディングツールで作った作品の一覧です。
 - [quick-rss](https://wangchujiang.com/quick-rss/issue/494.html)：RSSリーダーの標準フィード。投稿は自動で公開されます。
 - [ai-made-games](https://github.com/shyboy/ai-made-games)：AIで作られたゲームの一覧。『初唐風雲録』と『魔界戦紀』を掲載しています。
+- [indie-app-directory](https://github.com/ad-o-matic/indie-app-directory)：個人開発のアプリとサイトの一覧。表に本プロジェクトを掲載しています。
 
 ## ゲームページの内容
 

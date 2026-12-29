@@ -7,7 +7,8 @@
     {"name": "chinese-independent-developer", "url": "https://github.com/1c7/chinese-independent-developer/blob/master/.github/pages/README-Game.md"},
     {"name": "chinese-indie-vibe-coding", "url": "https://github.com/DevEloLin/chinese-indie-vibe-coding"},
     {"name": "quick-rss", "url": "https://wangchujiang.com/quick-rss/issue/494.html"},
-    {"name": "ai-made-games", "url": "https://github.com/shyboy/ai-made-games"}
+    {"name": "ai-made-games", "url": "https://github.com/shyboy/ai-made-games"},
+    {"name": "indie-app-directory", "url": "https://github.com/ad-o-matic/indie-app-directory"}
   ],
   "category_groups": {
     "type": {"zh": "类型", "zh-Hant": "類型", "en": "Type", "fr": "Genre", "ja": "ジャンル", "es": "Tipo"},
