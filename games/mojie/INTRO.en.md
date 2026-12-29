@@ -24,7 +24,7 @@ More than ten years ago, Overlord Yuchun took the conscience of most people. The
 - 4 skill slots and quick item slots.
 - You give points to strength, body, agility, and skill.
 - Shops, equipment, and forging.
-- After the ending, you can start a new game cycle.
+- After the ending, you can start New Game Plus.
 - The port adds 4 content packs that are off by default: extra gear and items, extra skills, elite monsters, and hard mode.
 - The port adds boss rematches and challenges, a bestiary, achievements, and a story recap.
 

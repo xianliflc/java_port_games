@@ -100,7 +100,7 @@ Pulsa F10.
 - Corregido: en navegadores de teléfono y iPad, la imagen podía salirse de la pantalla, y los botones podían taparla o ser pequeños.
 - En el navegador, «退出游戏» (salir) recarga la página. La última imagen no se queda.
 - La versión de navegador ya no muestra un interruptor de lector de pantalla que no tenía efecto.
-- Partidas compatibles: no confirmado
+- Compatibilidad de las partidas guardadas: sin confirmar
 
 ### 0.2.0 (2026-12-26)
 - «Más juegos» vuelve a estar en el menú de título. Abre el sitio web de este proyecto de portado.
@@ -108,7 +108,7 @@ Pulsa F10.
 - Los botones son más grandes en la versión web en teléfonos.
 - En algunas pantallas de teléfono, las flechas no llegaban al botón «predeterminado» de la página de ajustes de teclas. Está corregido.
 - Nuevo paquete para Linux ARM64.
-- Partidas compatibles: no confirmado
+- Compatibilidad de las partidas guardadas: sin confirmar
 
 ### 0.1.14 (2026-12-25)
 - Nuevos ajustes: alto contraste, tocar para caminar y lector de pantalla. Desactivados de forma predeterminada.
@@ -123,12 +123,12 @@ Pulsa F10.
 - En el modo para zurdos, las teclas numéricas de objetos mantienen su orden.
 - El icono del engranaje ya no tapa la imagen del juego.
 - Las teclas actúan sobre el texto de los diálogos igual que en el original.
-- Partidas compatibles: no confirmado
+- Compatibilidad de las partidas guardadas: sin confirmar
 
 ### 0.1.13 (2026-12-25)
 - Nuevo ajuste: texturas de alta definición. Desactivado de forma predeterminada.
 - Se ha corregido la posición de las teclas táctiles en la versión web.
-- Partidas compatibles: no confirmado
+- Compatibilidad de las partidas guardadas: sin confirmar
 
 ### 0.1.12 (2026-12-24)
 - Nuevas vista panorámica y texto nítido.
@@ -144,7 +144,7 @@ Pulsa F10.
 - La tecla que reanuda el juego ya no actúa además dentro del juego.
 
 ### 0.1.6 a 0.1.7 (2026-12-23 a 2026-12-24)
-- Nueva generación de la música. Puedes silenciarla y ajustar su volumen. El juego no tiene efectos de sonido.
+- La música se ha vuelto a generar con un banco de sonidos (SoundFont). Puedes silenciarla y ajustar su volumen. El juego no tiene efectos de sonido.
 - El combate, los diálogos, la tienda y las pantallas superaron las comprobaciones del port.
 - Puedes cambiar las teclas de teclado, mando y control táctil.
 - Puedes importar una partida del juego original.

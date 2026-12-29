@@ -56,7 +56,7 @@ Press F10.
 | Touch controls | Automatic, on, off. When on, the settings page also has an entry for the virtual keys: size, opacity, left-handed mode, and vibration |
 | Game speed | 1× to 4× |
 | Key repeat in menus | Off by default |
-| Fixes for the stop at a map change and for the closed exits late in the game | On by default |
+| Fixes for the freeze at a map change and for the closed exits late in the game | On by default |
 | Autosave at a map change, timed autosave | Off by default |
 | High contrast | Off by default |
 | Tap to walk | Off by default. When on, press a direction once and the hero keeps walking |
@@ -131,7 +131,7 @@ Press F10.
 - Saves are compatible: not confirmed
 
 ### 0.1.12 (2026-12-24)
-- New widescreen view and sharp text.
+- New widescreen view and clear text.
 
 ### 0.1.11 (2026-12-24)
 - Any key closes the pause page, the logo animation, and the story pages.

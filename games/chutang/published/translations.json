@@ -33,15 +33,15 @@
   },
   "README.es.md": {
     "from": "README.en.md",
-    "sha256": "e0f63cf0057205dbf2b4bebab86ae8ecf8fdd8066428f144275c07e4d9e49d8f"
+    "sha256": "82e0311fa8ff36d84aac547e50f1a2323a1354c75447c2dc6e74783ad4963f6b"
   },
   "README.fr.md": {
     "from": "README.en.md",
-    "sha256": "e0f63cf0057205dbf2b4bebab86ae8ecf8fdd8066428f144275c07e4d9e49d8f"
+    "sha256": "82e0311fa8ff36d84aac547e50f1a2323a1354c75447c2dc6e74783ad4963f6b"
   },
   "README.ja.md": {
     "from": "README.en.md",
-    "sha256": "e0f63cf0057205dbf2b4bebab86ae8ecf8fdd8066428f144275c07e4d9e49d8f"
+    "sha256": "82e0311fa8ff36d84aac547e50f1a2323a1354c75447c2dc6e74783ad4963f6b"
   },
   "README.zh-Hant.md": {
     "from": "README.md",

@@ -2,11 +2,11 @@
 
 [中文](INTRO.md)
 
-Este es un port no oficial. No tiene relación con el desarrollador ni con el editor originales.
+Este es un port no oficial. No tiene relación con el desarrollador ni con la distribuidora originales.
 
 El título y los nombres en español son traducciones. El título original es 弑血洗剑.
 
-| Elemento | Contenido |
+| Dato | Contenido |
 |---|---|
 | Género | RPG por turnos |
 | Original | Juego Java para teléfono, pantalla 240×320, desarrollador 丰趣信息. Título original completo: 弑血洗剑(诛神曲) |
@@ -29,7 +29,7 @@ Este es el contenido del juego original. Todavía no se puede jugar en el port.
 
 ## Estado del port
 
-El original está descomprimido y analizado. También funciona en un ordenador como referencia. En el código en desarrollo del port, el héroe puede caminar por las 3 primeras escenas. Una parte de la historia inicial, los diálogos, los combates por turnos, los menús y las tiendas está conectada. Unos programas compararon estas partes con el original. Ninguna persona las ha jugado todavía. El guardado, la pantalla de título y la música no están conectados. El original tiene 24 escenas. Esta página no tiene capturas.
+El original está descomprimido y analizado. También funciona en un ordenador como referencia. En el código en desarrollo del port, la pantalla de título, el guardado, los combates por turnos y los menús están conectados. Las tiendas, los cofres, las dos ramas finales y la música también. El héroe puede caminar por las 3 primeras escenas. Solo una parte de la historia inicial está comprobada. Unos programas compararon estas partes con el original. Nadie las ha jugado todavía, ni ha escuchado la música. El original tiene 24 escenas. La imagen de esta página es la pantalla de título del original. El port ya muestra la misma pantalla.
 
 ## Plataformas
 

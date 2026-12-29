@@ -53,7 +53,7 @@ Appuyez sur F10.
 | Élément | Contenu |
 |---|---|
 | Taille du texte | Texte des pages du portage : standard, grand, très grand |
-| Commandes tactiles | Automatique, activé, désactivé. Activé, la page propose aussi les touches virtuelles : taille, opacité, mode gaucher et vibration |
+| Commandes tactiles | Automatique, activé, désactivé. Si elles sont activées, la page des réglages propose aussi les touches virtuelles : taille, opacité, mode gaucher et vibration |
 | Vitesse de jeu | 1× à 4× |
 | Répétition des touches dans les menus | Désactivée par défaut |
 | Correctifs du blocage au changement de carte et des sorties fermées vers la fin | Activés par défaut |
@@ -61,7 +61,7 @@ Appuyez sur F10.
 | Contraste élevé | Désactivé par défaut |
 | Marche par simple appui | Désactivée par défaut. Activée, un appui sur une direction suffit et le héros continue de marcher |
 | Plusieurs touches en même temps | Activé par défaut |
-| Attaque automatique | Désactivée par défaut. Activée, un appui sur la validation attaque sans arrêt, un second appui arrête |
+| Attaque automatique | Désactivée par défaut. Activée, un appui sur la touche de validation lance une attaque continue, un second appui arrête |
 | Son | Muet, volume de la musique |
 | Affichage | Mise à l'échelle, plein écran, écran large, texte net, textures haute définition |
 | Sauvegardes | Charger et sauvegarder. Importer une sauvegarde d'origine. Exporter et importer le fichier de sauvegarde de ce jeu |
@@ -98,7 +98,7 @@ Appuyez sur F10.
 - Corrigé : avec la marche par simple appui, le héros continuait après le relâchement d'une touche.
 - Corrigé : le stick de la manette déplaçait le focus pendant que la page des touches attendait une touche.
 - Corrigé : dans les navigateurs de téléphone et d'iPad, l'image pouvait sortir de l'écran, et les boutons la couvrir ou être petits.
-- Dans le navigateur, « 退出游戏 » (quitter) recharge la page. La dernière image ne reste plus.
+- Dans le navigateur, « 退出游戏 » (quitter) recharge la page. La dernière image ne reste plus figée.
 - La version navigateur n'affiche plus l'interrupteur du lecteur d'écran, qui n'avait pas d'effet.
 - Compatibilité des sauvegardes : non confirmée
 
@@ -145,7 +145,7 @@ Appuyez sur F10.
 
 ### 0.1.6 à 0.1.7 (2026-12-23 à 2026-12-24)
 - Nouveau rendu de la musique. Coupure du son et volume de la musique. Le jeu n'a pas d'effets sonores.
-- Combats, dialogues, boutique et écrans ont passé les vérifications du portage.
+- Combats, dialogues, boutique et écrans sont portés et vérifiés.
 - Touches modifiables au clavier, à la manette et au tactile.
 - Import d'une sauvegarde du jeu d'origine.
 - L'ordre des fenêtres de la boutique est corrigé.

@@ -37,9 +37,9 @@ The original has two heroes to choose from, more levels, branching routes, and s
 - Some menu items show 尚未移植 ("not ported yet"). In the main menu, these are Help and Settings.
 - In the menu before a level, hero selection (选择武将) and hero attributes (人物属性) also show 尚未移植.
 - A gamepad has no number keys, so it cannot do some attacks.
-- The game has no touch buttons of its own. On a phone or tablet, use the screen keys of the play page.
+- The game has no touch buttons of its own. On a phone or tablet, use the touch keys of the play page.
 
 ## Platforms
 
 Until the port is complete, this site has only the browser version.
-On a computer, use the keyboard. On a phone or tablet, use the screen keys of the play page. We tried this only in Chrome on a computer, with a simulated phone.
+On a computer, use the keyboard. On a phone or tablet, use the touch keys of the play page. We tried this only in Chrome on a computer, with a simulated phone.

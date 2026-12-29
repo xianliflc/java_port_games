@@ -29,7 +29,7 @@ Voici le contenu du jeu d'origine. Le portage ne permet pas encore d'y jouer.
 
 ## État du portage
 
-L'original est décompressé et analysé. Il fonctionne aussi sur ordinateur pour servir de référence. Dans le code en développement, le héros peut marcher dans les 3 premières scènes. Une partie de l'introduction, des dialogues, des combats au tour par tour, des menus et des boutiques est reliée. Des programmes ont comparé ces parties avec l'original. Personne ne les a encore jouées à la main. La sauvegarde, l'écran titre et la musique ne sont pas encore reliés. L'original compte 24 scènes. Cette page n'a pas de capture d'écran.
+L'original a été décompressé et analysé. Il fonctionne aussi sur ordinateur pour servir de référence. Dans le code en développement, l'écran titre, la sauvegarde, les combats au tour par tour et les menus sont en place. Les boutiques, les coffres, les deux embranchements de fin et la musique le sont aussi. Le héros peut marcher dans les 3 premières scènes. Seule une partie de l'introduction est vérifiée. Des programmes ont comparé ces parties avec l'original. Personne ne les a encore essayées à la main, et personne n'a écouté la musique. L'original compte 24 scènes. L'image de cette page est l'écran titre de l'original. Le portage affiche maintenant le même écran.
 
 ## Plateformes
 

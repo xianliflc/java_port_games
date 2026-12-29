@@ -11,7 +11,7 @@ Este es un port no oficial, sin relación con el desarrollador ni la distribuido
 | Plataformas | Teléfonos Java | Navegadores en ordenadores y teléfonos. Este sitio solo ofrece ahora la versión de navegador. Los navegadores de teléfono no se han probado en dispositivos reales | Nuevo |
 | Modos de imagen | 240×320, vertical | El mismo de forma predeterminada. Puedes activar la vista panorámica y el texto nítido. Pantalla completa en ordenador | Mejorado |
 | Gráficos | Pixel art de baja resolución | Puedes activar texturas de alta definición: un script hace 4× más grandes las imágenes de la interfaz y de los personajes. Desactivado de forma predeterminada | Mejorado |
-| Fluidez | Pasos fijos, unos 18 fotogramas por segundo | Los mismos pasos | Igual |
+| Fluidez | Ritmo fijo, unos 18 fotogramas por segundo | El mismo ritmo | Igual |
 | Sonido | 6 pistas MIDI, sin efectos de sonido | Las mismas 6 pistas con instrumentos generados por ordenador. Silencio y volumen. Sin efectos de sonido | Mejorado |
 | Controles | Teclas del teléfono | Teclado, mando y control táctil. Puedes cambiar las teclas, ajustar los botones táctiles y tocar para caminar | Nuevo |
 | Partidas guardadas | Un guardado en una estatua de piedra | El guardado en la estatua se mantiene. Además, 3 ranuras manuales, un guardado rápido y un autoguardado opcional. Puedes exportar una partida a un archivo | Mejorado |
@@ -21,7 +21,7 @@ Este es un port no oficial, sin relación con el desarrollador ni la distribuido
 | Dificultad | Revivir, experiencia 4× y magia ilimitada costaban dinero | Estas tres cosas son gratis y siempre están activas, y no puedes desactivarlas. El juego es más fácil que el original. La ayuda del juego sigue diciendo que las habilidades gastan magia | Cambiado |
 | Errores originales | El héroe podía quedarse bloqueado en un cambio de mapa. Avanzado el juego, las dos salidas de un mapa podían quedar cerradas | Ambos están corregidos. Puedes desactivar cada corrección en los ajustes | Corregido |
 | Contenido nuevo | Ninguno | Sin niveles, monstruos ni equipo nuevos | Igual |
-| Estado | Juego completo | En desarrollo. El juego automatizado llegó al final. No hay registro de una partida completa jugada a mano | Sin hacer |
+| Estado | Juego completo | En desarrollo. El juego automatizado llegó al final. No hay registro de una partida completa jugada a mano | Pendiente |
 
 ## Funciones añadidas
 

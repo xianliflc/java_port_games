@@ -14,7 +14,7 @@ Port status: port complete (2026-12-27). The last play test is not done.
 
 Play in the browser, or download the version for Windows, macOS, Linux, or Android.
 
-- Computer: use a keyboard or a gamepad.
+- Computer: use a keyboard, a gamepad, or only the mouse.
 - Phone and tablet: use the buttons on the screen. You do not need a keyboard. We tested this only in a phone simulation on a computer.
 - The browser keeps your saves. If you clear the browser data, you lose them.
 - On the first start, the game uses the language of the browser. To change it, use "Language" on the settings page.
@@ -132,8 +132,8 @@ These two settings are off by default. Turn them on on the settings page.
 - Phone browser: it is possible that the system keyboard does not show when you name the hero. You can keep the default name. This was not tried on a real phone.
 - Safari, iPhone, iPad, and real phones were not tested.
 - In chapter 31 you must carry three collection items, and the bag can be too small. Open "System" in the game menu, then "Game Cheats", then "Bigger Item Bag" (free in this version). The game shows a hint when the space is low.
-- One late exit leads to a map that you cannot leave. The original does this too. The port writes no autosave on that map. Load an earlier autosave or a manual slot.
-- In some story scenes, the picture stops if a monster blocks the way. The original does this too. Set "Let stuck cutscenes continue" to on in the settings page.
+- One exit late in the game leads to a map that you cannot leave. The original does this too. The port writes no autosave on that map. Load an earlier autosave or a manual slot.
+- In some story scenes, the game freezes if a monster blocks the way. The original does this too. Set "Let stuck cutscenes continue" to on in the settings page.
 
 ## Changelog
 
@@ -141,7 +141,7 @@ These two settings are off by default. Turn them on on the settings page.
 - The title screen shows the version number at the top right.
 - The start of the game no longer shows the page about discreet play.
 - The portraits and character pictures of HD mode are new.
-- You can read and change the gamepad keys on the key page. A connected gamepad opens its own page.
+- You can read and change the gamepad keys on the key page. When a gamepad is connected, you can open the gamepad page.
 - The English interface text was reviewed.
 - Saves are compatible: not confirmed
 
@@ -158,7 +158,7 @@ These two settings are off by default. Turn them on on the settings page.
 - The English title screen now shows the title in English: "Netherworld Chronicle: The Witch's Tale".
 - Fixed problems with music that starts again after a stop, and with its volume.
 - Fixed typing when you name the hero.
-- Fixed a language change while a page is open.
+- Fixed a problem with changing the language while the settings page is open.
 - Fixed the hero walking on after you release the mouse button.
 - Save compatibility: not confirmed
 

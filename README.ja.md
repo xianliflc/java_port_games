@@ -41,7 +41,7 @@
 | [戦神のハンマー：闇の復活](https://xianliflc.github.io/java_port_games/zhanshen/index.ja.html) | アクションRPG | プレビュー版（移植中） | 中国語（簡体字） |
 | [時空英雄：時を越えた女剣士伝](https://xianliflc.github.io/java_port_games/chuanyue/index.ja.html) | 横スクロールアクション | プレビュー版（移植中） | 中国語（簡体字） |
 | [夢盗みの封神伝](https://xianliflc.github.io/java_port_games/daomeng/index.ja.html) | ターン制RPG | 着手したばかり | 中国語（簡体字） |
-| [血洗いの剣](https://xianliflc.github.io/java_port_games/xijian/index.ja.html) | ターン制RPG | 着手したばかり | 中国語（簡体字） |
+| [血で洗われた剣](https://xianliflc.github.io/java_port_games/xijian/index.ja.html) | ターン制RPG | 着手したばかり | 中国語（簡体字） |
 
 ## 掲載先
 
@@ -49,7 +49,7 @@
 - [中国独立开发者项目列表](https://github.com/1c7/chinese-independent-developer/blob/master/.github/pages/README-Game.md)：中国の独立系開発者のプロジェクト一覧の、ゲームのページです。
 - [chinese-indie-vibe-coding](https://github.com/DevEloLin/chinese-indie-vibe-coding)：中国の独立系開発者がAIコーディングツールで作った作品の一覧です。
 - [quick-rss](https://wangchujiang.com/quick-rss/issue/494.html)：RSSリーダーの標準フィード。投稿は自動で公開されます。
-- [ai-made-games](https://github.com/shyboy/ai-made-games)：AIで作られたゲームの一覧。初唐风云录と魔界战纪を掲載しています。
+- [ai-made-games](https://github.com/shyboy/ai-made-games)：AIで作られたゲームの一覧。『初唐風雲録』と『魔界戦紀』を掲載しています。
 
 ## ゲームページの内容
 

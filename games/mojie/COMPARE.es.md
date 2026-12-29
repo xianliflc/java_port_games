@@ -10,10 +10,10 @@ Este es un port no oficial, sin relación con el desarrollador ni la distribuido
 |---|---|---|---|
 | Plataformas | Teléfonos Java | Web, Windows, Linux (x64 y ARM64), macOS, Android. Las versiones de Windows, Linux y Android no se han probado en dispositivos reales | Nuevo |
 | Imagen | Pixel art de 240×320 | La misma que el original de forma predeterminada. Panorámica (ves más mapa) y HD (vista panorámica, gráficos 4×, fuente vectorial) opcionales. Escalado y pantalla completa | Mejorado |
-| Fluidez | 12 pasos lógicos por segundo | La misma velocidad de juego. El movimiento suave («Smooth motion») está activado de forma predeterminada y dibuja fotogramas entre dos pasos | Mejorado |
+| Fluidez | 12 actualizaciones lógicas por segundo | La misma velocidad de juego. El movimiento suave («Smooth motion») está activado de forma predeterminada y dibuja fotogramas entre dos actualizaciones | Mejorado |
 | Sonido | 1 pista de música y 1 sonido de golpe | Los mismos dos. El ordenador genera el sonido, así que suena distinto. Opción de SoundFont para la música. Volumen separado para música y efectos | Cambiado |
 | Controles | Teclas del teléfono | Teclado, mando y control táctil. En un ordenador, también puedes jugar solo con el ratón. Cambio de teclas, disposición de los botones táctiles y tocar para caminar | Nuevo |
-| Partidas guardadas | El registro original. El guardado instantáneo costaba dinero | Se mantiene la opción original de continuar. Además, 3 ranuras manuales y 1 de autoguardado, con exportación, importación y borrado | Mejorado |
+| Partidas guardadas | La partida guardada original. El guardado instantáneo costaba dinero | Se mantiene la opción original de continuar. Además, 3 ranuras manuales y 1 de autoguardado, con exportación, importación y borrado | Mejorado |
 | Idioma | Chino simplificado | Chino simplificado e inglés. El port creó el texto en inglés y ningún hablante nativo lo comprobó | Nuevo |
 | Velocidad y ajustes | Sin aceleración | Velocidad de 1× a 4× y un modo lento a media velocidad. Una página de ajustes del port con categorías, una guía de controles y las licencias | Nuevo |
 | Pagos | Mensajes de pago con precios | Todo gratis. Sin precios, sin números de teléfono, sin SMS | Eliminado |
@@ -28,7 +28,7 @@ Esta versión no añade niveles ni mapas. Añade el contenido y las funciones si
 
 ### Paquetes de contenido
 
-Todos están desactivados de forma predeterminada. Un cambio se aplica desde la siguiente partida nueva. Ninguna persona jugó este contenido por completo.
+Todos están desactivados de forma predeterminada. Un cambio se aplica desde la siguiente partida nueva. Nadie jugó este contenido por completo.
 
 - Equipo y objetos adicionales: 9 piezas de equipo y 4 objetos de curación.
 - Habilidades adicionales: 3 habilidades activas bajo el árbol de habilidades.
@@ -37,8 +37,8 @@ Todos están desactivados de forma predeterminada. Un cambio se aplica desde la 
 
 ### Desafíos y registros
 
-- Revanchas contra jefes, sucesión de jefes y sucesión de jefes de la historia. Se abren después de luchar contra esos jefes.
-- Arena Oscura y desafíos por oleadas. Se abren después del final.
+- Revanchas contra jefes, sucesión de jefes y sucesión de jefes de la historia. Se desbloquean después de luchar contra esos jefes.
+- Arena Oscura y desafíos por oleadas. Se desbloquean después del final.
 - Puedes añadir una restricción: límite de tiempo, sin pociones o sin habilidades. Los desafíos no dan recompensa y no cambian tu partida guardada.
 - Un bestiario, logros y un resumen de la historia.
 

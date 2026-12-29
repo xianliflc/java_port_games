@@ -16,7 +16,7 @@ Le titre original est 初唐风云录. Le titre français est une traduction.
 
 ## À propos du jeu
 
-Luo Fan et Li Yan voyagent du XXIe siècle à la dynastie Tang. L'armée Tang du prince Li Shimin combat d'autres seigneurs de guerre. Les deux voyageurs prennent part à cette guerre. L'histoire contient beaucoup de blagues modernes. Vous explorez les cartes, faites des quêtes et livrez des combats.
+Luo Fan et Li Yan voyagent du XXIe siècle à la dynastie Tang. L'armée Tang de Li Shimin, prince de Qin combat d'autres seigneurs de guerre. Les deux voyageurs prennent part à cette guerre. L'histoire contient beaucoup de blagues modernes. Vous explorez les cartes, faites des quêtes et livrez des combats.
 
 ## Caractéristiques
 

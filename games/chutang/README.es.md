@@ -85,7 +85,7 @@ Elige el paquete para tu procesador.
 3. Ejecuta `./chutang.x86_64`. Para ARM64, ejecuta `./chutang.arm64`.
 4. El programa no está firmado. Si no arranca, usa `chmod +x` para hacer ejecutable el archivo.
 
-Ninguna persona jugó esta versión en un escritorio Linux. La versión ARM64 nunca se ejecutó en un dispositivo ARM real.
+Nadie jugó esta versión en un escritorio Linux. La versión ARM64 nunca se ejecutó en un dispositivo ARM real.
 
 ### Android
 
@@ -113,7 +113,7 @@ Esta versión superó las pruebas automatizadas en un emulador de Android. No se
 - Los nombres de teclas en pantalla siguen el dispositivo de entrada que usas.
 - Se han corregido las barras negras en una ventana de 800×500, los botones sobre la imagen en pantallas con muesca y los caracteres que faltaban en la página de paquetes de contenido.
 - Un segundo modelo revisó el texto en inglés. Ningún hablante nativo lo comprobó.
-- Partidas compatibles: no confirmado
+- Compatibilidad de las partidas guardadas: sin confirmar
 
 ### 0.20.71 (2026-12-26)
 
@@ -121,7 +121,7 @@ Esta versión superó las pruebas automatizadas en un emulador de Android. No se
 - En el menú de título en chino, la entrada de ajustes de sonido ahora se llama Ajustes.
 - La entrada More Games del menú de título abre la página web de este proyecto de portado.
 - Hay una nueva versión para Linux ARM64. La versión anterior de Linux es la versión x64.
-- Partidas compatibles: no confirmado
+- Compatibilidad de las partidas guardadas: sin confirmar
 
 ### 0.20.70 (2026-12-25)
 
@@ -130,12 +130,12 @@ Esta versión superó las pruebas automatizadas en un emulador de Android. No se
 - La página de ajustes de teclas ya no es más ancha que la pantalla.
 - Un mando puede pulsar los botones de las páginas que añade el port. Esto no se ha probado con un mando real.
 - En alta definición, el texto ya no se convierte de vez en cuando en bloques blancos.
-- Partidas compatibles: no confirmado
+- Compatibilidad de las partidas guardadas: sin confirmar
 
 ### 0.20.69 (2026-12-19)
 
 - Si pulsas F11 dos veces rápidamente, la ventana ya no se queda en pantalla completa.
-- Partidas compatibles: no confirmado
+- Compatibilidad de las partidas guardadas: sin confirmar
 
 ## Licencias de terceros
 

@@ -9,14 +9,14 @@ Le titre et les noms français sont des traductions. Le titre original est 战�
 | Élément | Contenu |
 |---|---|
 | Genre | Action-RPG |
-| Original | Jeu Java pour téléphone, écran 240×320, Dalian Sphinx Software (大连斯芬克斯), distribué par Sohu comme agent, 2009 |
+| Original | Jeu Java pour téléphone, écran 240×320, Dalian Sphinx Software (大连斯芬克斯), distribué par Sohu, 2009 |
 | Langue du jeu | Chinois simplifié |
 | Version décrite | 0.2.1 |
 | État d'avancement | Version en développement. Des tests automatiques ont joué de l'écran titre à la fin. Aucune partie complète à la main n'est enregistrée. |
 
 ## À propos du jeu
 
-Sur le continent d'Aolun, les humains vivent à la surface et le peuple Yaxin vit sous terre. Le conflit commence quand les Yaxin montent à la surface. Leur corps est toxique, et le roi de Tana refuse de leur donner des terres. Le héros Kruze mène l'Ordre de la Lumière sacrée pour chasser les Yaxin.
+Sur le continent d'Aolun, les humains vivent à la surface et le peuple Yaxin vit sous terre. Le conflit commence quand les Yaxin montent à la surface. Leur corps est toxique, et le roi de la ville de Tana refuse de leur donner des terres. Le héros Kruze mène l'Ordre de la Lumière sacrée pour chasser les Yaxin.
 
 ## Caractéristiques
 

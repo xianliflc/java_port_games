@@ -588,6 +588,25 @@ def game_data(values: dict) -> str:
     return f'<script type="application/ld+json">{text}</script>'
 
 
+def game_list(games: list[tuple], site_url: str) -> str:
+    """The games of the home page for search engines (schema.org). "games" holds (name, address)."""
+    items = [{"@type": "ListItem", "position": i, "name": name, "url": site_url + address}
+             for i, (name, address) in enumerate(games, 1)]
+    data = {"@context": "https://schema.org", "@type": "ItemList", "itemListElement": items}
+    # "</" would end the script element.
+    text = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
+    return f'<script type="application/ld+json">{text}</script>'
+
+
+def app_manifest(name: str, start: str, language: str) -> str:
+    """The description that lets a phone put one game on its home screen. The folder is the play folder."""
+    icons = [{"src": f"../../assets/icons/icon-{size}.png", "sizes": f"{size}x{size}", "type": "image/png",
+              "purpose": "any maskable"} for size in (192, 512)]
+    return json.dumps({"name": name, "short_name": name, "lang": language, "start_url": start, "scope": "./",
+                       "display": "standalone", "background_color": "#000000", "theme_color": "#a8332a",
+                       "icons": icons}, ensure_ascii=False) + "\n"
+
+
 def not_found(strings: dict, site_url: str) -> str:
     """The page GitHub Pages shows for a missing address. It is served at any depth: links are full."""
     entries = "\n".join(
@@ -708,6 +727,7 @@ def play_page(strings: dict, lang: str, preview: bool, *, entry: bool, name: str
         "tools": play_tools(game.get("play_tools", []), words), "keys": play_keys(controls, words),
         "help_label": words["help_button"], "tools_heading": words["tools_heading"], "tools_note": words["tools_note"],
         "tips_heading": words["tips_heading"], "tip_focus": words["tip_focus"], "tip_save": words["tip_save"],
+        "tip_install": words["tip_install"], "manifest": f'manifest{words["page_suffix"]}.webmanifest',
         "reload_label": words["reload_button"], "reload_confirm": html.escape(words["reload_confirm"]),
         "report_label": words["report_label"], "report_href": f"{html.escape(repo_url)}/issues/new/choose",
         "counter_script": counter_script(code), "count_play": f'play-{game["slug"]}' if code else "",
@@ -1084,6 +1104,7 @@ def build(preview: bool) -> None:
     listed: dict[str, list[dict]] = {lang: [] for lang in LANGS}  # what a game page shows of another game
     updates: dict[str, list[tuple]] = {lang: [] for lang in LANGS}  # entries of the feed
     game_pages: list[tuple] = []
+    addresses: dict[str, list[tuple]] = {lang: [] for lang in LANGS}  # (name, address) of each card
     site_url = "" if preview else registry["site"].get("url", "")
     repo_url = f'https://github.com/{registry["site"]["repo"]}'
     code = "" if preview else counter_code(registry)
@@ -1302,6 +1323,8 @@ def build(preview: bool) -> None:
                            "save": save, "repo_url": repo_url, "site_url": site_url, "folder": f"{slug}/play/",
                            "code": code, "version": version}
                 write(target / "play" / f"index{page_suffix}.html", play_page(strings, lang, preview, entry=False, **options))
+                write(target / "play" / f"manifest{page_suffix}.webmanifest",
+                      app_manifest(name, f"index{page_suffix}.html", words["html_lang"]))
                 if lang == "zh":
                     write(target / "play" / "index.html", play_page(strings, lang, preview, entry=True, **options))
             if release:
@@ -1323,6 +1346,7 @@ def build(preview: bool) -> None:
             # "done" sorts by progress: a finished port first, a port without a release last.
             sort_done = 101 if game["status"] == "done" else -1 if early else 100 * done / total
             plays = counter(code, f"play-{slug}", " · " + words["count_plays"], "plays") if has_play else ""
+            addresses[lang].append((name, f"{slug}/index{page_suffix}.html"))
             cards[lang].append(fill("card.html", values | {
                 "href": f"{slug}/index{page_suffix}.html", "cover": card_cover, "progress": card_progress,
                 "play": card_play, "plays": plays, "order": str(len(cards[lang])),
@@ -1362,7 +1386,7 @@ def build(preview: bool) -> None:
             "intro": words["home_intro"], "listing": listing,
             "dashboard": dashboard(overview[lang], words),
             "finder": finder(shown, config, strings, lang) if shown else "",
-        })
+        }) + (game_list(addresses[lang], site_url) if site_url and addresses[lang] else "")
         write_page(out, strings, lang, preview, root="", folder="", base="index", site_url=site_url,
                    repo_url=repo_url, title=words["home_title"], description=words["home_description"], page_class="home",
                    content=content, code=code)
@@ -1415,6 +1439,7 @@ def build(preview: bool) -> None:
     for name in ("style.css", "site.js", "lang.js", "play.js", "saves.js", "update.js", SOCIAL_PREVIEW):
         shutil.copyfile(TEMPLATES / name, out / "assets" / name)
     shutil.copytree(TEMPLATES / GAME_PREVIEWS, out / "assets" / GAME_PREVIEWS, dirs_exist_ok=True)
+    shutil.copytree(TEMPLATES / "icons", out / "assets" / "icons", dirs_exist_ok=True)
     bootstrap = TEMPLATES / "vendor" / "bootstrap"
     shutil.copyfile(bootstrap / "bootstrap.min.css", out / "assets" / "bootstrap.min.css")
     shutil.copyfile(bootstrap / "LICENSE", out / "assets" / "bootstrap-LICENSE.txt")

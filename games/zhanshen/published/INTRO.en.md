@@ -9,7 +9,7 @@ The English title and names are translations. The original title is 战神之锤
 | Item | Content |
 |---|---|
 | Genre | Action RPG |
-| Original | Java phone game, 240×320 screen, Dalian Sphinx Software (大连斯芬克斯), distributed by Sohu as agent, 2009 |
+| Original | Java phone game, 240×320 screen, Dalian Sphinx Software (大连斯芬克斯), distributed by Sohu, 2009 |
 | Language in the game | Simplified Chinese |
 | Version described here | 0.2.1 |
 | Completeness | Version in development. Automated tests played from the title screen to the ending. There is no record of a complete playthrough by hand. |

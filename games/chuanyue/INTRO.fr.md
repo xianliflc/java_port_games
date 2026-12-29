@@ -16,7 +16,7 @@ Le titre et les noms français sont des traductions. Le titre original est 时�
 
 ## À propos du jeu
 
-Un accident avec un canon à ions à la vitesse de la lumière envoie Yunwu du XXIe siècle dans le passé. Elle arrive entre les Song du Nord et les Song du Sud. Elle rencontre Yue Fei et Zong Ze et combat l'armée des Jin. Vous la faites avancer dans des champs de bataille vus de côté.
+Un accident avec un canon à ions à la vitesse de la lumière envoie Yunwu du XXIe siècle dans le passé. Elle arrive à la charnière entre les Song du Nord et les Song du Sud. Elle rencontre Yue Fei et Zong Ze et combat l'armée des Jin. Vous la faites avancer sur des champs de bataille vus de côté.
 
 ## Caractéristiques
 
@@ -24,7 +24,7 @@ Un accident avec un canon à ions à la vitesse de la lumière envoie Yunwu du X
 - Le prologue (前言) est un tutoriel : déplacements, ruée et attaques.
 - Ruée, enchaînements et attaques qui utilisent la jauge de rage.
 - Quand la jauge de renfort est pleine, la touche 1 appelle un clone qui combat.
-- Quand un général ennemi est étourdi, répondez avec les touches numériques pour un coup final.
+- Quand un général ennemi est étourdi, répondez avec les touches numériques pour un coup de grâce.
 - Les niveaux ont des dialogues, des interrupteurs, des portails et des arènes.
 
 L'original propose deux héros, plus de niveaux, des chemins multiples et plusieurs fins. Dans cette version, vous ne pouvez utiliser que Yunwu. Le reste du contenu n'est pas encore présent.

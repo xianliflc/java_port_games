@@ -43,7 +43,7 @@ Nous ne l'avons pas lancé sur un ordinateur Windows avant cette publication.
 2. Ouvrez l'application.
 3. L'application n'est ni signée ni notariée. Si macOS la bloque, ouvrez « Réglages Système », puis « Confidentialité et sécurité », et cliquez sur « Ouvrir quand même ».
 
-Elle prend en charge Intel (macOS 10.13 ou plus récent) et les puces Apple (macOS 11 ou plus récent). Elle a démarré sur un Mac à la compilation. Le premier lancement après téléchargement n'a pas été testé.
+Elle prend en charge Intel (macOS 10.13 ou plus récent) et les puces Apple (macOS 11 ou plus récent). Elle a démarré sur un Mac lors de la création du paquet. Le premier lancement après téléchargement n'a pas été testé.
 
 ### Linux
 
@@ -86,7 +86,7 @@ Souris (on peut jouer à la souris seule) :
 - Maintenez le bouton gauche pour marcher vers le pointeur. Cliquez deux fois pour courir.
 - Cliquez avec le bouton droit, ou sur votre héros, pour attaquer et parler.
 - Cliquez sur un emplacement de compétence ou d'objet pour l'utiliser. Cliquez sur l'icône en bas à gauche pour ouvrir le menu.
-- Dans les menus et les dialogues, le bouton gauche choisit, la molette déplace et le bouton droit revient. Les cases et les options de « System » demandent deux clics.
+- Dans les menus et les dialogues, le bouton gauche choisit, la molette déplace le curseur et le bouton droit revient en arrière. Les cases et les options de « System » demandent deux clics.
 Vous pouvez changer les touches et les boutons dans « Key bindings... », sur la page des réglages. Sur un téléphone, cet élément s'affiche seulement après l'usage d'un vrai clavier ou d'une manette.
 « How to play », sur la page des réglages, donne les touches actuelles.
 « Touch controls » est sur « Auto » par défaut. Un ordinateur sans écran tactile n'affiche pas les boutons tactiles. Pour les afficher, choisissez « On ».
@@ -97,7 +97,7 @@ Les commandes à la manette n'ont pas été testées avec une vraie manette.
 « Display mode », sous « Display » sur la page des réglages, propose trois choix :
 
 - « Classic » : l'image 240×320 de l'original.
-- « Widescreen » : une fenêtre plus large montre plus de carte.
+- « Widescreen » : une fenêtre plus large montre une plus grande partie de la carte.
 - « HD » : la même vue que l'écran large, avec des images 4× et une police vectorielle.
 
 Pendant les scènes de l'histoire, l'écran large et la HD montrent aussi l'image à la taille d'origine, entourée de noir.
@@ -106,7 +106,7 @@ Pendant les scènes de l'histoire, l'écran large et la HD montrent aussi l'imag
 
 Ces deux réglages sont désactivés par défaut. Activez-les sur la page des réglages.
 
-- Attaque automatique : touchez une fois le bouton d'attaque pour attaquer sans arrêt. Quand le héros est immobile, touchez de nouveau pour arrêter.
+- Attaque automatique : appuyez une fois sur la touche d'attaque pour attaquer sans arrêt. Quand le héros est immobile, appuyez de nouveau pour arrêter.
 - Mode lent : le jeu tourne à la moitié de la vitesse.
 
 ## Packs de contenu et défis
@@ -122,7 +122,7 @@ Ces deux réglages sont désactivés par défaut. Activez-les sur la page des r�
 - Avant le premier usage de « Quick Save », dans l'onglet « System », vous devez confirmer. C'est gratuit.
 - Le portage a aussi 3 emplacements manuels et 1 automatique. F6 ouvre la page des sauvegardes. Chaque emplacement montre une vignette, le nom de la carte, le niveau et le temps de jeu.
 - F5 sauvegarde dans l'emplacement actuel. F9 charge l'emplacement actuel.
-- Après un chargement, le héros est à l'endroit où vous êtes entré dans la carte actuelle.
+- Après un chargement, le héros est à l'endroit par lequel il est entré sur la carte actuelle.
 - Le portage sauvegarde seul quand vous entrez dans une nouvelle carte, à intervalles, et quand la fenêtre perd le focus. Vous pouvez désactiver « Autosave » sur la page des réglages.
 - Sur la page de chargement, vous pouvez exporter, importer et supprimer des sauvegardes. Validez une deuxième fois pour remplacer une sauvegarde sur la page de sauvegarde, pour importer dans un emplacement occupé ou pour supprimer.
 
@@ -131,24 +131,24 @@ Ces deux réglages sont désactivés par défaut. Activez-les sur la page des r�
 - Le dernier test de jeu complet n'est pas fait.
 - Navigateur de téléphone : il est possible que le clavier du système ne s'affiche pas quand vous nommez le héros. Vous pouvez garder le nom par défaut. Cela n'a pas été essayé sur un vrai téléphone.
 - Safari, iPhone, iPad et les vrais téléphones n'ont pas été testés.
-- Au chapitre 31, vous devez porter trois objets de collection et le sac peut être trop petit. Ouvrez « System » dans le menu du jeu, puis « Game Cheats », puis « Bigger Item Bag » (gratuit dans cette version). Le jeu affiche un conseil quand la place manque.
-- Une sortie, vers la fin du jeu, mène à une carte que l'on ne peut pas quitter. L'original fait de même. Le portage n'écrit pas de sauvegarde automatique sur cette carte. Chargez une sauvegarde automatique antérieure ou un emplacement manuel.
+- Au chapitre 31, vous devez porter trois objets de collection et le sac peut être trop petit. Ouvrez « System » dans le menu du jeu, puis « Game Cheats », puis « Bigger Item Bag » (gratuit dans cette version). Le jeu affiche un conseil quand la place va manquer.
+- Une sortie, vers la fin du jeu, mène à une carte que l'on ne peut pas quitter. L'original fait de même. Le portage n'écrit plus de sauvegarde automatique sur cette carte. Chargez une sauvegarde automatique antérieure ou un emplacement manuel.
 - Dans certaines scènes, l'image se fige si un monstre barre le chemin. L'original fait de même. Activez « Let stuck cutscenes continue » sur la page des réglages.
 
 ## Historique des versions
 
 ### 0.1.22 (2026-12-28)
 - L'écran titre affiche le numéro de version en haut à droite.
-- Le démarrage n'affiche plus la page sur le jeu discret.
+- Le démarrage n'affiche plus la page qui conseillait de jouer discrètement.
 - Les portraits et les personnages du mode HD sont refaits.
-- La page des touches montre et modifie les boutons de la manette. Une manette connectée ouvre sa propre page.
+- La page des touches montre et modifie les boutons de la manette. Quand une manette est connectée, vous pouvez ouvrir la page de la manette.
 - Le texte anglais de l'interface a été relu.
 - Compatibilité des sauvegardes : non confirmée
 
 ### 0.1.21 (2026-12-27)
 - Portage terminé. À partir de cette version, ce site propose des téléchargements pour Windows, macOS, Linux et Android.
 - 4 packs de contenu désactivés par défaut : équipement et objets, compétences, monstres d'élite et mode difficile.
-- Revanches contre les boss, enchaînements de boss, défis par vagues et restrictions.
+- Revanches contre les boss, enchaînements de boss, défis par vagues et défis avec restrictions.
 - Bestiaire, succès et résumé de l'histoire.
 - Sur ordinateur, on peut jouer à la souris seule.
 - La question sur le son, au démarrage, indique la touche à presser.
@@ -156,7 +156,7 @@ Ces deux réglages sont désactivés par défaut. Activez-les sur la page des r�
 - Au clavier et à la manette, les deux objets rapides affichent les noms des touches de l'appareil.
 - Texte anglais relu.
 - En anglais, l'écran titre affiche le titre en anglais : « Netherworld Chronicle: The Witch's Tale ».
-- Corrections : musique relancée après un arrêt et son volume.
+- Correction de la reprise de la musique après un arrêt, et de son volume.
 - Correction de la saisie du nom du héros.
 - Correction du changement de langue avec une page ouverte.
 - Correction du héros qui continuait à marcher après le relâchement de la souris.
@@ -172,7 +172,7 @@ Ces deux réglages sont désactivés par défaut. Activez-les sur la page des r�
 - Corrigé : dans la version web, des boutons tactiles sortaient de l'écran après une rotation du téléphone ou un changement de taille de la fenêtre.
 - Corrigé : dans la version web sur iPad, la page des réglages ne s'ouvrait plus après la désactivation des commandes tactiles.
 - Corrigé : une encoche ou la barre de gestes couvrait des pages du portage.
-- Le portage n'écrit pas de sauvegarde automatique sur la carte que l'on ne peut pas quitter.
+- Le portage n'écrit plus de sauvegarde automatique sur la carte que l'on ne peut pas quitter.
 - Le jeu affiche un conseil quand le sac est presque trop petit pour les objets de collection.
 - Ce site propose la version navigateur à partir de cette version.
 - Compatibilité des sauvegardes : non confirmée
@@ -217,8 +217,8 @@ Ces deux réglages sont désactivés par défaut. Activez-les sur la page des r�
 - La version web joue de nouveau la musique.
 
 ### 0.1.3 à 0.1.9 (2026-12-14 à 2026-12-15)
-- La boucle musicale n'a plus de silence. Le son des coups est moins fort.
-- Des tuiles de la carte n'apparaissent plus sur l'écran noir d'une scène.
+- La musique boucle désormais sans blanc. Le son des coups est moins fort.
+- Certaines tuiles de premier plan n'apparaissent plus sur l'écran noir d'une scène.
 
 ### 0.1.0 à 0.1.2 (2026-12-14)
 - Premiers paquets. Nouvelle icône. La version web démarre dans un navigateur.

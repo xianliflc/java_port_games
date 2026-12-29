@@ -27,17 +27,17 @@ Sur ordinateur, utilisez le clavier. Sur téléphone ou tablette, utilisez les t
 | Attaque puissante (utilise la jauge de rage) | 3 | Non pris en charge | Non pris en charge |
 | Récupérer | 7 | Non pris en charge | Non pris en charge |
 | Attaque ultime | 9 | Non pris en charge | Non pris en charge |
-| Réponse pour un coup final (général étourdi) | 1–9 | Choisir un chiffre avec les directions, puis A | Non pris en charge |
+| Réponse pour un coup de grâce (général étourdi) | 1–9 | Choisir un chiffre avec les directions, puis A | Non pris en charge |
 | Sauvegarde rapide | F5 | Non pris en charge | Non pris en charge |
 | Page des sauvegardes | F6 | Non pris en charge | Non pris en charge |
 | Chargement rapide | F9 | Non pris en charge | Non pris en charge |
 
-Au démarrage, le jeu pose une question sur le son. Cette version n'a pas de son.
+Au démarrage, le jeu demande s'il faut activer le son. Cette version n'a pas de son.
 
 ## Problèmes connus
 
 - Il n'y a pas de son.
-- Vous pouvez jouer le prologue (前言, un tutoriel), le chapitre 1, le chapitre 2 et deux étapes du chapitre 3 (进攻洛阳 et 洛阳大捷). Les autres routes affichent 尚未移植 (« pas encore porté »).
+- Vous pouvez jouer le prologue (前言, un tutoriel), le chapitre 1, le chapitre 2 et deux étapes du chapitre 3 (进攻洛阳 et 洛阳大捷). Les autres embranchements affichent 尚未移植 (« pas encore porté »).
 - Certaines entrées de menu affichent 尚未移植. Dans le menu principal, ce sont Aide et Réglages. Dans le menu avant un niveau, ce sont le choix du héros (选择武将) et les attributs (人物属性).
 - Dans un niveau, Échap n'ouvre pas de menu.
 - Une manette n'a pas de touches numériques : les attaques à touches numériques sont impossibles.
@@ -47,7 +47,7 @@ Au démarrage, le jeu pose une question sur le son. Cette version n'a pas de son
 ## Historique des versions
 
 ### 0.14.1 (2026-12-26)
-Cette partie inclut aussi les changements de la version 0.14.0. Les niveaux 1 à 3 des parties anciennes sont maintenant les chapitres 2 et 3.
+Cette entrée inclut aussi les changements de la version 0.14.0. Dans les anciennes entrées ci-dessous, les niveaux 1 à 3 correspondent aux chapitres 2 et 3 actuels.
 - Une nouvelle partie commence comme dans l'original : d'abord le prologue (前言, un tutoriel), puis le chapitre 1.
 - L'écran clignote en noir et rouge pendant l'attaque ultime.
 - Une manette peut répondre aux coups finaux.
@@ -60,12 +60,12 @@ Cette partie inclut aussi les changements de la version 0.14.0. Les niveaux 1 à
 ### 0.13.34 (2026-12-26)
 - Le renfort d'un clone (touche 1) fonctionne : l'écran s'assombrit, un clone arrive et attaque.
 - La force d'attaque du héros reprend la valeur d'origine. Elle est plus élevée qu'à la version précédente.
-- Le moment des dialogues, des portails, de la caméra et des messages d'attente est plus proche de l'original.
+- Le moment des dialogues, des portails, de la caméra et des messages d'inactivité est plus proche de l'original.
 - Un paquet Linux ARM64 est ajouté.
 - Compatibilité des sauvegardes : non confirmée
 
 ### 0.13.33 (2026-12-25)
-Cette partie inclut aussi les changements de la version 0.13.32.
+Cette entrée inclut aussi les changements de la version 0.13.32.
 - Vous pouvez terminer le niveau 3. Les généraux attaquent et la sortie fonctionne.
 - Les généraux, les projectiles, les portails et la pluie du niveau 3 sont conformes à l'original.
 - Le déplacement du héros est refait d'après l'original. Les portails, les arènes, la marche des ennemis et les attaques ultimes sont plus proches de l'original.
@@ -84,18 +84,18 @@ Cette partie inclut aussi les changements de la version 0.13.32.
 - Nouveaux portails, interrupteurs, arène, ruée, enchaînements et coups finaux contre les généraux.
 
 ### 0.13.27 à 0.13.29 (2026-12-24)
-- Après le niveau 1, le jeu continue au niveau 2 avec ses scènes d'histoire.
-- Les dialogues de scène s'affichent, se tournent et se ferment.
+- Après le niveau 1, le jeu passe au niveau 2 : pose de victoire, écran de chargement, page de narration et scène d'ouverture.
+- Les dialogues de scène s'affichent, défilent page par page et se ferment.
 - Deux pages de publicité de tiers au démarrage sont supprimées.
 - Entrée, Espace, Z et les boutons A et Start de la manette attaquent et valident les dialogues.
 
 ### 0.10.0 à 0.13.26 (2026-12-20 à 2026-12-24)
-- Nouvelle sauvegarde rapide, chargement rapide, sauvegarde automatique et images de sauvegarde.
+- Nouvelle sauvegarde rapide, chargement rapide, sauvegarde automatique et vignettes de sauvegarde.
 - Vous pouvez terminer le niveau 2 en suivant son parcours.
 - Nouvel affichage d'état sur l'écran de combat.
 
 ### 0.1.0 à 0.9.0 (2026-12-19 à 2026-12-20)
-- Premiers paquets. Écrans de démarrage, carte, déplacements, ennemis et combat rapproché arrivent pas à pas.
+- Premiers paquets. Écrans de démarrage, carte, déplacements, ennemis et combat rapproché sont ajoutés progressivement.
 
 ## Licences tierces
 

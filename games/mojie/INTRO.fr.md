@@ -16,7 +16,7 @@ Le titre et les noms français sont des traductions. Le titre original est 魔�
 
 ## À propos du jeu
 
-Il y a plus de dix ans, le roi démon Yuchun a pris la conscience de la plupart des gens. Ces gens sont devenus des démons. Le héros est l'un des rares humains restants. Sa mère adoptive est une invocatrice. Elle tente d'invoquer le roi démon, mais invoque sa fille, Sarin. Sarin passe un contrat avec le héros et ils cherchent ensemble le roi démon.
+Il y a plus de dix ans, le roi démon Yuchun a privé de conscience morale de la plupart des gens. Ces gens sont devenus des démons. Le héros est l'un des rares humains restants. Sa mère adoptive est une invocatrice. Elle tente d'invoquer le roi démon, mais invoque sa fille, Sarin. Sarin conclut un pacte avec le héros et ils cherchent ensemble le roi démon.
 
 ## Caractéristiques
 
@@ -24,13 +24,13 @@ Il y a plus de dix ans, le roi démon Yuchun a pris la conscience de la plupart 
 - 4 emplacements de compétences et des emplacements d'objets rapides.
 - Points à répartir entre force, constitution, agilité et technique.
 - Boutiques, équipement et forge.
-- Après la fin, vous pouvez commencer un nouveau cycle de jeu.
+- Après la fin, vous pouvez commencer une nouvelle partie+ (New Game+).
 - Le portage ajoute 4 packs de contenu, désactivés par défaut : équipement et objets, compétences, monstres d'élite et mode difficile.
 - Le portage ajoute des revanches contre les boss et des défis, un bestiaire, des succès et un résumé de l'histoire.
 
 ## Limites de cette version
 
-- Personne n'a joué les packs de contenu et les défis en entier. Les valeurs peuvent changer.
+- Personne n'a testé en entier les packs de contenu et les défis. Les valeurs peuvent changer.
 - Navigateur de téléphone : il est possible que le clavier du système ne s'affiche pas quand vous nommez le héros. Vous pouvez garder le nom par défaut.
 - Safari, iPhone, iPad, les vrais téléphones et les vraies manettes n'ont pas été testés.
 - Pour les autres problèmes, voir [Problèmes connus](README.fr.md#problèmes-connus).

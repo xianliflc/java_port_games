@@ -1,15 +1,15 @@
 {
   "COMPARE.es.md": {
     "from": "COMPARE.en.md",
-    "sha256": "65f2900ade5f382537b0e076abeab6846a7c886c4842d83be6229257804b8af6"
+    "sha256": "b5377a520a92db79dd6ffa446b61af679d8e6d503ef185ed2a28537e4aa4bab6"
   },
   "COMPARE.fr.md": {
     "from": "COMPARE.en.md",
-    "sha256": "65f2900ade5f382537b0e076abeab6846a7c886c4842d83be6229257804b8af6"
+    "sha256": "b5377a520a92db79dd6ffa446b61af679d8e6d503ef185ed2a28537e4aa4bab6"
   },
   "COMPARE.ja.md": {
     "from": "COMPARE.en.md",
-    "sha256": "65f2900ade5f382537b0e076abeab6846a7c886c4842d83be6229257804b8af6"
+    "sha256": "b5377a520a92db79dd6ffa446b61af679d8e6d503ef185ed2a28537e4aa4bab6"
   },
   "COMPARE.zh-Hant.md": {
     "from": "COMPARE.md",
@@ -17,15 +17,15 @@
   },
   "INTRO.es.md": {
     "from": "INTRO.en.md",
-    "sha256": "730a0d90e1141f0daeb25b61a37b373660632903cd91555f98cd3c339facbc8c"
+    "sha256": "83572c2f89b1a90dde88d567cbe41ff63a2b0613997cddba7afee6e62dc624ea"
   },
   "INTRO.fr.md": {
     "from": "INTRO.en.md",
-    "sha256": "730a0d90e1141f0daeb25b61a37b373660632903cd91555f98cd3c339facbc8c"
+    "sha256": "83572c2f89b1a90dde88d567cbe41ff63a2b0613997cddba7afee6e62dc624ea"
   },
   "INTRO.ja.md": {
     "from": "INTRO.en.md",
-    "sha256": "730a0d90e1141f0daeb25b61a37b373660632903cd91555f98cd3c339facbc8c"
+    "sha256": "83572c2f89b1a90dde88d567cbe41ff63a2b0613997cddba7afee6e62dc624ea"
   },
   "INTRO.zh-Hant.md": {
     "from": "INTRO.md",
@@ -33,15 +33,15 @@
   },
   "README.es.md": {
     "from": "README.en.md",
-    "sha256": "34ad78c1b5589f29aca7f34472ff01987bef6250d6479b04db27c66f2d119e01"
+    "sha256": "139af96ebcc230b6c5cccb2b710d73bca0c043f377349883155b3b912b81fe10"
   },
   "README.fr.md": {
     "from": "README.en.md",
-    "sha256": "34ad78c1b5589f29aca7f34472ff01987bef6250d6479b04db27c66f2d119e01"
+    "sha256": "139af96ebcc230b6c5cccb2b710d73bca0c043f377349883155b3b912b81fe10"
   },
   "README.ja.md": {
     "from": "README.en.md",
-    "sha256": "34ad78c1b5589f29aca7f34472ff01987bef6250d6479b04db27c66f2d119e01"
+    "sha256": "139af96ebcc230b6c5cccb2b710d73bca0c043f377349883155b3b912b81fe10"
   },
   "README.zh-Hant.md": {
     "from": "README.md",

@@ -9,7 +9,7 @@ The English title and names are translations. The original title is 盗梦封神
 | Item | Content |
 |---|---|
 | Genre | Turn-based RPG |
-| Original | Java phone game, 240×320 screen, developer 鞘中剑, publisher 拓维信息 |
+| Original | Java phone game, 240×320 screen, developer Qiaozhongjian (鞘中剑), publisher Talkweb (拓维信息) |
 | Language in the game | Simplified Chinese |
 | Version described here | No release yet |
 | Completeness | The port just started. You cannot play it yet. |

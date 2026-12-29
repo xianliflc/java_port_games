@@ -12,7 +12,7 @@ El título en español es una traducción; la versión en inglés del juego mues
 | Original | Juego Java para móvil, pantalla de 240×320, LEVEL-9, 2010 |
 | Idioma del juego | Chino simplificado, inglés |
 | Versión descrita aquí | 0.1.22 |
-| Grado de finalización | Port completo. La última prueba de juego no está hecha. Una prueba automatizada del proyecto de portado llegó desde el título hasta el final solo con pulsaciones de teclas. No hay registro de una partida completa jugada por una persona. La comprobación de la publicación solo jugó hasta el primer mapa de campo después del inicio. |
+| Grado de finalización | Port completo. La ronda final de pruebas de juego aún no se ha hecho. Una prueba automatizada del proyecto de portado llegó desde el título hasta el final solo con pulsaciones de teclas. No hay registro de una partida completa jugada por una persona. La comprobación de la publicación solo jugó hasta el primer mapa de campo después del inicio. |
 
 ## Sobre el juego
 
@@ -22,15 +22,15 @@ Hace más de diez años, el señor supremo Yuchun arrebató la conciencia a la m
 
 - Combates de acción en tiempo real. La tecla de ataque da una combinación de tres golpes.
 - 4 ranuras de habilidad y ranuras de objetos rápidos.
-- Repartes puntos en fuerza, cuerpo, agilidad y destreza.
+- Repartes puntos en fuerza, constitución, agilidad y destreza.
 - Tiendas, equipo y forja.
-- Después del final, puedes empezar un nuevo ciclo de juego.
+- Después del final, puedes empezar una segunda vuelta (Nueva partida+).
 - El port añade 4 paquetes de contenido desactivados de forma predeterminada: equipo y objetos adicionales, habilidades adicionales, monstruos de élite y modo difícil.
 - El port añade revanchas y desafíos contra jefes, un bestiario, logros y un resumen de la historia.
 
 ## Limitaciones de esta versión
 
-- Ninguna persona jugó por completo los paquetes de contenido ni los desafíos. Los números pueden cambiar.
+- Nadie jugó por completo los paquetes de contenido ni los desafíos. Los valores pueden cambiar.
 - Navegador de teléfono: es posible que el teclado del sistema no aparezca al poner nombre al héroe. Puedes mantener el nombre predeterminado.
 - No se probaron Safari, iPhone, iPad, teléfonos reales ni mandos reales.
 - Para otros problemas, consulta [Problemas conocidos](README.es.md#problemas-conocidos).

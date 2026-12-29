@@ -8,13 +8,13 @@ El juego tiene chino e inglés. El port creó el texto en inglés y ningún habl
 
 Versión: 0.1.22
 
-Estado del port: port completo (2026-12-27). La última prueba de juego no está hecha.
+Estado del port: port completo (2026-12-27). La ronda final de pruebas de juego aún no se ha hecho.
 
 ## Dónde jugar
 
 Juega en el navegador o descarga la versión para Windows, macOS, Linux o Android.
 
-- Ordenador: usa un teclado o un mando.
+- Ordenador: usa un teclado, un mando o solo el ratón.
 - Teléfono y tableta: usa los botones de la pantalla. No necesitas teclado. Solo lo probamos en una simulación de teléfono en un ordenador.
 - El navegador conserva tus partidas. Si borras los datos del navegador, las pierdes.
 - En el primer inicio, el juego usa el idioma del navegador. Para cambiarlo, usa «Language» en la página de ajustes.
@@ -132,14 +132,14 @@ Estos dos ajustes están desactivados de forma predeterminada. Actívalos en la 
 - Navegador de teléfono: es posible que el teclado del sistema no aparezca al poner nombre al héroe. Puedes mantener el nombre predeterminado. Esto no se probó en un teléfono real.
 - No se probaron Safari, iPhone, iPad ni teléfonos reales.
 - En el capítulo 31 debes llevar tres objetos de colección, y la bolsa puede quedarse pequeña. Abre «System» en el menú del juego, después «Game Cheats» y luego «Bigger Item Bag» (gratis en esta versión). El juego muestra un aviso cuando queda poco espacio.
-- Una de las salidas avanzadas lleva a un mapa del que no puedes salir. El original también lo hace. El port no escribe autoguardado en ese mapa. Carga un autoguardado anterior o una ranura manual.
+- Una salida de la parte final del juego lleva a un mapa del que no puedes salir. El original también lo hace. El port no escribe autoguardado en ese mapa. Carga un autoguardado anterior o una ranura manual.
 - En algunas escenas de la historia, la imagen se detiene si un monstruo bloquea el paso. El original también lo hace. Activa «Let stuck cutscenes continue» en la página de ajustes.
 
 ## Registro de cambios
 
 ### 0.1.22 (2026-12-28)
 - La pantalla de título muestra el número de versión arriba a la derecha.
-- El arranque ya no muestra la página sobre el juego discreto.
+- El arranque ya no muestra el aviso sobre jugar con discreción.
 - Los retratos y personajes del modo HD son nuevos.
 - En la página de teclas se ven y se cambian los botones del mando. Un mando conectado abre su propia página.
 - Se ha revisado el texto en inglés de la interfaz.
@@ -148,7 +148,7 @@ Estos dos ajustes están desactivados de forma predeterminada. Actívalos en la 
 ### 0.1.21 (2026-12-27)
 - El port está completo. A partir de esta versión, este sitio ofrece descargas para Windows, macOS, Linux y Android.
 - Se añaden 4 paquetes de contenido desactivados de forma predeterminada: equipo y objetos adicionales, habilidades adicionales, monstruos de élite y modo difícil.
-- Se añaden revanchas contra jefes, sucesión de jefes, sucesión de jefes de la historia, desafíos por oleadas y restricciones.
+- Se añaden revanchas contra jefes, sucesión de jefes, sucesión de jefes de la historia, desafíos por oleadas y desafíos con restricciones.
 - Se añaden un bestiario, logros y un resumen de la historia.
 - En un ordenador, puedes jugar solo con el ratón.
 - La pregunta sobre el sonido al inicio ahora indica qué tecla pulsar.
@@ -175,11 +175,11 @@ Estos dos ajustes están desactivados de forma predeterminada. Actívalos en la 
 - El port no escribe autoguardado en el mapa del que no puedes salir.
 - El juego muestra un aviso cuando la bolsa es casi demasiado pequeña para los objetos de colección.
 - Este sitio ofrece la versión de navegador a partir de esta versión.
-- Partidas compatibles: no confirmado
+- Compatibilidad de las partidas guardadas: sin confirmar
 
 ### 0.1.19 (2026-12-25)
 - Corregido: en la versión de Android, una tecla de volumen, de silencio, de reproducción de los auriculares o de retroceso hacía aparecer el botón de ajustes de teclas en la página de ajustes.
-- Partidas compatibles: no confirmado
+- Compatibilidad de las partidas guardadas: sin confirmar
 
 ### 0.1.18 (2026-12-25)
 - Nuevas imágenes panorámica y HD.
@@ -193,11 +193,11 @@ Estos dos ajustes están desactivados de forma predeterminada. Actívalos en la 
 - Corregido: los colores de algunos mapas grises.
 - Las miniaturas de las partidas ya no incluyen el engranaje ni los mensajes.
 - Los paquetes ahora contienen los textos completos de las licencias de terceros.
-- Partidas compatibles: no confirmado
+- Compatibilidad de las partidas guardadas: sin confirmar
 
 ### 0.1.17 (2026-12-23)
 - El juego muestra todos los diálogos y textos, sin recuadros vacíos por caracteres que faltan.
-- Partidas compatibles: no confirmado
+- Compatibilidad de las partidas guardadas: sin confirmar
 
 ### 0.1.16 (2026-12-23)
 - La velocidad del juego coincide con la del original.

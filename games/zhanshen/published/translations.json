@@ -17,15 +17,15 @@
   },
   "INTRO.es.md": {
     "from": "INTRO.en.md",
-    "sha256": "ccf0173daadbe36a4b797475818ce5675db080b551b1580280dc81dbe921a268"
+    "sha256": "4e8589082c30eeeaca6ff8db77cfc1ba2de8aa032a052868fccb3841d1c8d4dc"
   },
   "INTRO.fr.md": {
     "from": "INTRO.en.md",
-    "sha256": "ccf0173daadbe36a4b797475818ce5675db080b551b1580280dc81dbe921a268"
+    "sha256": "4e8589082c30eeeaca6ff8db77cfc1ba2de8aa032a052868fccb3841d1c8d4dc"
   },
   "INTRO.ja.md": {
     "from": "INTRO.en.md",
-    "sha256": "ccf0173daadbe36a4b797475818ce5675db080b551b1580280dc81dbe921a268"
+    "sha256": "4e8589082c30eeeaca6ff8db77cfc1ba2de8aa032a052868fccb3841d1c8d4dc"
   },
   "INTRO.zh-Hant.md": {
     "from": "INTRO.md",
@@ -33,15 +33,15 @@
   },
   "README.es.md": {
     "from": "README.en.md",
-    "sha256": "3465bf17ec39b6027ef6a01986215e07433e8be2adabf632b58980ba9748dc1e"
+    "sha256": "b52dc2900bfa9579d2866646317183f52b1e9e69f197d195a733da8593c67d5d"
   },
   "README.fr.md": {
     "from": "README.en.md",
-    "sha256": "3465bf17ec39b6027ef6a01986215e07433e8be2adabf632b58980ba9748dc1e"
+    "sha256": "b52dc2900bfa9579d2866646317183f52b1e9e69f197d195a733da8593c67d5d"
   },
   "README.ja.md": {
     "from": "README.en.md",
-    "sha256": "3465bf17ec39b6027ef6a01986215e07433e8be2adabf632b58980ba9748dc1e"
+    "sha256": "b52dc2900bfa9579d2866646317183f52b1e9e69f197d195a733da8593c67d5d"
   },
   "README.zh-Hant.md": {
     "from": "README.md",

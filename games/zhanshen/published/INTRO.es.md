@@ -9,7 +9,7 @@ El título y los nombres en español son traducciones. El título original es �
 | Dato | Contenido |
 |---|---|
 | Género | RPG de acción |
-| Original | Juego Java para móvil, pantalla de 240×320, Dalian Sphinx Software (大连斯芬克斯), distribuido por Sohu como agente, 2009 |
+| Original | Juego Java para móvil, pantalla de 240×320, Dalian Sphinx Software (大连斯芬克斯), distribuido por Sohu, 2009 |
 | Idioma del juego | Chino simplificado |
 | Versión descrita aquí | 0.2.1 |
 | Grado de finalización | Versión en desarrollo. Unas pruebas automatizadas jugaron desde la pantalla de título hasta el final. No hay registro de una partida completa jugada a mano. |
@@ -24,7 +24,7 @@ En el continente de Aolun, los humanos viven sobre la tierra y el pueblo yaxin v
 - Pulsa la tecla de ataque una y otra vez para hacer una combinación de tres golpes.
 - Puedes cambiar de arma y usar la habilidad especial de un arma.
 - 5 teclas de objetos rápidos.
-- Misiones, una bolsa, tiendas y mejoras de equipo.
+- Misiones, un inventario, tiendas y mejoras de equipo.
 
 ## Limitaciones de esta versión
 

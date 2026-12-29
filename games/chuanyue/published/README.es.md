@@ -23,9 +23,9 @@ En un ordenador, usa el teclado. En un teléfono o una tableta, usa las teclas e
 | Atacar, confirmar, siguiente página de diálogo | Intro, Espacio, Z, 5 | A, Start | No admitido |
 | Atrás, saltar la escena inicial | Esc, X, Retroceso | B | No admitido |
 | Carrera rápida | Pulsa 4 o 6 dos veces | No confirmado | No admitido |
-| Ayuda del clon (con la barra de ayuda llena) | 1 | No admitido | No admitido |
+| Apoyo del clon (con la barra de apoyo llena) | 1 | No admitido | No admitido |
 | Ataque potente (usa la barra de furia) | 3 | No admitido | No admitido |
-| Recuperarse | 7 | No admitido | No admitido |
+| Curar | 7 | No admitido | No admitido |
 | Ataque definitivo | 9 | No admitido | No admitido |
 | Respuesta para un remate (con un general aturdido) | 1–9 | Elige un número con las direcciones y después A | No admitido |
 | Guardado rápido | F5 | No admitido | No admitido |
@@ -55,14 +55,14 @@ Este apartado incluye también los cambios de 0.14.0. Los niveles 1 a 3 de los a
 - Se ha corregido un problema que podía sobrescribir partidas.
 - Muchos detalles coinciden ahora con el original.
 - Este sitio ahora tiene la versión de navegador.
-- Partidas compatibles: no confirmado
+- Compatibilidad de las partidas guardadas: sin confirmar
 
 ### 0.13.34 (2026-12-26)
 - La ayuda del clon en la tecla numérica 1 ya funciona: la pantalla se oscurece y un clon llega y ataca.
-- El poder de ataque del héroe vuelve a ser el valor original. Es más alto que en la última versión.
+- El poder de ataque del héroe vuelve a ser el valor original. Es más alto que en la versión anterior.
 - El ritmo de los diálogos, los portales, la cámara y las pistas de inactividad se acerca más al original.
 - Se añade un paquete para Linux ARM64.
-- Partidas compatibles: no confirmado
+- Compatibilidad de las partidas guardadas: sin confirmar
 
 ### 0.13.33 (2026-12-25)
 Este apartado incluye también los cambios de 0.13.32.
@@ -70,21 +70,21 @@ Este apartado incluye también los cambios de 0.13.32.
 - Los generales, los objetos voladores, los portales y la lluvia del nivel 3 ahora coinciden con el original.
 - El movimiento del héroe se ha rehecho a partir del original. Los portales, las arenas, la forma de andar de los enemigos y los ataques definitivos se acercan más al original.
 - La entrada «Acerca de» (关于) del menú principal ahora se abre. Tiene los textos completos de las licencias.
-- Partidas compatibles: no confirmado
+- Compatibilidad de las partidas guardadas: sin confirmar
 
 ### 0.13.31 (2026-12-25)
 - Ya puedes ir al nivel 3.
 - Esta versión añade la escena inicial, la pantalla de título y el menú principal.
 - La pantalla de combate muestra ahora las barras de salud de los enemigos, el contador de combos, la flecha de avance y las pistas de desplazamiento.
 - La pantalla de combate muestra también el efecto de subida de nivel y la marca sobre un general enemigo aturdido.
-- Partidas compatibles: no confirmado
+- Compatibilidad de las partidas guardadas: sin confirmar
 
 ### 0.13.30 (2026-12-25)
 - Puedes jugar el nivel 1 desde el principio hasta la página de victoria solo con teclas.
 - Nuevos portales, interruptores, arena, carrera rápida, combos y remates contra los generales.
 
 ### 0.13.27 a 0.13.29 (2026-12-24)
-- Después del nivel 1, el juego continúa en el nivel 2 con sus escenas de la historia.
+- Después del nivel 1, el juego continúa en el nivel 2: pose de victoria, pantalla de carga, pantalla de narración y escena inicial.
 - El diálogo de las escenas se muestra, pasa de página y se cierra.
 - Se han quitado dos páginas de publicidad de terceros al inicio.
 - Intro, Espacio, Z y los botones A y Start del mando atacan y confirman el diálogo.

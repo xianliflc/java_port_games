@@ -5,8 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{title}}</title>
 <meta name="description" content="{{description}}">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23a8332a'/%3E%3Cpath d='M8 12h5V8h6v4h5v6h-5v6h-6v-6H8z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="{{root}}assets/icons/icon.svg">
 {{alternates}}
+<link rel="manifest" href="{{manifest}}">
+<link rel="apple-touch-icon" href="{{root}}assets/icons/icon-180.png">
 <script src="{{root}}assets/lang.js?v={{asset_version}}"></script>
 <link rel="stylesheet" href="{{root}}assets/bootstrap.min.css?v={{asset_version}}">
 <link rel="stylesheet" href="{{root}}assets/style.css?v={{asset_version}}">
@@ -50,6 +52,7 @@
 <ul class="small ps-3">
 <li class="keyboard-only">{{tip_focus}}</li>
 <li>{{tip_save}}</li>
+<li class="touch-only">{{tip_install}}</li>
 </ul>
 <button type="button" class="play-reload btn btn-sm btn-outline-secondary rounded-pill" data-confirm="{{reload_confirm}}">&#8635; {{reload_label}}</button>
 <button type="button" class="check-update btn btn-sm btn-outline-secondary rounded-pill" data-current="{{up_to_date}}" hidden>{{check_update}}</button>

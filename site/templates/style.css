@@ -101,7 +101,7 @@ a:focus-visible, summary:focus-visible, .btn:focus-visible { outline: 3px solid 
 
 .site-nav { background: rgba(var(--bs-body-bg-rgb), 0.9); backdrop-filter: blur(12px); }
 .navbar-brand { font-weight: 700; }
-.mark { flex: none; width: 0.85rem; height: 0.85rem; background: var(--accent); transform: rotate(45deg); }
+.mark { flex: none; width: 1.6rem; height: 1.6rem; border-radius: 0.35rem; background: url(icons/icon.svg) center / cover; }
 .menu > summary { list-style: none; white-space: nowrap; }
 .menu > summary::-webkit-details-marker { display: none; }
 
@@ -470,8 +470,12 @@ p.card-progress { display: block; white-space: normal; font-size: 0.8rem; }
   .toc .nav { flex-wrap: nowrap; overflow-x: auto; white-space: nowrap; }
 }
 
+/* Only a phone or a tablet has a home screen. */
+.play-side .touch-only { display: none; }
+
 /* A finger needs more room than a mouse pointer. */
 @media (pointer: coarse) {
+  .play-side .touch-only { display: list-item; }
   /* Padding, not a flex box: a flex box drops the space between the words and the small text of a button. */
   .btn-sm, .menu > summary { min-width: 2.75rem; padding-top: 0.7rem; padding-bottom: 0.7rem; }
   .navbar-brand { min-width: 2.75rem; min-height: 2.75rem; }

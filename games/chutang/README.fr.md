@@ -93,7 +93,7 @@ Personne n'a joué à cette version sur un bureau Linux. La version ARM64 n'a ja
 2. Autorisez les sources inconnues quand le système le demande.
 3. Installez l'application.
 
-Il faut Android 7.0 ou plus. Une clé de débogage signe le paquet. Si une version future a une autre clé, désinstallez d'abord l'ancienne. Cela efface vos sauvegardes : exportez-les avant.
+Il faut Android 7.0 ou plus. Le paquet est signé avec une clé de débogage. Si une version future a une autre clé, désinstallez d'abord l'ancienne. Cela efface vos sauvegardes : exportez-les avant.
 
 Cette version a réussi les tests automatiques sur un émulateur Android. Elle n'est pas testée sur un vrai appareil.
 
@@ -109,7 +109,7 @@ Cette version a réussi les tests automatiques sur un émulateur Android. Elle n
 - Vous pouvez jouer tout le jeu avec la souris seule. Les marques « ✓ » et « ✕ » des menus sont cliquables. Le clic droit revient en arrière sur les pages du portage.
 - Il y a une seule entrée de réglages : celle du menu d'origine ouvre les réglages du portage. Le coin de l'écran n'a plus de bouton de réglages.
 - La page des réglages est classée par catégories.
-- Une nouvelle partie explique comment se déplacer. La liste des touches de l'aide a une touche par ligne.
+- Une nouvelle partie explique comment se déplacer. La liste des touches de l'aide s'affiche sur des lignes séparées.
 - Les noms de touches à l'écran suivent le périphérique utilisé.
 - Corrections : bandes noires dans une fenêtre de 800×500, boutons sur l'image des écrans à encoche, caractères manquants sur la page des packs de contenu.
 - Un second modèle a relu le texte anglais. Aucun locuteur natif ne l'a vérifié.

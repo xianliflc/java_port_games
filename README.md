@@ -29,7 +29,7 @@ Unofficial ports of old Java (J2ME) phone games, for the devices that you use to
 |---|---|---|
 | **移植 Port** | 老手机游戏在浏览器里运行。移植完成的游戏还有下载版 | Old phone games run in the browser. A finished port also has downloads |
 | **修复 Fix** | 修复原版缺陷 | Bugs of the original games are fixed |
-| **优化 Improve** | 高清画面，键盘和手柄操作，加速 | HD graphics, keyboard and gamepad controls, faster speed |
+| **优化 Improve** | 高清画面，键盘和手柄操作，加速 | HD graphics, keyboard and gamepad controls, a speed-up option |
 | **新内容 Add** | 《初唐风云录》有 12 个内容包，《魔界战纪》有 4 个，默认关闭 | *Chronicles of the Early Tang* has 12 content packs and *Netherworld Chronicle* has 4, off by default |
 
 每个游戏做到哪一步不一样。游戏页的“原版和移植版对比”写明具体内容。<br>Each game is at a different stage. The comparison on each game page gives the details.
@@ -51,7 +51,7 @@ Unofficial ports of old Java (J2ME) phone games, for the devices that you use to
 - [中国独立开发者项目列表](https://github.com/1c7/chinese-independent-developer/blob/master/.github/pages/README-Game.md)：游戏版面。<br>The games page of a list of projects by independent developers in China.
 - [chinese-indie-vibe-coding](https://github.com/DevEloLin/chinese-indie-vibe-coding)：中国独立开发者用 AI 编程做的作品清单。<br>A list of works that independent developers in China made with AI coding tools.
 - [quick-rss](https://wangchujiang.com/quick-rss/issue/494.html)：RSS 阅读器的默认订阅源，投稿自动发布。<br>The default feed of an RSS reader. It publishes each submission automatically.
-- [ai-made-games](https://github.com/shyboy/ai-made-games)：AI 制作游戏清单，收录了初唐风云录和魔界战纪。<br>A list of games made with AI. It links 初唐风云录 and 魔界战纪.
+- [ai-made-games](https://github.com/shyboy/ai-made-games)：AI 制作游戏清单，收录了初唐风云录和魔界战纪。<br>A list of games made with AI. It links Chronicles of the Early Tang and Netherworld Chronicle.
 
 ## 中文
 
@@ -89,7 +89,7 @@ Each game page has these items:
 - A comparison of the original game and the port.
 - Controls and known problems.
 
-You can play each game that has a release in the browser.
+Every game that has a release can be played in the browser.
 
 - A finished port also has downloads. *Chronicles of the Early Tang* and *Netherworld Chronicle* are available for Windows, macOS, Linux (x64 and ARM64), and Android.
 - A port in progress is a preview, available as a browser version only. A new version can fail to read old saves.

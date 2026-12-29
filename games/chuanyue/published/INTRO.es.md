@@ -16,14 +16,14 @@ El título y los nombres en español son traducciones. El título original es �
 
 ## Sobre el juego
 
-Un accidente con un cañón de iones a la velocidad de la luz envía a Yunwu del siglo XXI al pasado. Llega a la época entre los Song del Norte y los Song del Sur. Conoce a Yue Fei y a Zong Ze y lucha contra el ejército Jin. Tú la haces avanzar por campos de batalla vistos de lado.
+Un accidente con un cañón de iones a la velocidad de la luz envía a Yunwu del siglo XXI al pasado. Llega a la época entre los Song del Norte y los Song del Sur. Conoce a Yue Fei y a Zong Ze y lucha contra el ejército Jin. La controlas y te abres paso luchando por campos de batalla de vista lateral.
 
 ## Características
 
 - Combates de acción en tiempo real con vista lateral.
 - El prólogo (前言) es un tutorial de movimiento, carrera rápida y ataques.
 - Carrera rápida, ataques combinados y ataques que usan la barra de furia.
-- Cuando la barra de ayuda está llena, pulsa la tecla numérica 1 para llamar a un clon que lucha.
+- Cuando la barra de apoyo está llena, pulsa la tecla numérica 1 para llamar a un clon que lucha.
 - Cuando un general enemigo está aturdido, responde con las teclas numéricas para hacer un remate.
 - Los niveles tienen diálogos de la historia, interruptores, portales y arenas.
 

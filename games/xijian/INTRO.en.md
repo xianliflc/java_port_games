@@ -9,7 +9,7 @@ The English title and names are translations. The original title is 弑血洗剑
 | Item | Content |
 |---|---|
 | Genre | Turn-based RPG |
-| Original | Java phone game, 240×320 screen, developer 丰趣信息. Full original title: 弑血洗剑(诛神曲) |
+| Original | Java phone game, 240×320 screen, developer Fengqu (丰趣信息). Full original title: 弑血洗剑(诛神曲) |
 | Language in the game | Simplified Chinese |
 | Version described here | No release yet |
 | Completeness | The port is in progress. You cannot play it yet. |
@@ -29,7 +29,7 @@ This is the content of the original game. You cannot play it in the port yet.
 
 ## State of the port
 
-The original is unpacked and analyzed. It also runs on a computer as a reference. In the development code of the port, the hero can walk in the first 3 scenes. Parts of the opening story, dialog boxes, turn-based battles, menus and shops are connected. Programs compared these parts with the original. No person has played them by hand yet. Saving, the title screen and music are not connected yet. The original has 24 scenes. This page has no screenshot.
+The original is unpacked and analyzed. It also runs on a computer as a reference. In the development code of the port, the title screen, saving and loading, turn-based battles and menus work. Shops, treasure chests, the two ending branches and music also work. The hero can walk in the first 3 scenes. Only part of the opening story is checked. Programs compared these parts with the original. No person has played them by hand yet, or listened to the music. The original has 24 scenes. The picture on this page is the title screen of the original. The port can now show the same screen.
 
 ## Platforms
 

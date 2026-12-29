@@ -11,14 +11,14 @@ This is an unofficial port, with no connection to the original developer or publ
 | Platforms | Java phones | Web, Windows, Linux (x64 and ARM64), macOS, Android. The Windows, Linux, and Android versions are not tested on real devices | New |
 | Picture | 240×320 pixel art | The same as the original by default. Optional widescreen (you see more of the map) and HD (widescreen view, 4× art, outline font). Scaling and full screen | Better |
 | Smoothness | 12 logic steps per second | The same game speed. "Smooth motion" is on by default and draws frames between two steps | Better |
-| Sound | 1 music track and 1 hit sound | The same two. The computer makes the sound, so it sounds different. A SoundFont option for the music. Separate volume for music and sound effects | Changed |
+| Sound | 1 music track and 1 hit sound | The same two. The sound is synthesized by computer, so it sounds different. A SoundFont option for the music. Separate volume for music and sound effects | Changed |
 | Controls | Phone keys | Keyboard, gamepad, and touch. On a computer, you can also play with the mouse only. Key changes, touch button layout, and tap to walk | New |
-| Saves | The original record. Instant save cost money | The original continue option stays. Also 3 manual slots and 1 autosave slot, with export, import, and delete | Better |
+| Saves | The original record. Quick Save cost money | The original continue option stays. Also 3 manual slots and 1 autosave slot, with export, import, and delete | Better |
 | Language | Simplified Chinese | Simplified Chinese and English. The port made the English text, and no native speaker checked it | New |
 | Speed and settings | No speed-up | 1× to 4× speed, and a slow mode at half speed. A settings page of the port with categories, a controls guide, and the licenses | New |
 | Payment | Payment messages with prices | All free. No prices, no telephone numbers, no SMS | Removed |
 | Difficulty | Original rules | The same rules by default. You can use the former paid items and functions again and again without payment. A hard mode content pack is optional | Changed |
-| Original bugs | In some story scenes, monsters block the way and the screen stops. A save made on one map cannot be loaded | With "Let stuck cutscenes continue" on, the scene continues (off by default). That save can be loaded | Fixed |
+| Original bugs | In some story scenes, monsters block the way and the game freezes. A save made on one map cannot be loaded | With "Let stuck cutscenes continue" on, the scene continues (off by default). That save can be loaded | Fixed |
 | New content | None | 4 content packs that are off by default, plus challenges, a bestiary, achievements, and a story recap. No new levels or maps | New |
 | Story | Complete story | Complete story. Automated play with keys only reached the ending. No record of a full play by a person | Same |
 
@@ -63,4 +63,4 @@ All are off by default. A switch takes effect from the next new game. No person 
 ## Fixed bugs of the original
 
 - In some story scenes, the original stops if a monster blocks the way. By default the port does the same. Set "Let stuck cutscenes continue" to on. Then the scene continues after about 10 seconds. The check for this release did not reach such a scene.
-- On one late map, the original cannot load a save made there. It stops on the loading screen. The port can load it. The check for this release did not reach this map.
+- On one map late in the game, the original cannot load a save made there. It stops on the loading screen. The port can load it. The check for this release did not reach this map.

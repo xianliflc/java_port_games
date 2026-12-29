@@ -30,7 +30,7 @@ Version: 0.20.72
 | Save list | F6 | — | — |
 | Picture mode, smooth movement, full screen | F1, F2, F11 | — | — |
 | Revive in battle | 7 | Set it in the key settings | Revive |
-| Instant win in battle | 9 | Set it in the key settings | The sixth command |
+| Instant victory in battle | 9 | Set it in the key settings | The sixth command |
 
 You can change the keyboard keys and gamepad buttons in the settings. The gamepad and touch controls are not tested on real hardware.
 
@@ -100,7 +100,7 @@ This version passed the automated tests on an Android emulator. It is not tested
 ## Known problems
 
 - In the web version, Import Original Save cannot select a file on your computer. The window is larger than the screen. Press "Cancel" to close it.
-- In the web version, the picture stops after you select Quit Game. Reload the page to start again.
+- In the web version, the screen freezes after you select Quit Game. Reload the page to start again.
 
 ## Changelog
 
@@ -109,7 +109,7 @@ This version passed the automated tests on an Android emulator. It is not tested
 - You can play the whole game with the mouse only. You can click the "✓" and "✕" marks on menu pages. Right-click goes back on port pages.
 - There is one settings entry: the settings item of the original menu opens the port settings. The screen corner has no settings button now.
 - The settings page has categories.
-- A new game shows how to move. The key list in Help has one key on each line.
+- When you can first walk in a new game, the game shows the controls. The key list in Help has one key on each line.
 - Key names on screen follow the input device that you use.
 - Fixed black bars in an 800×500 window, buttons over the picture on screens with a notch, and missing characters on the content pack page.
 - A second model reviewed the English text. No native speaker checked it.

@@ -8,7 +8,7 @@ This is an unofficial port, with no connection to the original developer or publ
 
 | Aspect | Original | Port | Change |
 |---|---|---|---|
-| Platforms | Java phones | Computer browser with a keyboard. Phone or tablet browser with the screen keys of the play page, not tried on a real device | Changed |
+| Platforms | Java phones | Computer browser with a keyboard. Phone or tablet browser with the touch keys of the play page, not tried on a real device | Changed |
 | Picture | 240×320 | The same resolution, enlarged by whole numbers | Same |
 | Text | Phone system font | Pixel font with different letter shapes | Changed |
 | Smoothness | Fixed steps, about 15 frames per second | The same steps | Same |
@@ -18,7 +18,7 @@ This is an unofficial port, with no connection to the original developer or publ
 | Language | Simplified Chinese | Simplified Chinese | Same |
 | Payment and ads | SMS payment, advertisement pages, a license check page | The advertisement pages, the check page, and the payment entries are removed. The paid boosts are not ported yet | Removed |
 | Settings and menus | Help, settings, about, hero selection, attributes | About opens. There is no settings page. The other four show 尚未移植 (not ported) | Not done |
-| Playable content | Two heroes, branches, several endings | Only 云舞. You can play the prologue, chapters 1 and 2, and two stages of chapter 3. The later levels are not there yet | Not done |
+| Playable content | Two heroes, branches, several endings | Only Yunwu. You can play the prologue, chapters 1 and 2, and two stages of chapter 3. The later levels are not there yet | Not done |
 | New content | None | No new levels, monsters, or equipment | Same |
 
 ## Added functions

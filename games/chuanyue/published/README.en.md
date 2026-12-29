@@ -13,7 +13,7 @@ Port status: preview, porting in progress.
 ## How to play
 
 Until the port is complete, this site has only the browser version of this game. On the game page, select Play in the browser.
-On a computer, use the keyboard. On a phone or tablet, use the screen keys of the play page. We did not try them on a real device.
+On a computer, use the keyboard. On a phone or tablet, use the touch keys of the play page. We did not try them on a real device.
 
 ## Controls
 
@@ -41,13 +41,13 @@ At start, the game asks you a question about sound. This version has no sound.
 - Some menu items show 尚未移植. In the main menu, these are Help and Settings. In the menu before a level, they are hero selection (选择武将) and hero attributes (人物属性).
 - In a level, Esc does not open a menu.
 - A gamepad has no number keys, so it cannot do the number-key attacks.
-- The game has no touch buttons, and a tap on the game does nothing. On a phone or tablet, use the screen keys of the play page.
+- The game has no touch buttons, and a tap on the game does nothing. On a phone or tablet, use the touch keys of the play page.
 - We tried the browser version only in Chrome.
 
 ## Changelog
 
 ### 0.14.1 (2026-12-26)
-This part also has the changes of 0.14.0. Levels 1 to 3 in older parts are now chapters 2 and 3.
+This entry also includes the changes of 0.14.0. Levels 1 to 3 in older entries are now chapters 2 and 3.
 - A new game starts as in the original: first the prologue (前言, a tutorial), then chapter 1.
 - The screen flashes black and red during the ultimate attack.
 - A gamepad can answer finishing moves.
@@ -65,7 +65,7 @@ This part also has the changes of 0.14.0. Levels 1 to 3 in older parts are now c
 - Saves are compatible: not confirmed
 
 ### 0.13.33 (2026-12-25)
-This part also has the changes of 0.13.32.
+This entry also includes the changes of 0.13.32.
 - You can now complete level 3. The generals attack, and the exit works.
 - The generals, flying objects, portals, and rain of level 3 now match the original.
 - The hero movement was made again from the original. Portals, arenas, enemy walking, and ultimate attacks are closer to the original.
