@@ -543,6 +543,8 @@ main h1, .masthead h1, .hero-head h1 { font-size: 2.25rem; line-height: 1.25; }
 article h2::before { content: ""; display: inline-block; width: 0.5rem; height: 0.5rem; margin-right: 0.5rem;
   vertical-align: 0.15em; background: var(--accent); }
 .game-card { transition: transform 0.15s, box-shadow 0.15s; }
+/* A link in a list item is a tap target of at least 24 px. The padding of an inline box moves no line. */
+article li a { padding-block: 0.25rem; }
 @media (hover: hover) { .game-card:hover { transform: translateY(-3px); box-shadow: 0 6px 0 rgba(var(--accent-rgb), 0.55) !important; } }
 
 @media (max-width: 575.98px) {
