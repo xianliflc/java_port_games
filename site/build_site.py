@@ -712,7 +712,8 @@ def play_page(strings: dict, lang: str, preview: bool, *, entry: bool, name: str
     return fill("play.html", {
         "lang": words["html_lang"], "auto": "true" if entry else "false",
         "title": html.escape(words["title_play_page"].replace("{name}", name)),
-        "description": html.escape(words["about_web"]),
+        "description": html.escape(words["title_play_page"].replace("{name}", name).split(" | ")[0]
+                                   + (" " if lang in ("en", "fr", "es") else "。") + words["about_web"]),
         "alternates": alternates(strings, site_url, folder, "index", "" if entry else f'index{words["page_suffix"]}.html'),
         "root": "../../", "asset_version": asset_version(),
         "version": html.escape(version), "version_word": words["version_word"], "build": build_id(),
@@ -1042,16 +1043,23 @@ def write_page(target: Path, strings: dict, lang: str, preview: bool, **options:
         write(target / f"{base}.html", page(strings, lang, preview, entry=True, **options))
 
 
-def sitemap(strings: dict, site_url: str, pages: list[tuple[str, str]]) -> str:
-    """Every language of every page, each with the whole set of alternates. "pages" holds (folder, base)."""
+def sitemap(strings: dict, site_url: str, pages: list[tuple[str, str]], changed: dict[str, str]) -> str:
+    """Every language of every page, each with the whole set of alternates. "pages" holds (folder, base).
+
+    The home and updates pages list every release, so they change with the newest one.
+    """
+    newest = max(changed.values(), default="")
     entries = []
     for folder, base in pages:
+        date = changed.get(folder, "") if folder else newest if base in ("index", "updates") else ""
+        modified = f"<lastmod>{date}</lastmod>" if date else ""
         addresses = {strings[c]["html_lang"]: full_address(site_url, folder, f'{base}{strings[c]["page_suffix"]}.html')
                      for c in LANGS}
         links = addresses | {"x-default": full_address(site_url, folder, f"{base}.html")}
         alternate = "".join(f'<xhtml:link rel="alternate" hreflang="{code}" href="{html.escape(address)}"/>'
                             for code, address in links.items())
-        entries += [f"<url><loc>{html.escape(address)}</loc>{alternate}</url>" for address in addresses.values()]
+        entries += [f"<url><loc>{html.escape(address)}</loc>{modified}{alternate}</url>"
+                    for address in addresses.values()]
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
             + "\n".join(entries) + "\n</urlset>\n")
@@ -1110,6 +1118,7 @@ def build(preview: bool) -> None:
     code = "" if preview else counter_code(registry)
     counts = download_counts(registry["site"]["repo"])
     pages = [("", "index"), ("", "donate")] + ([("", "updates")] if site_url else [])
+    changed: dict[str, str] = {}  # date of the latest release of each game folder
     for game in registry["games"]:
         slug = game["slug"]
         release = latest_release(game)
@@ -1165,6 +1174,8 @@ def build(preview: bool) -> None:
                  else {} if early else release.get("sizes", {}))
         downloads = sum(counts.get(r["tag"], 0) for r in game["releases"] if r.get("tag"))
         pages.append((f"{slug}/", "index"))
+        if release:
+            changed[f"{slug}/"] = release["date"]
 
         for lang in LANGS:
             words = strings[lang]
@@ -1257,7 +1268,7 @@ def build(preview: bool) -> None:
             backdrop = f'<img class="backdrop" src="{pictured}{shots[0]}" alt="">\n' if shots else ""
             drawn = (f'<div class="default-cover"><span class="default-cover-name">{html.escape(name)}</span>'
                      f'<span class="default-cover-note">{words["cover_pending"]}</span></div>')
-            cover = (f'<img class="cover" src="{pictured}{shots[0]}" alt="">' if shots
+            cover = (f'<img class="cover" src="{pictured}{shots[0]}" alt="{html.escape(name)}">' if shots
                      else f'<div class="ratio cover-ratio cover">{drawn}</div>')
             content = fill("game.html", values | {
                 "backdrop": backdrop, "cover": cover, "gallery": gallery, "body": body,
@@ -1311,7 +1322,9 @@ def build(preview: bool) -> None:
             about = words["about_early" if early else f"about_{kind}" if kind else "about_info"]
             game_pages.append((lang, slug, target, dict(
                 root="../", folder=f"{slug}/", base="index", site_url=site_url, repo_url=repo_url, title=title,
-                description=summary + ("" if lang.startswith("zh") or lang == "ja" else " ") + about, page_class="game",
+                description=(f"{name}（{game[genre_field]}）。" if lang.startswith("zh") or lang == "ja"
+                             else f"{name} ({game[genre_field]}). ")
+                + summary + ("" if lang.startswith("zh") or lang == "ja" else " ") + about, page_class="game",
                 content=content, code=code,
                 image=(f"{site_url}assets/{GAME_PREVIEWS}/{slug}.jpg"
                        if site_url and (TEMPLATES / GAME_PREVIEWS / f"{slug}.jpg").is_file() else image))))
@@ -1333,7 +1346,8 @@ def build(preview: bool) -> None:
                                      f'<span class="text-body-secondary">{release["date"][5:]}</span></a>'))
             # The first row of a wide screen loads at once, the rest when the reader scrolls to it.
             lazy = ' loading="lazy"' if len(cards[lang]) >= 4 else ""
-            card_cover = f'<img src="{slug}/{pictured}{shots[0]}" alt=""{lazy}>' if shots else drawn
+            card_cover = (f'<img src="{slug}/{pictured}{shots[0]}" alt="{html.escape(name)}"{lazy}>'
+                          if shots else drawn)
             # A finished port has no progress bar; the download note takes that line.
             if offered and not preview and not card_progress:
                 # A card of a four-column page is narrow: short names keep the list on one line. "Linux x64"
@@ -1428,7 +1442,7 @@ def build(preview: bool) -> None:
                    page_class="donate", content=content, code=code)
 
     if site_url:
-        write(out / "sitemap.xml", sitemap(strings, site_url, pages))
+        write(out / "sitemap.xml", sitemap(strings, site_url, pages, changed))
         write(out / "404.html", not_found(strings, site_url))
         for lang in LANGS:
             name = f'feed{strings[lang]["page_suffix"]}.xml'
