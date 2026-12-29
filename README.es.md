@@ -57,6 +57,7 @@ Cada juego está en una fase distinta. La comparación de la página de cada jue
 - [ai-made-games](https://github.com/shyboy/ai-made-games): lista de juegos hechos con IA; enlaza 初唐风云录 y 魔界战纪.
 - [indie-app-directory](https://github.com/ad-o-matic/indie-app-directory): directorio de aplicaciones y sitios independientes; este proyecto está en su tabla.
 - [awesome-useless-websites](https://github.com/scriptex/awesome-useless-websites): lista de sitios web curiosos.
+- [Awesome-WebAssembly-Applications](https://github.com/mcuking/Awesome-WebAssembly-Applications): lista de aplicaciones WebAssembly.
 
 ## Sobre el proyecto
 

@@ -55,6 +55,7 @@
 - [ai-made-games](https://github.com/shyboy/ai-made-games)：AIで作られたゲームの一覧。『初唐風雲録』と『魔界戦紀』を掲載しています。
 - [indie-app-directory](https://github.com/ad-o-matic/indie-app-directory)：個人開発のアプリとサイトの一覧。表に本プロジェクトを掲載しています。
 - [awesome-useless-websites](https://github.com/scriptex/awesome-useless-websites)：遊べるサイトの一覧。
+- [Awesome-WebAssembly-Applications](https://github.com/mcuking/Awesome-WebAssembly-Applications)：WebAssembly アプリの一覧。
 
 ## ゲームページの内容
 

@@ -57,6 +57,7 @@ Unofficial ports of old Java (J2ME) phone games, for the devices that you use to
 - [ai-made-games](https://github.com/shyboy/ai-made-games)：AI 制作游戏清单，收录了初唐风云录和魔界战纪。<br>A list of games made with AI. It links Chronicles of the Early Tang and Netherworld Chronicle.
 - [indie-app-directory](https://github.com/ad-o-matic/indie-app-directory)：独立应用和网站目录，收录在项目表中。<br>A directory of indie apps and websites. It lists this project in its table.
 - [awesome-useless-websites](https://github.com/scriptex/awesome-useless-websites)：有趣网站清单。<br>A list of fun websites.
+- [Awesome-WebAssembly-Applications](https://github.com/mcuking/Awesome-WebAssembly-Applications)：WebAssembly 应用清单。<br>A list of WebAssembly applications.
 
 ## 中文
 
