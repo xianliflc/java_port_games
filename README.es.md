@@ -1,4 +1,4 @@
-[中文・English](README.md) · [日本語](README.ja.md)
+[中文・English](README.md) · [日本語](README.ja.md) · [Русский](README.ru.md)
 
 # Keypad Era · Ports de juegos Java para móvil
 
@@ -10,7 +10,7 @@ Ports no oficiales de juegos Java (J2ME) antiguos para móvil, para los disposit
 
 **Sitio web: <https://xianliflc.github.io/java_port_games/index.es.html>**
 
-[简体中文](https://xianliflc.github.io/java_port_games/index.zh-Hans.html) · [繁體中文](https://xianliflc.github.io/java_port_games/index.zh-Hant.html) · [English](https://xianliflc.github.io/java_port_games/index.en.html) · [Français](https://xianliflc.github.io/java_port_games/index.fr.html) · [日本語](https://xianliflc.github.io/java_port_games/index.ja.html) · [Español](https://xianliflc.github.io/java_port_games/index.es.html)
+[简体中文](https://xianliflc.github.io/java_port_games/index.zh-Hans.html) · [繁體中文](https://xianliflc.github.io/java_port_games/index.zh-Hant.html) · [English](https://xianliflc.github.io/java_port_games/index.en.html) · [Français](https://xianliflc.github.io/java_port_games/index.fr.html) · [日本語](https://xianliflc.github.io/java_port_games/index.ja.html) · [Español](https://xianliflc.github.io/java_port_games/index.es.html) · [Русский](https://xianliflc.github.io/java_port_games/index.ru.html)
 
 Los juegos no tienen textos en español: el sitio y los documentos sí.
 

@@ -11,6 +11,10 @@
     "from": "INTRO.en.md",
     "sha256": "1375118f6e91e779c6bdc846acad97bb985bd386eeb6f7bb91c787b95e1863a4"
   },
+  "INTRO.ru.md": {
+    "from": "INTRO.en.md",
+    "sha256": "1375118f6e91e779c6bdc846acad97bb985bd386eeb6f7bb91c787b95e1863a4"
+  },
   "INTRO.zh-Hant.md": {
     "from": "INTRO.md",
     "sha256": "c7088038373605da401952182883930346f5211709a0a190e5fb6629e21ced67"

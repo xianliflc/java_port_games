@@ -1,6 +1,6 @@
 # Keypad Era · Ported Java Phone Games
 
-[中文・English](README.md) · [Español](README.es.md)
+[中文・English](README.md) · [Español](README.es.md) · [Русский](README.ru.md)
 
 [![Mentioned in Awesome J2ME](https://awesome.re/mentioned-badge.svg)](https://github.com/hstsethi/awesome-j2me)
 

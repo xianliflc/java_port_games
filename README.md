@@ -8,11 +8,11 @@
 
 Unofficial ports of old Java (J2ME) phone games, for the devices that you use today. The project does more than port the games: it fixes original bugs, improves graphics and controls, and adds new content.
 
-**[中文](#中文) · [English](#english) · [日本語](README.ja.md) · [Español](README.es.md)**
+**[中文](#中文) · [English](#english) · [日本語](README.ja.md) · [Español](README.es.md) · [Русский](README.ru.md)**
 
 **网站 / Website: <https://xianliflc.github.io/java_port_games/>**
 
-[简体中文](https://xianliflc.github.io/java_port_games/index.zh-Hans.html) · [繁體中文](https://xianliflc.github.io/java_port_games/index.zh-Hant.html) · [English](https://xianliflc.github.io/java_port_games/index.en.html) · [日本語](https://xianliflc.github.io/java_port_games/index.ja.html) · [Español](https://xianliflc.github.io/java_port_games/index.es.html) · [Français](https://xianliflc.github.io/java_port_games/index.fr.html)
+[简体中文](https://xianliflc.github.io/java_port_games/index.zh-Hans.html) · [繁體中文](https://xianliflc.github.io/java_port_games/index.zh-Hant.html) · [English](https://xianliflc.github.io/java_port_games/index.en.html) · [日本語](https://xianliflc.github.io/java_port_games/index.ja.html) · [Español](https://xianliflc.github.io/java_port_games/index.es.html) · [Français](https://xianliflc.github.io/java_port_games/index.fr.html) · [Русский](https://xianliflc.github.io/java_port_games/index.ru.html)
 
 **▶ 在浏览器里玩 / Play in your browser:** [初唐风云录](https://xianliflc.github.io/java_port_games/chutang/play/index.html) · [魔界战纪-魔女奇缘](https://xianliflc.github.io/java_port_games/mojie/play/index.html) · [战神之锤-黑暗复苏](https://xianliflc.github.io/java_port_games/zhanshen/play/index.html) · [时空英雄之穿越侠女传](https://xianliflc.github.io/java_port_games/chuanyue/play/index.html)
 

@@ -1,0 +1,83 @@
+[中文・English](README.md) · [日本語](README.ja.md) · [Español](README.es.md)
+
+# Keypad Era · Порты Java-игр для телефонов
+
+[![Mentioned in Awesome J2ME](https://awesome.re/mentioned-badge.svg)](https://github.com/hstsethi/awesome-j2me)
+
+Неофициальные порты старых Java-игр (J2ME) для телефонов на устройства, которыми вы пользуетесь сегодня. Проект не только портирует игры: он исправляет ошибки оригиналов, улучшает графику и управление и добавляет новый контент.
+
+**Мы активно портируем игры и каждый день публикуем обновления.**
+
+**Сайт: <https://xianliflc.github.io/java_port_games/index.ru.html>**
+
+[简体中文](https://xianliflc.github.io/java_port_games/index.zh-Hans.html) · [繁體中文](https://xianliflc.github.io/java_port_games/index.zh-Hant.html) · [English](https://xianliflc.github.io/java_port_games/index.en.html) · [Français](https://xianliflc.github.io/java_port_games/index.fr.html) · [日本語](https://xianliflc.github.io/java_port_games/index.ja.html) · [Español](https://xianliflc.github.io/java_port_games/index.es.html) · [Русский](https://xianliflc.github.io/java_port_games/index.ru.html)
+
+В играх нет текста на русском: на русском только сайт и документы.
+
+**▶ Играть в браузере:** [Хроники ранней Тан](https://xianliflc.github.io/java_port_games/chutang/play/index.ru.html) · [Хроники преисподней: история ведьмы](https://xianliflc.github.io/java_port_games/mojie/play/index.ru.html) · [Молот бога войны: пробуждение тьмы](https://xianliflc.github.io/java_port_games/zhanshen/play/index.ru.html) · [Герои времени и пространства: путешественница во времени](https://xianliflc.github.io/java_port_games/chuanyue/play/index.ru.html)
+
+<p align="center">
+<a href="https://xianliflc.github.io/java_port_games/chutang/index.ru.html"><img src="games/chutang/published/screenshots/en/1-title.png" alt="初唐风云录 Хроники ранней Тан" width="23%"></a>
+<a href="https://xianliflc.github.io/java_port_games/mojie/index.ru.html"><img src="games/mojie/published/screenshots/en/01-title.png" alt="魔界战纪-魔女奇缘 Хроники преисподней: история ведьмы" width="23%"></a>
+<a href="https://xianliflc.github.io/java_port_games/zhanshen/index.ru.html"><img src="games/zhanshen/published/screenshots/1-title.png" alt="战神之锤-黑暗复苏 Молот бога войны: пробуждение тьмы" width="23%"></a>
+<a href="https://xianliflc.github.io/java_port_games/chuanyue/index.ru.html"><img src="games/chuanyue/published/screenshots/01-title.png" alt="时空英雄之穿越侠女传 Герои времени и пространства: путешественница во времени" width="23%"></a>
+</p>
+
+## Портируем, исправляем, улучшаем, добавляем
+
+| | Что это значит |
+|---|---|
+| **Портируем** | Старые игры для телефонов работают в браузере. У завершённого порта есть и версии для скачивания |
+| **Исправляем** | Исправляем ошибки оригинальных игр |
+| **Улучшаем** | HD-графика, управление с клавиатуры и геймпада, ускорение |
+| **Добавляем** | В *Хрониках ранней Тан* есть 12 дополнительных наборов контента, в *Хрониках преисподней* — 4; по умолчанию они выключены |
+
+Каждая игра находится на своей стадии. Подробности — в сравнении на странице каждой игры.
+
+## Игры
+
+| Игра | Жанр | Статус | Язык игры |
+|---|---|---|---|
+| [初唐风云录](https://xianliflc.github.io/java_port_games/chutang/)<br>[Хроники ранней Тан](https://xianliflc.github.io/java_port_games/chutang/index.ru.html) | Пошаговая RPG | Порт завершён | упрощённый китайский, английский |
+| [魔界战纪-魔女奇缘](https://xianliflc.github.io/java_port_games/mojie/)<br>[Хроники преисподней: история ведьмы](https://xianliflc.github.io/java_port_games/mojie/index.ru.html) | Экшен-RPG | Порт завершён | упрощённый китайский, английский |
+| [战神之锤-黑暗复苏](https://xianliflc.github.io/java_port_games/zhanshen/)<br>[Молот бога войны: пробуждение тьмы](https://xianliflc.github.io/java_port_games/zhanshen/index.ru.html) | Экшен-RPG | Предварительная версия, порт в разработке | упрощённый китайский |
+| [时空英雄之穿越侠女传](https://xianliflc.github.io/java_port_games/chuanyue/)<br>[Герои времени и пространства: путешественница во времени](https://xianliflc.github.io/java_port_games/chuanyue/index.ru.html) | Экшен с боковой прокруткой | Предварительная версия, порт в разработке | упрощённый китайский |
+| [盗梦封神](https://xianliflc.github.io/java_port_games/daomeng/)<br>[Похититель снов: возведение в боги](https://xianliflc.github.io/java_port_games/daomeng/index.ru.html) | Пошаговая RPG | Начальная стадия | упрощённый китайский |
+| [弑血洗剑](https://xianliflc.github.io/java_port_games/xijian/)<br>[Омытый кровью меч](https://xianliflc.github.io/java_port_games/xijian/index.ru.html) | Пошаговая RPG | Начальная стадия | упрощённый китайский |
+
+## Где нас упоминают
+
+- [awesome-j2me](https://github.com/hstsethi/awesome-j2me): список ресурсов по J2ME. Этот проект — в разделе игр.
+- [中国独立开发者项目列表](https://github.com/1c7/chinese-independent-developer/blob/master/.github/pages/README-Game.md): страница игр в списке проектов независимых разработчиков из Китая.
+- [chinese-indie-vibe-coding](https://github.com/DevEloLin/chinese-indie-vibe-coding): список работ, созданных независимыми разработчиками из Китая с помощью ИИ-инструментов программирования.
+- [quick-rss](https://wangchujiang.com/quick-rss/issue/494.html): лента по умолчанию в RSS-ридере; публикует каждую заявку автоматически.
+- [ai-made-games](https://github.com/shyboy/ai-made-games): список игр, сделанных с помощью ИИ; в нём есть ссылки на 初唐风云录 и 魔界战纪.
+- [indie-app-directory](https://github.com/ad-o-matic/indie-app-directory): каталог независимых приложений и сайтов; этот проект есть в его таблице.
+
+## О проекте
+
+На странице каждой игры есть:
+
+- Описание игры и снимки экрана.
+- Сравнение оригинала и порта.
+- Управление и известные проблемы.
+
+Во все игры, у которых есть выпущенная версия, можно играть в браузере.
+
+- У завершённого порта есть и версии для скачивания. *Хроники ранней Тан* и *Хроники преисподней* доступны для Windows, macOS, Linux (x64 и ARM64) и Android.
+- Порт в разработке — это предварительная версия, доступная только в браузере. Новая версия может не прочитать старые сохранения.
+- В порт на начальной стадии пока нельзя играть. На его странице есть только описание.
+
+Большую часть кода портов написали ИИ-инструменты (Claude и Grok).
+
+### Сообщить о проблеме
+
+Если вы нашли проблему в игре или на сайте, [создайте issue](https://github.com/xianliflc/java_port_games/issues/new/choose). Мы также рады сообщениям об ошибках перевода и сведениям об оригинальных играх.
+
+### Пожертвования
+
+Пожертвования добровольны. Они идут на портирование новых игр. См. [страницу пожертвований](https://xianliflc.github.io/java_port_games/donate.ru.html).
+
+### Авторские права
+
+Эти игры — неофициальные порты. Они не связаны с разработчиками и издателями оригиналов. Игровые материалы принадлежат их правообладателям. Если вы правообладатель и хотите, чтобы игру удалили, создайте issue.

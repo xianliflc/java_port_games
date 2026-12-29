@@ -38,11 +38,13 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 TEMPLATES = Path(__file__).resolve().parent / "templates"
-LANGS = ("zh", "zh-Hant", "en", "ja", "fr", "es")  # "zh" is Simplified Chinese
+LANGS = ("zh", "zh-Hant", "en", "ja", "fr", "es", "ru")  # "zh" is Simplified Chinese
 FIELDS = {"zh": ("title", "genre"), "zh-Hant": ("title_hant", "genre_hant"),
           "en": ("title_en", "genre_en"), "fr": ("title_fr", "genre_fr"),
-          "ja": ("title_ja", "genre_ja"), "es": ("title_es", "genre_es")}  # registry fields by language
-SOURCES = {"zh-Hant": "", "ja": ".en", "fr": ".en", "es": ".en"}  # translated language: suffix of the source documents
+          "ja": ("title_ja", "genre_ja"), "es": ("title_es", "genre_es"),
+          "ru": ("title_ru", "genre_ru")}  # registry fields by language
+# translated language: suffix of the source documents
+SOURCES = {"zh-Hant": "", "ja": ".en", "fr": ".en", "es": ".en", "ru": ".en"}
 STATUSES = ("done", "porting")  # registry field "status", also the CSS class of the badge
 MODES = ("auto", "light", "dark")  # theme menu, read by lang.js
 COLORS = ("red", "blue", "green", "purple")  # accent colours, defined in style.css
@@ -88,7 +90,7 @@ def inline(text: str) -> str:
         label, target = match.group(1), match.group(2)
         if target.startswith(("https://", "http://")):
             return f'<a href="{target.replace(chr(34), "%22")}">{label}</a>'
-        section = re.match(r"(?:(?:README|INTRO|COMPARE)(?:\.(?:en|fr|ja|es|zh-Hant))?\.md)?#(.+)", target)
+        section = re.match(r"(?:(?:README|INTRO|COMPARE)(?:\.(?:en|fr|ja|es|ru|zh-Hant))?\.md)?#(.+)", target)
         if section:
             return f'<a href="#{html.escape(anchor(urllib.parse.unquote(section.group(1))))}">{label}</a>'
         return label
@@ -713,7 +715,7 @@ def play_page(strings: dict, lang: str, preview: bool, *, entry: bool, name: str
         "lang": words["html_lang"], "auto": "true" if entry else "false",
         "title": html.escape(words["title_play_page"].replace("{name}", name)),
         "description": html.escape(words["title_play_page"].replace("{name}", name).split(" | ")[0]
-                                   + (" " if lang in ("en", "fr", "es") else "。") + words["about_web"]),
+                                   + (" " if lang in ("en", "fr", "es", "ru") else "。") + words["about_web"]),
         "alternates": alternates(strings, site_url, folder, "index", "" if entry else f'index{words["page_suffix"]}.html'),
         "root": "../../", "asset_version": asset_version(),
         "version": html.escape(version), "version_word": words["version_word"], "build": build_id(),
