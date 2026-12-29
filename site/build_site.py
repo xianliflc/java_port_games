@@ -1440,6 +1440,7 @@ def build(preview: bool) -> None:
         shutil.copyfile(TEMPLATES / name, out / "assets" / name)
     shutil.copytree(TEMPLATES / GAME_PREVIEWS, out / "assets" / GAME_PREVIEWS, dirs_exist_ok=True)
     shutil.copytree(TEMPLATES / "icons", out / "assets" / "icons", dirs_exist_ok=True)
+    shutil.copytree(TEMPLATES / "fonts", out / "assets" / "fonts", dirs_exist_ok=True)
     bootstrap = TEMPLATES / "vendor" / "bootstrap"
     shutil.copyfile(bootstrap / "bootstrap.min.css", out / "assets" / "bootstrap.min.css")
     shutil.copyfile(bootstrap / "LICENSE", out / "assets" / "bootstrap-LICENSE.txt")

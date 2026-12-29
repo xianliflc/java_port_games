@@ -522,6 +522,33 @@ body.updates main > * { max-width: 48rem; width: 100%; margin-inline: auto; }
 .releases ul { padding-left: 1.1rem; }
 .latest-more summary { cursor: pointer; margin-bottom: 0.25rem; }
 
+/* The pixel font is drawn on a 12 px grid: it is sharp at 12, 24 and 36 px. */
+@font-face { font-family: "Ported Pixel"; src: url(fonts/pixel-hans.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: "Ported Pixel Hant"; src: url(fonts/pixel-hant.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: "Ported Pixel JA"; src: url(fonts/pixel-ja.woff2) format("woff2"); font-display: swap; }
+:root { --pixel: "Ported Pixel", var(--serif); }
+:root:lang(zh-Hant) { --pixel: "Ported Pixel Hant", var(--serif); }
+:root:lang(ja) { --pixel: "Ported Pixel JA", var(--serif); }
+
+/* The font has one weight: a browser must not draw a bold one. */
+.navbar-brand, main h1, .default-cover-name, .stat dd, .kicker, .play-name {
+  font-family: var(--pixel); font-weight: 400 !important; font-synthesis: none; -webkit-font-smoothing: none; }
+.navbar-brand { font-size: 1.5rem; }
+main h1, .masthead h1, .hero-head h1 { font-size: 2.25rem; line-height: 1.25; }
+.stat dd { font-size: 1.5rem; }
+.kicker { font-size: 0.75rem; }
+.play-name { font-size: 1rem; }
+
+/* A small block in the accent colour, like one pixel of the mark, starts each section of a text page. */
+article h2::before { content: ""; display: inline-block; width: 0.5rem; height: 0.5rem; margin-right: 0.5rem;
+  vertical-align: 0.15em; background: var(--accent); }
+.game-card { transition: transform 0.15s, box-shadow 0.15s; }
+@media (hover: hover) { .game-card:hover { transform: translateY(-3px); box-shadow: 0 6px 0 rgba(var(--accent-rgb), 0.55) !important; } }
+
+@media (max-width: 575.98px) {
+  main h1, .masthead h1, .hero-head h1 { font-size: 1.5rem; }
+}
+
 /* The page over a browser game. */
 body.play { display: flex; flex-direction: column; height: 100vh; height: 100dvh; margin: 0; overflow: hidden; }
 .play-bar { display: flex; align-items: center; gap: 0.5rem; padding: 0.3rem 0.5rem; }
