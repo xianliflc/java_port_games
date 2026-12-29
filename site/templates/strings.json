@@ -253,7 +253,10 @@
     "reload_now": "刷新",
     "save_found": "这个浏览器里有存档（{time}）。进游戏后在标题菜单里读取。",
     "game_updated": "游戏已从 {old} 更新到 {new}。",
-    "version_word": "版本"
+    "version_word": "版本",
+    "listed_heading": "收录本项目的清单",
+    "listed_intro": "下面的清单和目录现在能看到本项目。",
+    "listed_all": "全部说明"
   },
   "zh-Hant": {
     "page_suffix": ".zh-Hant",
@@ -509,7 +512,10 @@
     "reload_now": "重新整理",
     "save_found": "這個瀏覽器裡有存檔（{time}）。進遊戲後在標題選單裡讀取。",
     "game_updated": "遊戲已從 {old} 更新到 {new}。",
-    "version_word": "版本"
+    "version_word": "版本",
+    "listed_heading": "收錄本專案的清單",
+    "listed_intro": "下面的清單和目錄現在能看到本專案。",
+    "listed_all": "全部說明"
   },
   "en": {
     "page_suffix": ".en",
@@ -765,7 +771,10 @@
     "reload_now": "Reload",
     "save_found": "This browser holds a save ({time}). Load it from the title menu of the game.",
     "game_updated": "The game changed from {old} to {new}.",
-    "version_word": "Version"
+    "version_word": "Version",
+    "listed_heading": "Where the project is listed",
+    "listed_intro": "These lists and directories show this project now.",
+    "listed_all": "Details"
   },
   "fr": {
     "page_suffix": ".fr",
@@ -1021,7 +1030,10 @@
     "reload_now": "Recharger",
     "save_found": "Ce navigateur contient une sauvegarde ({time}). Chargez-la depuis le menu titre du jeu.",
     "game_updated": "Le jeu est passé de la version {old} à {new}.",
-    "version_word": "Version"
+    "version_word": "Version",
+    "listed_heading": "Où le projet est cité",
+    "listed_intro": "Ces listes et annuaires affichent ce projet.",
+    "listed_all": "Détails"
   },
   "ja": {
     "page_suffix": ".ja",
@@ -1277,7 +1289,10 @@
     "reload_now": "再読み込み",
     "save_found": "このブラウザにセーブデータがあります（{time}）。ゲームのタイトルメニューから読み込んでください。",
     "game_updated": "ゲームは {old} から {new} に更新されました。",
-    "version_word": "バージョン"
+    "version_word": "バージョン",
+    "listed_heading": "掲載先の一覧",
+    "listed_intro": "次の一覧とディレクトリに、このプロジェクトが掲載されています。",
+    "listed_all": "詳細"
   },
   "es": {
     "page_suffix": ".es",
@@ -1533,7 +1548,10 @@
     "reload_now": "Recargar",
     "save_found": "Este navegador tiene una partida guardada ({time}). Cárgala desde el menú de título del juego.",
     "game_updated": "El juego pasó de la versión {old} a la {new}.",
-    "version_word": "Versión"
+    "version_word": "Versión",
+    "listed_heading": "Dónde aparece el proyecto",
+    "listed_intro": "Estas listas y directorios muestran este proyecto.",
+    "listed_all": "Detalles"
   },
   "ru": {
     "page_suffix": ".ru",
@@ -1789,6 +1807,9 @@
     "reload_now": "Обновить",
     "save_found": "В этом браузере есть сохранение ({time}). Загрузите его из главного меню игры.",
     "game_updated": "Игра обновлена с {old} до {new}.",
-    "version_word": "Версия"
+    "version_word": "Версия",
+    "listed_heading": "Где есть проект",
+    "listed_intro": "Этот проект сейчас есть в этих списках и каталогах.",
+    "listed_all": "Подробнее"
   }
 }

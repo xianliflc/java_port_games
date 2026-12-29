@@ -1120,6 +1120,7 @@ def build(preview: bool) -> None:
     code = "" if preview else counter_code(registry)
     counts = download_counts(registry["site"]["repo"])
     pages = [("", "index"), ("", "donate")] + ([("", "updates")] if site_url else [])
+    pages += [("", "listed")] if registry.get("listed_in") else []
     changed: dict[str, str] = {}  # date of the latest release of each game folder
     for game in registry["games"]:
         slug = game["slug"]
@@ -1381,8 +1382,25 @@ def build(preview: bool) -> None:
                    else f'<p class="alert alert-secondary">{words["empty"]}</p>')
         newest = [link for _, link in sorted(recent[lang], key=lambda item: item[0], reverse=True)[:4]]
         # Only lists that show the project now. A submission that waits for an answer is not a listing.
+        listings = registry.get("listed_in", [])
+        for entry in listings:
+            if not all(entry.get("note", {}).get(code) for code in LANGS):
+                stop(f'listed_in "{entry["name"]}" needs a "note" for {", ".join(LANGS)}')
         links = " · ".join(f'<a href="{html.escape(entry["url"])}">{html.escape(entry["name"])}</a>'
-                           for entry in registry.get("listed_in", []))
+                           for entry in listings)
+        if links:
+            links += f' · <a class="fw-semibold" href="listed{page_suffix}.html">{words["listed_all"]}</a>'
+            content = fill("listed.html", {
+                "heading": words["listed_heading"], "intro": words["listed_intro"],
+                "back_href": f"index{page_suffix}.html", "back_label": words["back_label"],
+                "entries": "\n".join(
+                    f'<li class="list-group-item listed"><a href="{html.escape(entry["url"])}">{html.escape(entry["name"])}</a>'
+                    f'<p class="small text-body-secondary mb-1">{html.escape(entry["note"][lang])}</p></li>'
+                    for entry in listings),
+            })
+            write_page(out, strings, lang, preview, root="", folder="", base="listed", site_url=site_url,
+                       repo_url=repo_url, title=f'{words["listed_heading"]} | {words["site_name"]}',
+                       description=words["listed_intro"], page_class="listed-page", content=content, code=code)
         active = ""
         if recent[lang]:
             latest_date = max(date for date, _ in recent[lang])
