@@ -12,7 +12,7 @@ El título y los nombres en español son traducciones. El título original es �
 | Original | Juego Java para teléfono, pantalla 240×320, desarrollador 丰趣信息. Título original completo: 弑血洗剑(诛神曲) |
 | Idioma del juego | Chino simplificado |
 | Versión descrita | Todavía no hay ninguna versión |
-| Estado | El port acaba de empezar. Todavía no se puede jugar. |
+| Estado | El port está en curso. Todavía no se puede jugar. |
 
 ## Sobre el juego
 
@@ -29,7 +29,7 @@ Este es el contenido del juego original. Todavía no se puede jugar en el port.
 
 ## Estado del port
 
-El original está descomprimido y analizado. También funciona en un ordenador como referencia. En el código en desarrollo del port, el héroe puede caminar por la primera escena. La historia inicial, los eventos y los menús todavía no están conectados. Esta página no tiene capturas.
+El original está descomprimido y analizado. También funciona en un ordenador como referencia. En el código en desarrollo del port, el héroe puede caminar por las 3 primeras escenas. Una parte de la historia inicial, los diálogos, los combates por turnos, los menús y las tiendas está conectada. Unos programas compararon estas partes con el original. Ninguna persona las ha jugado todavía. El guardado, la pantalla de título y la música no están conectados. El original tiene 24 escenas. Esta página no tiene capturas.
 
 ## Plataformas
 

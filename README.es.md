@@ -51,6 +51,7 @@ Cada juego está en una fase distinta. La comparación de la página de cada jue
 - [中国独立开发者项目列表](https://github.com/1c7/chinese-independent-developer/blob/master/.github/pages/README-Game.md): la página de juegos de una lista de proyectos de desarrolladores independientes de China.
 - [chinese-indie-vibe-coding](https://github.com/DevEloLin/chinese-indie-vibe-coding): una lista de obras que desarrolladores independientes de China crearon con herramientas de programación con IA.
 - [quick-rss](https://wangchujiang.com/quick-rss/issue/494.html): fuente predeterminada de un lector RSS; publica cada envío de forma automática.
+- [ai-made-games](https://github.com/shyboy/ai-made-games): lista de juegos hechos con IA; enlaza 初唐风云录 y 魔界战纪.
 
 ## Sobre el proyecto
 

@@ -1244,7 +1244,10 @@ def build(preview: bool) -> None:
                 "toc_label": words["toc"], "unofficial": words["unofficial"],
                 "language_note": (f'<p class="small text-body-secondary mb-0">{words["language_note"]}</p>'
                                   if words["language_note"] else ""),
-                "actions": (f'<p class="early-note mb-0">{words["early_note"]}</p>'
+                "actions": (f'<p class="early-note mb-0">{words["early_note"]}</p>' + (
+                                f'\n<a class="follow btn btn-sm btn-outline-secondary rounded-pill mt-2" '
+                                f'href="../updates{page_suffix}.html">{RSS_ICON.format(size=13)} '
+                                f'{words["follow_release"]}</a>' if site_url else "")
                             if early else actions(release, offered, sizes, preview, has_play,
                                                   play_notes(porting, keyboard, web_size, words),
                                                   saved, install, downloads,

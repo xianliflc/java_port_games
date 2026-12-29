@@ -49,6 +49,7 @@
 - [中国独立开发者项目列表](https://github.com/1c7/chinese-independent-developer/blob/master/.github/pages/README-Game.md)：中国の独立系開発者のプロジェクト一覧の、ゲームのページです。
 - [chinese-indie-vibe-coding](https://github.com/DevEloLin/chinese-indie-vibe-coding)：中国の独立系開発者がAIコーディングツールで作った作品の一覧です。
 - [quick-rss](https://wangchujiang.com/quick-rss/issue/494.html)：RSSリーダーの標準フィード。投稿は自動で公開されます。
+- [ai-made-games](https://github.com/shyboy/ai-made-games)：AIで作られたゲームの一覧。初唐风云录と魔界战纪を掲載しています。
 
 ## ゲームページの内容
 

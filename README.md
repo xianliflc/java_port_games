@@ -51,6 +51,7 @@ Unofficial ports of old Java (J2ME) phone games, for the devices that you use to
 - [中国独立开发者项目列表](https://github.com/1c7/chinese-independent-developer/blob/master/.github/pages/README-Game.md)：游戏版面。<br>The games page of a list of projects by independent developers in China.
 - [chinese-indie-vibe-coding](https://github.com/DevEloLin/chinese-indie-vibe-coding)：中国独立开发者用 AI 编程做的作品清单。<br>A list of works that independent developers in China made with AI coding tools.
 - [quick-rss](https://wangchujiang.com/quick-rss/issue/494.html)：RSS 阅读器的默认订阅源，投稿自动发布。<br>The default feed of an RSS reader. It publishes each submission automatically.
+- [ai-made-games](https://github.com/shyboy/ai-made-games)：AI 制作游戏清单，收录了初唐风云录和魔界战纪。<br>A list of games made with AI. It links 初唐风云录 and 魔界战纪.
 
 ## 中文
 

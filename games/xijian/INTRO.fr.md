@@ -12,7 +12,7 @@ Le titre et les noms français sont des traductions. Le titre original est 弑�
 | Original | Jeu Java pour téléphone, écran 240×320, développeur 丰趣信息. Titre original complet : 弑血洗剑(诛神曲) |
 | Langue du jeu | Chinois simplifié |
 | Version décrite | Aucune version publiée |
-| État d'avancement | Le portage vient de commencer. Le jeu n'est pas encore jouable. |
+| État d'avancement | Le portage est en cours. Le jeu n'est pas encore jouable. |
 
 ## À propos du jeu
 
@@ -29,7 +29,7 @@ Voici le contenu du jeu d'origine. Le portage ne permet pas encore d'y jouer.
 
 ## État du portage
 
-L'original est décompressé et analysé. Il fonctionne aussi sur ordinateur pour servir de référence. Dans le code en développement, le héros peut marcher dans la première scène. L'introduction, les événements et les menus ne sont pas encore reliés. Cette page n'a pas de capture d'écran.
+L'original est décompressé et analysé. Il fonctionne aussi sur ordinateur pour servir de référence. Dans le code en développement, le héros peut marcher dans les 3 premières scènes. Une partie de l'introduction, des dialogues, des combats au tour par tour, des menus et des boutiques est reliée. Des programmes ont comparé ces parties avec l'original. Personne ne les a encore jouées à la main. La sauvegarde, l'écran titre et la musique ne sont pas encore reliés. L'original compte 24 scènes. Cette page n'a pas de capture d'écran.
 
 ## Plateformes
 

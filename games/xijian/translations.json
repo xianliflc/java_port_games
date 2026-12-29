@@ -1,18 +1,18 @@
 {
   "INTRO.es.md": {
     "from": "INTRO.en.md",
-    "sha256": "0de07f6df937fdc8bccc3352ad30272030469d971c3c3315d6fe66d409eee0ea"
+    "sha256": "d8a1bf246018275d46d25f6498825ed3c6c20abec23b91a04f8dd1a0d8a6ec58"
   },
   "INTRO.fr.md": {
     "from": "INTRO.en.md",
-    "sha256": "0de07f6df937fdc8bccc3352ad30272030469d971c3c3315d6fe66d409eee0ea"
+    "sha256": "d8a1bf246018275d46d25f6498825ed3c6c20abec23b91a04f8dd1a0d8a6ec58"
   },
   "INTRO.ja.md": {
     "from": "INTRO.en.md",
-    "sha256": "0de07f6df937fdc8bccc3352ad30272030469d971c3c3315d6fe66d409eee0ea"
+    "sha256": "d8a1bf246018275d46d25f6498825ed3c6c20abec23b91a04f8dd1a0d8a6ec58"
   },
   "INTRO.zh-Hant.md": {
     "from": "INTRO.md",
-    "sha256": "8596173eab1be60b9953c9c1321e80cb7eee5a289376c70de56b1cc491594985"
+    "sha256": "b6df89d763380180537f749c8043415be9b2aae957822c47c42fb1618998e671"
   }
 }
