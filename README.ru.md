@@ -64,6 +64,7 @@
 - [awesome-indie-projects](https://tpecka180.github.io/awesome-indie-projects/projects/1511644079/): каталог независимых проектов на GitHub.
 - [awesome-browser-games](https://github.com/0xwagmi/awesome-browser-games): список браузерных игр.
 - [GITB](https://github.com/bhivourdevnath-stack/GITB): каталог ресурсов и сайтов.
+- [3f343](https://3f343.com/en/games/keypad-era-5234/): каталог независимых проектов.
 
 ## О проекте
 

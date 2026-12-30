@@ -455,6 +455,10 @@ article .table { --bs-table-bg: transparent; }
   .site-nav .nav-link.repo-link { display: none; }
   .donate-mark { display: inline; font-size: 1.25rem; line-height: 1; color: var(--accent); }
   .donate-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  /* The whole site name fits beside the longest language name. */
+  .site-nav .container { column-gap: 0.25rem !important; }
+  .site-nav .nav-link { min-width: 2.25rem; }
+  .site-nav .menu > summary { padding-right: 0.5rem; padding-left: 0.5rem; }
 }
 
 /* The narrowest phones: the diamond alone is the home link, and the card text gets more room. */
@@ -483,11 +487,15 @@ p.card-progress { display: block; white-space: normal; font-size: 0.8rem; }
   .masthead { padding-top: 0.75rem !important; padding-bottom: 0.75rem !important; }
   .masthead .kicker { display: none; }
   .masthead h1 { font-size: 1.6rem; }
-  .masthead p { font-size: 0.85rem; margin-bottom: 0.4rem; }
+  .masthead p { font-size: 0.85rem; line-height: 1.45; margin-bottom: 0.4rem; }
   .masthead .follow { min-height: 0; padding-block: 0.3rem; }
   .dashboard h2 { width: 100%; text-align: center; font-size: 0.85rem; }
-  .dashboard .card-body { column-gap: 0.9rem !important; }
-  .dashboard dl { column-gap: 0.9rem !important; font-size: 0.8rem; }
+  /* One row: each number above its label. */
+  .dashboard dl { display: grid !important; grid-template-columns: repeat(5, minmax(0, 1fr)); width: 100%;
+    column-gap: 0.25rem !important; }
+  .dashboard .stat { flex-direction: column-reverse; align-items: center; justify-content: flex-end; gap: 0;
+    text-align: center; }
+  .dashboard .stat dt { font-size: 0.68rem; line-height: 1.2; overflow-wrap: anywhere; hyphens: auto; }
   /* The cards show the version and date already. */
   nav.recent { display: none; }
   .toc .nav { flex-wrap: nowrap; overflow-x: auto; white-space: nowrap; }
@@ -581,7 +589,12 @@ article li a { padding-block: 0.25rem; }
   main h1, .masthead h1, .hero-head h1 { font-size: 1.5rem; }
   .masthead { padding-top: 0.5rem !important; padding-bottom: 0.5rem !important; }
   .masthead .kicker { display: none; }
-  .masthead p { font-size: 0.85rem; }
+  .masthead p { font-size: 0.85rem; line-height: 1.45; margin-bottom: 0.3rem; }
+  .masthead .follow { min-height: 0; padding-block: 0.2rem; }
+  .dashboard .card-body { padding-block: 0.25rem !important; }
+  .dashboard h2 { font-size: 0.85rem; }
+  .dashboard dl { font-size: 0.8rem; }
+  .dashboard .stat dd { font-size: 1.2rem; }
   .hero { margin-top: 0.5rem !important; }
   .toc { position: static; }
 }
@@ -649,6 +662,16 @@ body.play { background: #000; }
   body.with-pad .play-area { grid-template-areas: "move frame act"; grid-template-columns: auto minmax(0, 1fr) auto;
     grid-template-rows: minmax(0, 1fr); }
   .pad { --key: min(3.4rem, 13vh, 7vw); }
+}
+
+/* The sign that stands for "Touch keys" on a narrow screen. */
+.play-pad-toggle .d-sm-none { font-size: 1.5rem; line-height: 1; }
+
+/* A tablet has room for larger keys. */
+@media (pointer: coarse) and (min-width: 700px) and (min-height: 700px) {
+  .pad { --key: 4.5rem; }
+  .pad button { font-size: 1.4rem; }
+  .pad button small { font-size: 0.75rem; }
 }
 
 /* The game draws its own direction, confirm and back buttons: the page adds only the skill keys. */

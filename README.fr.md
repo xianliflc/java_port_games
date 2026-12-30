@@ -64,6 +64,7 @@ Les jeux n'en sont pas tous à la même étape. La comparaison sur la page de ch
 - [awesome-indie-projects](https://tpecka180.github.io/awesome-indie-projects/projects/1511644079/) : un catalogue de projets indépendants sur GitHub.
 - [awesome-browser-games](https://github.com/0xwagmi/awesome-browser-games) : une liste de jeux pour navigateur.
 - [GITB](https://github.com/bhivourdevnath-stack/GITB) : un annuaire de ressources et de sites.
+- [3f343](https://3f343.com/en/games/keypad-era-5234/) : un annuaire de projets indépendants.
 
 ## À propos du projet
 

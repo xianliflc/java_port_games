@@ -64,6 +64,7 @@ Unofficial ports of old Java (J2ME) phone games, for the devices that you use to
 - [awesome-indie-projects](https://tpecka180.github.io/awesome-indie-projects/projects/1511644079/)：独立 GitHub 项目目录。<br>A catalog of independent GitHub projects.
 - [awesome-browser-games](https://github.com/0xwagmi/awesome-browser-games)：浏览器游戏清单。<br>A list of browser games.
 - [GITB](https://github.com/bhivourdevnath-stack/GITB)：资源和网站目录。<br>A directory of resources and websites.
+- [3f343](https://3f343.com/en/games/keypad-era-5234/)：独立项目目录。<br>A directory of independent projects.
 
 ## 中文
 

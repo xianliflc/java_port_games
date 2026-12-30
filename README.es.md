@@ -64,6 +64,7 @@ Cada juego está en una fase distinta. La comparación de la página de cada jue
 - [awesome-indie-projects](https://tpecka180.github.io/awesome-indie-projects/projects/1511644079/): catálogo de proyectos independientes de GitHub.
 - [awesome-browser-games](https://github.com/0xwagmi/awesome-browser-games): lista de juegos para navegador.
 - [GITB](https://github.com/bhivourdevnath-stack/GITB): directorio de recursos y sitios.
+- [3f343](https://3f343.com/en/games/keypad-era-5234/): directorio de proyectos independientes.
 
 ## Sobre el proyecto
 

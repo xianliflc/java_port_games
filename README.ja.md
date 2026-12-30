@@ -62,6 +62,7 @@
 - [awesome-indie-projects](https://tpecka180.github.io/awesome-indie-projects/projects/1511644079/)：GitHub の個人開発プロジェクトの一覧。
 - [awesome-browser-games](https://github.com/0xwagmi/awesome-browser-games)：ブラウザゲームの一覧。
 - [GITB](https://github.com/bhivourdevnath-stack/GITB)：資料とサイトのディレクトリ。
+- [3f343](https://3f343.com/en/games/keypad-era-5234/)：個人プロジェクトのディレクトリ。
 
 ## ゲームページの内容
 

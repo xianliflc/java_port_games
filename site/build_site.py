@@ -742,7 +742,9 @@ def play_page(strings: dict, lang: str, preview: bool, *, entry: bool, name: str
     words = strings[lang]
     pad = game.get("needs_keyboard", False)
     pad_button = (f'<button type="button" class="play-pad-toggle btn btn-sm btn-outline-secondary rounded-pill '
-                  f'text-nowrap" aria-pressed="false">{words["pad_button"]}</button>\n' if pad else "")
+                  f'text-nowrap" aria-pressed="false" aria-label="{words["pad_button"]}" title="{words["pad_button"]}">'
+                  f'<span class="d-sm-none" aria-hidden="true">&#9000;&#65038;</span>'
+                  f'<span class="d-none d-sm-inline">{words["pad_button"]}</span></button>\n' if pad else "")
     return fill("play.html", {
         "lang": words["html_lang"], "auto": "true" if entry else "false",
         "title": html.escape(words["title_play_page"].replace("{name}", name)),
