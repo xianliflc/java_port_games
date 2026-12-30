@@ -29,7 +29,11 @@ This is the content of the original game. You cannot play it in the port yet.
 
 ## State of the port
 
-The original is unpacked and analyzed. It also runs on a computer as a reference. In the development code of the port, the title screen, saving and loading, turn-based battles and menus work. Shops, treasure chests, the two ending branches and music also work. The hero can walk in the first 3 scenes. Only part of the opening story is checked. Programs compared these parts with the original. No person has played them by hand yet, or listened to the music. The original has 24 scenes. The picture on this page is the title screen of the original. The port can now show the same screen.
+The original is unpacked and analyzed. It also runs on a computer as a reference. In the development code of the port, the title screen, saving and loading, and turn-based battles work. Summons, menus, shops and treasure chests also work, as do the two ending branches and music.
+
+The original has 24 scenes. Programs compared the walking in them with the original. 88 of 98 event and dialog blocks can start. The conditional branches were not checked one by one. The port has a new settings page and a pause page for lost focus. The settings page works only with a keyboard so far. Key binding, gamepad and touch are not done.
+
+No person has played the port by hand yet, or listened to the music. The picture on this page is the title screen of the original. The port can now show the same screen.
 
 ## Platforms
 

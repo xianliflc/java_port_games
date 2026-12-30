@@ -14,7 +14,8 @@
     {"name": "linktre-tools", "url": "https://github.com/PennyJoly/linktre-tools", "note": {"zh": "工具和网站导航目录。", "zh-Hant": "工具和網站導航目錄。", "en": "A directory of tools and sites.", "fr": "Un annuaire d'outils et de sites.", "ja": "ツールとサイトのディレクトリ。", "es": "Directorio de herramientas y sitios.", "ru": "Каталог инструментов и сайтов."}},
     {"name": "Greates-Games-Decompilations-List", "url": "https://github.com/Carter54git/Greates-Games-Decompilations-List", "note": {"zh": "反编译和移植项目清单，手机游戏部分。", "zh-Hant": "反編譯和移植專案清單，手機遊戲部分。", "en": "A list of decompilations and ports, in its mobile section.", "fr": "Une liste de décompilations et de portages, section mobile.", "ja": "逆コンパイルと移植の一覧。モバイルの項目。", "es": "Lista de descompilaciones y ports, en la sección de móviles.", "ru": "Список декомпиляций и портов, раздел мобильных игр."}},
     {"name": "Ultimate-Catalog-Of-Web-Game-Ports", "url": "https://github.com/Carter54git/Ultimate-Catalog-Of-Web-Game-Ports", "note": {"zh": "网页游戏移植清单。", "zh-Hant": "網頁遊戲移植清單。", "en": "A catalog of web game ports.", "fr": "Un catalogue de portages de jeux pour le web.", "ja": "ウェブ版ゲーム移植の一覧。", "es": "Catálogo de ports de juegos para la web.", "ru": "Каталог веб-портов игр."}},
-    {"name": "awesome-indie-projects", "url": "https://tpecka180.github.io/awesome-indie-projects/projects/1511644079/", "note": {"zh": "独立 GitHub 项目目录。", "zh-Hant": "獨立 GitHub 專案目錄。", "en": "A catalog of independent GitHub projects.", "fr": "Un catalogue de projets GitHub indépendants.", "ja": "個人開発のGitHubプロジェクトのカタログ。", "es": "Catálogo de proyectos independientes de GitHub.", "ru": "Каталог независимых проектов на GitHub."}}
+    {"name": "awesome-indie-projects", "url": "https://tpecka180.github.io/awesome-indie-projects/projects/1511644079/", "note": {"zh": "独立 GitHub 项目目录。", "zh-Hant": "獨立 GitHub 專案目錄。", "en": "A catalog of independent GitHub projects.", "fr": "Un catalogue de projets GitHub indépendants.", "ja": "個人開発のGitHubプロジェクトのカタログ。", "es": "Catálogo de proyectos independientes de GitHub.", "ru": "Каталог независимых проектов на GitHub."}},
+    {"name": "awesome-browser-games", "url": "https://github.com/0xwagmi/awesome-browser-games", "note": {"zh": "浏览器游戏清单。", "zh-Hant": "瀏覽器遊戲清單。", "en": "A list of browser games.", "fr": "Une liste de jeux pour navigateur.", "ja": "ブラウザゲームの一覧。", "es": "Lista de juegos de navegador.", "ru": "Список браузерных игр."}}
   ],
   "category_groups": {
     "type": {"zh": "类型", "zh-Hant": "類型", "en": "Type", "fr": "Genre", "ja": "ジャンル", "es": "Tipo", "ru": "Тип"},
@@ -201,7 +202,7 @@
       "genre_ru": "Боковой экшен",
       "genre_en": "Side-scrolling action",
       "status": "porting",
-      "progress": {"version": "0.14.1", "done": 16, "total": 61},
+      "progress": {"version": "0.15.0", "done": 18, "total": 69},
       "categories": ["action", "side-scrolling", "time-travel", "history", "qol"],
       "needs_keyboard": true,
       "play_tools": ["saves", "save"],
@@ -211,7 +212,8 @@
         {"version": "0.13.31", "build": 61, "source_hash": "265493507b6caad4", "tag": null, "repo": null, "date": "2026-12-25", "assets": {}, "withdrawn": null},
         {"version": "0.13.33", "build": 63, "source_hash": "3713e6a95911934a", "tag": null, "repo": null, "date": "2026-12-25", "assets": {}, "withdrawn": null},
         {"version": "0.13.34", "build": 64, "source_hash": "7463892e96790b4a", "tag": null, "repo": null, "date": "2026-12-26", "assets": {}, "withdrawn": null},
-        {"version": "0.14.1", "build": 66, "source_hash": "1a42e8229dc5020c", "tag": "chuanyue-v0.14.1", "repo": "xianliflc/java_port_games", "date": "2026-12-26", "assets": {"SHA256SUMS.txt": "0be15efdc00321992514c480843d698a840702ffcbdbdf4846771b0de65d5419", "chuanyue-0.14.1-web.zip": "fc39b685fec582779eec2337d42fe6de484ced925e73767d559702da1e7388f0"}, "withdrawn": null, "sizes": {"SHA256SUMS.txt": 90, "chuanyue-0.14.1-web.zip": 18199839}}
+        {"version": "0.14.1", "build": 66, "source_hash": "1a42e8229dc5020c", "tag": "chuanyue-v0.14.1", "repo": "xianliflc/java_port_games", "date": "2026-12-26", "assets": {"SHA256SUMS.txt": "0be15efdc00321992514c480843d698a840702ffcbdbdf4846771b0de65d5419", "chuanyue-0.14.1-web.zip": "fc39b685fec582779eec2337d42fe6de484ced925e73767d559702da1e7388f0"}, "withdrawn": null, "sizes": {"SHA256SUMS.txt": 90, "chuanyue-0.14.1-web.zip": 18199839}},
+        {"version": "0.15.0", "build": 67, "source_hash": "71c0f31777e41f36", "tag": "chuanyue-v0.15.0", "repo": "xianliflc/java_port_games", "date": "2026-12-30", "assets": {"SHA256SUMS.txt": "3f1026112711a2a87f2e8282f681873bb59ec6d7e592c50a650845097a54c639", "chuanyue-0.15.0-web.zip": "7e3711b6142781cb47a6ddae069512d6dfd63daa97a058dc41d31460202ccc00"}, "withdrawn": null, "sizes": {"SHA256SUMS.txt": 90, "chuanyue-0.15.0-web.zip": 19904556}}
       ]
     },
     {

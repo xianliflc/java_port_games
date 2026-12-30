@@ -11,8 +11,8 @@ El título y los nombres en español son traducciones. El título original es �
 | Género | Acción de desplazamiento lateral |
 | Original | Juego Java para móvil, pantalla de 240×320, distribuidora registrada como BJWX |
 | Idioma del juego | Chino simplificado |
-| Versión descrita aquí | 0.14.1 |
-| Grado de finalización | **Versión incompleta.** Puedes jugar el prólogo (un tutorial), los capítulos 1 y 2 y dos fases del capítulo 3. Los niveles posteriores todavía no están. No hay sonido. |
+| Versión descrita aquí | 0.15.0 |
+| Grado de finalización | **Versión incompleta.** Según los registros del proyecto, ya están todos los niveles de la historia. Nadie los ha probado todos jugando. No hay sonido. |
 
 ## Sobre el juego
 
@@ -27,19 +27,21 @@ Un accidente con un cañón de iones a la velocidad de la luz envía a Yunwu del
 - Cuando un general enemigo está aturdido, responde con las teclas numéricas para hacer un remate.
 - Los niveles tienen diálogos de la historia, interruptores, portales y arenas.
 
-El original tiene dos héroes a elegir, más niveles, rutas ramificadas y varios finales. En esta versión solo puedes usar a Yunwu. Esta versión todavía no tiene el resto del contenido.
+- Puedes elegir un segundo héroe, Yue Fei. Cada héroe progresa por separado.
+- Las mejoras de pago del original son ahora interruptores gratuitos. Están desactivados por defecto.
+- Aparece una pantalla de fracaso cuando mueres o se acaba el tiempo.
+
+El original tiene rutas ramificadas y varios finales. No comprobamos cada uno.
 
 ## Limitaciones de esta versión
 
-- Puedes jugar el prólogo, el capítulo 1, el capítulo 2 y dos fases del capítulo 3 (进攻洛阳 y 洛阳大捷). Los niveles posteriores aún no están portados.
+- La lista de niveles de la historia sale de los registros del proyecto. Solo jugamos el principio, no hasta el final.
 - No hay sonido.
-- No hay página de ajustes.
-- Algunas opciones de menú muestran 尚未移植 («aún sin portar»). En el menú principal son Ayuda y Ajustes.
-- En el menú anterior a un nivel, la selección de héroe (选择武将) y los atributos del héroe (人物属性) también muestran 尚未移植.
+- Algunas pantallas y funciones todavía no están portadas, por ejemplo la página de asignación de teclas y los rangos por tiempo de juego.
 - Un mando no tiene teclas numéricas, así que no puede hacer algunos ataques.
-- El juego no tiene botones táctiles propios. En un teléfono o una tableta, usa las teclas en pantalla de la página de juego.
+- El juego tiene sus propios botones táctiles: direcciones, confirmar y atrás. No tienen teclas numéricas. Para los ataques de teclas numéricas, usa las teclas de la página de juego.
 
 ## Plataformas
 
 Hasta que el port esté completo, este sitio solo tiene la versión de navegador.
-En un ordenador, usa el teclado. En un teléfono o una tableta, usa las teclas en pantalla de la página de juego. Solo lo probamos en Chrome en un ordenador, con un teléfono simulado.
+En un ordenador, usa el teclado. En un teléfono o una tableta, usa los botones táctiles del juego o las teclas en pantalla de la página de juego. Solo lo probamos en Chrome en un ordenador, con un teléfono simulado.

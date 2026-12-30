@@ -11,8 +11,8 @@ Le titre et les noms français sont des traductions. Le titre original est 时�
 | Genre | Action à défilement horizontal |
 | Original | Jeu Java pour téléphone, écran 240×320, éditeur indiqué comme BJWX |
 | Langue du jeu | Chinois simplifié |
-| Version décrite | 0.14.1 |
-| État d'avancement | **Version incomplète.** Vous pouvez jouer le prologue (un tutoriel), les chapitres 1 et 2 et deux étapes du chapitre 3. La suite n'est pas encore là. Il n'y a pas de son. |
+| Version décrite | 0.15.0 |
+| État d'avancement | **Version incomplète.** D'après les notes du projet, tous les niveaux de l'histoire sont maintenant présents. Personne ne les a tous testés en jouant. Il n'y a pas de son. |
 
 ## À propos du jeu
 
@@ -27,19 +27,21 @@ Un accident avec un canon à ions à la vitesse de la lumière envoie Yunwu du X
 - Quand un général ennemi est étourdi, répondez avec les touches numériques pour un coup de grâce.
 - Les niveaux ont des dialogues, des interrupteurs, des portails et des arènes.
 
-L'original propose deux héros, plus de niveaux, des chemins multiples et plusieurs fins. Dans cette version, vous ne pouvez utiliser que Yunwu. Le reste du contenu n'est pas encore présent.
+- Vous pouvez choisir un deuxième héros, Yue Fei. Chaque héros progresse séparément.
+- Les bonus payants de l'original sont maintenant des interrupteurs gratuits. Ils sont désactivés par défaut.
+- Un écran d'échec apparaît quand vous mourez ou que le temps est écoulé.
+
+L'original a des chemins multiples et plusieurs fins. Nous ne les avons pas tous vérifiés.
 
 ## Limites de cette version
 
-- Vous pouvez jouer le prologue, le chapitre 1, le chapitre 2 et deux étapes du chapitre 3 (进攻洛阳 et 洛阳大捷). La suite n'est pas encore portée.
+- La liste des niveaux de l'histoire vient des notes du projet. Nous n'avons joué que le début, pas jusqu'à la fin.
 - Il n'y a pas de son.
-- Il n'y a pas de page de réglages.
-- Certaines entrées de menu affichent 尚未移植 (« pas encore porté »). Dans le menu principal, ce sont Aide et Réglages.
-- Dans le menu avant un niveau, le choix du héros (选择武将) et les attributs (人物属性) affichent aussi 尚未移植.
+- Certains écrans et fonctions ne sont pas encore portés, par exemple la page de configuration des touches et les grades liés au temps de jeu.
 - Une manette n'a pas de touches numériques : certaines attaques sont impossibles.
-- Le jeu n'a pas de touches tactiles. Sur téléphone ou tablette, utilisez les touches d'écran de la page de jeu.
+- Le jeu a ses propres touches tactiles : directions, valider et retour. Elles n'ont pas de touches numériques. Pour les attaques à touches numériques, utilisez les touches de la page de jeu.
 
 ## Plateformes
 
 Tant que le portage n'est pas terminé, ce site propose seulement la version navigateur.
-Sur ordinateur, utilisez le clavier. Sur téléphone ou tablette, utilisez les touches d'écran de la page de jeu. Nous avons essayé seulement dans Chrome sur ordinateur, avec un téléphone simulé.
+Sur ordinateur, utilisez le clavier. Sur téléphone ou tablette, utilisez les touches tactiles du jeu ou celles de la page de jeu. Nous avons essayé seulement dans Chrome sur ordinateur, avec un téléphone simulé.

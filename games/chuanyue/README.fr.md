@@ -6,28 +6,30 @@ Ceci est un portage non officiel. Il n'a aucun lien avec le développeur ou l'é
 
 Le titre et les noms français sont des traductions. Le titre original est 时空英雄之穿越侠女传.
 
-Version : 0.14.1
+Version : 0.15.0
 
 État du portage : aperçu, portage en cours.
 
 ## Comment jouer
 
 Tant que le portage n'est pas terminé, ce site propose seulement la version navigateur de ce jeu. Sur la page du jeu, choisissez « Jouer dans le navigateur ».
-Sur ordinateur, utilisez le clavier. Sur téléphone ou tablette, utilisez les touches d'écran de la page de jeu. Nous ne les avons pas essayées sur un appareil réel.
+Sur ordinateur, utilisez le clavier. Sur téléphone ou tablette, utilisez les touches tactiles du jeu. Pour les attaques à touches numériques, utilisez les touches de la page de jeu. Nous n'avons essayé aucune des deux sur un appareil réel.
 
 ## Commandes
 
 | Action | Clavier | Manette | Tactile |
 |---|---|---|---|
-| Se déplacer, choisir dans les menus | Flèches, WASD, 2/4/6/8 | Croix, stick gauche | Non pris en charge |
-| Attaquer, valider, page de dialogue suivante | Entrée, Espace, Z, 5 | A, Start | Non pris en charge |
-| Retour, passer l'ouverture | Échap, X, Retour arrière | B | Non pris en charge |
+| Se déplacer, choisir dans les menus | Flèches, WASD, 2/4/6/8 | Croix, stick gauche | Pavé directionnel |
+| Attaquer, valider, page de dialogue suivante | Entrée, Espace, Z, 5 | A, Start | « 确定 » (valider) |
+| Retour, passer l'ouverture, ouvrir le menu | Échap, X, Retour arrière | B | « 返回 » (retour) |
+| Page des attributs du héros | Q | Y | Non pris en charge |
+| Avance rapide | Tab | RB | « » » |
 | Ruée rapide | Appuyer 2 fois sur 4 ou 6 | Non confirmé | Non pris en charge |
 | Renfort d'un clone (jauge de renfort pleine) | 1 | Non pris en charge | Non pris en charge |
 | Attaque puissante (utilise la jauge de rage) | 3 | Non pris en charge | Non pris en charge |
 | Récupérer | 7 | Non pris en charge | Non pris en charge |
 | Attaque ultime | 9 | Non pris en charge | Non pris en charge |
-| Réponse pour un coup de grâce (général étourdi) | 1–9 | Choisir un chiffre avec les directions, puis A | Non pris en charge |
+| Réponse pour un coup de grâce (général étourdi) | 1–9 | Choisir un chiffre avec les directions, puis A | Pavé numérique 3×3 |
 | Sauvegarde rapide | F5 | Non pris en charge | Non pris en charge |
 | Page des sauvegardes | F6 | Non pris en charge | Non pris en charge |
 | Chargement rapide | F9 | Non pris en charge | Non pris en charge |
@@ -37,14 +39,22 @@ Au démarrage, le jeu demande s'il faut activer le son. Cette version n'a pas de
 ## Problèmes connus
 
 - Il n'y a pas de son.
-- Vous pouvez jouer le prologue (前言, un tutoriel), le chapitre 1, le chapitre 2 et deux étapes du chapitre 3 (进攻洛阳 et 洛阳大捷). Les autres embranchements affichent 尚未移植 (« pas encore porté »).
-- Certaines entrées de menu affichent 尚未移植. Dans le menu principal, ce sont Aide et Réglages. Dans le menu avant un niveau, ce sont le choix du héros (选择武将) et les attributs (人物属性).
-- Dans un niveau, Échap n'ouvre pas de menu.
-- Une manette n'a pas de touches numériques : les attaques à touches numériques sont impossibles.
-- Le jeu n'a pas de touches tactiles : toucher le jeu ne fait rien. Sur téléphone ou tablette, utilisez les touches d'écran de la page de jeu.
+- D'après les notes du projet, tous les niveaux de l'histoire sont maintenant présents. Nous n'avons joué que le début.
+- La page de configuration des touches et les grades liés au temps de jeu ne sont pas encore portés.
+- Une manette et les touches tactiles du jeu n'ont pas de touches numériques : les attaques à touches numériques sont impossibles.
 - Nous avons essayé la version navigateur seulement dans Chrome.
 
 ## Historique des versions
+
+### 0.15.0 (2026-12-30)
+- Vous pouvez choisir un deuxième héros, Yue Fei.
+- Une nouvelle page propose du contenu gratuit. Les bonus payants de l'original sont maintenant des interrupteurs gratuits, désactivés par défaut.
+- Les téléphones et les tablettes ont les touches tactiles propres au jeu et une page pour les disposer.
+- Un écran d'échec apparaît quand vous mourez ou que le temps est écoulé.
+- La touche retour d'Android et un bouton « 更多游戏 » (plus de jeux) dans le menu principal sont ajoutés.
+- À partir du niveau 2, l'attaque ultime se débloque selon le grade, comme dans l'original.
+- Un décalage de l'arrière-plan après un portail est corrigé.
+- Compatibilité des sauvegardes : non confirmée
 
 ### 0.14.1 (2026-12-26)
 Cette entrée inclut aussi les changements de la version 0.14.0. Dans les anciennes entrées ci-dessous, les niveaux 1 à 3 correspondent aux chapitres 2 et 3 actuels.

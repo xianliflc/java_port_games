@@ -8,17 +8,17 @@ Ceci est un portage non officiel, sans lien avec le développeur ou l'éditeur d
 
 | Aspect | Original | Portage | Changement |
 |---|---|---|---|
-| Plateformes | Téléphones Java | Navigateur d'ordinateur avec un clavier. Navigateur de téléphone ou de tablette avec les touches d'écran de la page, non essayé sur un appareil réel | Modifié |
+| Plateformes | Téléphones Java | Navigateur d'ordinateur avec un clavier. Navigateur de téléphone ou de tablette avec des touches tactiles, non essayé sur un appareil réel | Modifié |
 | Image | 240×320 | Même résolution, agrandie d'un facteur entier | Identique |
 | Texte | Police du téléphone | Police pixel, avec des formes différentes | Modifié |
 | Fluidité | Cadence fixe, environ 15 images par seconde | Même cadence | Identique |
 | Son | 12 musiques MIDI et 1 son WAV | Pas encore de son | Pas fait |
-| Commandes | Touches du téléphone | Clavier et manette. La manette ne permet pas les attaques liées aux touches numériques. Le jeu lui-même n'a pas de commandes tactiles | Nouveau |
+| Commandes | Touches du téléphone | Clavier, manette et touches tactiles. La manette et les touches tactiles du jeu n'ont pas de touches numériques | Nouveau |
 | Sauvegardes | 1 seule sauvegarde | 3 emplacements manuels, sauvegarde automatique, sauvegarde et chargement rapides | Amélioré |
 | Langue | Chinois simplifié | Chinois simplifié | Identique |
-| Paiement et publicité | Paiement par SMS, pages de publicité, page de vérification | Les pages de publicité et de vérification et les accès au paiement sont retirés. Les bonus payants ne sont pas encore portés | Retiré |
-| Réglages et menus | Aide, réglages, à propos, choix du héros, attributs | « À propos » s'ouvre. Pas de page de réglages. Les quatre autres affichent 尚未移植 (pas encore porté) | Pas fait |
-| Contenu jouable | Deux héros, des embranchements, plusieurs fins | Seulement Yunwu. Le prologue, les chapitres 1 et 2 et deux étapes du chapitre 3 sont jouables. La suite manque encore | Pas fait |
+| Paiement et publicité | Paiement par SMS, pages de publicité, page de vérification | Les pages de publicité, la page de vérification et le paiement par SMS sont retirés. Les bonus payants sont maintenant des interrupteurs gratuits, désactivés par défaut | Amélioré |
+| Réglages et menus | Aide, réglages, à propos, choix du héros, attributs | D'après les notes du projet, ces pages sont maintenant présentes. La page de configuration des touches n'est pas encore là | Pas fait |
+| Contenu jouable | Deux héros, des embranchements, plusieurs fins | Deux héros. D'après les notes du projet, les niveaux de l'histoire et les arènes sont présents. Personne ne les a tous testés en jouant | Pas fait |
 | Nouveau contenu | Aucun | Aucun niveau, monstre ou équipement nouveau | Identique |
 
 ## Fonctions ajoutées
@@ -28,6 +28,9 @@ Cette version n'ajoute ni niveau, ni monstre, ni équipement. Elle ajoute les fo
 - Une page de sauvegarde : appuyez sur F6. Elle a 3 emplacements manuels avec vignettes.
 - La sauvegarde automatique.
 - La sauvegarde rapide (F5) et le chargement rapide (F9).
+- L'avance rapide : appuyez sur Tab, sur RB de la manette ou sur le bouton « » » à l'écran.
+- Une page de disposition des touches tactiles : position, taille et opacité.
+- Le bouton « 更多游戏 » (plus de jeux) du menu principal ouvre ce site.
 
 ## Autres différences avec l'original
 

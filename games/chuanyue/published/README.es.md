@@ -6,28 +6,30 @@ Este es un port no oficial. No tiene relación con el desarrollador ni la distri
 
 El título y los nombres en español son traducciones. El título original es 时空英雄之穿越侠女传.
 
-Versión: 0.14.1
+Versión: 0.15.0
 
 Estado del port: versión preliminar, port en curso.
 
 ## Cómo jugar
 
 Hasta que el port esté completo, este sitio solo tiene la versión de navegador de este juego. En la página del juego, elige «Jugar en el navegador».
-En un ordenador, usa el teclado. En un teléfono o una tableta, usa las teclas en pantalla de la página de juego. No las probamos en un dispositivo real.
+En un ordenador, usa el teclado. En un teléfono o una tableta, usa los botones táctiles del propio juego. Para los ataques de teclas numéricas, usa las teclas de la página de juego. No probamos ninguno de los dos en un dispositivo real.
 
 ## Controles
 
 | Acción | Teclado | Mando | Táctil |
 |---|---|---|---|
-| Moverse, seleccionar en menús | Flechas, WASD, 2/4/6/8 | Cruceta, stick izquierdo | No admitido |
-| Atacar, confirmar, siguiente página de diálogo | Intro, Espacio, Z, 5 | A, Start | No admitido |
-| Atrás, saltar la escena inicial | Esc, X, Retroceso | B | No admitido |
+| Moverse, seleccionar en menús | Flechas, WASD, 2/4/6/8 | Cruceta, stick izquierdo | Pad de dirección |
+| Atacar, confirmar, siguiente página de diálogo | Intro, Espacio, Z, 5 | A, Start | «确定» (confirmar) |
+| Atrás, saltar la escena inicial, abrir el menú | Esc, X, Retroceso | B | «返回» (atrás) |
+| Página de atributos del héroe | Q | Y | No admitido |
+| Avance rápido | Tab | RB | «»» |
 | Carrera rápida | Pulsa 4 o 6 dos veces | No confirmado | No admitido |
 | Apoyo del clon (con la barra de apoyo llena) | 1 | No admitido | No admitido |
 | Ataque potente (usa la barra de furia) | 3 | No admitido | No admitido |
 | Curar | 7 | No admitido | No admitido |
 | Ataque definitivo | 9 | No admitido | No admitido |
-| Respuesta para un remate (con un general aturdido) | 1–9 | Elige un número con las direcciones y después A | No admitido |
+| Respuesta para un remate (con un general aturdido) | 1–9 | Elige un número con las direcciones y después A | Teclado numérico 3×3 |
 | Guardado rápido | F5 | No admitido | No admitido |
 | Página de partidas | F6 | No admitido | No admitido |
 | Carga rápida | F9 | No admitido | No admitido |
@@ -37,14 +39,22 @@ Al empezar, el juego te hace una pregunta sobre el sonido. Esta versión no tien
 ## Problemas conocidos
 
 - No hay sonido.
-- Puedes jugar el prólogo (前言, un tutorial), el capítulo 1, el capítulo 2 y dos fases del capítulo 3 (进攻洛阳 y 洛阳大捷). Las demás rutas muestran 尚未移植 («aún sin portar»).
-- Algunas opciones de menú muestran 尚未移植. En el menú principal son Ayuda y Ajustes. En el menú anterior a un nivel son la selección de héroe (选择武将) y los atributos del héroe (人物属性).
-- En un nivel, Esc no abre un menú.
-- Un mando no tiene teclas numéricas, así que no puede hacer los ataques de teclas numéricas.
-- El juego no tiene botones táctiles y tocar el juego no hace nada. En un teléfono o una tableta, usa las teclas en pantalla de la página de juego.
+- Según los registros del proyecto, ya están todos los niveles de la historia. Solo jugamos el principio.
+- La página de asignación de teclas y los rangos por tiempo de juego todavía no están portados.
+- Un mando y los botones táctiles del propio juego no tienen teclas numéricas, así que no pueden hacer los ataques de teclas numéricas.
 - Solo probamos la versión de navegador en Chrome.
 
 ## Registro de cambios
+
+### 0.15.0 (2026-12-30)
+- Puedes elegir un segundo héroe, Yue Fei.
+- Una página nueva tiene contenido gratuito. Las mejoras de pago del original son ahora interruptores gratuitos, desactivados por defecto.
+- Los teléfonos y las tabletas tienen los botones táctiles del propio juego y una página para disponerlos.
+- Aparece una pantalla de fracaso cuando mueres o se acaba el tiempo.
+- Se añaden la tecla de retroceso de Android y un botón «更多游戏» (más juegos) en el menú principal.
+- A partir del nivel 2, el ataque definitivo se desbloquea según el rango, como en el original.
+- Se ha corregido un desplazamiento del fondo después de un portal.
+- Compatibilidad de las partidas guardadas: sin confirmar
 
 ### 0.14.1 (2026-12-26)
 Este apartado incluye también los cambios de 0.14.0. Los niveles 1 a 3 de los apartados anteriores son ahora los capítulos 2 y 3.

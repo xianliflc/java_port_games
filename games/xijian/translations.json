@@ -1,22 +1,22 @@
 {
   "INTRO.es.md": {
     "from": "INTRO.en.md",
-    "sha256": "7ff53105788d2ea5eb089813f9faccac5c4cad8c2344846d5680c3c841685f09"
+    "sha256": "97410b37a5287828776bbb35b9c7f6ec3e2850dcfdde7e940b55006d7d6f0dc2"
   },
   "INTRO.fr.md": {
     "from": "INTRO.en.md",
-    "sha256": "7ff53105788d2ea5eb089813f9faccac5c4cad8c2344846d5680c3c841685f09"
+    "sha256": "97410b37a5287828776bbb35b9c7f6ec3e2850dcfdde7e940b55006d7d6f0dc2"
   },
   "INTRO.ja.md": {
     "from": "INTRO.en.md",
-    "sha256": "7ff53105788d2ea5eb089813f9faccac5c4cad8c2344846d5680c3c841685f09"
+    "sha256": "97410b37a5287828776bbb35b9c7f6ec3e2850dcfdde7e940b55006d7d6f0dc2"
   },
   "INTRO.ru.md": {
     "from": "INTRO.en.md",
-    "sha256": "7ff53105788d2ea5eb089813f9faccac5c4cad8c2344846d5680c3c841685f09"
+    "sha256": "97410b37a5287828776bbb35b9c7f6ec3e2850dcfdde7e940b55006d7d6f0dc2"
   },
   "INTRO.zh-Hant.md": {
     "from": "INTRO.md",
-    "sha256": "0fe44b07427f56ea9044c8461c9b72c1d72cc3e380d0066bf4309199b2df1de2"
+    "sha256": "48c26838830c5bff200f43b9683515d06cd1749b40dad7a3099c3cab352abdf5"
   }
 }

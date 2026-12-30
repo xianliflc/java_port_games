@@ -11,8 +11,8 @@ The English title and names are translations. The original title is 时空英雄
 | Genre | Side-scrolling action |
 | Original | Java phone game, 240×320 screen, publisher recorded as BJWX |
 | Language in the game | Simplified Chinese |
-| Version described here | 0.14.1 |
-| Completeness | **Incomplete version.** You can play the prologue (a tutorial), chapters 1 and 2, and two stages of chapter 3. Later levels are not there yet. There is no sound. |
+| Version described here | 0.15.0 |
+| Completeness | **Incomplete version.** The project records say that all story levels are now in. Nobody has play-tested them all. There is no sound. |
 
 ## About the game
 
@@ -27,19 +27,21 @@ An accident with a light-speed ion cannon sends Yunwu from the 21st century into
 - When an enemy general is dazed, answer with number keys to do a finishing move.
 - Levels have story dialogs, switches, portals, and arenas.
 
-The original has two heroes to choose from, more levels, branching routes, and several endings. In this version you can use only Yunwu. This version does not have the other content yet.
+- You can choose a second hero, Yue Fei. Each hero grows separately.
+- The paid boosts of the original are now free switches. They are off by default.
+- A fail screen appears when you die or run out of time.
+
+The original has branching routes and several endings. We did not check each of them.
 
 ## Limits of this version
 
-- You can play the prologue, chapter 1, chapter 2, and two stages of chapter 3 (进攻洛阳 and 洛阳大捷). Later levels are not ported yet.
+- The list of story levels comes from the project records. We played only the start, not to the end.
 - There is no sound.
-- There is no settings page.
-- Some menu items show 尚未移植 ("not ported yet"). In the main menu, these are Help and Settings.
-- In the menu before a level, hero selection (选择武将) and hero attributes (人物属性) also show 尚未移植.
+- Some screens and features are not ported yet, for example the key binding page and the ranks for play time.
 - A gamepad has no number keys, so it cannot do some attacks.
-- The game has no touch buttons of its own. On a phone or tablet, use the touch keys of the play page.
+- The game has its own touch keys: directions, confirm, and back. They have no number keys. For number attacks, use the keys of the play page.
 
 ## Platforms
 
 Until the port is complete, this site has only the browser version.
-On a computer, use the keyboard. On a phone or tablet, use the touch keys of the play page. We tried this only in Chrome on a computer, with a simulated phone.
+On a computer, use the keyboard. On a phone or tablet, use the touch keys of the game or of the play page. We tried this only in Chrome on a computer, with a simulated phone.

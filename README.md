@@ -62,6 +62,7 @@ Unofficial ports of old Java (J2ME) phone games, for the devices that you use to
 - [Greates-Games-Decompilations-List](https://github.com/Carter54git/Greates-Games-Decompilations-List)：反编译和移植项目清单，手机游戏部分。<br>A list of decompilations and ports, in its mobile section.
 - [Ultimate-Catalog-Of-Web-Game-Ports](https://github.com/Carter54git/Ultimate-Catalog-Of-Web-Game-Ports)：网页游戏移植清单。<br>A catalog of web game ports.
 - [awesome-indie-projects](https://tpecka180.github.io/awesome-indie-projects/projects/1511644079/)：独立 GitHub 项目目录。<br>A catalog of independent GitHub projects.
+- [awesome-browser-games](https://github.com/0xwagmi/awesome-browser-games)：浏览器游戏清单。<br>A list of browser games.
 
 ## 中文
 

@@ -6,28 +6,30 @@ This is an unofficial port. It has no connection with the original developer or 
 
 The English title and names are translations. The original title is 时空英雄之穿越侠女传.
 
-Version: 0.14.1
+Version: 0.15.0
 
 Port status: preview, porting in progress.
 
 ## How to play
 
 Until the port is complete, this site has only the browser version of this game. On the game page, select Play in the browser.
-On a computer, use the keyboard. On a phone or tablet, use the touch keys of the play page. We did not try them on a real device.
+On a computer, use the keyboard. On a phone or tablet, use the game's own touch keys. For number-key attacks, use the keys of the play page. We did not try either set on a real device.
 
 ## Controls
 
 | Action | Keyboard | Gamepad | Touch |
 |---|---|---|---|
-| Move, select in menus | Arrow keys, WASD, 2/4/6/8 | D-pad, left stick | Not supported |
-| Attack, confirm, next dialog page | Enter, Space, Z, 5 | A, Start | Not supported |
-| Back, skip the opening | Esc, X, Backspace | B | Not supported |
+| Move, select in menus | Arrow keys, WASD, 2/4/6/8 | D-pad, left stick | Direction pad |
+| Attack, confirm, next dialog page | Enter, Space, Z, 5 | A, Start | “确定” (confirm) |
+| Back, skip the opening, open the menu | Esc, X, Backspace | B | “返回” (back) |
+| Hero attributes page | Q | Y | Not supported |
+| Fast forward | Tab | RB | “»” |
 | Fast dash | Press 4 or 6 two times | Not confirmed | Not supported |
 | Clone assist (when the assist bar is full) | 1 | Not supported | Not supported |
 | Power attack (uses the rage bar) | 3 | Not supported | Not supported |
 | Recover | 7 | Not supported | Not supported |
 | Ultimate attack | 9 | Not supported | Not supported |
-| Answer for a finishing move (when a general is dazed) | 1–9 | Select a number with the directions, then A | Not supported |
+| Answer for a finishing move (when a general is dazed) | 1–9 | Select a number with the directions, then A | 3×3 number pad |
 | Quick save | F5 | Not supported | Not supported |
 | Save page | F6 | Not supported | Not supported |
 | Quick load | F9 | Not supported | Not supported |
@@ -37,14 +39,22 @@ At start, the game asks you a question about sound. This version has no sound.
 ## Known problems
 
 - There is no sound.
-- You can play the prologue (前言, a tutorial), chapter 1, chapter 2, and two stages of chapter 3 (进攻洛阳 and 洛阳大捷). Other routes show 尚未移植 ("not ported yet").
-- Some menu items show 尚未移植. In the main menu, these are Help and Settings. In the menu before a level, they are hero selection (选择武将) and hero attributes (人物属性).
-- In a level, Esc does not open a menu.
-- A gamepad has no number keys, so it cannot do the number-key attacks.
-- The game has no touch buttons, and a tap on the game does nothing. On a phone or tablet, use the touch keys of the play page.
+- The project records say that all story levels are now in. We played only the start.
+- The key binding page and the ranks for play time are not ported yet.
+- A gamepad and the game's own touch keys have no number keys, so they cannot do the number-key attacks.
 - We tried the browser version only in Chrome.
 
 ## Changelog
+
+### 0.15.0 (2026-12-30)
+- You can choose a second hero, Yue Fei.
+- A new page has free content. The paid boosts of the original are now free switches, off by default.
+- Phones and tablets get the game's own touch keys and a layout page for them.
+- A fail screen appears when you die or run out of time.
+- The Android back key and a "more games" button in the main menu are added.
+- From level 2, the ultimate attack unlocks by rank, as in the original.
+- A background shift after a portal is corrected.
+- Saves are compatible: not confirmed
 
 ### 0.14.1 (2026-12-26)
 This entry also includes the changes of 0.14.0. Levels 1 to 3 in older entries are now chapters 2 and 3.
