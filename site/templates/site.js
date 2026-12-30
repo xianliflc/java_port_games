@@ -192,6 +192,7 @@
   function order(card) { return Number(card.getAttribute("data-order")); }
   var compare = {
     default: function (a, b) { return order(a) - order(b); },
+    number: function (a, b) { return a.getAttribute("data-number").localeCompare(b.getAttribute("data-number")); },
     updated: function (a, b) {
       return b.getAttribute("data-date").localeCompare(a.getAttribute("data-date")) || order(a) - order(b);
     },

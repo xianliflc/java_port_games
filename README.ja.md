@@ -78,7 +78,7 @@
 
 ### 不具合の報告
 
-ゲームやウェブサイトに問題を見つけたら、[issueを作成してください](https://github.com/xianliflc/java_port_games/issues/new/choose)。翻訳の誤りや、原作ゲームの情報も歓迎します。
+ゲームやウェブサイトに問題を見つけたら、[issueを作成してください](https://github.com/xianliflc/java_port_games/issues/new/choose)。ゲーム番号（サイトに表示されるP0001などの番号）を書いてください。翻訳の誤りや、原作ゲームの情報も歓迎します。
 
 ### 寄付
 

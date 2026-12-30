@@ -48,6 +48,7 @@
   },
   "games": [
     {
+      "number": "P0001",
       "slug": "chutang",
       "project": "project_1",
       "title": "初唐风云录",
@@ -79,6 +80,7 @@
       ]
     },
     {
+      "number": "P0002",
       "slug": "mojie",
       "project": "project_2",
       "title": "魔界战纪-魔女奇缘",
@@ -147,6 +149,7 @@
       ]
     },
     {
+      "number": "P0003",
       "slug": "zhanshen",
       "project": "project_3",
       "title": "战神之锤-黑暗复苏",
@@ -178,6 +181,7 @@
       ]
     },
     {
+      "number": "P0004",
       "slug": "chuanyue",
       "project": "project_4",
       "title": "时空英雄之穿越侠女传",
@@ -210,6 +214,7 @@
       ]
     },
     {
+      "number": "P0005",
       "slug": "daomeng",
       "project": "project_5",
       "title": "盗梦封神",
@@ -233,6 +238,7 @@
       "releases": []
     },
     {
+      "number": "P0006",
       "slug": "xijian",
       "project": "project_6",
       "title": "弑血洗剑",

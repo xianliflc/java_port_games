@@ -80,7 +80,7 @@ Herramientas de IA (Claude y Grok) escribieron la mayor parte del código de los
 
 ### Informar de un problema
 
-Si encuentras un problema en un juego o en el sitio web, [abre un issue](https://github.com/xianliflc/java_port_games/issues/new/choose). También agradecemos los avisos de errores de traducción y la información sobre los juegos originales.
+Si encuentras un problema en un juego o en el sitio web, [abre un issue](https://github.com/xianliflc/java_port_games/issues/new/choose). Indica el número del juego (por ejemplo P0001, visible en el sitio web). También agradecemos los avisos de errores de traducción y la información sobre los juegos originales.
 
 ### Donar
 

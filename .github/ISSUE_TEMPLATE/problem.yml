@@ -6,12 +6,12 @@ body:
     attributes:
       label: 游戏 / Game
       options:
-        - "初唐风云录 / Chronicles of the Early Tang"
-        - "魔界战纪-魔女奇缘 / Netherworld Chronicle: The Witch's Tale"
-        - "战神之锤-黑暗复苏 / Hammer of the War God: Darkness Revived"
-        - "时空英雄之穿越侠女传 / Heroes of Time and Space: The Time-Traveling Swordswoman"
-        - "盗梦封神 / Dream Thief: Investiture of the Gods"
-        - "弑血洗剑 / Blood-Washed Sword"
+        - "P0001 · 初唐风云录 / Chronicles of the Early Tang"
+        - "P0002 · 魔界战纪-魔女奇缘 / Netherworld Chronicle: The Witch's Tale"
+        - "P0003 · 战神之锤-黑暗复苏 / Hammer of the War God: Darkness Revived"
+        - "P0004 · 时空英雄之穿越侠女传 / Heroes of Time and Space: The Time-Traveling Swordswoman"
+        - "P0005 · 盗梦封神 / Dream Thief: Investiture of the Gods"
+        - "P0006 · 弑血洗剑 / Blood-Washed Sword"
         - "网站 / Website"
     validations:
       required: true

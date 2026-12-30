@@ -80,7 +80,7 @@ Des outils d'IA (Claude et Grok) ont écrit la plus grande partie du code des po
 
 ### Signaler un problème
 
-Si vous trouvez un problème dans un jeu ou sur le site, [ouvrez une issue](https://github.com/xianliflc/java_port_games/issues/new/choose). Les erreurs de traduction et les informations sur les jeux d'origine sont aussi les bienvenues.
+Si vous trouvez un problème dans un jeu ou sur le site, [ouvrez une issue](https://github.com/xianliflc/java_port_games/issues/new/choose). Indiquez le numéro du jeu (par exemple P0001, affiché sur le site). Les erreurs de traduction et les informations sur les jeux d'origine sont aussi les bienvenues.
 
 ### Faire un don
 

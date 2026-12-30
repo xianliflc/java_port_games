@@ -1,4 +1,4 @@
-<li class="col" {{filter_data}} data-search="{{search_text}}" data-order="{{order}}" data-date="{{date}}" data-done="{{done}}" data-name="{{name}}">
+<li class="col" {{filter_data}} data-search="{{search_text}}" data-order="{{order}}" data-date="{{date}}" data-done="{{done}}" data-name="{{name}}" data-number="{{number}}">
 <div class="card game-card h-100">
 <div class="card-art">
 <div class="ratio cover-ratio">{{cover}}</div>
@@ -6,7 +6,7 @@
 </div>
 <div class="card-body">
 <h2 class="card-title h6 mb-1"><a class="stretched-link text-reset text-decoration-none" href="{{href}}" title="{{name}}">{{name}}</a></h2>
-<p class="small text-body-secondary mb-2">{{genre}}<br><span class="visually-hidden">{{game_languages_label}} </span><span class="text-body" title="{{game_languages_label}}">{{game_languages}}</span></p>
+<p class="small text-body-secondary mb-2"><span class="game-number" title="{{number_label}}"><span class="visually-hidden">{{number_label}} </span>{{number}}</span> · {{genre}}<br><span class="visually-hidden">{{game_languages_label}} </span><span class="text-body" title="{{game_languages_label}}">{{game_languages}}</span></p>
 <div class="card-tags">{{port_tags}}</div>
 <p class="intro clamp small mb-0">{{intro_text}}</p>
 <button type="button" class="more btn btn-link btn-sm p-0" aria-expanded="false" data-more="{{more_label}}" data-less="{{less_label}}" hidden>{{more_label}}</button>

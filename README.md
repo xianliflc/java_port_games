@@ -80,7 +80,7 @@ Unofficial ports of old Java (J2ME) phone games, for the devices that you use to
 
 ### 反馈问题
 
-如果你发现游戏或网站的问题，请[提一个 issue](https://github.com/xianliflc/java_port_games/issues/new/choose)。翻译错误和原游戏的资料也欢迎告诉我们。
+如果你发现游戏或网站的问题，请[提一个 issue](https://github.com/xianliflc/java_port_games/issues/new/choose)。请写上游戏编号（网站上 P0001 这样的编号）。翻译错误和原游戏的资料也欢迎告诉我们。
 
 ### 捐款
 
@@ -108,7 +108,7 @@ AI tools (Claude and Grok) wrote most of the port code.
 
 ### Report a problem
 
-If you find a problem in a game or on the website, [open an issue](https://github.com/xianliflc/java_port_games/issues/new/choose). We also welcome reports of translation errors and information about the original games.
+If you find a problem in a game or on the website, [open an issue](https://github.com/xianliflc/java_port_games/issues/new/choose). Include the game number (such as P0001, shown on the website). We also welcome reports of translation errors and information about the original games.
 
 ### Donate
 

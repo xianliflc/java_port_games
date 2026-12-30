@@ -54,7 +54,7 @@ PLATFORMS = {"windows": "Windows", "macos": "macOS", "linux": "Linux x64", "linu
 PLAY_ON = {"windows": "Windows", "macos": "macOS", "linux": "Linux", "android": "Android"}  # filter "Where to play"
 DOWNLOADS_SHOWN_FROM = 50  # a game page shows the download count from this number on
 COUNTS_SHOWN_FROM = 50  # plays and visits are shown from this number on
-SORTS = ("default", "updated", "name", "progress")  # sort menu of the home page, read by site.js
+SORTS = ("default", "number", "updated", "name", "progress")  # sort menu of the home page, read by site.js
 MORE_GAMES = "<!-- more games -->"
 # The shortcut buttons of the play page: (code, key) of the keyboard event.
 TOOLS = {"saves": ("F6", "F6"), "save": ("F5", "F5"), "settings": ("F10", "F10"), "speed": ("Tab", "Tab"),
@@ -732,7 +732,7 @@ def play_page(strings: dict, lang: str, preview: bool, *, entry: bool, name: str
         "tips_heading": words["tips_heading"], "tip_focus": words["tip_focus"], "tip_save": words["tip_save"],
         "tip_install": words["tip_install"], "manifest": f'manifest{words["page_suffix"]}.webmanifest',
         "reload_label": words["reload_button"], "reload_confirm": html.escape(words["reload_confirm"]),
-        "report_label": words["report_label"], "report_href": f"{html.escape(repo_url)}/issues/new/choose",
+        "report_label": words["report_label"], "report_href": html.escape(report_url(game, version, repo_url)),
         "counter_script": counter_script(code), "count_play": f'play-{game["slug"]}' if code else "",
     })
 
@@ -855,20 +855,32 @@ def label(config: dict, strings: dict, group: str, key: str, lang: str) -> str:
     return config["languages" if group == "language" else "categories"][key][lang]
 
 
-def report_link(game: dict, version: str, repo_url: str, words: dict) -> str:
-    """A link that opens the problem form with the game and the version filled in."""
-    option = f'{game["title"]} / {game["title_en"]}'
+def check_numbers(games: list[dict]) -> None:
+    """Each game has its own number. A number never changes and is never used again."""
+    numbers = [str(game.get("number", "")) for game in games]
+    wrong = [n for n in numbers if not re.fullmatch(r"P\d{4}", n) or numbers.count(n) > 1]
+    if wrong:
+        stop(f"registry field \"number\" must be P and four digits, one for each game: {wrong}")
+
+
+def report_url(game: dict, version: str, repo_url: str) -> str:
+    """The address of the problem form with the game number, the game and the version filled in."""
+    option = f'{game["number"]} · {game["title"]} / {game["title_en"]}'
     form = ROOT / ".github" / "ISSUE_TEMPLATE" / "problem.yml"
     if json.dumps(option, ensure_ascii=False) not in form.read_text(encoding="utf-8"):
         stop(f"{game['slug']}: add the option \"{option}\" to {form.relative_to(ROOT)}")
     query = urllib.parse.urlencode({"template": "problem.yml", "game": option, "version": version})
+    return f"{repo_url}/issues/new?{query}"
+
+
+def report_link(game: dict, version: str, repo_url: str, words: dict) -> str:
     return (f'<p class="small mt-2 mb-0"><a class="link-secondary" '
-            f'href="{html.escape(f"{repo_url}/issues/new?{query}")}">{words["report_game"]}</a></p>')
+            f'href="{html.escape(report_url(game, version, repo_url))}">{words["report_game"]}</a></p>')
 
 
 def search_text(game: dict, keys: dict, config: dict, strings: dict, documents: list[str]) -> str:
     """Titles and names in every language, so a Chinese title also works on the French page."""
-    words = [game["slug"]] + [game[FIELDS[lang][0]] for lang in LANGS]
+    words = [game["number"], game["slug"]] + [game[FIELDS[lang][0]] for lang in LANGS]
     for group, values in keys.items():
         words += [label(config, strings, group, key, lang) for key in values for lang in LANGS]
     words += [plain(line) for text in documents for line in text.splitlines()
@@ -1122,6 +1134,7 @@ def build(preview: bool) -> None:
     pages = [("", "index"), ("", "donate")] + ([("", "updates")] if site_url else [])
     pages += [("", "listed")] if registry.get("listed_in") else []
     changed: dict[str, str] = {}  # date of the latest release of each game folder
+    check_numbers(registry["games"])
     for game in registry["games"]:
         slug = game["slug"]
         release = latest_release(game)
@@ -1229,6 +1242,8 @@ def build(preview: bool) -> None:
             badge = "text-bg-success" if game["status"] == "done" else "text-bg-warning"
             values = {
                 "name": html.escape(name),
+                "number": html.escape(game["number"]),
+                "number_label": words["number_label"],
                 "genre": html.escape(game[genre_field]),
                 "game_languages": spoken,
                 "game_languages_label": words["game_languages_label"],

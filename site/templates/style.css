@@ -448,6 +448,9 @@ article .table { --bs-table-bg: transparent; }
 }
 
 /* The download line is running text: flex would set the arrow apart from the list of systems. */
+.game-number { font-variant-numeric: tabular-nums; white-space: nowrap; }
+/* The column beside a small cover is narrow: a long status name takes two lines. */
+.hero-head .badge { white-space: normal; text-align: start; }
 p.card-progress { display: block; white-space: normal; font-size: 0.8rem; }
 .recent a > span { white-space: nowrap; }
 
