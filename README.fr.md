@@ -61,6 +61,9 @@ Les jeux n'en sont pas tous à la même étape. La comparaison sur la page de ch
 - [linktre-tools](https://github.com/PennyJoly/linktre-tools) : un annuaire d'outils et de sites.
 - [Greates-Games-Decompilations-List](https://github.com/Carter54git/Greates-Games-Decompilations-List) : une liste de décompilations et de portages, dans la section mobile.
 - [Ultimate-Catalog-Of-Web-Game-Ports](https://github.com/Carter54git/Ultimate-Catalog-Of-Web-Game-Ports) : un catalogue de portages de jeux pour le web.
+- [awesome-indie-projects](https://tpecka180.github.io/awesome-indie-projects/projects/1511644079/) : un catalogue de projets indépendants sur GitHub.
+- [awesome-browser-games](https://github.com/0xwagmi/awesome-browser-games) : une liste de jeux pour navigateur.
+- [GITB](https://github.com/bhivourdevnath-stack/GITB) : un annuaire de ressources et de sites.
 
 ## À propos du projet
 

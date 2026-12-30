@@ -15,7 +15,8 @@
     {"name": "Greates-Games-Decompilations-List", "url": "https://github.com/Carter54git/Greates-Games-Decompilations-List", "note": {"zh": "反编译和移植项目清单，手机游戏部分。", "zh-Hant": "反編譯和移植專案清單，手機遊戲部分。", "en": "A list of decompilations and ports, in its mobile section.", "fr": "Une liste de décompilations et de portages, section mobile.", "ja": "逆コンパイルと移植の一覧。モバイルの項目。", "es": "Lista de descompilaciones y ports, en la sección de móviles.", "ru": "Список декомпиляций и портов, раздел мобильных игр."}},
     {"name": "Ultimate-Catalog-Of-Web-Game-Ports", "url": "https://github.com/Carter54git/Ultimate-Catalog-Of-Web-Game-Ports", "note": {"zh": "网页游戏移植清单。", "zh-Hant": "網頁遊戲移植清單。", "en": "A catalog of web game ports.", "fr": "Un catalogue de portages de jeux pour le web.", "ja": "ウェブ版ゲーム移植の一覧。", "es": "Catálogo de ports de juegos para la web.", "ru": "Каталог веб-портов игр."}},
     {"name": "awesome-indie-projects", "url": "https://tpecka180.github.io/awesome-indie-projects/projects/1511644079/", "note": {"zh": "独立 GitHub 项目目录。", "zh-Hant": "獨立 GitHub 專案目錄。", "en": "A catalog of independent GitHub projects.", "fr": "Un catalogue de projets GitHub indépendants.", "ja": "個人開発のGitHubプロジェクトのカタログ。", "es": "Catálogo de proyectos independientes de GitHub.", "ru": "Каталог независимых проектов на GitHub."}},
-    {"name": "awesome-browser-games", "url": "https://github.com/0xwagmi/awesome-browser-games", "note": {"zh": "浏览器游戏清单。", "zh-Hant": "瀏覽器遊戲清單。", "en": "A list of browser games.", "fr": "Une liste de jeux pour navigateur.", "ja": "ブラウザゲームの一覧。", "es": "Lista de juegos de navegador.", "ru": "Список браузерных игр."}}
+    {"name": "awesome-browser-games", "url": "https://github.com/0xwagmi/awesome-browser-games", "note": {"zh": "浏览器游戏清单。", "zh-Hant": "瀏覽器遊戲清單。", "en": "A list of browser games.", "fr": "Une liste de jeux pour navigateur.", "ja": "ブラウザゲームの一覧。", "es": "Lista de juegos de navegador.", "ru": "Список браузерных игр."}},
+    {"name": "GITB", "url": "https://github.com/bhivourdevnath-stack/GITB", "note": {"zh": "资源和网站目录。", "zh-Hant": "資源和網站目錄。", "en": "A directory of resources and websites.", "fr": "Un annuaire de ressources et de sites.", "ja": "リソースとサイトのディレクトリ。", "es": "Directorio de recursos y sitios web.", "ru": "Каталог ресурсов и сайтов."}}
   ],
   "category_groups": {
     "type": {"zh": "类型", "zh-Hant": "類型", "en": "Type", "fr": "Genre", "ja": "ジャンル", "es": "Tipo", "ru": "Тип"},
@@ -205,6 +206,7 @@
       "progress": {"version": "0.15.0", "done": 18, "total": 69},
       "categories": ["action", "side-scrolling", "time-travel", "history", "qol"],
       "needs_keyboard": true,
+      "own_touch_keys": true,
       "play_tools": ["saves", "save"],
       "pad_skills": {"1": "ally", "3": "power", "7": "heal", "9": "ultimate"},
       "publish": "public",

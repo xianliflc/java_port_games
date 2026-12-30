@@ -61,6 +61,9 @@
 - [linktre-tools](https://github.com/PennyJoly/linktre-tools): каталог инструментов и сайтов.
 - [Greates-Games-Decompilations-List](https://github.com/Carter54git/Greates-Games-Decompilations-List): список декомпиляций и портов, в разделе мобильных игр.
 - [Ultimate-Catalog-Of-Web-Game-Ports](https://github.com/Carter54git/Ultimate-Catalog-Of-Web-Game-Ports): каталог веб-портов игр.
+- [awesome-indie-projects](https://tpecka180.github.io/awesome-indie-projects/projects/1511644079/): каталог независимых проектов на GitHub.
+- [awesome-browser-games](https://github.com/0xwagmi/awesome-browser-games): список браузерных игр.
+- [GITB](https://github.com/bhivourdevnath-stack/GITB): каталог ресурсов и сайтов.
 
 ## О проекте
 

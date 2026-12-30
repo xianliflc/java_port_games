@@ -59,6 +59,9 @@
 - [linktre-tools](https://github.com/PennyJoly/linktre-tools)：ツールとサイトのディレクトリ。
 - [Greates-Games-Decompilations-List](https://github.com/Carter54git/Greates-Games-Decompilations-List)：逆コンパイルと移植の一覧。モバイルの項目に掲載されています。
 - [Ultimate-Catalog-Of-Web-Game-Ports](https://github.com/Carter54git/Ultimate-Catalog-Of-Web-Game-Ports)：ウェブ版ゲーム移植の一覧。
+- [awesome-indie-projects](https://tpecka180.github.io/awesome-indie-projects/projects/1511644079/)：GitHub の個人開発プロジェクトの一覧。
+- [awesome-browser-games](https://github.com/0xwagmi/awesome-browser-games)：ブラウザゲームの一覧。
+- [GITB](https://github.com/bhivourdevnath-stack/GITB)：資料とサイトのディレクトリ。
 
 ## ゲームページの内容
 

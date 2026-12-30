@@ -387,6 +387,19 @@ body.docked { padding-bottom: 4.5rem; }
   .compare .change-cell { position: absolute; top: 0.7rem; right: 0; width: auto; }
 }
 
+/* Added content: one folded list for each content pack. */
+.extras h2 { scroll-margin-top: 4.5rem; }
+.extras summary { cursor: pointer; padding: 0.15rem 0; }
+.extras .table { --bs-table-bg: transparent; }
+
+@media (max-width: 767.98px) {
+  .extras thead { display: none; }
+  .extras table, .extras tbody, .extras tr, .extras th, .extras td { display: block; width: auto; }
+  .extras tr { padding: 0.6rem 0; border-bottom: 1px solid var(--bs-border-color); }
+  .extras th, .extras td { padding: 0.1rem 0; border: 0; }
+  .extras td[data-label]::before { content: attr(data-label) ": "; color: var(--bs-secondary-color); }
+}
+
 /* Donate */
 
 .faq + .faq { border-top: 1px solid var(--bs-border-color); }
@@ -434,15 +447,21 @@ article .table { --bs-table-bg: transparent; }
     margin-right: 0.5rem; color: var(--bs-secondary-color); }
 }
 
-/* The header of a phone has no room for the repository link. The footer has one. */
-@media (max-width: 419.98px) {
+/* The header of a phone has no room for the repository link. The footer has one.
+   The donation link is a heart: its words are long in some languages. A screen reader still says them. */
+.donate-mark { display: none; }
+@media (max-width: 479.98px) {
   .site-nav .navbar-brand { font-size: 1rem; }
   .site-nav .nav-link.repo-link { display: none; }
+  .donate-mark { display: inline; font-size: 1.25rem; line-height: 1; color: var(--accent); }
+  .donate-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 }
 
 /* The narrowest phones: the diamond alone is the home link, and the card text gets more room. */
-@media (max-width: 374.98px) {
+@media (max-width: 339.98px) {
   .site-nav .navbar-brand { font-size: 0; min-width: 2rem; }
+}
+@media (max-width: 374.98px) {
   .game-card { grid-template-columns: 30% minmax(0, 1fr); }
   .card-progress .progress { min-width: 1rem; }
 }
@@ -464,7 +483,8 @@ p.card-progress { display: block; white-space: normal; font-size: 0.8rem; }
   .masthead { padding-top: 0.75rem !important; padding-bottom: 0.75rem !important; }
   .masthead .kicker { display: none; }
   .masthead h1 { font-size: 1.6rem; }
-  .masthead p { font-size: 0.9rem; }
+  .masthead p { font-size: 0.85rem; margin-bottom: 0.4rem; }
+  .masthead .follow { min-height: 0; padding-block: 0.3rem; }
   .dashboard h2 { width: 100%; text-align: center; font-size: 0.85rem; }
   .dashboard .card-body { column-gap: 0.9rem !important; }
   .dashboard dl { column-gap: 0.9rem !important; font-size: 0.8rem; }
@@ -554,6 +574,18 @@ article li a { padding-block: 0.25rem; }
   main h1, .masthead h1, .hero-head h1 { font-size: 1.5rem; }
 }
 
+/* A phone on its side is wide and very short: the header scrolls away, and the first screen holds more.
+   This block stays after the heading sizes above. */
+@media (orientation: landscape) and (max-height: 500px) {
+  body:not(.play) .site-nav { position: static; padding-block: 0.15rem; }
+  main h1, .masthead h1, .hero-head h1 { font-size: 1.5rem; }
+  .masthead { padding-top: 0.5rem !important; padding-bottom: 0.5rem !important; }
+  .masthead .kicker { display: none; }
+  .masthead p { font-size: 0.85rem; }
+  .hero { margin-top: 0.5rem !important; }
+  .toc { position: static; }
+}
+
 /* The page over a browser game. */
 body.play { display: flex; flex-direction: column; height: 100vh; height: 100dvh; margin: 0; overflow: hidden; }
 .play-bar { display: flex; align-items: center; gap: 0.5rem; padding: 0.3rem 0.5rem; }
@@ -598,8 +630,33 @@ body.with-pad .pad { display: grid; }
 .pad [data-pad="right"] { grid-area: 2 / 3; }
 .pad [data-pad="down"] { grid-area: 3 / 2; }
 
+/* A game must not scroll, reload on a pull, or select text. The notch and the home bar stay clear of it. */
+html:has(body.play), body.play { overscroll-behavior: none; }
+body.play { background: #000; }
+.play-bar { background: var(--bs-body-bg); -webkit-user-select: none; user-select: none;
+  padding-top: max(0.3rem, env(safe-area-inset-top)); padding-left: max(0.5rem, env(safe-area-inset-left));
+  padding-right: max(0.5rem, env(safe-area-inset-right)); }
+.play-stage { padding: 0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
+
+/* On its side a phone gives the height to the game: a thin bar with smaller buttons. */
+@media (orientation: landscape) and (max-height: 500px) {
+  .play-bar { padding-top: 0.15rem; padding-bottom: 0.15rem; }
+  .play-bar .btn { min-height: 0; padding-top: 0.3rem; padding-bottom: 0.3rem; }
+  .play-name { font-size: 0.85rem; }
+}
+
 @media (orientation: landscape) {
   body.with-pad .play-area { grid-template-areas: "move frame act"; grid-template-columns: auto minmax(0, 1fr) auto;
     grid-template-rows: minmax(0, 1fr); }
   .pad { --key: min(3.4rem, 13vh, 7vw); }
+}
+
+/* The game draws its own direction, confirm and back buttons: the page adds only the skill keys. */
+@media (pointer: coarse) {
+  body.own-keys .pad.pad-move, body.own-keys .pad [data-pad="ok"], body.own-keys .pad [data-pad="back"] { display: none; }
+  body.own-keys.with-pad .pad-act { grid-area: 2 / 1 / 3 / 3; justify-self: center; grid-template-columns: repeat(4, var(--key)); }
+}
+@media (pointer: coarse) and (orientation: landscape) {
+  body.own-keys.with-pad .play-area { grid-template-areas: "frame act"; grid-template-columns: minmax(0, 1fr) auto; }
+  body.own-keys.with-pad .pad-act { grid-area: act; grid-template-columns: repeat(2, var(--key)); }
 }

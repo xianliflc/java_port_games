@@ -292,6 +292,38 @@ def comparison(found: list[tuple], words: dict, source: Path) -> tuple[str, str,
     return card, entry, rest
 
 
+def added_content(source: Path, words: dict, lang: str) -> tuple[str, str]:
+    """The list of the content that a game adds, one folded table for each pack. Return (card, contents entry)."""
+    if not source.is_file():
+        return "", ""
+    packs = json.loads(source.read_text(encoding="utf-8"))["packs"]
+
+    def text(cell: dict) -> str:
+        if not cell.get(lang):
+            stop(f"{source.relative_to(ROOT)}: a text without \"{lang}\": {cell}")
+        return html.escape(cell[lang])
+
+    folds = []
+    for pack in packs:
+        head = "".join(f'<th scope="col">{text(column)}</th>' for column in pack["columns"])
+        rows = "\n".join(
+            f'<tr><th scope="row">{text(row[0])}</th>'
+            + "".join(f'<td data-label="{text(column)}">{text(cell)}</td>'
+                      for column, cell in zip(pack["columns"][1:], row[1:], strict=True))
+            + "</tr>" for row in pack["rows"])
+        table = (f'<table class="table align-top small mt-2 mb-0">\n<thead><tr>{head}</tr></thead>\n'
+                 f'<tbody>\n{rows}\n</tbody>\n</table>\n') if pack["rows"] else ""
+        count = f' <span class="badge rounded-pill text-bg-secondary">{len(pack["rows"])}</span>' if pack["rows"] else ""
+        folds.append(f'<details class="pack border-top py-2">\n<summary><span class="fw-semibold">{text(pack["title"])}</span>'
+                     f'{count}</summary>\n<p class="small text-body-secondary mt-2 mb-0">{text(pack["about"])}</p>\n'
+                     f'{table}</details>')
+    card = (f'<section class="extras card border-0 shadow-sm mt-4" aria-labelledby="added-content">\n'
+            f'<div class="card-body p-3 p-md-4">\n<h2 class="h4" id="added-content">{words["extras_heading"]}</h2>\n'
+            f'<p class="small">{words["extras_intro"]}</p>\n' + "\n".join(folds) + "\n</div>\n</section>")
+    entry = f'<li class="nav-item"><a class="nav-link py-1 px-2" href="#added-content">{words["extras_heading"]}</a></li>'
+    return card, entry
+
+
 def progress_of(game: dict, version: str) -> tuple[int, int, int]:
     """(done, total, open) of the required items of the shown version. It must agree with the port status.
 
@@ -727,6 +759,8 @@ def play_page(strings: dict, lang: str, preview: bool, *, entry: bool, name: str
         "name": html.escape(name), "fullscreen_label": words["fullscreen_label"],
         "save": html.escape(save), "safari_note": words["safari_save_note"], "dismiss_label": words["close_label"],
         "pad_button": pad_button, "pad": play_pad(game.get("pad_skills", {}), words) if pad else "",
+        # A game with its own direction, confirm and back buttons gets only the skill keys on a touch screen.
+        "own_keys": " own-keys" if pad and game.get("own_touch_keys") else "",
         "tools": play_tools(game.get("play_tools", []), words), "keys": play_keys(controls, words),
         "help_label": words["help_button"], "tools_heading": words["tools_heading"], "tools_note": words["tools_note"],
         "tips_heading": words["tips_heading"], "tip_focus": words["tip_focus"], "tip_save": words["tip_save"],
@@ -737,9 +771,9 @@ def play_page(strings: dict, lang: str, preview: bool, *, entry: bool, name: str
     })
 
 
-def play_notes(porting: bool, keyboard: bool, web_size: int, words: dict) -> str:
-    """The lines under the play button. "keyboard": the game has no touch buttons of its own."""
-    notes = [words["pad_note"]] if keyboard else []
+def play_notes(porting: bool, pad_note: str, web_size: int, words: dict) -> str:
+    """The lines under the play button. "pad_note": the string about the keys of the page, or nothing."""
+    notes = [words[pad_note]] if pad_note else []
     if porting:
         notes.append(words["preview_play_note"])
     size = words["load_size"].replace("{size}", f"{web_size / 1e6:.0f}") if web_size else ""
@@ -1266,7 +1300,9 @@ def build(preview: bool) -> None:
             }
             card_progress, game_progress = progress_blocks(done, total, 0 if game["status"] == "done" else required,
                                                            words)
-            keyboard = game.get("needs_keyboard", False)
+            keyboard = ""
+            if game.get("needs_keyboard", False):
+                keyboard = "pad_note_skills" if game.get("own_touch_keys") else "pad_note"
             save = project_name(target / "play" / version / "index.pck") if has_play else ""
             saved = f' data-save="{html.escape(save)}" data-continue="{words["continue_play"]}"'
             port = set(keys.get("port", []))
@@ -1288,9 +1324,11 @@ def build(preview: bool) -> None:
                      f'<span class="default-cover-note">{words["cover_pending"]}</span></div>')
             cover = (f'<img class="cover" src="{pictured}{shots[0]}" alt="{html.escape(name)}">' if shots
                      else f'<div class="ratio cover-ratio cover">{drawn}</div>')
+            extras_card, extras_entry = added_content(ROOT / "games" / slug / "published" / "extras.json", words, lang)
             content = fill("game.html", values | {
                 "backdrop": backdrop, "cover": cover, "gallery": gallery, "body": body,
-                "compare": compare_card, "toc": "\n".join(filter(None, (compare_entry, contents))),
+                "compare": compare_card, "extras": extras_card,
+                "toc": "\n".join(filter(None, (compare_entry, extras_entry, contents))),
                 "toc_label": words["toc"], "unofficial": words["unofficial"],
                 "language_note": (f'<p class="small text-body-secondary mb-0">{words["language_note"]}</p>'
                                   if words["language_note"] else ""),
@@ -1401,6 +1439,12 @@ def build(preview: bool) -> None:
         for entry in listings:
             if not all(entry.get("note", {}).get(code) for code in LANGS):
                 stop(f'listed_in "{entry["name"]}" needs a "note" for {", ".join(LANGS)}')
+        # Each root README shows the same lists as the site.
+        for readme in sorted(ROOT.glob("README*.md")):
+            text = readme.read_text(encoding="utf-8")
+            missing = [entry["name"] for entry in listings if f']({entry["url"]})' not in text]
+            if missing:
+                stop(f'{readme.name} does not link to: {", ".join(missing)}')
         links = " · ".join(f'<a href="{html.escape(entry["url"])}">{html.escape(entry["name"])}</a>'
                            for entry in listings)
         if links:

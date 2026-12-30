@@ -2,7 +2,7 @@
 <html lang="{{lang}}" data-auto="{{auto}}">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{{title}}</title>
 <meta name="description" content="{{description}}">
 <link rel="icon" type="image/svg+xml" href="{{root}}assets/icons/icon.svg">
@@ -18,7 +18,7 @@
 <script src="{{root}}assets/update.js?v={{asset_version}}" defer></script>
 {{counter_script}}
 </head>
-<body class="play" data-save="{{save}}" data-count-play="{{count_play}}">
+<body class="play{{own_keys}}" data-save="{{save}}" data-count-play="{{count_play}}">
 {{banner}}<header class="play-bar border-bottom">
 <a class="btn btn-sm btn-outline-secondary rounded-pill text-nowrap" href="{{back_href}}" aria-label="{{back_label}}">&#8592;<span class="d-none d-sm-inline"> {{back_label}}</span></a>
 <h1 class="play-name text-truncate">{{name}} <small class="text-body-secondary fw-normal" title="{{version_word}}">{{version}}</small></h1>

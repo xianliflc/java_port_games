@@ -1,0 +1,1116 @@
+{
+ "packs": [
+  {
+   "name": "gear",
+   "title": {
+    "zh": "追加装备和道具",
+    "zh-Hant": "追加裝備和道具",
+    "en": "Extra gear and items",
+    "fr": "Équipement en plus",
+    "ja": "追加の装備と道具",
+    "es": "Equipo y objetos",
+    "ru": "Новые вещи"
+   },
+   "about": {
+    "zh": "9 件装备和 4 种回复道具。",
+    "zh-Hant": "9 件裝備和 4 種回覆道具。",
+    "en": "9 pieces of gear and 4 healing items.",
+    "fr": "9 pièces d'équipement et 4 objets de soin.",
+    "ja": "装備9点と回復道具4種。",
+    "es": "9 piezas de equipo y 4 objetos de cura.",
+    "ru": "9 предметов экипировки и 4 лечебных предмета."
+   },
+   "columns": [
+    {
+     "zh": "名称",
+     "zh-Hant": "名稱",
+     "en": "Name",
+     "fr": "Nom",
+     "ja": "名前",
+     "es": "Nombre",
+     "ru": "Название"
+    },
+    {
+     "zh": "属性",
+     "zh-Hant": "屬性",
+     "en": "Stats",
+     "fr": "Attributs",
+     "ja": "能力値",
+     "es": "Atributos",
+     "ru": "Свойства"
+    },
+    {
+     "zh": "获得方式",
+     "zh-Hant": "獲得方式",
+     "en": "How to get",
+     "fr": "Obtention",
+     "ja": "入手方法",
+     "es": "Cómo se consigue",
+     "ru": "Как получить"
+    },
+    {
+     "zh": "价格",
+     "zh-Hant": "價格",
+     "en": "Price",
+     "fr": "Prix",
+     "ja": "価格",
+     "es": "Precio",
+     "ru": "Цена"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "zh": "追风大剑",
+      "zh-Hant": "追風大劍",
+      "en": "Windchaser Blade",
+      "fr": "Épée Zéphyr",
+      "ja": "追風の大剣",
+      "es": "Filo de viento",
+      "ru": "Меч ветра"
+     },
+     {
+      "zh": "攻击 45 · 敏捷 5 · 暴击 3 · 孔 1",
+      "zh-Hant": "攻擊 45 · 敏捷 5 · 暴擊 3 · 孔 1",
+      "en": "Attack 45 · Agility 5 · Critical 3 · Slots 1",
+      "fr": "Attaque 45 · Agilité 5 · Critique 3 · Emplacements 1",
+      "ja": "攻撃 45 · 敏捷 5 · 会心 3 · スロット 1",
+      "es": "Ataque 45 · Agilidad 5 · Crítico 3 · Ranuras 1",
+      "ru": "Атака 45 · Ловкость 5 · Крит 3 · Гнёзда 1"
+     },
+     {
+      "zh": "怪物掉落",
+      "zh-Hant": "怪物掉落",
+      "en": "Monster drop",
+      "fr": "Butin",
+      "ja": "敵のドロップ",
+      "es": "Botín",
+      "ru": "Выпадает"
+     },
+     {
+      "zh": "600",
+      "zh-Hant": "600",
+      "en": "600",
+      "fr": "600",
+      "ja": "600",
+      "es": "600",
+      "ru": "600"
+     }
+    ],
+    [
+     {
+      "zh": "精炼追风大剑",
+      "zh-Hant": "精煉追風大劍",
+      "en": "Refined Windchaser Blade",
+      "fr": "Épée Zéphyr affinée",
+      "ja": "精錬追風の大剣",
+      "es": "Filo de viento refinado",
+      "ru": "Калёный меч ветра"
+     },
+     {
+      "zh": "攻击 55 · 敏捷 8 · 暴击 4 · 孔 2",
+      "zh-Hant": "攻擊 55 · 敏捷 8 · 暴擊 4 · 孔 2",
+      "en": "Attack 55 · Agility 8 · Critical 4 · Slots 2",
+      "fr": "Attaque 55 · Agilité 8 · Critique 4 · Emplacements 2",
+      "ja": "攻撃 55 · 敏捷 8 · 会心 4 · スロット 2",
+      "es": "Ataque 55 · Agilidad 8 · Crítico 4 · Ranuras 2",
+      "ru": "Атака 55 · Ловкость 8 · Крит 4 · Гнёзда 2"
+     },
+     {
+      "zh": "怪物掉落",
+      "zh-Hant": "怪物掉落",
+      "en": "Monster drop",
+      "fr": "Butin",
+      "ja": "敵のドロップ",
+      "es": "Botín",
+      "ru": "Выпадает"
+     },
+     {
+      "zh": "700",
+      "zh-Hant": "700",
+      "en": "700",
+      "fr": "700",
+      "ja": "700",
+      "es": "700",
+      "ru": "700"
+     }
+    ],
+    [
+     {
+      "zh": "追风破军剑",
+      "zh-Hant": "追風破軍劍",
+      "en": "Windchaser Warblade",
+      "fr": "Lame Zéphyr",
+      "ja": "追風の破軍剣",
+      "es": "Filo viento bélico",
+      "ru": "Меч грозы рати"
+     },
+     {
+      "zh": "攻击 65 · 敏捷 10 · 暴击 6 · 暴击威力 10 · 孔 3",
+      "zh-Hant": "攻擊 65 · 敏捷 10 · 暴擊 6 · 暴擊威力 10 · 孔 3",
+      "en": "Attack 65 · Agility 10 · Critical 6 · Critical power 10 · Slots 3",
+      "fr": "Attaque 65 · Agilité 10 · Critique 6 · Puissance critique 10 · Emplacements 3",
+      "ja": "攻撃 65 · 敏捷 10 · 会心 6 · 会心威力 10 · スロット 3",
+      "es": "Ataque 65 · Agilidad 10 · Crítico 6 · Poder crítico 10 · Ranuras 3",
+      "ru": "Атака 65 · Ловкость 10 · Крит 6 · Сила крита 10 · Гнёзда 3"
+     },
+     {
+      "zh": "掉落或锻造",
+      "zh-Hant": "掉落或鍛造",
+      "en": "Drop or forge",
+      "fr": "Butin ou forge",
+      "ja": "ドロップか鍛造",
+      "es": "Botín o forja",
+      "ru": "Выпадает или куётся"
+     },
+     {
+      "zh": "800",
+      "zh-Hant": "800",
+      "en": "800",
+      "fr": "800",
+      "ja": "800",
+      "es": "800",
+      "ru": "800"
+     }
+    ],
+    [
+     {
+      "zh": "行者道服",
+      "zh-Hant": "行者道服",
+      "en": "Wanderer Gi",
+      "fr": "Gi errant",
+      "ja": "旅人の道着",
+      "es": "Gi errante",
+      "ru": "Ги странника"
+     },
+     {
+      "zh": "防御 18 · 生命 100",
+      "zh-Hant": "防禦 18 · 生命 100",
+      "en": "Defense 18 · HP 100",
+      "fr": "Défense 18 · PV 100",
+      "ja": "防御 18 · HP 100",
+      "es": "Defensa 18 · PV 100",
+      "ru": "Защита 18 · Здоровье 100"
+     },
+     {
+      "zh": "怪物掉落",
+      "zh-Hant": "怪物掉落",
+      "en": "Monster drop",
+      "fr": "Butin",
+      "ja": "敵のドロップ",
+      "es": "Botín",
+      "ru": "Выпадает"
+     },
+     {
+      "zh": "500",
+      "zh-Hant": "500",
+      "en": "500",
+      "fr": "500",
+      "ja": "500",
+      "es": "500",
+      "ru": "500"
+     }
+    ],
+    [
+     {
+      "zh": "高级行者道服",
+      "zh-Hant": "高階行者道服",
+      "en": "Fine Wanderer Gi",
+      "fr": "Gi errant fin",
+      "ja": "上質な旅の道着",
+      "es": "Gi errante fino",
+      "ru": "Ги странника+"
+     },
+     {
+      "zh": "防御 20 · 生命 200 · 魔量 30",
+      "zh-Hant": "防禦 20 · 生命 200 · 魔量 30",
+      "en": "Defense 20 · HP 200 · MP 30",
+      "fr": "Défense 20 · PV 200 · PM 30",
+      "ja": "防御 20 · HP 200 · MP 30",
+      "es": "Defensa 20 · PV 200 · PM 30",
+      "ru": "Защита 20 · Здоровье 200 · Мана 30"
+     },
+     {
+      "zh": "怪物掉落",
+      "zh-Hant": "怪物掉落",
+      "en": "Monster drop",
+      "fr": "Butin",
+      "ja": "敵のドロップ",
+      "es": "Botín",
+      "ru": "Выпадает"
+     },
+     {
+      "zh": "650",
+      "zh-Hant": "650",
+      "en": "650",
+      "fr": "650",
+      "ja": "650",
+      "es": "650",
+      "ru": "650"
+     }
+    ],
+    [
+     {
+      "zh": "行者武神服",
+      "zh-Hant": "行者武神服",
+      "en": "Wanderer War Garb",
+      "fr": "Gi du dieu errant",
+      "ja": "旅の武神服",
+      "es": "Gi dios errante",
+      "ru": "Боевой наряд пути"
+     },
+     {
+      "zh": "攻击 5 · 防御 22 · 生命 500 · 魔量 60 · 孔 1",
+      "zh-Hant": "攻擊 5 · 防禦 22 · 生命 500 · 魔量 60 · 孔 1",
+      "en": "Attack 5 · Defense 22 · HP 500 · MP 60 · Slots 1",
+      "fr": "Attaque 5 · Défense 22 · PV 500 · PM 60 · Emplacements 1",
+      "ja": "攻撃 5 · 防御 22 · HP 500 · MP 60 · スロット 1",
+      "es": "Ataque 5 · Defensa 22 · PV 500 · PM 60 · Ranuras 1",
+      "ru": "Атака 5 · Защита 22 · Здоровье 500 · Мана 60 · Гнёзда 1"
+     },
+     {
+      "zh": "掉落或锻造",
+      "zh-Hant": "掉落或鍛造",
+      "en": "Drop or forge",
+      "fr": "Butin ou forge",
+      "ja": "ドロップか鍛造",
+      "es": "Botín o forja",
+      "ru": "Выпадает или куётся"
+     },
+     {
+      "zh": "800",
+      "zh-Hant": "800",
+      "en": "800",
+      "fr": "800",
+      "ja": "800",
+      "es": "800",
+      "ru": "800"
+     }
+    ],
+    [
+     {
+      "zh": "幸运星戒",
+      "zh-Hant": "幸運星戒",
+      "en": "Lucky Star Ring",
+      "fr": "Bague astrale",
+      "ja": "幸運の星指輪",
+      "es": "Anillo fortuna",
+      "ru": "Звезда удачи"
+     },
+     {
+      "zh": "暴击 2 · 暴击威力 40",
+      "zh-Hant": "暴擊 2 · 暴擊威力 40",
+      "en": "Critical 2 · Critical power 40",
+      "fr": "Critique 2 · Puissance critique 40",
+      "ja": "会心 2 · 会心威力 40",
+      "es": "Crítico 2 · Poder crítico 40",
+      "ru": "Крит 2 · Сила крита 40"
+     },
+     {
+      "zh": "怪物掉落",
+      "zh-Hant": "怪物掉落",
+      "en": "Monster drop",
+      "fr": "Butin",
+      "ja": "敵のドロップ",
+      "es": "Botín",
+      "ru": "Выпадает"
+     },
+     {
+      "zh": "800",
+      "zh-Hant": "800",
+      "en": "800",
+      "fr": "800",
+      "ja": "800",
+      "es": "800",
+      "ru": "800"
+     }
+    ],
+    [
+     {
+      "zh": "精炼幸运星戒",
+      "zh-Hant": "精煉幸運星戒",
+      "en": "Refined Lucky Star Ring",
+      "fr": "Bague astrale affinée",
+      "ja": "精錬幸運の星指輪",
+      "es": "Anillo fortuna refinado",
+      "ru": "Калёная звезда удачи"
+     },
+     {
+      "zh": "暴击 3 · 暴击威力 45 · 生命 20",
+      "zh-Hant": "暴擊 3 · 暴擊威力 45 · 生命 20",
+      "en": "Critical 3 · Critical power 45 · HP 20",
+      "fr": "Critique 3 · Puissance critique 45 · PV 20",
+      "ja": "会心 3 · 会心威力 45 · HP 20",
+      "es": "Crítico 3 · Poder crítico 45 · PV 20",
+      "ru": "Крит 3 · Сила крита 45 · Здоровье 20"
+     },
+     {
+      "zh": "怪物掉落",
+      "zh-Hant": "怪物掉落",
+      "en": "Monster drop",
+      "fr": "Butin",
+      "ja": "敵のドロップ",
+      "es": "Botín",
+      "ru": "Выпадает"
+     },
+     {
+      "zh": "1200",
+      "zh-Hant": "1200",
+      "en": "1200",
+      "fr": "1200",
+      "ja": "1200",
+      "es": "1200",
+      "ru": "1200"
+     }
+    ],
+    [
+     {
+      "zh": "幸运魔戒",
+      "zh-Hant": "幸運魔戒",
+      "en": "Lucky Magic Ring",
+      "fr": "Bague de chance",
+      "ja": "幸運の魔指輪",
+      "es": "Sortija fortuna",
+      "ru": "Перстень удачи"
+     },
+     {
+      "zh": "暴击 4 · 暴击威力 55 · 生命 40 · 魔量 20 · 孔 1",
+      "zh-Hant": "暴擊 4 · 暴擊威力 55 · 生命 40 · 魔量 20 · 孔 1",
+      "en": "Critical 4 · Critical power 55 · HP 40 · MP 20 · Slots 1",
+      "fr": "Critique 4 · Puissance critique 55 · PV 40 · PM 20 · Emplacements 1",
+      "ja": "会心 4 · 会心威力 55 · HP 40 · MP 20 · スロット 1",
+      "es": "Crítico 4 · Poder crítico 55 · PV 40 · PM 20 · Ranuras 1",
+      "ru": "Крит 4 · Сила крита 55 · Здоровье 40 · Мана 20 · Гнёзда 1"
+     },
+     {
+      "zh": "掉落或锻造",
+      "zh-Hant": "掉落或鍛造",
+      "en": "Drop or forge",
+      "fr": "Butin ou forge",
+      "ja": "ドロップか鍛造",
+      "es": "Botín o forja",
+      "ru": "Выпадает или куётся"
+     },
+     {
+      "zh": "1600",
+      "zh-Hant": "1600",
+      "en": "1600",
+      "fr": "1600",
+      "ja": "1600",
+      "es": "1600",
+      "ru": "1600"
+     }
+    ],
+    [
+     {
+      "zh": "双层巧克力",
+      "zh-Hant": "雙層巧克力",
+      "en": "Double Chocolate",
+      "fr": "Double chocolat",
+      "ja": "二層チョコ",
+      "es": "Doble chocolate",
+      "ru": "Двойной шоколад"
+     },
+     {
+      "zh": "可回复200生命",
+      "zh-Hant": "可回覆200生命",
+      "en": "Restores 200 HP",
+      "fr": "Rend 200 PV",
+      "ja": "HPを200回復",
+      "es": "Cura 200 de PV",
+      "ru": "+200 здоровья"
+     },
+     {
+      "zh": "村里商店",
+      "zh-Hant": "村裡商店",
+      "en": "Village shop",
+      "fr": "Boutique du village",
+      "ja": "村の店",
+      "es": "Tienda del pueblo",
+      "ru": "Лавка в деревне"
+     },
+     {
+      "zh": "200",
+      "zh-Hant": "200",
+      "en": "200",
+      "fr": "200",
+      "ja": "200",
+      "es": "200",
+      "ru": "200"
+     }
+    ],
+    [
+     {
+      "zh": "大块烤肉",
+      "zh-Hant": "大塊烤肉",
+      "en": "Big Roast",
+      "fr": "Gros rôti",
+      "ja": "大盛り焼肉",
+      "es": "Gran asado",
+      "ru": "Кус жаркого"
+     },
+     {
+      "zh": "可回复800生命",
+      "zh-Hant": "可回覆800生命",
+      "en": "Restores 800 HP",
+      "fr": "Rend 800 PV",
+      "ja": "HPを800回復",
+      "es": "Cura 800 de PV",
+      "ru": "+800 здоровья"
+     },
+     {
+      "zh": "村里商店",
+      "zh-Hant": "村裡商店",
+      "en": "Village shop",
+      "fr": "Boutique du village",
+      "ja": "村の店",
+      "es": "Tienda del pueblo",
+      "ru": "Лавка в деревне"
+     },
+     {
+      "zh": "800",
+      "zh-Hant": "800",
+      "en": "800",
+      "fr": "800",
+      "ja": "800",
+      "es": "800",
+      "ru": "800"
+     }
+    ],
+    [
+     {
+      "zh": "魔力大草莓",
+      "zh-Hant": "魔力大草莓",
+      "en": "Big Magic Berry",
+      "fr": "Fraise géante",
+      "ja": "大粒魔力イチゴ",
+      "es": "Fresón mágico",
+      "ru": "Клубника маны+"
+     },
+     {
+      "zh": "可回复150魔量",
+      "zh-Hant": "可回覆150魔量",
+      "en": "Restores 150 MP",
+      "fr": "Rend 150 PM",
+      "ja": "MPを150回復",
+      "es": "Cura 150 de PM",
+      "ru": "+150 маны"
+     },
+     {
+      "zh": "村里商店",
+      "zh-Hant": "村裡商店",
+      "en": "Village shop",
+      "fr": "Boutique du village",
+      "ja": "村の店",
+      "es": "Tienda del pueblo",
+      "ru": "Лавка в деревне"
+     },
+     {
+      "zh": "150",
+      "zh-Hant": "150",
+      "en": "150",
+      "fr": "150",
+      "ja": "150",
+      "es": "150",
+      "ru": "150"
+     }
+    ],
+    [
+     {
+      "zh": "魔力大圣杯",
+      "zh-Hant": "魔力大聖盃",
+      "en": "Great Magic Cup",
+      "fr": "Grand Calice",
+      "ja": "魔力の大聖杯",
+      "es": "Gran cáliz",
+      "ru": "Кубок маны"
+     },
+     {
+      "zh": "可回复250魔量",
+      "zh-Hant": "可回覆250魔量",
+      "en": "Restores 250 MP",
+      "fr": "Rend 250 PM",
+      "ja": "MPを250回復",
+      "es": "Cura 250 de PM",
+      "ru": "+250 маны"
+     },
+     {
+      "zh": "村里商店",
+      "zh-Hant": "村裡商店",
+      "en": "Village shop",
+      "fr": "Boutique du village",
+      "ja": "村の店",
+      "es": "Tienda del pueblo",
+      "ru": "Лавка в деревне"
+     },
+     {
+      "zh": "350",
+      "zh-Hant": "350",
+      "en": "350",
+      "fr": "350",
+      "ja": "350",
+      "es": "350",
+      "ru": "350"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "skills",
+   "title": {
+    "zh": "追加技能",
+    "zh-Hant": "追加技能",
+    "en": "Extra skills",
+    "fr": "Talents en +",
+    "ja": "追加スキル",
+    "es": "Habilidades",
+    "ru": "Новые приёмы"
+   },
+   "about": {
+    "zh": "技能树下面接 3 个主动技能。",
+    "zh-Hant": "技能樹下面接 3 個主動技能。",
+    "en": "3 active skills below the skill tree.",
+    "fr": "3 compétences actives sous l'arbre de compétences.",
+    "ja": "スキルツリーの下にアクティブスキルを3つ追加します。",
+    "es": "3 habilidades activas bajo el árbol de habilidades.",
+    "ru": "3 активных умения под деревом умений."
+   },
+   "columns": [
+    {
+     "zh": "名称",
+     "zh-Hant": "名稱",
+     "en": "Name",
+     "fr": "Nom",
+     "ja": "名前",
+     "es": "Nombre",
+     "ru": "Название"
+    },
+    {
+     "zh": "效果",
+     "zh-Hant": "效果",
+     "en": "Effect",
+     "fr": "Effet",
+     "ja": "効果",
+     "es": "Efecto",
+     "ru": "Эффект"
+    },
+    {
+     "zh": "1→9 级数值",
+     "zh-Hant": "1→9 級數值",
+     "en": "Value, level 1→9",
+     "fr": "Valeur, niveau 1→9",
+     "ja": "レベル1→9の値",
+     "es": "Valor, nivel 1→9",
+     "ru": "Значение, ур. 1→9"
+    },
+    {
+     "zh": "魔量",
+     "zh-Hant": "魔量",
+     "en": "MP",
+     "fr": "PM",
+     "ja": "MP",
+     "es": "PM",
+     "ru": "Мана"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "zh": "元气重生",
+      "zh-Hant": "元氣重生",
+      "en": "Second Wind",
+      "fr": "Renaissance",
+      "ja": "生命の息吹",
+      "es": "Renacer",
+      "ru": "Вторая жизнь"
+     },
+     {
+      "zh": "主动技能，需设置成快捷键后使用，一次回复大量血量，固定消耗120点魔量。",
+      "zh-Hant": "主動技能，需設定成快捷鍵後使用，一次回覆大量血量，固定消耗120點魔量。",
+      "en": "Active skill. Set it to a hotkey and use it by hand. Restores a lot of HP at once. Always costs 120 MP.",
+      "fr": "Compétence active, à placer en raccourci: rend beaucoup de PV d'un coup. Coûte toujours 120 PM.",
+      "ja": "アクティブスキル。ショートカットに登録して使う。一度にHPを大きく回復し、MPを一律120消費。",
+      "es": "Habilidad activa. Ponla en un atajo para usarla. Recupera muchos PV de una vez. Gasta siempre 120 PM.",
+      "ru": "Активное умение: назначьте на быструю клавишу и применяйте. Разом восстанавливает много здоровья. Всегда тратит 120 маны."
+     },
+     {
+      "zh": "70 → 650",
+      "zh-Hant": "70 → 650",
+      "en": "70 → 650",
+      "fr": "70 → 650",
+      "ja": "70 → 650",
+      "es": "70 → 650",
+      "ru": "70 → 650"
+     },
+     {
+      "zh": "120",
+      "zh-Hant": "120",
+      "en": "120",
+      "fr": "120",
+      "ja": "120",
+      "es": "120",
+      "ru": "120"
+     }
+    ],
+    [
+     {
+      "zh": "怒焰天崩",
+      "zh-Hant": "怒焰天崩",
+      "en": "Blazing Nova",
+      "fr": "Nova de rage",
+      "ja": "怒炎天崩",
+      "es": "Nova ígnea",
+      "ru": "Алый взрыв"
+     },
+     {
+      "zh": "主动技能，需要设置成快捷键后使用，比怒气爆发威力更大的全身爆炸，震开周围怪物。",
+      "zh-Hant": "主動技能，需要設定成快捷鍵後使用，比怒氣爆發威力更大的全身爆炸，震開周圍怪物。",
+      "en": "Active skill. Use it with a hotkey. A fiercer burst than Rage Burst that throws nearby monsters back.",
+      "fr": "Compétence active, à placer en raccourci: une explosion du corps plus puissante que l'Explosion de rage, qui repousse les monstres proches.",
+      "ja": "アクティブスキル。ショートカットに登録して使う。怒気爆発より強力な全身爆発で、周りの怪物を吹き飛ばす。",
+      "es": "Habilidad activa. Ponla en un atajo para usarla. Una explosión de todo el cuerpo más potente que Estallido de ira, que repele a los monstruos cercanos.",
+      "ru": "Активное умение: назначьте на быструю клавишу. Взрыв всем телом, мощнее «Взрыва ярости», отбрасывает монстров вокруг."
+     },
+     {
+      "zh": "32 → 320",
+      "zh-Hant": "32 → 320",
+      "en": "32 → 320",
+      "fr": "32 → 320",
+      "ja": "32 → 320",
+      "es": "32 → 320",
+      "ru": "32 → 320"
+     },
+     {
+      "zh": "100",
+      "zh-Hant": "100",
+      "en": "100",
+      "fr": "100",
+      "ja": "100",
+      "es": "100",
+      "ru": "100"
+     }
+    ],
+    [
+     {
+      "zh": "破军重斩",
+      "zh-Hant": "破軍重斬",
+      "en": "Army Breaker",
+      "fr": "Brise-armée",
+      "ja": "破軍重斬",
+      "es": "Rompehuestes",
+      "ru": "Ломщик рати"
+     },
+     {
+      "zh": "主动技能，需要设置成快捷键后使用，蓄力后斩出比一文字斩威力更大的一击。",
+      "zh-Hant": "主動技能，需要設定成快捷鍵後使用，蓄力後斬出比一文字斬威力更大的一擊。",
+      "en": "Active skill. Use it with a hotkey. After a charge, a heavier blow than Straight Slash.",
+      "fr": "Compétence active, à placer en raccourci: après concentration, un coup plus puissant que la Taille Ichimonji.",
+      "ja": "アクティブスキル。ショートカットに登録して使う。力を溜め、一文字斬りを超える威力の一撃を放つ。",
+      "es": "Habilidad activa. Ponla en un atajo para usarla. Tras cargar, asestas un golpe más potente que Tajo horizontal.",
+      "ru": "Активное умение: назначьте на быструю клавишу. Накопив силу, герой бьёт мощнее, чем «Разрез-черта»."
+     },
+     {
+      "zh": "150 → 270",
+      "zh-Hant": "150 → 270",
+      "en": "150 → 270",
+      "fr": "150 → 270",
+      "ja": "150 → 270",
+      "es": "150 → 270",
+      "ru": "150 → 270"
+     },
+     {
+      "zh": "120",
+      "zh-Hant": "120",
+      "en": "120",
+      "fr": "120",
+      "ja": "120",
+      "es": "120",
+      "ru": "120"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "elite",
+   "title": {
+    "zh": "精英怪",
+    "zh-Hant": "精英怪",
+    "en": "Elite monsters",
+    "fr": "Élites",
+    "ja": "エリート敵",
+    "es": "Élites",
+    "ru": "Элитные враги"
+   },
+   "about": {
+    "zh": "一部分野怪换成更强的精英，奖励更多。",
+    "zh-Hant": "一部分野怪換成更強的精英，獎勵更多。",
+    "en": "Some wild monsters turn elite, with better rewards.",
+    "fr": "Certains monstres deviennent des élites plus fortes, aux meilleures récompenses.",
+    "ja": "野生の怪物の一部がより強いエリートに変わり、報酬が増えます。",
+    "es": "Algunos monstruos pasan a ser élites más fuertes, con mejores premios.",
+    "ru": "Часть диких монстров заменяется элитными, и награды за них больше."
+   },
+   "columns": [
+    {
+     "zh": "名称",
+     "zh-Hant": "名稱",
+     "en": "Name",
+     "fr": "Nom",
+     "ja": "名前",
+     "es": "Nombre",
+     "ru": "Название"
+    },
+    {
+     "zh": "原版对应",
+     "zh-Hant": "原版對應",
+     "en": "Based on",
+     "fr": "Basé sur",
+     "ja": "元になるもの",
+     "es": "Basado en",
+     "ru": "Основа"
+    },
+    {
+     "zh": "生命",
+     "zh-Hant": "生命",
+     "en": "HP",
+     "fr": "PV",
+     "ja": "HP",
+     "es": "PV",
+     "ru": "Здоровье"
+    },
+    {
+     "zh": "攻击",
+     "zh-Hant": "攻擊",
+     "en": "Attack",
+     "fr": "Attaque",
+     "ja": "攻撃",
+     "es": "Ataque",
+     "ru": "Атака"
+    },
+    {
+     "zh": "经验",
+     "zh-Hant": "經驗",
+     "en": "EXP",
+     "fr": "EXP",
+     "ja": "経験値",
+     "es": "EXP",
+     "ru": "Опыт"
+    },
+    {
+     "zh": "金币",
+     "zh-Hant": "金幣",
+     "en": "Gold",
+     "fr": "Or",
+     "ja": "お金",
+     "es": "Oro",
+     "ru": "Золото"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "zh": "金冠鸭王",
+      "zh-Hant": "金冠鴨王",
+      "en": "Gold Crown Duck",
+      "fr": "Roi Canard d'or",
+      "ja": "金冠アヒル王",
+      "es": "Pato corona oro",
+      "ru": "Утиный царь"
+     },
+     {
+      "zh": "疯鸭",
+      "zh-Hant": "瘋鴨",
+      "en": "Mad Duck",
+      "fr": "Canard Fou",
+      "ja": "狂いアヒル",
+      "es": "Pato Loco",
+      "ru": "Бешеная утка"
+     },
+     {
+      "zh": "×2",
+      "zh-Hant": "×2",
+      "en": "×2",
+      "fr": "×2",
+      "ja": "×2",
+      "es": "×2",
+      "ru": "×2"
+     },
+     {
+      "zh": "×1.3",
+      "zh-Hant": "×1.3",
+      "en": "×1.3",
+      "fr": "×1.3",
+      "ja": "×1.3",
+      "es": "×1.3",
+      "ru": "×1.3"
+     },
+     {
+      "zh": "×2.5",
+      "zh-Hant": "×2.5",
+      "en": "×2.5",
+      "fr": "×2.5",
+      "ja": "×2.5",
+      "es": "×2.5",
+      "ru": "×2.5"
+     },
+     {
+      "zh": "×2.5",
+      "zh-Hant": "×2.5",
+      "en": "×2.5",
+      "fr": "×2.5",
+      "ja": "×2.5",
+      "es": "×2.5",
+      "ru": "×2.5"
+     }
+    ],
+    [
+     {
+      "zh": "紫电蜂后",
+      "zh-Hant": "紫電蜂后",
+      "en": "Violet Queen Bee",
+      "fr": "Reine des Guêpes",
+      "ja": "紫電の女王蜂",
+      "es": "Abeja reina lila",
+      "ru": "Царица пчёл"
+     },
+     {
+      "zh": "异形蜂",
+      "zh-Hant": "異形蜂",
+      "en": "Alien Wasp",
+      "fr": "Guêpe Alien",
+      "ja": "エイリアン蜂",
+      "es": "Avispa Alien",
+      "ru": "Чужая оса"
+     },
+     {
+      "zh": "×2",
+      "zh-Hant": "×2",
+      "en": "×2",
+      "fr": "×2",
+      "ja": "×2",
+      "es": "×2",
+      "ru": "×2"
+     },
+     {
+      "zh": "×1.3",
+      "zh-Hant": "×1.3",
+      "en": "×1.3",
+      "fr": "×1.3",
+      "ja": "×1.3",
+      "es": "×1.3",
+      "ru": "×1.3"
+     },
+     {
+      "zh": "×2.5",
+      "zh-Hant": "×2.5",
+      "en": "×2.5",
+      "fr": "×2.5",
+      "ja": "×2.5",
+      "es": "×2.5",
+      "ru": "×2.5"
+     },
+     {
+      "zh": "×2.5",
+      "zh-Hant": "×2.5",
+      "en": "×2.5",
+      "fr": "×2.5",
+      "ja": "×2.5",
+      "es": "×2.5",
+      "ru": "×2.5"
+     }
+    ],
+    [
+     {
+      "zh": "毒蘑菇王",
+      "zh-Hant": "毒蘑菇王",
+      "en": "Toxic Shroom King",
+      "fr": "Roi Amanite",
+      "ja": "毒キノコ王",
+      "es": "Rey seta tóxica",
+      "ru": "Яд-грибной царь"
+     },
+     {
+      "zh": "呆头菇",
+      "zh-Hant": "呆頭菇",
+      "en": "Dopey Shroom",
+      "fr": "Champi Niais",
+      "ja": "まぬけキノコ",
+      "es": "Seta Boba",
+      "ru": "Гриб-балбес"
+     },
+     {
+      "zh": "×2",
+      "zh-Hant": "×2",
+      "en": "×2",
+      "fr": "×2",
+      "ja": "×2",
+      "es": "×2",
+      "ru": "×2"
+     },
+     {
+      "zh": "×1.3",
+      "zh-Hant": "×1.3",
+      "en": "×1.3",
+      "fr": "×1.3",
+      "ja": "×1.3",
+      "es": "×1.3",
+      "ru": "×1.3"
+     },
+     {
+      "zh": "×2.5",
+      "zh-Hant": "×2.5",
+      "en": "×2.5",
+      "fr": "×2.5",
+      "ja": "×2.5",
+      "es": "×2.5",
+      "ru": "×2.5"
+     },
+     {
+      "zh": "×2.5",
+      "zh-Hant": "×2.5",
+      "en": "×2.5",
+      "fr": "×2.5",
+      "ja": "×2.5",
+      "es": "×2.5",
+      "ru": "×2.5"
+     }
+    ],
+    [
+     {
+      "zh": "黑铁蟹将",
+      "zh-Hant": "黑鐵蟹將",
+      "en": "Black Iron Crab",
+      "fr": "Amiral Crabe",
+      "ja": "黒鉄ガニ将軍",
+      "es": "Cangrejo negro",
+      "ru": "Чугунный краб"
+     },
+     {
+      "zh": "铁甲蟹",
+      "zh-Hant": "鐵甲蟹",
+      "en": "Iron Crab",
+      "fr": "Crabe Blindé",
+      "ja": "鉄甲ガニ",
+      "es": "Cangr.Blind.",
+      "ru": "Бронекраб"
+     },
+     {
+      "zh": "×2",
+      "zh-Hant": "×2",
+      "en": "×2",
+      "fr": "×2",
+      "ja": "×2",
+      "es": "×2",
+      "ru": "×2"
+     },
+     {
+      "zh": "×1.3",
+      "zh-Hant": "×1.3",
+      "en": "×1.3",
+      "fr": "×1.3",
+      "ja": "×1.3",
+      "es": "×1.3",
+      "ru": "×1.3"
+     },
+     {
+      "zh": "×2.5",
+      "zh-Hant": "×2.5",
+      "en": "×2.5",
+      "fr": "×2.5",
+      "ja": "×2.5",
+      "es": "×2.5",
+      "ru": "×2.5"
+     },
+     {
+      "zh": "×2.5",
+      "zh-Hant": "×2.5",
+      "en": "×2.5",
+      "fr": "×2.5",
+      "ja": "×2.5",
+      "es": "×2.5",
+      "ru": "×2.5"
+     }
+    ],
+    [
+     {
+      "zh": "火纹八爪王",
+      "zh-Hant": "火紋八爪王",
+      "en": "Flame Octopus",
+      "fr": "Pieuvre Feu",
+      "ja": "火紋タコ王",
+      "es": "Rey Ochopatas",
+      "ru": "Огнеосьминог"
+     },
+     {
+      "zh": "八爪虫",
+      "zh-Hant": "八爪蟲",
+      "en": "Octobug",
+      "fr": "Octobestiole",
+      "ja": "八本足の虫",
+      "es": "Ochopatas",
+      "ru": "Осьмижук"
+     },
+     {
+      "zh": "×2",
+      "zh-Hant": "×2",
+      "en": "×2",
+      "fr": "×2",
+      "ja": "×2",
+      "es": "×2",
+      "ru": "×2"
+     },
+     {
+      "zh": "×1.3",
+      "zh-Hant": "×1.3",
+      "en": "×1.3",
+      "fr": "×1.3",
+      "ja": "×1.3",
+      "es": "×1.3",
+      "ru": "×1.3"
+     },
+     {
+      "zh": "×2.5",
+      "zh-Hant": "×2.5",
+      "en": "×2.5",
+      "fr": "×2.5",
+      "ja": "×2.5",
+      "es": "×2.5",
+      "ru": "×2.5"
+     },
+     {
+      "zh": "×2.5",
+      "zh-Hant": "×2.5",
+      "en": "×2.5",
+      "fr": "×2.5",
+      "ja": "×2.5",
+      "es": "×2.5",
+      "ru": "×2.5"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "hard",
+   "title": {
+    "zh": "困难档",
+    "zh-Hant": "困難檔",
+    "en": "Hard mode",
+    "fr": "Difficile",
+    "ja": "困難モード",
+    "es": "Difícil",
+    "ru": "Сложный"
+   },
+   "about": {
+    "zh": "怪物打得更痛，经验和金币更多。",
+    "zh-Hant": "怪物打得更痛，經驗和金幣更多。",
+    "en": "Monsters hit harder and give more EXP and gold.",
+    "fr": "Les monstres frappent plus fort et donnent plus d'expérience et d'or.",
+    "ja": "怪物の攻撃が痛くなり、経験値とお金が増えます。",
+    "es": "Los monstruos pegan más fuerte y dan más experiencia y oro.",
+    "ru": "Монстры бьют сильнее и дают больше опыта и золота."
+   },
+   "columns": [],
+   "rows": []
+  }
+ ]
+}
