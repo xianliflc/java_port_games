@@ -4,7 +4,7 @@
 
 [![Mentioned in Awesome J2ME](https://awesome.re/mentioned-badge.svg)](https://github.com/hstsethi/awesome-j2me)
 
-昔のJava（J2ME）携帯ゲームを、今使っている端末で遊べるようにした非公式の移植版です。移植するだけでなく、原作の不具合を修正し、画面や操作を改良して、新しいコンテンツも加えています。
+昔のJava（J2ME）携帯ゲームを、今使っている端末で遊べるようにした非公式の移植版です。移植するだけでなく、画面をHDリマスターし、原作の不具合を修正して、操作を改良し、新しいコンテンツも加えています。
 
 **ゲームの移植を続けていて、毎日更新しています。**
 
@@ -23,13 +23,14 @@
 <a href="https://xianliflc.github.io/java_port_games/chuanyue/index.ja.html"><img src="games/chuanyue/published/screenshots/01-title.png" alt="時空英雄：時を越えた女剣士伝" width="23%"></a>
 </p>
 
-## 移植・修正・改良・追加
+## 移植・HDリマスター・修正・改良・追加
 
 | | 内容 |
 |---|---|
 | **移植** | 昔の携帯ゲームがブラウザで動きます。移植が完了したゲームにはダウンロード版もあります |
+| **HDリマスター** | 『初唐風雲録』『魔界戦記』『戦神のハンマー』には、4倍のグラフィックを使うHDモードがあります。オフにもできます |
 | **修正** | 原作の不具合を修正しています |
-| **改良** | 高画質、キーボードとゲームパッドでの操作、倍速 |
+| **改良** | キーボードとゲームパッドでの操作、倍速 |
 | **追加** | 『初唐風雲録』には12個、『魔界戦記』には4個のコンテンツパックがあります。初期状態はオフです |
 | **翻訳** | ゲーム内の文章を順次、複数の言語に翻訳します |
 
@@ -63,6 +64,7 @@
 - [awesome-browser-games](https://github.com/0xwagmi/awesome-browser-games)：ブラウザゲームの一覧。
 - [GITB](https://github.com/bhivourdevnath-stack/GITB)：資料とサイトのディレクトリ。
 - [3f343](https://3f343.com/en/games/keypad-era-5234/)：個人プロジェクトのディレクトリ。
+- [open-tool-index](https://github.com/Zer-0ne/open-tool-index)：ツールと個人開発製品のディレクトリ、Other の項目。
 
 ## ゲームページの内容
 

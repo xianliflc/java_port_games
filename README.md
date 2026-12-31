@@ -2,13 +2,13 @@
 
 [![Mentioned in Awesome J2ME](https://awesome.re/mentioned-badge.svg)](https://github.com/hstsethi/awesome-j2me)
 
-这里是老 Java (J2ME) 手机游戏的非官方移植版。本项目不只是移植，还修复原版缺陷、优化画面和操作、增加新内容。
+这里是老 Java (J2ME) 手机游戏的非官方移植版。本项目不只是移植，还做高清重制、修复原版缺陷、优化操作、增加新内容。
 
 **我们正在积极移植游戏，每天都有更新。** We are actively porting games, and we post updates every day.
 
 **移植版游戏会陆续翻译成多种语言，让说不同语言的玩家都能玩到。** We will translate the games into more languages, so that players who speak different languages can play them.
 
-Unofficial ports of old Java (J2ME) phone games, for the devices that you use today. The project does more than port the games: it fixes original bugs, improves graphics and controls, and adds new content.
+Unofficial ports of old Java (J2ME) phone games, for the devices that you use today. The project does more than port the games: it remasters them in HD, fixes original bugs, improves controls, and adds new content.
 
 **[中文](#中文) · [English](#english) · [Français](README.fr.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Русский](README.ru.md)**
 
@@ -25,13 +25,14 @@ Unofficial ports of old Java (J2ME) phone games, for the devices that you use to
 <a href="https://xianliflc.github.io/java_port_games/chuanyue/"><img src="games/chuanyue/published/screenshots/01-title.png" alt="时空英雄之穿越侠女传 Heroes of Time and Space" width="23%"></a>
 </p>
 
-## 移植 · 修复 · 优化 · 新内容 / Port, fix, improve, add
+## 移植 · 高清重制 · 修复 · 优化 · 新内容 / Port, remaster, fix, improve, add
 
 | | 中文 | English |
 |---|---|---|
 | **移植 Port** | 老手机游戏在浏览器里运行。移植完成的游戏还有下载版 | Old phone games run in the browser. A finished port also has downloads |
+| **高清重制 HD remaster** | 《初唐风云录》《魔界战纪》《战神之锤》有高清模式，把原版画面放大 4 倍。可以关闭 | *Chronicles of the Early Tang*, *Netherworld Chronicle*, and *Hammer of the War God* have an HD mode with 4× art. You can turn it off |
 | **修复 Fix** | 修复原版缺陷 | Bugs of the original games are fixed |
-| **优化 Improve** | 高清画面，键盘和手柄操作，加速 | HD graphics, keyboard and gamepad controls, a speed-up option |
+| **优化 Improve** | 键盘和手柄操作，加速 | Keyboard and gamepad controls, a speed-up option |
 | **新内容 Add** | 《初唐风云录》有 12 个内容包，《魔界战纪》有 4 个，默认关闭 | *Chronicles of the Early Tang* has 12 content packs and *Netherworld Chronicle* has 4, off by default |
 | **翻译 Translate** | 游戏内文字会陆续翻译成多种语言 | Game text will be translated into more languages |
 
@@ -65,6 +66,7 @@ Unofficial ports of old Java (J2ME) phone games, for the devices that you use to
 - [awesome-browser-games](https://github.com/0xwagmi/awesome-browser-games)：浏览器游戏清单。<br>A list of browser games.
 - [GITB](https://github.com/bhivourdevnath-stack/GITB)：资源和网站目录。<br>A directory of resources and websites.
 - [3f343](https://3f343.com/en/games/keypad-era-5234/)：独立项目目录。<br>A directory of independent projects.
+- [open-tool-index](https://github.com/Zer-0ne/open-tool-index)：工具和独立产品目录，在 Other 部分。<br>A directory of tools and indie products, in the Other section.
 
 ## 中文
 

@@ -4,7 +4,7 @@
 
 [![Mentioned in Awesome J2ME](https://awesome.re/mentioned-badge.svg)](https://github.com/hstsethi/awesome-j2me)
 
-Portages non officiels d'anciens jeux Java (J2ME) pour téléphone, pour les appareils que vous utilisez aujourd'hui. Le projet fait plus que porter les jeux : il corrige les bugs d'origine, améliore l'image et les commandes, et ajoute du contenu.
+Portages non officiels d'anciens jeux Java (J2ME) pour téléphone, pour les appareils que vous utilisez aujourd'hui. Le projet fait plus que porter les jeux : il les remasterise en HD, corrige les bugs d'origine, améliore les commandes et ajoute du contenu.
 
 **Nous portons des jeux activement et nous publions des nouveautés chaque jour.**
 
@@ -25,13 +25,14 @@ Portages non officiels d'anciens jeux Java (J2ME) pour téléphone, pour les app
 <a href="https://xianliflc.github.io/java_port_games/chuanyue/index.fr.html"><img src="games/chuanyue/published/screenshots/01-title.png" alt="时空英雄之穿越侠女传 Héros du temps et de l'espace" width="23%"></a>
 </p>
 
-## Porter, corriger, améliorer, ajouter
+## Porter, remasteriser, corriger, améliorer, ajouter
 
 | | Ce que cela veut dire |
 |---|---|
 | **Porter** | Les anciens jeux pour téléphone fonctionnent dans le navigateur. Un portage terminé a aussi des téléchargements |
+| **Remaster HD** | *Chroniques des débuts des Tang*, *Chronique des Enfers* et *Le Marteau du dieu de la guerre* ont un mode HD avec des images 4×. On peut le désactiver |
 | **Corriger** | Des bugs des jeux d'origine sont corrigés |
-| **Améliorer** | Image HD, commandes au clavier et à la manette, plus de vitesse |
+| **Améliorer** | Commandes au clavier et à la manette, plus de vitesse |
 | **Ajouter** | *Chroniques des débuts des Tang* a 12 packs de contenu et *Chronique des Enfers* en a 4, désactivés par défaut |
 | **Traduire** | Le texte des jeux sera traduit dans d'autres langues |
 
@@ -65,6 +66,7 @@ Les jeux n'en sont pas tous à la même étape. La comparaison sur la page de ch
 - [awesome-browser-games](https://github.com/0xwagmi/awesome-browser-games) : une liste de jeux pour navigateur.
 - [GITB](https://github.com/bhivourdevnath-stack/GITB) : un annuaire de ressources et de sites.
 - [3f343](https://3f343.com/en/games/keypad-era-5234/) : un annuaire de projets indépendants.
+- [open-tool-index](https://github.com/Zer-0ne/open-tool-index) : un annuaire d’outils et de produits indépendants, section Other.
 
 ## À propos du projet
 

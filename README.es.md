@@ -4,7 +4,7 @@
 
 [![Mentioned in Awesome J2ME](https://awesome.re/mentioned-badge.svg)](https://github.com/hstsethi/awesome-j2me)
 
-Ports no oficiales de juegos Java (J2ME) antiguos para móvil, para los dispositivos que usas hoy. El proyecto hace más que portar los juegos: corrige errores originales, mejora los gráficos y los controles, y añade contenido nuevo.
+Ports no oficiales de juegos Java (J2ME) antiguos para móvil, para los dispositivos que usas hoy. El proyecto hace más que portar los juegos: los remasteriza en HD, corrige errores originales, mejora los controles y añade contenido nuevo.
 
 **Estamos portando juegos de forma activa y publicamos novedades cada día.**
 
@@ -25,13 +25,14 @@ Ports no oficiales de juegos Java (J2ME) antiguos para móvil, para los disposit
 <a href="https://xianliflc.github.io/java_port_games/chuanyue/index.es.html"><img src="games/chuanyue/published/screenshots/01-title.png" alt="时空英雄之穿越侠女传 Héroes del tiempo y el espacio" width="23%"></a>
 </p>
 
-## Portar, corregir, mejorar, añadir
+## Portar, remasterizar, corregir, mejorar, añadir
 
 | | Qué significa |
 |---|---|
 | **Portar** | Los juegos antiguos para móvil funcionan en el navegador. Un port terminado también tiene descargas |
+| **Remaster HD** | *Crónicas del alba de los Tang*, *Crónica del Inframundo* y *El martillo del dios de la guerra* tienen un modo HD con gráficos 4×. Se puede desactivar |
 | **Corregir** | Se corrigen errores de los juegos originales |
-| **Mejorar** | Gráficos HD, controles de teclado y mando, más velocidad |
+| **Mejorar** | Controles de teclado y mando, más velocidad |
 | **Añadir** | *Crónicas del alba de los Tang* tiene 12 paquetes de contenido y *Crónica del Inframundo* tiene 4, desactivados de forma predeterminada |
 | **Traducir** | El texto de los juegos se traducirá a más idiomas |
 
@@ -65,6 +66,7 @@ Cada juego está en una fase distinta. La comparación de la página de cada jue
 - [awesome-browser-games](https://github.com/0xwagmi/awesome-browser-games): lista de juegos para navegador.
 - [GITB](https://github.com/bhivourdevnath-stack/GITB): directorio de recursos y sitios.
 - [3f343](https://3f343.com/en/games/keypad-era-5234/): directorio de proyectos independientes.
+- [open-tool-index](https://github.com/Zer-0ne/open-tool-index): directorio de herramientas y productos independientes, sección Other.
 
 ## Sobre el proyecto
 
