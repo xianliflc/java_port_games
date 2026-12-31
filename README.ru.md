@@ -67,6 +67,7 @@
 - [GITB](https://github.com/bhivourdevnath-stack/GITB): каталог ресурсов и сайтов.
 - [3f343](https://3f343.com/en/games/keypad-era-5234/): каталог независимых проектов.
 - [open-tool-index](https://github.com/Zer-0ne/open-tool-index): каталог инструментов и независимых продуктов, раздел Other.
+- [carrot](https://github.com/xx025/carrot): каталог ИИ-инструментов и сайтов, раздел приложений и развлечений.
 
 ## О проекте
 

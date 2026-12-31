@@ -683,3 +683,37 @@ body.play { background: #000; }
   body.own-keys.with-pad .play-area { grid-template-areas: "frame act"; grid-template-columns: minmax(0, 1fr) auto; }
   body.own-keys.with-pad .pad-act { grid-area: act; grid-template-columns: repeat(2, var(--key)); }
 }
+
+/* Phones and tablets: a game page is long, so the list of contents stays under the header. */
+@media (max-width: 991.98px) and (min-height: 501px) {
+  .row > .col-lg-3:has(> .toc) { position: sticky; top: 3.8rem; z-index: 3; background: var(--bs-body-bg);
+    padding-block: 0.25rem; }
+  .toc .nav { flex-wrap: nowrap; overflow-x: auto; white-space: nowrap; }
+  article h2, article h3, .compare h2, .extras h2 { scroll-margin-top: 7.75rem; }
+}
+
+@media (max-width: 575.98px) {
+  .language-notice { padding-block: 0.25rem !important; }
+  /* A long game name takes two lines. It is not cut. */
+  .play-name { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; white-space: normal !important;
+    font-size: 0.75rem; line-height: 1.35; }
+  .play-name small { font-size: 0.75rem; }
+}
+
+/* More room for a finger. A field with text under 16 px makes iOS zoom the page. */
+@media (pointer: coarse) {
+  /* Padding keeps the words of a link button in the middle. A minimum height does not. */
+  main .btn:not(.btn-sm):not(.btn-lg):not(.btn-close):not(.btn-link), .masthead .follow.btn { padding-block: 0.65rem; }
+  .finder-search input, .sort select { min-height: 2.75rem; }
+  .finder-search input, .sort select { font-size: 1rem; }
+  a.badge { display: inline-flex; align-items: center; min-height: 2.25rem; }
+  .language-notice a, .releases h3 a, .updates .h6 a, .dashboard + * .d-flex > a, .justify-content-between > a:not(.btn) {
+    display: inline-block; padding-block: 0.6rem; }
+  summary.pack, .pack > summary { padding-block: 0.7rem !important; }
+  .listed a { min-width: 2.75rem; }
+}
+/* A short screen on its side keeps the small buttons of the header and the game bar. */
+@media (pointer: coarse) and (orientation: landscape) and (max-height: 500px) {
+  .masthead .follow.btn { padding-block: 0.2rem; }
+  .play-bar .btn { min-height: 0; }
+}

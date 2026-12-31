@@ -169,7 +169,7 @@
         "请在 GitHub 上提交问题。"
       ]
     ],
-    "dashboard_heading": "移植 · 修复 · 优化 · 新内容",
+    "dashboard_heading": "移植 · 高清重制 · 修复 · 优化 · 新内容",
     "stat_games": "移植项目",
     "stat_fixes": "修复了缺陷",
     "stat_better": "做了优化",
@@ -433,7 +433,7 @@
         "請在 GitHub 上提出問題。"
       ]
     ],
-    "dashboard_heading": "移植 · 修復 · 優化 · 新內容",
+    "dashboard_heading": "移植 · 高清重製 · 修復 · 優化 · 新內容",
     "stat_games": "移植專案",
     "stat_fixes": "修復了缺陷",
     "stat_better": "做了優化",
@@ -697,7 +697,7 @@
         "Open an issue on GitHub."
       ]
     ],
-    "dashboard_heading": "Port · Fix · Improve · Add",
+    "dashboard_heading": "Port · Remaster · Fix · Improve · Add",
     "stat_games": "Projects",
     "stat_fixes": "With bug fixes",
     "stat_better": "Improved",
@@ -961,7 +961,7 @@
         "Ouvrez un ticket sur GitHub."
       ]
     ],
-    "dashboard_heading": "Porter · Corriger · Améliorer · Ajouter",
+    "dashboard_heading": "Porter · Remasteriser · Corriger · Améliorer · Ajouter",
     "stat_games": "Portages",
     "stat_fixes": "Avec corrections",
     "stat_better": "Améliorés",
@@ -1225,7 +1225,7 @@
         "GitHubでissueを作成してください。"
       ]
     ],
-    "dashboard_heading": "移植・修正・改良・追加",
+    "dashboard_heading": "移植・HDリマスター・修正・改良・追加",
     "stat_games": "プロジェクト数",
     "stat_fixes": "不具合修正あり",
     "stat_better": "改良あり",
@@ -1489,7 +1489,7 @@
         "Abre un issue en GitHub."
       ]
     ],
-    "dashboard_heading": "Portar · Corregir · Mejorar · Añadir",
+    "dashboard_heading": "Portar · Remasterizar · Corregir · Mejorar · Añadir",
     "stat_games": "Proyectos",
     "stat_fixes": "Con errores corregidos",
     "stat_better": "Mejorados",
@@ -1753,7 +1753,7 @@
         "Создайте issue на GitHub."
       ]
     ],
-    "dashboard_heading": "Перенос · Исправления · Улучшения · Новое",
+    "dashboard_heading": "Перенос · HD-ремастер · Исправления · Улучшения · Новое",
     "stat_games": "Проекты",
     "stat_fixes": "С исправлениями",
     "stat_better": "Улучшены",

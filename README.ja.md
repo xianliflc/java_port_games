@@ -65,6 +65,7 @@
 - [GITB](https://github.com/bhivourdevnath-stack/GITB)：資料とサイトのディレクトリ。
 - [3f343](https://3f343.com/en/games/keypad-era-5234/)：個人プロジェクトのディレクトリ。
 - [open-tool-index](https://github.com/Zer-0ne/open-tool-index)：ツールと個人開発製品のディレクトリ、Other の項目。
+- [carrot](https://github.com/xx025/carrot)：AIツールとウェブサイトのディレクトリ、生活・娯楽アプリの項目。
 
 ## ゲームページの内容
 

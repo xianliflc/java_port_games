@@ -67,6 +67,7 @@ Les jeux n'en sont pas tous à la même étape. La comparaison sur la page de ch
 - [GITB](https://github.com/bhivourdevnath-stack/GITB) : un annuaire de ressources et de sites.
 - [3f343](https://3f343.com/en/games/keypad-era-5234/) : un annuaire de projets indépendants.
 - [open-tool-index](https://github.com/Zer-0ne/open-tool-index) : un annuaire d’outils et de produits indépendants, section Other.
+- [carrot](https://github.com/xx025/carrot) : un annuaire d’outils d’IA et de sites, section applications et loisirs.
 
 ## À propos du projet
 

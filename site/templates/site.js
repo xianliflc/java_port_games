@@ -384,11 +384,18 @@
     waiting = false;
     var current = -1;
     targets.forEach(function (target, index) {
-      // 100px: the heading is at the top of the window, below the space that a jump leaves.
-      if (target && target.getBoundingClientRect().top <= 100) current = index;
+      // The heading is at the top of the window, below the space that a jump leaves. A narrow
+      // screen also has the list of contents there.
+      var line = window.innerWidth < 992 ? 132 : 100;
+      if (target && target.getBoundingClientRect().top <= line) current = index;
     });
     links.forEach(function (link, index) {
       link.classList.toggle("active", index === current);
+      // A narrow screen shows the list in one line: the marked entry stays in view.
+      var row = link.closest(".nav");
+      if (index === current && !link.hasAttribute("aria-current") && row.scrollWidth > row.clientWidth) {
+        row.scrollLeft += link.getBoundingClientRect().left - row.getBoundingClientRect().left - 8;
+      }
       if (index === current) link.setAttribute("aria-current", "true");
       else link.removeAttribute("aria-current");
     });

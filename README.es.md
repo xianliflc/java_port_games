@@ -67,6 +67,7 @@ Cada juego está en una fase distinta. La comparación de la página de cada jue
 - [GITB](https://github.com/bhivourdevnath-stack/GITB): directorio de recursos y sitios.
 - [3f343](https://3f343.com/en/games/keypad-era-5234/): directorio de proyectos independientes.
 - [open-tool-index](https://github.com/Zer-0ne/open-tool-index): directorio de herramientas y productos independientes, sección Other.
+- [carrot](https://github.com/xx025/carrot): directorio de herramientas de IA y sitios web, sección de aplicaciones y ocio.
 
 ## Sobre el proyecto
 
