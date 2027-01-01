@@ -68,6 +68,7 @@ Cada juego está en una fase distinta. La comparación de la página de cada jue
 - [3f343](https://3f343.com/en/games/keypad-era-5234/): directorio de proyectos independientes.
 - [open-tool-index](https://github.com/Zer-0ne/open-tool-index): directorio de herramientas y productos independientes, sección Other.
 - [carrot](https://github.com/xx025/carrot): directorio de herramientas de IA y sitios web, sección de aplicaciones y ocio.
+- [awesome-wilderness](https://www.wsite.club/explore/works/keypad-era/): directorio de sitios independientes y experimentos web.
 
 ## Sobre el proyecto
 
