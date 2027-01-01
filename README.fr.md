@@ -95,6 +95,10 @@ Si vous trouvez un problème dans un jeu ou sur le site, [ouvrez une issue](http
 
 Les dons sont facultatifs. Ils servent à porter d'autres jeux. Voir la [page des dons](https://xianliflc.github.io/java_port_games/donate.fr.html).
 
-### Droits d'auteur
+### Avertissement
 
-Ces jeux sont des portages non officiels. Ils n'ont aucun lien avec les développeurs ou les éditeurs d'origine. Les ressources des jeux appartiennent à leurs détenteurs. Si vous détenez des droits et voulez retirer un jeu, ouvrez une issue.
+- **Projet non officiel:** Ces jeux sont des portages non officiels, sans lien avec les développeurs ou éditeurs d'origine. Les droits d'auteur, les ressources et les marques des jeux d'origine appartiennent à leurs propriétaires.
+- **Gratuit:** Les jeux et ce site sont gratuits et sans publicité. Les dons sont facultatifs. Ils n'achètent ni jeu, ni téléchargement, ni fonction.
+- **Aucune garantie:** Les jeux et ce site sont fournis en l'état. Un portage peut avoir des défauts et différer de l'original. Vous pouvez perdre des sauvegardes. Vous les utilisez à vos risques.
+- **Sauvegardes et statistiques:** La version web garde les sauvegardes dans votre navigateur seulement. Le site compte les visites et les parties avec GoatCounter, sans cookies.
+- **Ayants droit:** Si vous êtes ayant droit et voulez un retrait, ouvrez un ticket sur GitHub. Nous retirerons le contenu.

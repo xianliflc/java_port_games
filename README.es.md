@@ -95,6 +95,10 @@ Si encuentras un problema en un juego o en el sitio web, [abre un issue](https:/
 
 Las donaciones son opcionales. Sirven para portar más juegos. Consulta la [página de donaciones](https://xianliflc.github.io/java_port_games/donate.es.html).
 
-### Derechos de autor
+### Aviso legal
 
-Estos juegos son ports no oficiales. No tienen relación con los desarrolladores ni las distribuidoras originales. Los recursos de los juegos pertenecen a sus titulares. Si eres titular de los derechos y quieres que se retire un juego, abre un issue.
+- **Proyecto no oficial:** Estos juegos son adaptaciones no oficiales, sin relación con los desarrolladores ni editores originales. Los derechos de autor, recursos y marcas de los juegos originales pertenecen a sus propietarios.
+- **Sin coste:** Los juegos y este sitio son gratuitos y sin publicidad. Las donaciones son voluntarias. No compran juegos, descargas ni funciones.
+- **Sin garantía:** Los juegos y este sitio se ofrecen tal cual. Una adaptación puede tener fallos y diferir del original. Puedes perder partidas guardadas. Los usas bajo tu responsabilidad.
+- **Partidas y estadísticas:** La versión web guarda las partidas solo en tu navegador. El sitio cuenta visitas y partidas con GoatCounter, que no usa cookies.
+- **Titulares de derechos:** Si eres titular de derechos y quieres retirar contenido, abre una incidencia en GitHub. Lo retiraremos.

@@ -95,9 +95,13 @@ Unofficial ports of old Java (J2ME) phone games, for the devices that you use to
 
 捐款完全自愿，用来移植更多的游戏。说明见[捐款页](https://xianliflc.github.io/java_port_games/donate.html)。
 
-### 版权
+### 免责声明
 
-这些游戏是非官方移植，和原开发商、发行商无关。游戏素材的版权属于原权利人。如果你是权利人并且要求下架，请提一个 issue。
+- **非官方项目：** 本项目的游戏是非官方移植，与原开发商和发行商无关。原游戏的版权、素材和商标属于原权利人。
+- **不收费：** 游戏和本站免费，没有广告。捐款完全自愿，不购买任何游戏、下载或功能。
+- **不提供担保：** 游戏和本站按现状提供。移植版可能有缺陷，也可能和原版不同。存档可能丢失。使用风险由你承担。
+- **存档和统计：** 网页版的存档只保存在你的浏览器里。本站用 GoatCounter 统计访问和游玩次数，它不使用 cookie。
+- **权利人：** 如果你是权利人并且要求下架，请在 GitHub 上提交 issue。我们会移除相关内容。
 
 ## English
 
@@ -123,6 +127,10 @@ If you find a problem in a game or on the website, [open an issue](https://githu
 
 Donations are optional. They pay for the port of more games. See the [donation page](https://xianliflc.github.io/java_port_games/donate.en.html).
 
-### Copyright
+### Disclaimer
 
-These games are unofficial ports. They have no connection with the original developers or publishers. The game assets belong to their owners. If you are a rights holder and want a game removed, open an issue.
+- **Unofficial project:** These games are unofficial ports. They have no connection with the original developers or publishers. The copyright, assets and trademarks of the original games belong to their owners.
+- **No charge:** The games and this site are free and have no advertising. Donations are optional. They do not buy a game, a download or a feature.
+- **No warranty:** The games and this site are provided as is. A port can have faults and can differ from the original. You can lose saves. You use them at your own risk.
+- **Saves and counting:** The browser version keeps saves only in your browser. The site counts visits and plays with GoatCounter, which uses no cookies.
+- **Rights holders:** If you are a rights holder and want content removed, open an issue on GitHub. We will remove it.

@@ -1063,6 +1063,7 @@ def page(strings: dict, lang: str, preview: bool, *, entry: bool, root: str, fol
         "home_file": f'index{words["page_suffix"]}.html', "site_name": words["site_name"],
         "donate_file": f'donate{words["page_suffix"]}.html', "donate_label": words["donate_label"],
         "footer": words["footer"], "repo_url": html.escape(repo_url),
+        "disclaimer_file": f'disclaimer{words["page_suffix"]}.html', "disclaimer_label": words["disclaimer_heading"],
         "repo_label": words["repo_label"], "report_label": words["report_label"],
         "counter_script": counter_script(code),
         "visits": counter(code, "TOTAL", words["count_visits"], "visits"),
@@ -1167,7 +1168,7 @@ def build(preview: bool) -> None:
     repo_url = f'https://github.com/{registry["site"]["repo"]}'
     code = "" if preview else counter_code(registry)
     counts = download_counts(registry["site"]["repo"])
-    pages = [("", "index"), ("", "donate")] + ([("", "updates")] if site_url else [])
+    pages = [("", "index"), ("", "donate"), ("", "disclaimer")] + ([("", "updates")] if site_url else [])
     pages += [("", "listed")] if registry.get("listed_in") else []
     changed: dict[str, str] = {}  # date of the latest release of each game folder
     check_numbers(registry["games"])
@@ -1498,6 +1499,15 @@ def build(preview: bool) -> None:
             write_page(out, strings, lang, preview, root="", folder="", base="updates", site_url=site_url,
                        repo_url=repo_url, title=f'{words["updates_heading"]} | {words["site_name"]}',
                        description=words["updates_intro"], page_class="updates", content=content, code=code)
+        content = fill("disclaimer.html", {
+            "heading": words["disclaimer_heading"],
+            "back_href": f"index{page_suffix}.html", "back_label": words["back_label"],
+            "items": "\n".join(f'<h2 class="h5 mt-4">{title}</h2>\n<p>{text}</p>'
+                               for title, text in words["disclaimer_items"]),
+        })
+        write_page(out, strings, lang, preview, root="", folder="", base="disclaimer", site_url=site_url,
+                   repo_url=repo_url, title=f'{words["disclaimer_heading"]} | {words["site_name"]}',
+                   description=words["disclaimer_items"][0][1], page_class="disclaimer", content=content, code=code)
         channels = registry.get("donate", [])
         ways = donation(channels, words, lang, out)
         question, without_counter, with_counter = words["donate_faq_stats"]
