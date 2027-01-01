@@ -67,6 +67,7 @@
 - [open-tool-index](https://github.com/Zer-0ne/open-tool-index)：ツールと個人開発製品のディレクトリ、Other の項目。
 - [carrot](https://github.com/xx025/carrot)：AIツールとウェブサイトのディレクトリ、生活・娯楽アプリの項目。
 - [awesome-wilderness](https://www.wsite.club/explore/works/keypad-era/)：個人サイトとウェブ実験のディレクトリ。
+- [obscuraweb](https://obscuraweb.vercel.app/links.html)：個人サイトへのリンク集、curiosities の項目。
 
 ## ゲームページの内容
 

@@ -69,6 +69,7 @@ Les jeux n'en sont pas tous à la même étape. La comparaison sur la page de ch
 - [open-tool-index](https://github.com/Zer-0ne/open-tool-index) : un annuaire d’outils et de produits indépendants, section Other.
 - [carrot](https://github.com/xx025/carrot) : un annuaire d’outils d’IA et de sites, section applications et loisirs.
 - [awesome-wilderness](https://www.wsite.club/explore/works/keypad-era/) : un annuaire de sites indépendants et d’expériences web.
+- [obscuraweb](https://obscuraweb.vercel.app/links.html) : un annuaire de liens vers des sites indépendants, section curiosities.
 
 ## À propos du projet
 

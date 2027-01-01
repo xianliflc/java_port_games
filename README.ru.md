@@ -69,6 +69,7 @@
 - [open-tool-index](https://github.com/Zer-0ne/open-tool-index): каталог инструментов и независимых продуктов, раздел Other.
 - [carrot](https://github.com/xx025/carrot): каталог ИИ-инструментов и сайтов, раздел приложений и развлечений.
 - [awesome-wilderness](https://www.wsite.club/explore/works/keypad-era/): каталог независимых сайтов и веб-экспериментов.
+- [obscuraweb](https://obscuraweb.vercel.app/links.html): каталог ссылок на независимые сайты, раздел curiosities.
 
 ## О проекте
 

@@ -69,6 +69,7 @@ Cada juego está en una fase distinta. La comparación de la página de cada jue
 - [open-tool-index](https://github.com/Zer-0ne/open-tool-index): directorio de herramientas y productos independientes, sección Other.
 - [carrot](https://github.com/xx025/carrot): directorio de herramientas de IA y sitios web, sección de aplicaciones y ocio.
 - [awesome-wilderness](https://www.wsite.club/explore/works/keypad-era/): directorio de sitios independientes y experimentos web.
+- [obscuraweb](https://obscuraweb.vercel.app/links.html): directorio de enlaces a sitios independientes, sección curiosities.
 
 ## Sobre el proyecto
 
