@@ -68,6 +68,7 @@
 - [carrot](https://github.com/xx025/carrot)：AIツールとウェブサイトのディレクトリ、生活・娯楽アプリの項目。
 - [awesome-wilderness](https://www.wsite.club/explore/works/keypad-era/)：個人サイトとウェブ実験のディレクトリ。
 - [obscuraweb](https://obscuraweb.vercel.app/links.html)：個人サイトへのリンク集、curiosities の項目。
+- [OpenGithubs/weekly](https://github.com/OpenGithubs/weekly)：おすすめのオープンソースの一覧。最新の項目。
 
 ## ゲームページの内容
 

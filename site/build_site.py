@@ -461,6 +461,18 @@ def dashboard(entries: list[dict], words: dict) -> str:
     })
 
 
+def warn_missing_glyphs() -> None:
+    """The pixel fonts are subsets. A new character in a name or a heading shows in another font."""
+    known = set((TEMPLATES / "fonts" / "chars.txt").read_text(encoding="utf-8"))
+    texts = [TEMPLATES / "strings.json", ROOT / "games" / "registry.json"]
+    used = "".join(path.read_text(encoding="utf-8") for path in texts)
+    for document in ROOT.glob("games/*/published/*.md"):
+        used += "".join(line for line in document.read_text(encoding="utf-8").splitlines() if line.startswith("#"))
+    missing = sorted(set(used) - known - {"\n"})
+    if missing:
+        print(f"WARNING: the pixel fonts miss {len(missing)} characters, run fonts.py: {''.join(missing[:40])}")
+
+
 def stage(game: dict, version: str) -> str:
     """"preview" before the port was complete, "complete" for the version that completed it, then "optimized"."""
     done = game.get("done_version")
@@ -1423,10 +1435,10 @@ def build(preview: bool) -> None:
                 if lang == "zh":
                     write(target / "play" / "index.html", play_page(strings, lang, preview, entry=True, **options))
             if release:
-                recent[lang].append((release["date"], f'<a href="{slug}/index{page_suffix}.html#latest">'
+                recent[lang].append((release["date"], f'<span><a href="{slug}/index{page_suffix}.html#latest">'
                                      f'{html.escape(name)} {html.escape(version)} '
-                                     f'<span class="text-body-secondary">{release["date"][5:]}</span> '
-                                     f'{stage_badge(game, version, words)}</a>'))
+                                     f'<span class="text-body-secondary">{release["date"][5:]}</span></a> '
+                                     f'{stage_badge(game, version, words)}</span>'))
             # The first row of a wide screen loads at once, the rest when the reader scrolls to it.
             lazy = ' loading="lazy"' if len(cards[lang]) >= 4 else ""
             card_cover = (f'<img src="{slug}/{pictured}{shots[0]}" alt="{html.escape(name)}"{lazy}>'
@@ -1570,6 +1582,7 @@ def build(preview: bool) -> None:
     shutil.copytree(TEMPLATES / GAME_PREVIEWS, out / "assets" / GAME_PREVIEWS, dirs_exist_ok=True)
     shutil.copytree(TEMPLATES / "icons", out / "assets" / "icons", dirs_exist_ok=True)
     shutil.copytree(TEMPLATES / "fonts", out / "assets" / "fonts", dirs_exist_ok=True)
+    warn_missing_glyphs()
     bootstrap = TEMPLATES / "vendor" / "bootstrap"
     shutil.copyfile(bootstrap / "bootstrap.min.css", out / "assets" / "bootstrap.min.css")
     shutil.copyfile(bootstrap / "LICENSE", out / "assets" / "bootstrap-LICENSE.txt")

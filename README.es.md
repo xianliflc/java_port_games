@@ -70,6 +70,7 @@ Cada juego está en una fase distinta. La comparación de la página de cada jue
 - [carrot](https://github.com/xx025/carrot): directorio de herramientas de IA y sitios web, sección de aplicaciones y ocio.
 - [awesome-wilderness](https://www.wsite.club/explore/works/keypad-era/): directorio de sitios independientes y experimentos web.
 - [obscuraweb](https://obscuraweb.vercel.app/links.html): directorio de enlaces a sitios independientes, sección curiosities.
+- [OpenGithubs/weekly](https://github.com/OpenGithubs/weekly): lista de proyectos abiertos recomendados, en la sección de novedades.
 
 ## Sobre el proyecto
 

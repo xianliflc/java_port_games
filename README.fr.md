@@ -70,6 +70,7 @@ Les jeux n'en sont pas tous à la même étape. La comparaison sur la page de ch
 - [carrot](https://github.com/xx025/carrot) : un annuaire d’outils d’IA et de sites, section applications et loisirs.
 - [awesome-wilderness](https://www.wsite.club/explore/works/keypad-era/) : un annuaire de sites indépendants et d’expériences web.
 - [obscuraweb](https://obscuraweb.vercel.app/links.html) : un annuaire de liens vers des sites indépendants, section curiosities.
+- [OpenGithubs/weekly](https://github.com/OpenGithubs/weekly) : une liste de projets libres recommandés, section des nouveautés.
 
 ## À propos du projet
 

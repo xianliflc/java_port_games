@@ -70,6 +70,7 @@ Unofficial ports of old Java (J2ME) phone games, for the devices that you use to
 - [carrot](https://github.com/xx025/carrot)：AI 工具和网站导航，在“垂直应用与生活娱乐”分类。<br>A directory of AI tools and websites, in its apps and entertainment section.
 - [awesome-wilderness](https://www.wsite.club/explore/works/keypad-era/)：独立网站和网页实验目录。<br>A directory of independent websites and web experiments.
 - [obscuraweb](https://obscuraweb.vercel.app/links.html)：独立网站链接目录，在 curiosities 分类。<br>A directory of links to independent sites, in its curiosities section.
+- [OpenGithubs/weekly](https://github.com/OpenGithubs/weekly)：开源项目推荐清单，在“最新推荐”。<br>A list of recommended open-source projects, in its latest section.
 
 ## 中文
 

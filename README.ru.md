@@ -70,6 +70,7 @@
 - [carrot](https://github.com/xx025/carrot): каталог ИИ-инструментов и сайтов, раздел приложений и развлечений.
 - [awesome-wilderness](https://www.wsite.club/explore/works/keypad-era/): каталог независимых сайтов и веб-экспериментов.
 - [obscuraweb](https://obscuraweb.vercel.app/links.html): каталог ссылок на независимые сайты, раздел curiosities.
+- [OpenGithubs/weekly](https://github.com/OpenGithubs/weekly): список рекомендуемых открытых проектов, раздел новинок.
 
 ## О проекте
 

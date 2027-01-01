@@ -47,23 +47,25 @@
   --bs-link-hover-color-rgb: var(--accent-hover-rgb);
 }
 
+/* Two families: the pixel font for display text, the system sans for everything else. */
 :root {
-  --bs-body-font-family: system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
-  --serif: "Iowan Old Style", "Palatino Linotype", Georgia, "Songti SC", "Noto Serif CJK SC", "STSong", serif;
+  --bs-body-font-family: system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
 }
 
 :root:lang(zh-Hant) {
-  --bs-body-font-family: system-ui, -apple-system, "Segoe UI", "PingFang TC", "Microsoft JhengHei", sans-serif;
-  --serif: "Iowan Old Style", "Palatino Linotype", Georgia, "Songti TC", "Noto Serif CJK TC", serif;
+  --bs-body-font-family: system-ui, -apple-system, "Segoe UI", "PingFang TC", "Microsoft JhengHei", "Noto Sans CJK TC", sans-serif;
 }
 
 :root:lang(ja) {
-  --bs-body-font-family: system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Yu Gothic UI", "Meiryo", sans-serif;
-  --serif: "Iowan Old Style", "Palatino Linotype", Georgia, "Hiragino Mincho ProN", "Yu Mincho", serif;
+  --bs-body-font-family: system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Yu Gothic UI", "Meiryo", "Noto Sans CJK JP", sans-serif;
 }
 
 body { line-height: 1.7; overflow-wrap: break-word; }
-h1, h2, h3, .navbar-brand { font-family: var(--serif); }
+h1, h2, h3, .card-title { font-weight: 700; text-wrap: balance; }
+/* No single word on the last line of a paragraph. Japanese headings break between phrases. */
+p { text-wrap: pretty; }
+.masthead p { text-wrap: balance; }
+:lang(ja) :is(h1, h2, h3) { word-break: auto-phrase; }
 a:focus-visible, summary:focus-visible, .btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
 
 .card { --bs-card-bg: var(--panel); --bs-card-border-radius: 0.9rem; --bs-card-inner-border-radius: 0.9rem; }
@@ -272,7 +274,7 @@ body.docked { padding-bottom: 4.5rem; }
 .default-cover { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.5rem;
   padding: 0.75rem; overflow: hidden; border-radius: inherit; text-align: center; color: #fff;
   background: linear-gradient(160deg, rgb(var(--accent-rgb)), #191316 75%); }
-.default-cover-name { font-family: Georgia, "Songti SC", serif; font-size: 1.5rem; font-weight: 700; }
+.default-cover-name { font-size: 1.5rem; font-weight: 700; }
 .default-cover-note { font-size: 0.8rem; opacity: 0.8; }
 
 /* One low row of small pictures. A press opens the large view. */
@@ -335,7 +337,7 @@ body.docked { padding-bottom: 4.5rem; }
 
 .stat { display: flex; flex-direction: row-reverse; align-items: baseline; gap: 0.35rem; }
 .stat dt { font-weight: 400; font-size: 0.8rem; color: var(--bs-secondary-color); }
-.stat dd { margin: 0; font-family: var(--serif); font-size: 1.25rem; font-weight: 700; line-height: 1.2; color: var(--accent); }
+.stat dd { margin: 0; font-size: 1.25rem; font-weight: 700; line-height: 1.2; color: var(--accent); }
 
 .filter-count { background: var(--accent); color: var(--on-accent); }
 
@@ -534,11 +536,12 @@ p.card-progress { display: block; white-space: normal; font-size: 0.8rem; }
 .game-card .card-body { display: flex; flex-direction: column; align-items: stretch; }
 .game-card .more { align-self: flex-start; }
 
-/* One line: long French names took four and pushed the cards down. */
-.recent { display: flex; gap: 0.4rem 1.2rem; margin: 0.75rem 0; padding: 0 0.25rem; overflow-x: auto; white-space: nowrap; }
-.recent > * { flex: none; }
-/* A mouse cannot swipe the line. A wide screen shows the newest whole links that fit: the rest wraps out of sight. */
-@media (min-width: 992px) { .recent { flex-wrap: wrap; row-gap: 1rem; height: 1.5em; overflow: hidden; } }
+/* Whole entries only: a long entry wraps, and no entry is cut at an edge. */
+.recent { display: flex; flex-wrap: wrap; gap: 0.35rem 1.2rem; margin: 0.75rem 0; padding: 0 0.25rem; line-height: 1.9; }
+/* A narrow screen shows the two newest. The first child is the heading. */
+@media (max-width: 991.98px) { .recent > :nth-child(n+4) { display: none; } }
+/* A wide screen shows one line: an entry that does not fit wraps out of sight as a whole. */
+@media (min-width: 992px) { .recent { height: 1.9em; row-gap: 1rem; overflow: hidden; } }
 .latest ul { padding-left: 1.2rem; }
 
 /* The updates page: a line of dates on the left, one release after the other. */
@@ -557,9 +560,9 @@ body.updates main > * { max-width: 48rem; width: 100%; margin-inline: auto; }
 @font-face { font-family: "Ported Pixel"; src: url(fonts/pixel-hans.woff2) format("woff2"); font-display: swap; }
 @font-face { font-family: "Ported Pixel Hant"; src: url(fonts/pixel-hant.woff2) format("woff2"); font-display: swap; }
 @font-face { font-family: "Ported Pixel JA"; src: url(fonts/pixel-ja.woff2) format("woff2"); font-display: swap; }
-:root { --pixel: "Ported Pixel", var(--serif); }
-:root:lang(zh-Hant) { --pixel: "Ported Pixel Hant", var(--serif); }
-:root:lang(ja) { --pixel: "Ported Pixel JA", var(--serif); }
+:root { --pixel: "Ported Pixel", var(--bs-body-font-family); }
+:root:lang(zh-Hant) { --pixel: "Ported Pixel Hant", var(--bs-body-font-family); }
+:root:lang(ja) { --pixel: "Ported Pixel JA", var(--bs-body-font-family); }
 
 /* The font has one weight: a browser must not draw a bold one. */
 .navbar-brand, main h1, .default-cover-name, .stat dd, .kicker, .play-name {
@@ -733,7 +736,15 @@ body.play { background: #000; }
 
 /* Version stage: outline only, so that it is quieter than the status badge. */
 .stage { display: inline-block; padding: 0 0.45rem; border: 1px solid currentColor; border-radius: 999px;
-  font-size: 0.72rem; font-weight: 500; line-height: 1.5; white-space: nowrap; vertical-align: 0.1em; }
+  font-size: 0.75rem; font-weight: 500; line-height: 1.4; white-space: nowrap; vertical-align: 0.1em; }
 .stage-preview { color: var(--bs-secondary-color); }
 .stage-complete { color: var(--bs-success-text-emphasis); }
 .stage-optimized { color: var(--bs-info-text-emphasis); }
+
+/* A narrow phone: the column beside the cover is too narrow for long names in the pixel font. This block
+   stays after the pixel font rules above. */
+@media (max-width: 399.98px) {
+  main .hero-head h1 { font-family: var(--bs-body-font-family); font-weight: 700 !important; font-size: 1.25rem;
+    hyphens: auto; }
+  .hero-head .badge { white-space: normal; text-align: left; border-radius: 0.6rem !important; }
+}
