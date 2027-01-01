@@ -6,7 +6,7 @@ Este es un port no oficial. No tiene relación con el desarrollador ni la distri
 
 El título y los nombres en español son traducciones. El texto del juego está solo en chino.
 
-Versión: 0.3.0
+Versión: 0.4.0
 
 Estado del port: versión preliminar, port en curso.
 
@@ -69,6 +69,8 @@ Pulsa F10, o elige «游戏设置» (ajustes del juego) en el menú de título o
 | Ajustes de teclas | Teclado y mando |
 | Acerca de y licencias | Versión, desarrollador original y textos de las licencias |
 
+La dificultad, el modo desafío y los registros están en la categoría del juego. El idioma se cambia en la primera página de ajustes.
+
 ## Partidas guardadas
 
 - El punto de guardado del original sigue funcionando. Ve a la estatua de la primera aldea y pulsa la tecla de ataque. El juego guarda en la ranura 1 y reemplaza el progreso anterior que haya allí sin preguntar.
@@ -87,6 +89,12 @@ Pulsa F10, o elige «游戏设置» (ajustes del juego) en el menú de título o
 - Nadie ha escuchado el sonido.
 
 ## Registro de cambios
+
+### 0.4.0 (2027-01-01)
+- El texto del juego también está en chino tradicional, inglés, japonés, francés, español y ruso. Se cambia en los ajustes.
+- Dos niveles de dificultad más, Difícil y Extremo. El nivel original es el predeterminado.
+- Modo desafío: revanchas de jefes, rondas seguidas, oleadas y límites.
+- Páginas de bestiario, logros e historia.
 
 ### 0.3.0 (2026-12-29)
 - En un ordenador puedes jugar solo con el ratón.

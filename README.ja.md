@@ -42,7 +42,7 @@
 |---|---|---|---|
 | [初唐風雲録](https://xianliflc.github.io/java_port_games/chutang/index.ja.html) | ターン制RPG | 移植完了 | 中国語（簡体字・繁体字）、英語、日本語、フランス語、ロシア語、スペイン語 |
 | [魔界戦記－魔女奇縁](https://xianliflc.github.io/java_port_games/mojie/index.ja.html) | アクションRPG | 移植完了 | 中国語（簡体字・繁体字）、英語、日本語、フランス語、ロシア語、スペイン語 |
-| [戦神のハンマー：闇の復活](https://xianliflc.github.io/java_port_games/zhanshen/index.ja.html) | アクションRPG | プレビュー版（移植中） | 中国語（簡体字） |
+| [戦神のハンマー：闇の復活](https://xianliflc.github.io/java_port_games/zhanshen/index.ja.html) | アクションRPG | プレビュー版（移植中） | 中国語（簡体字・繁体字）、英語、日本語、フランス語、ロシア語、スペイン語 |
 | [時空英雄：時を越えた女剣士伝](https://xianliflc.github.io/java_port_games/chuanyue/index.ja.html) | 横スクロールアクション | プレビュー版（移植中） | 中国語（簡体字・繁体字）、英語、日本語、フランス語、ロシア語、スペイン語 |
 | [夢盗みの封神伝](https://xianliflc.github.io/java_port_games/daomeng/index.ja.html) | ターン制RPG | 着手したばかり | 中国語（簡体字） |
 | [血で洗われた剣](https://xianliflc.github.io/java_port_games/xijian/index.ja.html) | ターン制RPG | 着手したばかり | 中国語（簡体字） |

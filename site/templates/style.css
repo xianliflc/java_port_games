@@ -730,3 +730,10 @@ body.play { background: #000; }
   .viewer img { max-height: 94vh; max-height: 94dvh; max-width: calc(96vw - 4rem); }
   .viewer div { flex-direction: column; margin-top: 0; }
 }
+
+/* Version stage: outline only, so that it is quieter than the status badge. */
+.stage { display: inline-block; padding: 0 0.45rem; border: 1px solid currentColor; border-radius: 999px;
+  font-size: 0.72rem; font-weight: 500; line-height: 1.5; white-space: nowrap; vertical-align: 0.1em; }
+.stage-preview { color: var(--bs-secondary-color); }
+.stage-complete { color: var(--bs-success-text-emphasis); }
+.stage-optimized { color: var(--bs-info-text-emphasis); }

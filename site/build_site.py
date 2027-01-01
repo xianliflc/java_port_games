@@ -152,7 +152,7 @@ def blocks(text: str, source: Path) -> tuple[str, list[tuple]]:
     return title, found
 
 
-def page_body(documents: list[list[tuple]], words: dict) -> tuple[str, str, str]:
+def page_body(documents: list[list[tuple]], words: dict, game: dict | None = None) -> tuple[str, str, str]:
     """Join the documents of one game. Return (body, table of contents, intro paragraphs).
 
     The "about" section is the intro. The card and the top of the game page show it in full,
@@ -184,12 +184,17 @@ def page_body(documents: list[list[tuple]], words: dict) -> tuple[str, str, str]
                     count += 1
                     key = f"{base}-{count}"
                 used.add(key)
-                title = f'<h{block[1]} id="{html.escape(key)}">{inline(block[2])}</h{block[1]}>'
+                number_of = re.match(r"[0-9.]+", block[2])
+                logged = block[1] == 3 and heading_now == words["changelog_section"] and number_of
+                badge_of = " " + stage_badge(game, number_of.group(), words) if logged else ""
+                title = f'<h{block[1]} id="{html.escape(key)}">{inline(block[2])}{badge_of}</h{block[1]}>'
                 if block[1] == 3 and heading_now == words["changelog_section"]:
                     versions += 1
                     folded = True
                     title = f'<details class="log"{" open" if versions == 1 else ""}>\n<summary>{title}</summary>'
                 body.append(title)
+                if block[1] == 2 and block[2] == words["changelog_section"]:
+                    body.append(f'<p class="small text-body-secondary">{words["stage_legend"]}</p>')
                 if block[1] == 2:
                     contents.append(f'<li class="nav-item"><a class="nav-link py-1 px-2" href="#{html.escape(key)}">'
                                     f'{inline(block[2])}</a></li>')
@@ -456,6 +461,20 @@ def dashboard(entries: list[dict], words: dict) -> str:
     })
 
 
+def stage(game: dict, version: str) -> str:
+    """"preview" before the port was complete, "complete" for the version that completed it, then "optimized"."""
+    done = game.get("done_version")
+    if not done:
+        return "preview"
+    mine, first = ([int(n) for n in re.findall(r"\d+", v)] for v in (version, done))
+    return "complete" if mine == first else "optimized" if mine > first else "preview"
+
+
+def stage_badge(game: dict, version: str, words: dict) -> str:
+    kind = stage(game, version)
+    return f'<span class="stage stage-{kind}">{words[f"stage_{kind}"]}</span>'
+
+
 def latest_release(game: dict) -> dict | None:
     live = [r for r in game["releases"] if not r.get("withdrawn")]
     return live[-1] if live else None
@@ -539,7 +558,7 @@ def section(document: list[tuple], heading: str) -> list[tuple]:
     return rest[:end]
 
 
-def latest_changes(readme: list[tuple], version: str, words: dict) -> str:
+def latest_changes(readme: list[tuple], version: str, words: dict, game: dict) -> str:
     """The changelog entry of the shown version, for the top of the game page. Empty without one."""
     entries = section(readme, words["changelog_section"])
     if not (entries and entries[0][0] == "h" and entries[0][2].startswith(version)):
@@ -557,7 +576,7 @@ def latest_changes(readme: list[tuple], version: str, words: dict) -> str:
             f'</summary>\n<ul>\n' + "\n".join(folded) + "\n</ul></details>\n") if folded else ""
     return ('<section class="latest card border-0 shadow-sm mt-3" id="latest">\n<div class="card-body p-3 p-md-4">\n'
             f'<h2 class="h5">{words["latest_heading"]} <span class="text-body-secondary fw-normal fs-6">'
-            f'{inline(entries[0][2])}</span></h2>\n<ul class="mb-1">\n' + "\n".join(shown) + "\n</ul>\n" + more
+            f'{inline(entries[0][2])}</span> {stage_badge(game, version, words)}</h2>\n<ul class="mb-1">\n' + "\n".join(shown) + "\n</ul>\n" + more
             + f'<a class="small" href="#{html.escape(anchor(words["changelog_section"]))}">{words["latest_all"]}</a>\n'
             "</div>\n</section>")
 
@@ -1181,6 +1200,8 @@ def build(preview: bool) -> None:
             continue
         if game.get("status") not in STATUSES:
             stop(f"{slug}: registry field \"status\" must be one of {', '.join(STATUSES)}")
+        if game["status"] == "done" and not game.get("done_version"):
+            stop(f"{slug}: a finished game needs \"done_version\", the version that completed the port")
         if early and (game["status"] != "porting" or game["publish"] == "public"):
             stop(f"{slug}: a game without a release must be \"porting\" and cannot be \"public\"")
         version = "" if early else preview_version(slug) if preview else release["version"]
@@ -1260,11 +1281,11 @@ def build(preview: bool) -> None:
                 install = anchor(words["install_section"])
             elif offered and not preview:
                 stop(f"{slug}: a game with downloads needs the section \"{words['install_section']}\" in README{suffix}.md")
-            body, contents, intro = page_body(documents, words)
+            body, contents, intro = page_body(documents, words, game)
             if not intro:
                 stop(f"{slug}: {intro_name} needs the section \"{words['about']}\"")
             manual = blocks(readme.read_text(encoding="utf-8"), readme)[1] if readme.is_file() else []
-            latest = latest_changes(manual, version, words)
+            latest = latest_changes(manual, version, words, game)
             if game["status"] == "porting" and not early and not latest:
                 stop(f"{slug}: README{suffix}.md needs a changelog entry with a list for {version} at the top")
             summary = first_sentence(plain(intro[0][0]))
@@ -1285,8 +1306,10 @@ def build(preview: bool) -> None:
                 "game_languages": spoken,
                 "game_languages_label": words["game_languages_label"],
                 "version": html.escape(version),
+                "stage": "" if early else stage_badge(game, version, words),
                 "version_line": html.escape(words["no_release"] if early
-                                            else version if preview else f"{version} · {release['date'][5:]}"),
+                                            else version if preview else f"{version} · {release['date'][5:]}")
+                + (" " + stage_badge(game, version, words) if game["status"] == "done" else ""),
                 "card_status": words["card_porting" if game["status"] == "porting" and not early
                                      else "status_early" if early else "status_done"],
                 "badge_class": badge,
@@ -1374,7 +1397,7 @@ def build(preview: bool) -> None:
                     if not items and r["version"] == version:
                         stop(f"{slug}: the feed needs a changelog list for {version} in README{suffix}.md")
                     if items:
-                        updates[lang].append((r["date"], f"{name} {r['version']}",
+                        updates[lang].append((r["date"], f"{name} {r['version']} · {words['stage_' + stage(game, r['version'])]}",
                                               f"{page_url}?release={r['version']}#latest", items))
             kind = ("play" if offered else "web") if has_play else ""
             title = words[f"game_title_{kind}" if kind else "game_title"].replace("{name}", name)
@@ -1402,7 +1425,8 @@ def build(preview: bool) -> None:
             if release:
                 recent[lang].append((release["date"], f'<a href="{slug}/index{page_suffix}.html#latest">'
                                      f'{html.escape(name)} {html.escape(version)} '
-                                     f'<span class="text-body-secondary">{release["date"][5:]}</span></a>'))
+                                     f'<span class="text-body-secondary">{release["date"][5:]}</span> '
+                                     f'{stage_badge(game, version, words)}</a>'))
             # The first row of a wide screen loads at once, the rest when the reader scrolls to it.
             lazy = ' loading="lazy"' if len(cards[lang]) >= 4 else ""
             card_cover = (f'<img src="{slug}/{pictured}{shots[0]}" alt="{html.escape(name)}"{lazy}>'

@@ -6,7 +6,7 @@ This is an unofficial port. It has no connection with the original developer or 
 
 The English title and names are translations. The text in the game is Chinese only.
 
-Version: 0.3.0
+Version: 0.4.0
 
 Port status: preview, porting in progress.
 
@@ -69,6 +69,8 @@ Press F10, or select "游戏设置" (game settings) in the title menu or on the 
 | Key settings | Keyboard and gamepad |
 | About and licenses | Version, original developer, and license texts |
 
+Difficulty, challenge mode and records are under "Gameplay". Change the language on the first page of the settings.
+
 ## Saves
 
 - The save point of the original still works. Go to the statue in the first village and press the attack key. The game saves to slot 1 and replaces the old progress there without a question.
@@ -87,6 +89,12 @@ Press F10, or select "游戏设置" (game settings) in the title menu or on the 
 - Nobody has listened to the sound.
 
 ## Changelog
+
+### 0.4.0 (2027-01-01)
+- The game text is now also in Traditional Chinese, English, Japanese, French, Spanish and Russian. Change it on the settings page.
+- Two more difficulty levels, Hard and Extreme. The original level is the default.
+- Challenge mode: boss rematches, boss runs, waves and limits.
+- Pages for the bestiary, achievements and story.
 
 ### 0.3.0 (2026-12-29)
 - On a computer, you can play with the mouse only.

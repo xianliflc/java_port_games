@@ -6,7 +6,7 @@ Ceci est un portage non officiel. Il n'a aucun lien avec le développeur ou l'é
 
 Le titre et les noms français sont des traductions. Le texte du jeu est uniquement en chinois.
 
-Version : 0.3.0
+Version : 0.4.0
 
 État du portage : aperçu, portage en cours.
 
@@ -69,6 +69,8 @@ Appuyez sur F10, ou choisissez « 游戏设置 » (réglages du jeu) dans le men
 | Réglage des touches | Clavier et manette |
 | À propos et licences | Version, développeur d'origine et textes des licences |
 
+La difficulté, le mode défi et les registres sont dans la catégorie du jeu. La langue se change sur la première page des réglages.
+
 ## Sauvegardes
 
 - Le point de sauvegarde de l'original fonctionne toujours. Allez à la statue du premier village et appuyez sur attaque. Le jeu sauvegarde dans l'emplacement 1 et remplace l'ancienne progression sans demander.
@@ -87,6 +89,12 @@ Appuyez sur F10, ou choisissez « 游戏设置 » (réglages du jeu) dans le men
 - Personne n'a écouté le son.
 
 ## Historique des versions
+
+### 0.4.0 (2027-01-01)
+- Le texte du jeu existe aussi en chinois traditionnel, anglais, japonais, français, espagnol et russe. La langue se change dans les réglages.
+- Deux niveaux de difficulté en plus, Difficile et Extrême. Le niveau d'origine reste par défaut.
+- Mode défi : revanches de boss, enchaînements, vagues et contraintes.
+- Pages du bestiaire, des succès et de l'histoire.
 
 ### 0.3.0 (2026-12-29)
 - Sur ordinateur, la souris suffit pour jouer.

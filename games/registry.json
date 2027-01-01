@@ -75,6 +75,7 @@
       "genre_ru": "Пошаговая RPG",
       "genre_en": "Turn-based RPG",
       "status": "done",
+      "done_version": "0.20.69",
       "progress": {"version": "0.20.73", "done": 70, "total": 70},
       "categories": ["rpg", "turn-based", "time-travel", "history", "hd", "fixes", "qol", "content"],
       "play_tools": ["saves", "save", "settings", "speed"],
@@ -115,6 +116,7 @@
       "genre_ru": "Экшен-RPG",
       "genre_en": "Action RPG",
       "status": "done",
+      "done_version": "0.1.21",
       "done_by_user": "2026-12-27",
       "progress": {"version": "0.1.23", "done": 67, "total": 70},
       "categories": ["rpg", "action", "fantasy", "hd", "fixes", "qol", "content"],
@@ -172,11 +174,11 @@
       "genre_fr": "Action-RPG",
       "genre_ja": "アクションRPG",
       "genre_es": "RPG de acción",
-      "game_languages": ["zh-Hans"],
+      "game_languages": ["zh-Hans", "en", "zh-Hant", "ja", "fr", "ru", "es"],
       "genre_ru": "Экшен-RPG",
       "genre_en": "Action RPG",
       "status": "porting",
-      "progress": {"version": "0.3.0", "done": 54, "total": 69},
+      "progress": {"version": "0.4.0", "done": 64, "total": 71},
       "categories": ["rpg", "action", "fantasy", "hd", "fixes", "qol"],
       "play_tools": ["menu", "saves", "save", "settings", "speed"],
       "publish": "public",
@@ -185,7 +187,8 @@
         {"version": "0.1.14", "build": 15, "source_hash": "efa0e3f9cf44c3ee", "tag": null, "repo": null, "date": "2026-12-25", "assets": {}, "withdrawn": null},
         {"version": "0.2.0", "build": 16, "source_hash": "176c32cffc30d944", "tag": null, "repo": null, "date": "2026-12-26", "assets": {}, "withdrawn": null},
         {"version": "0.2.1", "build": 17, "source_hash": "6db6caec6620acc0", "tag": "zhanshen-v0.2.1", "repo": "xianliflc/java_port_games", "date": "2026-12-26", "assets": {"SHA256SUMS.txt": "aaa5ded228e430b641d3fba3df1b549d888086a9609bace0524b67d83e8cdaa4", "zhanshen-0.2.1-web.zip": "b8a2ec0b7af5928bea63824e3dad6d66dac84b02d2a56f23bf25b9d5941ed85b"}, "withdrawn": null, "sizes": {"SHA256SUMS.txt": 89, "zhanshen-0.2.1-web.zip": 25102633}},
-        {"version": "0.3.0", "build": 18, "source_hash": "57f329305b9f15c9", "tag": "zhanshen-v0.3.0", "repo": "xianliflc/java_port_games", "date": "2026-12-29", "assets": {"SHA256SUMS.txt": "aa86a2b407e62630620cfb3133fda5562f9cd41ea59dd81be8d3cfaaf27a3082", "zhanshen-0.3.0-web.zip": "540c934932e6bc2e1a13a64432c6a7cf4531bfe490d2be418ff7a37d7425aad5"}, "withdrawn": null, "sizes": {"SHA256SUMS.txt": 89, "zhanshen-0.3.0-web.zip": 22779696}}
+        {"version": "0.3.0", "build": 18, "source_hash": "57f329305b9f15c9", "tag": "zhanshen-v0.3.0", "repo": "xianliflc/java_port_games", "date": "2026-12-29", "assets": {"SHA256SUMS.txt": "aa86a2b407e62630620cfb3133fda5562f9cd41ea59dd81be8d3cfaaf27a3082", "zhanshen-0.3.0-web.zip": "540c934932e6bc2e1a13a64432c6a7cf4531bfe490d2be418ff7a37d7425aad5"}, "withdrawn": null, "sizes": {"SHA256SUMS.txt": 89, "zhanshen-0.3.0-web.zip": 22779696}},
+        {"version": "0.4.0", "build": 19, "source_hash": "da22b428d773be8b", "tag": "zhanshen-v0.4.0", "repo": "xianliflc/java_port_games", "date": "2027-01-01", "assets": {"SHA256SUMS.txt": "e9ae52b3ca1c63bf08031c563e58a4a77b5c193bffdea20e79715728774fe91a", "zhanshen-0.4.0-web.zip": "21beebf80e747a8fff61c3900181b6a00eb403b62663256f4e8de236057e3fec"}, "withdrawn": null, "sizes": {"SHA256SUMS.txt": 89, "zhanshen-0.4.0-web.zip": 24844935}}
       ]
     },
     {

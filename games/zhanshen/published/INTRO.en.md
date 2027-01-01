@@ -10,8 +10,8 @@ The English title and names are translations. The original title is 战神之锤
 |---|---|
 | Genre | Action RPG |
 | Original | Java phone game, 240×320 screen, Dalian Sphinx Software (大连斯芬克斯), distributed by Sohu, 2009 |
-| Language in the game | Simplified Chinese |
-| Version described here | 0.3.0 |
+| Language in the game | Simplified Chinese, Traditional Chinese, English, Japanese, French, Spanish, Russian |
+| Version described here | 0.4.0 |
 | Completeness | Version in development. Automated tests played from the title screen to the ending. There is no record of a complete playthrough by hand. |
 
 ## About the game
@@ -25,6 +25,9 @@ On the continent of Aolun, humans live on the ground and the Yaxin people live u
 - You can change weapons and use the special skill of a weapon.
 - 5 quick item keys.
 - Quests, a bag, shops, and equipment upgrades.
+- Difficulty levels: original, Hard, Extreme.
+- Challenge mode. Off by default.
+- Bestiary, achievements and story. Off by default.
 
 ## Limits of this version
 

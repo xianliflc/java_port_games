@@ -15,12 +15,12 @@ Ceci est un portage non officiel, sans lien avec le développeur ou l'éditeur d
 | Son | 6 musiques MIDI, sans effets sonores | Les mêmes 6 musiques avec des instruments synthétisés. Son désactivable, volume réglable. Pas d'effets sonores | Amélioré |
 | Commandes | Touches du téléphone | Clavier, souris, manette et tactile. Touches modifiables, boutons tactiles réglables, déplacement d'un simple appui | Nouveau |
 | Sauvegardes | Une sauvegarde à la statue de pierre | La statue reste. En plus : 3 emplacements manuels, une sauvegarde rapide et une sauvegarde automatique au choix. Une sauvegarde peut être exportée dans un fichier | Amélioré |
-| Langue | Chinois simplifié | Chinois simplifié | Identique |
+| Langue | Chinois simplifié | Ajout du chinois traditionnel, de l'anglais, du japonais, du français, de l'espagnol et du russe | Nouveau |
 | Vitesse et réglages | Pas d'accélération | Vitesse de 1× à 4×. Page de réglages du portage, avec contraste élevé et attaque automatique (désactivés par défaut) | Nouveau |
 | Paiement et publicité | 5 achats par SMS, page de publicité, « autres jeux » ouvrant un site d'opérateur | Les achats sont gratuits. « Acheter des pièces », la boutique, la publicité et les coordonnées du service client sont retirés. « Autres jeux » ouvre désormais le site de ce projet de portage | Retiré |
-| Difficulté | Résurrection, expérience ×4 et magie illimitée étaient payantes | Les trois sont gratuites, toujours actives et non désactivables. Le jeu est plus facile que l'original. L'aide du jeu dit encore que les compétences consomment de la magie | Modifié |
+| Difficulté | Résurrection, expérience ×4 et magie illimitée étaient payantes | Les trois sont gratuites, toujours actives et non désactivables. Le jeu est plus facile que l'original. L'aide du jeu dit encore que les compétences consomment de la magie. Les niveaux Difficile et Extrême sont aussi proposés. | Modifié |
 | Bogues d'origine | Le héros pouvait rester bloqué au changement de carte. Vers la fin, les deux sorties d'une carte pouvaient être fermées | Les deux sont corrigés. Chaque correction se désactive dans les réglages | Corrigé |
-| Nouveau contenu | Aucun | Aucun niveau, monstre ou équipement nouveau | Identique |
+| Nouveau contenu | Aucun | Mode défi, bestiaire, succès et histoire. Ni nouveaux monstres ni nouveaux objets | Nouveau |
 | État | Jeu complet | En développement. Un test automatique a atteint la fin. Aucune partie complète à la main n'est enregistrée | Pas fait |
 
 ## Fonctions ajoutées
@@ -35,6 +35,9 @@ Cette version n'ajoute ni niveau, ni monstre, ni équipement. Elle ajoute les fo
 - Touches modifiables au clavier et à la manette, les gâchettes aussi. Taille, opacité et position des boutons tactiles, avec un mode gaucher.
 - Plusieurs touches en même temps, activé par défaut.
 - Marche par simple appui, contraste élevé et attaque automatique. Désactivés par défaut.
+- Difficulté : origine, Difficile, Extrême.
+- Mode défi. Désactivé par défaut.
+- Bestiaire, succès et histoire. Désactivés par défaut.
 
 ## Problèmes restants
 
