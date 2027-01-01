@@ -12,25 +12,30 @@ Ceci est un portage non officiel, sans lien avec le développeur ou l'éditeur d
 | Image | 240×320 | Même résolution, agrandie d'un facteur entier | Identique |
 | Texte | Police du téléphone | Police pixel, avec des formes différentes | Modifié |
 | Fluidité | Cadence fixe, environ 15 images par seconde | Même cadence | Identique |
-| Son | 12 musiques MIDI et 1 son WAV | Pas encore de son | Pas fait |
-| Commandes | Touches du téléphone | Clavier, manette et touches tactiles. La manette et les touches tactiles du jeu n'ont pas de touches numériques | Nouveau |
-| Sauvegardes | 1 seule sauvegarde | 3 emplacements manuels, sauvegarde automatique, sauvegarde et chargement rapides | Amélioré |
-| Langue | Chinois simplifié | Chinois simplifié | Identique |
+| Son | 12 morceaux MIDI et 1 WAV | Musique et effets présents, non écoutés | Identique |
+| Commandes | Touches du téléphone | Clavier, manette, souris et touches tactiles, touches modifiables. Pas de chiffres sur les touches tactiles du jeu | Nouveau |
+| Sauvegarde | 1 enregistrement | 3 emplacements, sauvegarde automatique et rapide, export et import | Amélioré |
+| Langue | Chinois simplifié | Ajout du chinois traditionnel, de l'anglais, du japonais, du français, de l'espagnol et du russe. Les images des menus restent en chinois | Nouveau |
 | Paiement et publicité | Paiement par SMS, pages de publicité, page de vérification | Les pages de publicité, la page de vérification et le paiement par SMS sont retirés. Les bonus payants sont maintenant des interrupteurs gratuits, désactivés par défaut | Amélioré |
-| Réglages et menus | Aide, réglages, à propos, choix du héros, attributs | D'après les notes du projet, ces pages sont maintenant présentes. La page de configuration des touches n'est pas encore là | Pas fait |
+| Réglages et menus | Aide, réglages, à propos, choix du héros, caractéristiques | Les pages d'origine, plus des réglages classés et le choix des touches | Amélioré |
 | Contenu jouable | Deux héros, des embranchements, plusieurs fins | Deux héros. D'après les notes du projet, les niveaux de l'histoire et les arènes sont présents. Personne ne les a tous testés en jouant | Pas fait |
-| Nouveau contenu | Aucun | Aucun niveau, monstre ou équipement nouveau | Identique |
+| Nouveau contenu | Aucun | Trois packs facultatifs, désactivés par défaut. Pas de nouveaux niveaux | Nouveau |
 
 ## Fonctions ajoutées
 
-Cette version n'ajoute ni niveau, ni monstre, ni équipement. Elle ajoute les fonctions suivantes.
+Activez un pack dans « Packs » des réglages. Il s'applique à la nouvelle partie suivante. La section « Contenu ajouté » de la page du jeu liste chaque élément.
 
-- Une page de sauvegarde : appuyez sur F6. Elle a 3 emplacements manuels avec vignettes.
-- La sauvegarde automatique.
-- La sauvegarde rapide (F5) et le chargement rapide (F9).
-- L'avance rapide : appuyez sur Tab, sur RB de la manette ou sur le bouton « » » à l'écran.
-- Une page de disposition des touches tactiles : position, taille et opacité.
-- Le bouton « 更多游戏 » (plus de jeux) du menu principal ouvre ce site.
+- Soldats d'élite : certains soldats résistent mieux, frappent plus fort et rapportent plus.
+- Équipement d'armée : armure et brassards mis automatiquement selon le niveau.
+- Arts de guerre : le héros apprend trois compétences passives.
+
+Fonctions ajoutées :
+
+- Niveaux de difficulté, mode défi, bestiaire, succès et histoire.
+- Page de sauvegarde (F6), sauvegarde automatique, rapide (F5) et chargement (F9), export et import.
+- Accéléré : Tab, RB de la manette ou bouton « » ».
+- Réglage des touches et disposition tactile.
+- Zoom et plein écran.
 
 ## Autres différences avec l'original
 

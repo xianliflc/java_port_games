@@ -6,7 +6,7 @@ Ceci est un portage non officiel. Il n'a aucun lien avec le développeur ou l'é
 
 Le titre et les noms français sont des traductions. Le titre original est 时空英雄之穿越侠女传.
 
-Version : 0.15.0
+Version : 0.16.0
 
 État du portage : aperçu, portage en cours.
 
@@ -25,26 +25,34 @@ Sur ordinateur, utilisez le clavier. Sur téléphone ou tablette, utilisez les t
 | Page des attributs du héros | Q | Y | Non pris en charge |
 | Avance rapide | Tab | RB | « » » |
 | Ruée rapide | Appuyer 2 fois sur 4 ou 6 | Non confirmé | Non pris en charge |
-| Renfort d'un clone (jauge de renfort pleine) | 1 | Non pris en charge | Non pris en charge |
-| Attaque puissante (utilise la jauge de rage) | 3 | Non pris en charge | Non pris en charge |
-| Récupérer | 7 | Non pris en charge | Non pris en charge |
-| Attaque ultime | 9 | Non pris en charge | Non pris en charge |
+| Renfort d'un clone (jauge de renfort pleine) | 1 | Maintenir LB + X | Non pris en charge |
+| Attaque puissante (utilise la jauge de rage) | 3 | Maintenir LB + Y | Non pris en charge |
+| Récupérer | 7 | Maintenir LB + A | Non pris en charge |
+| Attaque ultime | 9 | Maintenir LB + B | Non pris en charge |
 | Réponse pour un coup de grâce (général étourdi) | 1–9 | Choisir un chiffre avec les directions, puis A | Pavé numérique 3×3 |
 | Sauvegarde rapide | F5 | Non pris en charge | Non pris en charge |
 | Page des sauvegardes | F6 | Non pris en charge | Non pris en charge |
 | Chargement rapide | F9 | Non pris en charge | Non pris en charge |
 
-Au démarrage, le jeu demande s'il faut activer le son. Cette version n'a pas de son.
+Au début, le jeu demande s'il faut activer le son.
 
 ## Problèmes connus
 
-- Il n'y a pas de son.
-- D'après les notes du projet, tous les niveaux de l'histoire sont maintenant présents. Nous n'avons joué que le début.
-- La page de configuration des touches et les grades liés au temps de jeu ne sont pas encore portés.
-- Une manette et les touches tactiles du jeu n'ont pas de touches numériques : les attaques à touches numériques sont impossibles.
-- Nous avons essayé la version navigateur seulement dans Chrome.
+- Les mots dans les images des menus restent en chinois.
+- Le portage n'est pas terminé. Les niveaux de l'histoire ne sont pas testés en entier.
+- Les touches tactiles du jeu n'ont pas de chiffres.
+- La version web n'a été essayée que dans Chrome. Le son n'a pas été écouté.
 
 ## Historique des versions
+
+### 0.16.0 (2026-12-31)
+- Le texte du jeu existe aussi en chinois traditionnel, anglais, japonais, français, espagnol et russe, et peut suivre la langue du système.
+- Trois packs facultatifs : soldats d'élite, équipement d'armée et arts de guerre. Ils sont désactivés par défaut.
+- Niveaux de difficulté, mode défi, et pages du bestiaire, des succès et de l'histoire.
+- Page de réglage des touches, touches numériques à la manette et contrôle à la souris.
+- Vous pouvez exporter et importer les sauvegardes.
+- La page des réglages est classée, avec zoom et plein écran. Musique et effets sonores ajoutés.
+- Correction des touches bloquées, et des nombres aléatoires et effets de sang différents de l'original.
 
 ### 0.15.0 (2026-12-30)
 - Vous pouvez choisir un deuxième héros, Yue Fei.

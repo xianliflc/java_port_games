@@ -33,7 +33,7 @@ Ports no oficiales de juegos Java (J2ME) antiguos para móvil, para los disposit
 | **Remaster HD** | *Crónicas del alba de los Tang*, *Crónica del Inframundo* y *El martillo del dios de la guerra* tienen un modo HD con gráficos 4×. Se puede desactivar |
 | **Corregir** | Se corrigen errores de los juegos originales |
 | **Mejorar** | Controles de teclado y mando, más velocidad |
-| **Añadir** | *Crónicas del alba de los Tang* tiene 12 paquetes de contenido y *Crónica del Inframundo* tiene 4, desactivados de forma predeterminada |
+| **Añadir** | *Crónicas del alba de los Tang* tiene 12 paquetes de contenido y *Crónica del Inframundo* tiene 4 y *La espadachina que viajó en el tiempo* tiene 3, desactivados de forma predeterminada |
 | **Traducir** | El texto de los juegos se traducirá a más idiomas |
 
 Cada juego está en una fase distinta. La comparación de la página de cada juego da los detalles.
@@ -45,7 +45,7 @@ Cada juego está en una fase distinta. La comparación de la página de cada jue
 | [初唐风云录](https://xianliflc.github.io/java_port_games/chutang/)<br>[Crónicas del alba de los Tang](https://xianliflc.github.io/java_port_games/chutang/index.es.html) | RPG por turnos | Port completo | Chino simplificado y tradicional, inglés, japonés, francés, ruso, español |
 | [魔界战纪-魔女奇缘](https://xianliflc.github.io/java_port_games/mojie/)<br>[Crónica del Inframundo: el cuento de la bruja](https://xianliflc.github.io/java_port_games/mojie/index.es.html) | RPG de acción | Port completo | Chino simplificado y tradicional, inglés, japonés, francés, ruso y español |
 | [战神之锤-黑暗复苏](https://xianliflc.github.io/java_port_games/zhanshen/)<br>[El martillo del dios de la guerra: las tinieblas renacen](https://xianliflc.github.io/java_port_games/zhanshen/index.es.html) | RPG de acción | Versión preliminar, port en curso | Chino simplificado |
-| [时空英雄之穿越侠女传](https://xianliflc.github.io/java_port_games/chuanyue/)<br>[Héroes del tiempo y el espacio: la espadachina que viajó en el tiempo](https://xianliflc.github.io/java_port_games/chuanyue/index.es.html) | Acción de desplazamiento lateral | Versión preliminar, port en curso | Chino simplificado |
+| [时空英雄之穿越侠女传](https://xianliflc.github.io/java_port_games/chuanyue/)<br>[Héroes del tiempo y el espacio: la espadachina que viajó en el tiempo](https://xianliflc.github.io/java_port_games/chuanyue/index.es.html) | Acción de desplazamiento lateral | Versión preliminar, port en curso | Chino simplificado y tradicional, inglés, japonés, francés, ruso, español |
 | [盗梦封神](https://xianliflc.github.io/java_port_games/daomeng/)<br>[Ladrón de sueños: la investidura de los dioses](https://xianliflc.github.io/java_port_games/daomeng/index.es.html) | RPG por turnos | Fase inicial | Chino simplificado |
 | [弑血洗剑](https://xianliflc.github.io/java_port_games/xijian/)<br>[La espada lavada en sangre](https://xianliflc.github.io/java_port_games/xijian/index.es.html) | RPG por turnos | Fase inicial | Chino simplificado |
 

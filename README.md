@@ -33,7 +33,7 @@ Unofficial ports of old Java (J2ME) phone games, for the devices that you use to
 | **高清重制 HD remaster** | 《初唐风云录》《魔界战纪》《战神之锤》有高清模式，把原版画面放大 4 倍。可以关闭 | *Chronicles of the Early Tang*, *Netherworld Chronicle*, and *Hammer of the War God* have an HD mode with 4× art. You can turn it off |
 | **修复 Fix** | 修复原版缺陷 | Bugs of the original games are fixed |
 | **优化 Improve** | 键盘和手柄操作，加速 | Keyboard and gamepad controls, a speed-up option |
-| **新内容 Add** | 《初唐风云录》有 12 个内容包，《魔界战纪》有 4 个，默认关闭 | *Chronicles of the Early Tang* has 12 content packs and *Netherworld Chronicle* has 4, off by default |
+| **新内容 Add** | 《初唐风云录》有 12 个内容包，《魔界战纪》有 4 个，《穿越侠女传》有 3 个，默认关闭 | *Chronicles of the Early Tang* has 12 content packs and *Netherworld Chronicle* has 4, and *The Time-Traveling Swordswoman* has 3, off by default |
 | **翻译 Translate** | 游戏内文字会陆续翻译成多种语言 | Game text will be translated into more languages |
 
 每个游戏做到哪一步不一样。游戏页的“原版和移植版对比”写明具体内容。<br>Each game is at a different stage. The comparison on each game page gives the details.
@@ -45,7 +45,7 @@ Unofficial ports of old Java (J2ME) phone games, for the devices that you use to
 | [初唐风云录](https://xianliflc.github.io/java_port_games/chutang/)<br>[Chronicles of the Early Tang](https://xianliflc.github.io/java_port_games/chutang/index.en.html) | 回合制 RPG<br>Turn-based RPG | 移植完成<br>Port complete | 简体中文、繁體中文、English、日本語、Français、Русский、Español<br>Seven languages |
 | [魔界战纪-魔女奇缘](https://xianliflc.github.io/java_port_games/mojie/)<br>[Netherworld Chronicle: The Witch's Tale](https://xianliflc.github.io/java_port_games/mojie/index.en.html) | 动作 RPG<br>Action RPG | 移植完成<br>Port complete | 简体中文、繁體中文、English、日本語、Français、Русский、Español<br>Seven languages |
 | [战神之锤-黑暗复苏](https://xianliflc.github.io/java_port_games/zhanshen/)<br>[Hammer of the War God: Darkness Revived](https://xianliflc.github.io/java_port_games/zhanshen/index.en.html) | 动作 RPG<br>Action RPG | 移植中（预览版）<br>Preview, port in progress | 简体中文<br>Simplified Chinese |
-| [时空英雄之穿越侠女传](https://xianliflc.github.io/java_port_games/chuanyue/)<br>[Heroes of Time and Space: The Time-Traveling Swordswoman](https://xianliflc.github.io/java_port_games/chuanyue/index.en.html) | 横版动作<br>Side-scrolling action | 移植中（预览版）<br>Preview, port in progress | 简体中文<br>Simplified Chinese |
+| [时空英雄之穿越侠女传](https://xianliflc.github.io/java_port_games/chuanyue/)<br>[Heroes of Time and Space: The Time-Traveling Swordswoman](https://xianliflc.github.io/java_port_games/chuanyue/index.en.html) | 横版动作<br>Side-scrolling action | 移植中（预览版）<br>Preview, port in progress | 简体中文、繁體中文、English、日本語、Français、Русский、Español<br>Seven languages |
 | [盗梦封神](https://xianliflc.github.io/java_port_games/daomeng/)<br>[Dream Thief: Investiture of the Gods](https://xianliflc.github.io/java_port_games/daomeng/index.en.html) | 回合制 RPG<br>Turn-based RPG | 起步阶段<br>Early work | 简体中文<br>Simplified Chinese |
 | [弑血洗剑](https://xianliflc.github.io/java_port_games/xijian/)<br>[Blood-Washed Sword](https://xianliflc.github.io/java_port_games/xijian/index.en.html) | 回合制 RPG<br>Turn-based RPG | 起步阶段<br>Early work | 简体中文<br>Simplified Chinese |
 

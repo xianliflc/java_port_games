@@ -204,12 +204,12 @@
       "genre_fr": "Action à défilement horizontal",
       "genre_ja": "横スクロールアクション",
       "genre_es": "Acción de desplazamiento lateral",
-      "game_languages": ["zh-Hans"],
+      "game_languages": ["zh-Hans", "en", "zh-Hant", "ja", "fr", "ru", "es"],
       "genre_ru": "Боковой экшен",
       "genre_en": "Side-scrolling action",
       "status": "porting",
-      "progress": {"version": "0.15.0", "done": 18, "total": 69},
-      "categories": ["action", "side-scrolling", "time-travel", "history", "qol"],
+      "progress": {"version": "0.16.0", "done": 41, "total": 69},
+      "categories": ["action", "side-scrolling", "time-travel", "history", "qol", "content"],
       "needs_keyboard": true,
       "own_touch_keys": true,
       "play_tools": ["saves", "save"],
@@ -220,7 +220,8 @@
         {"version": "0.13.33", "build": 63, "source_hash": "3713e6a95911934a", "tag": null, "repo": null, "date": "2026-12-25", "assets": {}, "withdrawn": null},
         {"version": "0.13.34", "build": 64, "source_hash": "7463892e96790b4a", "tag": null, "repo": null, "date": "2026-12-26", "assets": {}, "withdrawn": null},
         {"version": "0.14.1", "build": 66, "source_hash": "1a42e8229dc5020c", "tag": "chuanyue-v0.14.1", "repo": "xianliflc/java_port_games", "date": "2026-12-26", "assets": {"SHA256SUMS.txt": "0be15efdc00321992514c480843d698a840702ffcbdbdf4846771b0de65d5419", "chuanyue-0.14.1-web.zip": "fc39b685fec582779eec2337d42fe6de484ced925e73767d559702da1e7388f0"}, "withdrawn": null, "sizes": {"SHA256SUMS.txt": 90, "chuanyue-0.14.1-web.zip": 18199839}},
-        {"version": "0.15.0", "build": 67, "source_hash": "71c0f31777e41f36", "tag": "chuanyue-v0.15.0", "repo": "xianliflc/java_port_games", "date": "2026-12-30", "assets": {"SHA256SUMS.txt": "3f1026112711a2a87f2e8282f681873bb59ec6d7e592c50a650845097a54c639", "chuanyue-0.15.0-web.zip": "7e3711b6142781cb47a6ddae069512d6dfd63daa97a058dc41d31460202ccc00"}, "withdrawn": null, "sizes": {"SHA256SUMS.txt": 90, "chuanyue-0.15.0-web.zip": 19904556}}
+        {"version": "0.15.0", "build": 67, "source_hash": "71c0f31777e41f36", "tag": "chuanyue-v0.15.0", "repo": "xianliflc/java_port_games", "date": "2026-12-30", "assets": {"SHA256SUMS.txt": "3f1026112711a2a87f2e8282f681873bb59ec6d7e592c50a650845097a54c639", "chuanyue-0.15.0-web.zip": "7e3711b6142781cb47a6ddae069512d6dfd63daa97a058dc41d31460202ccc00"}, "withdrawn": null, "sizes": {"SHA256SUMS.txt": 90, "chuanyue-0.15.0-web.zip": 19904556}},
+        {"version": "0.16.0", "build": 69, "source_hash": "51572169c384c5c4", "tag": "chuanyue-v0.16.0", "repo": "xianliflc/java_port_games", "date": "2026-12-31", "assets": {"SHA256SUMS.txt": "4135eb588c0407f8e29a2577726093b433d419b70499243dc97c9d55ef60dfd3", "chuanyue-0.16.0-web.zip": "0251b564bd781910202de08e180425989d8779a64ab671b478bf878f12039ee8"}, "withdrawn": null, "sizes": {"SHA256SUMS.txt": 90, "chuanyue-0.16.0-web.zip": 20461663}}
       ]
     },
     {

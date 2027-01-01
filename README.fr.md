@@ -33,7 +33,7 @@ Portages non officiels d'anciens jeux Java (J2ME) pour téléphone, pour les app
 | **Remaster HD** | *Chroniques des débuts des Tang*, *Chronique des Enfers* et *Le Marteau du dieu de la guerre* ont un mode HD avec des images 4×. On peut le désactiver |
 | **Corriger** | Des bugs des jeux d'origine sont corrigés |
 | **Améliorer** | Commandes au clavier et à la manette, plus de vitesse |
-| **Ajouter** | *Chroniques des débuts des Tang* a 12 packs de contenu et *Chronique des Enfers* en a 4, désactivés par défaut |
+| **Ajouter** | *Chroniques des débuts des Tang* a 12 packs de contenu et *Chronique des Enfers* en a 4 et *La guerrière venue du futur* en a 3, désactivés par défaut |
 | **Traduire** | Le texte des jeux sera traduit dans d'autres langues |
 
 Les jeux n'en sont pas tous à la même étape. La comparaison sur la page de chaque jeu donne les détails.
@@ -45,7 +45,7 @@ Les jeux n'en sont pas tous à la même étape. La comparaison sur la page de ch
 | [初唐风云录](https://xianliflc.github.io/java_port_games/chutang/)<br>[Chroniques des débuts des Tang](https://xianliflc.github.io/java_port_games/chutang/index.fr.html) | RPG au tour par tour | Portage terminé | Chinois simplifié et traditionnel, anglais, japonais, français, russe, espagnol |
 | [魔界战纪-魔女奇缘](https://xianliflc.github.io/java_port_games/mojie/)<br>[Chronique des Enfers : le conte de la sorcière](https://xianliflc.github.io/java_port_games/mojie/index.fr.html) | Action-RPG | Portage terminé | Chinois simplifié et traditionnel, anglais, japonais, français, russe, espagnol |
 | [战神之锤-黑暗复苏](https://xianliflc.github.io/java_port_games/zhanshen/)<br>[Le Marteau du dieu de la guerre : le réveil des ténèbres](https://xianliflc.github.io/java_port_games/zhanshen/index.fr.html) | Action-RPG | Préversion, portage en cours | Chinois simplifié |
-| [时空英雄之穿越侠女传](https://xianliflc.github.io/java_port_games/chuanyue/)<br>[Héros du temps et de l'espace : la guerrière venue du futur](https://xianliflc.github.io/java_port_games/chuanyue/index.fr.html) | Action à défilement horizontal | Préversion, portage en cours | Chinois simplifié |
+| [时空英雄之穿越侠女传](https://xianliflc.github.io/java_port_games/chuanyue/)<br>[Héros du temps et de l'espace : la guerrière venue du futur](https://xianliflc.github.io/java_port_games/chuanyue/index.fr.html) | Action à défilement horizontal | Préversion, portage en cours | Chinois simplifié et traditionnel, anglais, japonais, français, russe, espagnol |
 | [盗梦封神](https://xianliflc.github.io/java_port_games/daomeng/)<br>[Voleur de rêves : l'investiture des dieux](https://xianliflc.github.io/java_port_games/daomeng/index.fr.html) | RPG au tour par tour | Début du travail | Chinois simplifié |
 | [弑血洗剑](https://xianliflc.github.io/java_port_games/xijian/)<br>[L'Épée lavée dans le sang](https://xianliflc.github.io/java_port_games/xijian/index.fr.html) | RPG au tour par tour | Début du travail | Chinois simplifié |
 

@@ -31,7 +31,7 @@
 | **HDリマスター** | 『初唐風雲録』『魔界戦記』『戦神のハンマー』には、4倍のグラフィックを使うHDモードがあります。オフにもできます |
 | **修正** | 原作の不具合を修正しています |
 | **改良** | キーボードとゲームパッドでの操作、倍速 |
-| **追加** | 『初唐風雲録』には12個、『魔界戦記』には4個のコンテンツパックがあります。初期状態はオフです |
+| **追加** | 『初唐風雲録』には12個、『魔界戦記』には4個、『時を越えた女剣士伝』には3個のコンテンツパックがあります。初期状態はオフです |
 | **翻訳** | ゲーム内の文章を順次、複数の言語に翻訳します |
 
 どこまで進んでいるかはゲームごとに異なります。詳しくは、各ゲームページの「原作と移植版」の比較をご覧ください。
@@ -43,7 +43,7 @@
 | [初唐風雲録](https://xianliflc.github.io/java_port_games/chutang/index.ja.html) | ターン制RPG | 移植完了 | 中国語（簡体字・繁体字）、英語、日本語、フランス語、ロシア語、スペイン語 |
 | [魔界戦記－魔女奇縁](https://xianliflc.github.io/java_port_games/mojie/index.ja.html) | アクションRPG | 移植完了 | 中国語（簡体字・繁体字）、英語、日本語、フランス語、ロシア語、スペイン語 |
 | [戦神のハンマー：闇の復活](https://xianliflc.github.io/java_port_games/zhanshen/index.ja.html) | アクションRPG | プレビュー版（移植中） | 中国語（簡体字） |
-| [時空英雄：時を越えた女剣士伝](https://xianliflc.github.io/java_port_games/chuanyue/index.ja.html) | 横スクロールアクション | プレビュー版（移植中） | 中国語（簡体字） |
+| [時空英雄：時を越えた女剣士伝](https://xianliflc.github.io/java_port_games/chuanyue/index.ja.html) | 横スクロールアクション | プレビュー版（移植中） | 中国語（簡体字・繁体字）、英語、日本語、フランス語、ロシア語、スペイン語 |
 | [夢盗みの封神伝](https://xianliflc.github.io/java_port_games/daomeng/index.ja.html) | ターン制RPG | 着手したばかり | 中国語（簡体字） |
 | [血で洗われた剣](https://xianliflc.github.io/java_port_games/xijian/index.ja.html) | ターン制RPG | 着手したばかり | 中国語（簡体字） |
 

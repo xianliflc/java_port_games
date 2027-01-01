@@ -6,7 +6,7 @@ Este es un port no oficial. No tiene relación con el desarrollador ni la distri
 
 El título y los nombres en español son traducciones. El título original es 时空英雄之穿越侠女传.
 
-Versión: 0.15.0
+Versión: 0.16.0
 
 Estado del port: versión preliminar, port en curso.
 
@@ -25,26 +25,34 @@ En un ordenador, usa el teclado. En un teléfono o una tableta, usa los botones 
 | Página de atributos del héroe | Q | Y | No admitido |
 | Avance rápido | Tab | RB | «»» |
 | Carrera rápida | Pulsa 4 o 6 dos veces | No confirmado | No admitido |
-| Apoyo del clon (con la barra de apoyo llena) | 1 | No admitido | No admitido |
-| Ataque potente (usa la barra de furia) | 3 | No admitido | No admitido |
-| Curar | 7 | No admitido | No admitido |
-| Ataque definitivo | 9 | No admitido | No admitido |
+| Apoyo del clon (con la barra de apoyo llena) | 1 | Mantén LB + X | No admitido |
+| Ataque potente (usa la barra de furia) | 3 | Mantén LB + Y | No admitido |
+| Curar | 7 | Mantén LB + A | No admitido |
+| Ataque definitivo | 9 | Mantén LB + B | No admitido |
 | Respuesta para un remate (con un general aturdido) | 1–9 | Elige un número con las direcciones y después A | Teclado numérico 3×3 |
 | Guardado rápido | F5 | No admitido | No admitido |
 | Página de partidas | F6 | No admitido | No admitido |
 | Carga rápida | F9 | No admitido | No admitido |
 
-Al empezar, el juego te hace una pregunta sobre el sonido. Esta versión no tiene sonido.
+Al empezar, el juego pregunta si activar el sonido.
 
 ## Problemas conocidos
 
-- No hay sonido.
-- Según los registros del proyecto, ya están todos los niveles de la historia. Solo jugamos el principio.
-- La página de asignación de teclas y los rangos por tiempo de juego todavía no están portados.
-- Un mando y los botones táctiles del propio juego no tienen teclas numéricas, así que no pueden hacer los ataques de teclas numéricas.
-- Solo probamos la versión de navegador en Chrome.
+- Las palabras dentro de las imágenes de los menús siguen en chino.
+- La adaptación no está terminada. Las fases de la historia no se han probado por completo.
+- Las teclas táctiles del juego no tienen números.
+- La versión web solo se ha probado en Chrome. No se ha escuchado el sonido.
 
 ## Registro de cambios
+
+### 0.16.0 (2026-12-31)
+- El texto del juego también está en chino tradicional, inglés, japonés, francés, español y ruso, y puede seguir el idioma del sistema.
+- Tres paquetes opcionales: soldados de élite, equipo del ejército y artes de batalla. Están desactivados por defecto.
+- Niveles de dificultad, modo desafío y páginas de bestiario, logros e historia.
+- Página para cambiar teclas, teclas numéricas en el mando y control con ratón.
+- Puedes exportar e importar partidas.
+- La página de ajustes está ordenada por grupos, con zoom y pantalla completa. Hay música y efectos de sonido.
+- Se corrigen las teclas atascadas, y los números aleatorios y efectos de sangre que diferían del original.
 
 ### 0.15.0 (2026-12-30)
 - Puedes elegir un segundo héroe, Yue Fei.

@@ -10,9 +10,9 @@ Le titre et les noms français sont des traductions. Le titre original est 时�
 |---|---|
 | Genre | Action à défilement horizontal |
 | Original | Jeu Java pour téléphone, écran 240×320, éditeur indiqué comme BJWX |
-| Langue du jeu | Chinois simplifié |
-| Version décrite | 0.15.0 |
-| État d'avancement | **Version incomplète.** D'après les notes du projet, tous les niveaux de l'histoire sont maintenant présents. Personne ne les a tous testés en jouant. Il n'y a pas de son. |
+| Langue du texte du jeu | Chinois simplifié, chinois traditionnel, anglais, japonais, français, espagnol, russe. Les mots dans les images des menus sont en chinois |
+| Version décrite | 0.16.0 |
+| Avancement | **Version non terminée.** Selon le projet, tous les niveaux de l'histoire sont reliés. Ils ne sont pas testés en entier. |
 
 ## À propos du jeu
 
@@ -20,26 +20,23 @@ Un accident avec un canon à ions à la vitesse de la lumière envoie Yunwu du X
 
 ## Caractéristiques
 
-- Combats d'action en temps réel, vue de côté.
-- Le prologue (前言) est un tutoriel : déplacements, ruée et attaques.
-- Ruée, enchaînements et attaques qui utilisent la jauge de rage.
-- Quand la jauge de renfort est pleine, la touche 1 appelle un clone qui combat.
-- Quand un général ennemi est étourdi, répondez avec les touches numériques pour un coup de grâce.
-- Les niveaux ont des dialogues, des interrupteurs, des portails et des arènes.
+- Combat d'action en temps réel à défilement horizontal.
+- Le prologue est un tutoriel : déplacement, sprint et attaques.
+- Sprint, enchaînements et attaques de rage. Avec la barre de soutien pleine, 1 appelle un double.
+- Quand un général ennemi est étourdi, répondez avec les chiffres pour le coup de grâce.
+- Un second héros, Yue Fei. Chaque héros progresse séparément.
+- Trois packs facultatifs : soldats d'élite, équipement d'armée, arts de guerre.
+- Niveaux de difficulté, mode défi, bestiaire et succès.
+- Les bonus payants de l'original sont des options gratuites, désactivées par défaut.
 
-- Vous pouvez choisir un deuxième héros, Yue Fei. Chaque héros progresse séparément.
-- Les bonus payants de l'original sont maintenant des interrupteurs gratuits. Ils sont désactivés par défaut.
-- Un écran d'échec apparaît quand vous mourez ou que le temps est écoulé.
-
-L'original a des chemins multiples et plusieurs fins. Nous ne les avons pas tous vérifiés.
+L'original a des routes multiples et plusieurs fins. Nous ne les avons pas vérifiées une à une.
 
 ## Limites de cette version
 
-- La liste des niveaux de l'histoire vient des notes du projet. Nous n'avons joué que le début, pas jusqu'à la fin.
-- Il n'y a pas de son.
-- Certains écrans et fonctions ne sont pas encore portés, par exemple la page de configuration des touches et les grades liés au temps de jeu.
-- Une manette n'a pas de touches numériques : certaines attaques sont impossibles.
-- Le jeu a ses propres touches tactiles : directions, valider et retour. Elles n'ont pas de touches numériques. Pour les attaques à touches numériques, utilisez les touches de la page de jeu.
+- Les niveaux de l'histoire ne sont pas testés en entier.
+- Les mots dans les images des menus restent en chinois.
+- Les touches tactiles du jeu n'ont pas de chiffres. Utilisez les touches de la page de jeu.
+- Le son n'a pas été écouté.
 
 ## Plateformes
 

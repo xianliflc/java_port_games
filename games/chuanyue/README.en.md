@@ -6,7 +6,7 @@ This is an unofficial port. It has no connection with the original developer or 
 
 The English title and names are translations. The original title is 时空英雄之穿越侠女传.
 
-Version: 0.15.0
+Version: 0.16.0
 
 Port status: preview, porting in progress.
 
@@ -25,26 +25,34 @@ On a computer, use the keyboard. On a phone or tablet, use the game's own touch 
 | Hero attributes page | Q | Y | Not supported |
 | Fast forward | Tab | RB | “»” |
 | Fast dash | Press 4 or 6 two times | Not confirmed | Not supported |
-| Clone assist (when the assist bar is full) | 1 | Not supported | Not supported |
-| Power attack (uses the rage bar) | 3 | Not supported | Not supported |
-| Recover | 7 | Not supported | Not supported |
-| Ultimate attack | 9 | Not supported | Not supported |
+| Clone assist (when the assist bar is full) | 1 | Hold LB + X | Not supported |
+| Power attack (uses the rage bar) | 3 | Hold LB + Y | Not supported |
+| Recover | 7 | Hold LB + A | Not supported |
+| Ultimate attack | 9 | Hold LB + B | Not supported |
 | Answer for a finishing move (when a general is dazed) | 1–9 | Select a number with the directions, then A | 3×3 number pad |
 | Quick save | F5 | Not supported | Not supported |
 | Save page | F6 | Not supported | Not supported |
 | Quick load | F9 | Not supported | Not supported |
 
-At start, the game asks you a question about sound. This version has no sound.
+The game asks at the start whether to turn on sound.
 
 ## Known problems
 
-- There is no sound.
-- The project records say that all story levels are now in. We played only the start.
-- The key binding page and the ranks for play time are not ported yet.
-- A gamepad and the game's own touch keys have no number keys, so they cannot do the number-key attacks.
-- We tried the browser version only in Chrome.
+- Words inside menu pictures are still in Chinese.
+- The port is not complete. The story stages are not fully tested.
+- The game's touch keys have no number keys.
+- The web version was tried only in Chrome. We did not listen to the sound.
 
 ## Changelog
+
+### 0.16.0 (2026-12-31)
+- The game text is now also in Traditional Chinese, English, Japanese, French, Spanish and Russian, and can follow the system language.
+- Three optional content packs: elite soldiers, army gear and battle arts. All are off by default.
+- Difficulty levels, challenge mode, and pages for the bestiary, awards and story.
+- A key binding page, number keys on a gamepad, and mouse control.
+- You can export and import saves.
+- The settings page has groups, with zoom and full screen. Music and sound effects are added.
+- Fixes for stuck keys, and for random numbers and blood effects that differed from the original.
 
 ### 0.15.0 (2026-12-30)
 - You can choose a second hero, Yue Fei.

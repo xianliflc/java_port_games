@@ -10,9 +10,9 @@ The English title and names are translations. The original title is 时空英雄
 |---|---|
 | Genre | Side-scrolling action |
 | Original | Java phone game, 240×320 screen, publisher recorded as BJWX |
-| Language in the game | Simplified Chinese |
-| Version described here | 0.15.0 |
-| Completeness | **Incomplete version.** The project records say that all story levels are now in. Nobody has play-tested them all. There is no sound. |
+| Language of the game text | Simplified Chinese, Traditional Chinese, English, Japanese, French, Spanish, Russian. Words inside menu pictures are Chinese |
+| Version described here | 0.16.0 |
+| Completion | **Not complete.** The project records all story stages as connected. They are not fully tested. |
 
 ## About the game
 
@@ -20,26 +20,23 @@ An accident with a light-speed ion cannon sends Yunwu from the 21st century into
 
 ## Features
 
-- Real-time action battles in a side view.
-- The prologue (前言) is a tutorial for movement, dash, and attacks.
-- Dash, combination attacks, and attacks that use the rage bar.
-- When the assist bar is full, press number key 1 to call a clone that fights.
-- When an enemy general is dazed, answer with number keys to do a finishing move.
-- Levels have story dialogs, switches, portals, and arenas.
-
-- You can choose a second hero, Yue Fei. Each hero grows separately.
-- The paid boosts of the original are now free switches. They are off by default.
-- A fail screen appears when you die or run out of time.
+- Side-scrolling real-time combat.
+- The opening prologue is a tutorial for movement, dashes and attacks.
+- Dashes, combos and rage attacks. With a full support bar, press 1 to call a double.
+- When an enemy general is stunned, answer with number keys for a finisher.
+- A second hero, Yue Fei. Each hero grows separately.
+- Three optional content packs: elite soldiers, army gear, battle arts.
+- Difficulty levels, challenge mode, bestiary and awards.
+- The paid boosts of the original are free switches, off by default.
 
 The original has branching routes and several endings. We did not check each of them.
 
 ## Limits of this version
 
-- The list of story levels comes from the project records. We played only the start, not to the end.
-- There is no sound.
-- Some screens and features are not ported yet, for example the key binding page and the ranks for play time.
-- A gamepad has no number keys, so it cannot do some attacks.
-- The game has its own touch keys: directions, confirm, and back. They have no number keys. For number attacks, use the keys of the play page.
+- The story stages are not fully tested.
+- Words inside menu pictures are still in Chinese.
+- The game's touch keys have no number keys. For number attacks, use the keys of the play page.
+- We did not listen to the sound.
 
 ## Platforms
 
