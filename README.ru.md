@@ -16,7 +16,11 @@
 
 Текст на русском есть в играх *Хроники начала эпохи Тан* и *Хроники Преисподней*. Сайт и документы — на русском.
 
-**▶ Играть в браузере:** [Хроники начала эпохи Тан](https://xianliflc.github.io/java_port_games/chutang/play/index.ru.html) · [Хроники Преисподней: Судьба ведьмы](https://xianliflc.github.io/java_port_games/mojie/play/index.ru.html) · [Молот бога войны: пробуждение тьмы](https://xianliflc.github.io/java_port_games/zhanshen/play/index.ru.html) · [Герои времени и пространства: путешественница во времени](https://xianliflc.github.io/java_port_games/chuanyue/play/index.ru.html)
+**Мультиплатформенность:** Windows · macOS · Linux · Android · Web
+
+**⬇ Скачать:** [Releases](https://github.com/xianliflc/java_port_games/releases) (у готовых игр есть сборки для каждой платформы)
+
+**▶ Играть онлайн:** [Хроники начала эпохи Тан](https://xianliflc.github.io/java_port_games/chutang/play/index.ru.html) · [Хроники Преисподней: Судьба ведьмы](https://xianliflc.github.io/java_port_games/mojie/play/index.ru.html) · [Молот бога войны: пробуждение тьмы](https://xianliflc.github.io/java_port_games/zhanshen/play/index.ru.html) · [Герои времени и пространства: путешественница во времени](https://xianliflc.github.io/java_port_games/chuanyue/play/index.ru.html)
 
 <p align="center">
 <a href="https://xianliflc.github.io/java_port_games/chutang/index.ru.html"><img src="games/chutang/published/screenshots/en/1-title.png" alt="初唐风云录 Хроники начала эпохи Тан" width="23%"></a>
@@ -29,7 +33,7 @@
 
 | | Что это значит |
 |---|---|
-| **Портируем** | Старые игры для телефонов работают в браузере. У завершённого порта есть и версии для скачивания |
+| **Портируем** | Старые игры для телефонов работают на Windows, macOS, Linux, Android и в вебе. У незаконченного порта пока есть только веб-версия для предпросмотра |
 | **HD-ремастер** | В *Хрониках начала эпохи Тан*, *Хрониках Преисподней* и *Молоте бога войны* есть HD-режим с графикой 4×. Его можно выключить |
 | **Исправляем** | Исправляем ошибки оригинальных игр |
 | **Улучшаем** | Управление с клавиатуры и геймпада, ускорение |

@@ -12,7 +12,11 @@
 
 **ウェブサイト：<https://xianliflc.github.io/java_port_games/index.ja.html>**
 
-**▶ ブラウザでプレイ：** [初唐風雲録](https://xianliflc.github.io/java_port_games/chutang/play/index.ja.html) · [魔界戦記－魔女奇縁](https://xianliflc.github.io/java_port_games/mojie/play/index.ja.html) · [戦神のハンマー：闇の復活](https://xianliflc.github.io/java_port_games/zhanshen/play/index.ja.html) · [時空英雄：時を越えた女剣士伝](https://xianliflc.github.io/java_port_games/chuanyue/play/index.ja.html)
+**マルチプラットフォーム：** Windows · macOS · Linux · Android · Web
+
+**⬇ ダウンロード：** [Releases](https://github.com/xianliflc/java_port_games/releases)（移植が完了したゲームには各プラットフォーム版があります）
+
+**▶ オンラインでプレイ：** [初唐風雲録](https://xianliflc.github.io/java_port_games/chutang/play/index.ja.html) · [魔界戦記－魔女奇縁](https://xianliflc.github.io/java_port_games/mojie/play/index.ja.html) · [戦神のハンマー：闇の復活](https://xianliflc.github.io/java_port_games/zhanshen/play/index.ja.html) · [時空英雄：時を越えた女剣士伝](https://xianliflc.github.io/java_port_games/chuanyue/play/index.ja.html)
 
 『初唐風雲録』と『魔界戦記』には日本語のテキストがあります。サイトと説明文は日本語です。
 
@@ -27,7 +31,7 @@
 
 | | 内容 |
 |---|---|
-| **移植** | 昔の携帯ゲームがブラウザで動きます。移植が完了したゲームにはダウンロード版もあります |
+| **移植** | 昔の携帯ゲームがWindows、macOS、Linux、Android、Webで動きます。移植中のゲームは今のところWeb版プレビューのみです |
 | **HDリマスター** | 『初唐風雲録』『魔界戦記』『戦神のハンマー』には、4倍のグラフィックを使うHDモードがあります。オフにもできます |
 | **修正** | 原作の不具合を修正しています |
 | **改良** | キーボードとゲームパッドでの操作、倍速 |

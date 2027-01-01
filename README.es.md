@@ -16,7 +16,11 @@ Ports no oficiales de juegos Java (J2ME) antiguos para móvil, para los disposit
 
 *Crónicas del alba de los Tang* y *Crónica del Inframundo* tienen textos en español. El sitio y los documentos están en español.
 
-**▶ Juega en tu navegador:** [Crónicas del alba de los Tang](https://xianliflc.github.io/java_port_games/chutang/play/index.es.html) · [Crónica del Inframundo: el cuento de la bruja](https://xianliflc.github.io/java_port_games/mojie/play/index.es.html) · [El martillo del dios de la guerra: las tinieblas renacen](https://xianliflc.github.io/java_port_games/zhanshen/play/index.es.html) · [Héroes del tiempo y el espacio: la espadachina que viajó en el tiempo](https://xianliflc.github.io/java_port_games/chuanyue/play/index.es.html)
+**Multiplataforma:** Windows · macOS · Linux · Android · Web
+
+**⬇ Descargar:** [Releases](https://github.com/xianliflc/java_port_games/releases) (los juegos terminados tienen un paquete por plataforma)
+
+**▶ Jugar en línea:** [Crónicas del alba de los Tang](https://xianliflc.github.io/java_port_games/chutang/play/index.es.html) · [Crónica del Inframundo: el cuento de la bruja](https://xianliflc.github.io/java_port_games/mojie/play/index.es.html) · [El martillo del dios de la guerra: las tinieblas renacen](https://xianliflc.github.io/java_port_games/zhanshen/play/index.es.html) · [Héroes del tiempo y el espacio: la espadachina que viajó en el tiempo](https://xianliflc.github.io/java_port_games/chuanyue/play/index.es.html)
 
 <p align="center">
 <a href="https://xianliflc.github.io/java_port_games/chutang/index.es.html"><img src="games/chutang/published/screenshots/en/1-title.png" alt="初唐风云录 Crónicas del alba de los Tang" width="23%"></a>
@@ -29,7 +33,7 @@ Ports no oficiales de juegos Java (J2ME) antiguos para móvil, para los disposit
 
 | | Qué significa |
 |---|---|
-| **Portar** | Los juegos antiguos para móvil funcionan en el navegador. Un port terminado también tiene descargas |
+| **Portar** | Los juegos antiguos para móvil funcionan en Windows, macOS, Linux, Android y la web. Un port en curso solo tiene una versión preliminar web |
 | **Remaster HD** | *Crónicas del alba de los Tang*, *Crónica del Inframundo* y *El martillo del dios de la guerra* tienen un modo HD con gráficos 4×. Se puede desactivar |
 | **Corregir** | Se corrigen errores de los juegos originales |
 | **Mejorar** | Controles de teclado y mando, más velocidad |

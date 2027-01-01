@@ -16,7 +16,11 @@ Portages non officiels d'anciens jeux Java (J2ME) pour téléphone, pour les app
 
 *Chroniques des débuts des Tang* et *Chronique des Enfers* ont des textes en français. Le site et les documents sont en français.
 
-**▶ Jouez dans votre navigateur :** [Chroniques des débuts des Tang](https://xianliflc.github.io/java_port_games/chutang/play/index.fr.html) · [Chronique des Enfers : le conte de la sorcière](https://xianliflc.github.io/java_port_games/mojie/play/index.fr.html) · [Le Marteau du dieu de la guerre : le réveil des ténèbres](https://xianliflc.github.io/java_port_games/zhanshen/play/index.fr.html) · [Héros du temps et de l'espace : la guerrière venue du futur](https://xianliflc.github.io/java_port_games/chuanyue/play/index.fr.html)
+**Multiplateforme :** Windows · macOS · Linux · Android · Web
+
+**⬇ Télécharger :** [Releases](https://github.com/xianliflc/java_port_games/releases) (les jeux terminés ont un paquet par plateforme)
+
+**▶ Jouer en ligne :** [Chroniques des débuts des Tang](https://xianliflc.github.io/java_port_games/chutang/play/index.fr.html) · [Chronique des Enfers : le conte de la sorcière](https://xianliflc.github.io/java_port_games/mojie/play/index.fr.html) · [Le Marteau du dieu de la guerre : le réveil des ténèbres](https://xianliflc.github.io/java_port_games/zhanshen/play/index.fr.html) · [Héros du temps et de l'espace : la guerrière venue du futur](https://xianliflc.github.io/java_port_games/chuanyue/play/index.fr.html)
 
 <p align="center">
 <a href="https://xianliflc.github.io/java_port_games/chutang/index.fr.html"><img src="games/chutang/published/screenshots/fr/1-title.png" alt="初唐风云录 Chroniques des débuts des Tang" width="23%"></a>
@@ -29,7 +33,7 @@ Portages non officiels d'anciens jeux Java (J2ME) pour téléphone, pour les app
 
 | | Ce que cela veut dire |
 |---|---|
-| **Porter** | Les anciens jeux pour téléphone fonctionnent dans le navigateur. Un portage terminé a aussi des téléchargements |
+| **Porter** | Les anciens jeux pour téléphone fonctionnent sur Windows, macOS, Linux, Android et le web. Un portage en cours n'a qu'un aperçu web |
 | **Remaster HD** | *Chroniques des débuts des Tang*, *Chronique des Enfers* et *Le Marteau du dieu de la guerre* ont un mode HD avec des images 4×. On peut le désactiver |
 | **Corriger** | Des bugs des jeux d'origine sont corrigés |
 | **Améliorer** | Commandes au clavier et à la manette, plus de vitesse |

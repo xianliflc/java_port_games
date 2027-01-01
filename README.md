@@ -16,7 +16,11 @@ Unofficial ports of old Java (J2ME) phone games, for the devices that you use to
 
 [简体中文](https://xianliflc.github.io/java_port_games/index.zh-Hans.html) · [繁體中文](https://xianliflc.github.io/java_port_games/index.zh-Hant.html) · [English](https://xianliflc.github.io/java_port_games/index.en.html) · [日本語](https://xianliflc.github.io/java_port_games/index.ja.html) · [Español](https://xianliflc.github.io/java_port_games/index.es.html) · [Français](https://xianliflc.github.io/java_port_games/index.fr.html) · [Русский](https://xianliflc.github.io/java_port_games/index.ru.html)
 
-**▶ 在浏览器里玩 / Play in your browser:** [初唐风云录](https://xianliflc.github.io/java_port_games/chutang/play/index.html) · [魔界战纪-魔女奇缘](https://xianliflc.github.io/java_port_games/mojie/play/index.html) · [战神之锤-黑暗复苏](https://xianliflc.github.io/java_port_games/zhanshen/play/index.html) · [时空英雄之穿越侠女传](https://xianliflc.github.io/java_port_games/chuanyue/play/index.html)
+**多平台 / Multi-platform:** Windows · macOS · Linux · Android · 网页 Web
+
+**⬇ 下载 / Download:** [Releases](https://github.com/xianliflc/java_port_games/releases)（移植完成的游戏有各平台安装包 / finished games have builds for each platform）
+
+**▶ 在线玩 / Play online:** [初唐风云录](https://xianliflc.github.io/java_port_games/chutang/play/index.html) · [魔界战纪-魔女奇缘](https://xianliflc.github.io/java_port_games/mojie/play/index.html) · [战神之锤-黑暗复苏](https://xianliflc.github.io/java_port_games/zhanshen/play/index.html) · [时空英雄之穿越侠女传](https://xianliflc.github.io/java_port_games/chuanyue/play/index.html)
 
 <p align="center">
 <a href="https://xianliflc.github.io/java_port_games/chutang/"><img src="games/chutang/published/screenshots/1-title.png" alt="初唐风云录 Chronicles of the Early Tang" width="23%"></a>
@@ -29,7 +33,7 @@ Unofficial ports of old Java (J2ME) phone games, for the devices that you use to
 
 | | 中文 | English |
 |---|---|---|
-| **移植 Port** | 老手机游戏在浏览器里运行。移植完成的游戏还有下载版 | Old phone games run in the browser. A finished port also has downloads |
+| **移植 Port** | 老手机游戏移植到 Windows、macOS、Linux、Android 和网页。移植中的游戏目前只有网页版预览 | Old phone games run on Windows, macOS, Linux, Android and the web. A port in progress has a web preview only |
 | **高清重制 HD remaster** | 《初唐风云录》《魔界战纪》《战神之锤》有高清模式，把原版画面放大 4 倍。可以关闭 | *Chronicles of the Early Tang*, *Netherworld Chronicle*, and *Hammer of the War God* have an HD mode with 4× art. You can turn it off |
 | **修复 Fix** | 修复原版缺陷 | Bugs of the original games are fixed |
 | **优化 Improve** | 键盘和手柄操作，加速 | Keyboard and gamepad controls, a speed-up option |
