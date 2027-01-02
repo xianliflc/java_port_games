@@ -11,7 +11,7 @@ El título original es 初唐风云录. El título en español es el que el jueg
 | Género | RPG por turnos |
 | Original | Juego Java para móvil, pantalla de 240×320, publicado por 家天下 (Jiatianxia) |
 | Idiomas del juego | Chino simplificado, chino tradicional, inglés, japonés, francés, ruso, español |
-| Versión descrita aquí | 0.20.73 |
+| Versión descrita aquí | 0.20.75 |
 | Grado de finalización | El port está completo. Unas pruebas automatizadas jugaron desde la pantalla de título hasta el final, pero usaron una versión anterior y aumentaron las estadísticas del grupo. De la versión 0.20.73 no hay registro de una partida completa. No hay registro de ninguna prueba en un dispositivo real. |
 
 ## Sobre el juego

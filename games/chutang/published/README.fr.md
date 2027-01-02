@@ -6,7 +6,7 @@ Ceci est un portage non officiel. Il n'a aucun lien avec le développeur ou l'é
 
 Le titre original est 初唐风云录. Le titre français est celui que le jeu affiche dans son interface en français.
 
-Version : 0.20.73
+Version : 0.20.75
 
 ## Captures d'écran
 
@@ -57,12 +57,12 @@ Téléchargez les paquets en haut de la page web du jeu, ou sur la page de la ve
 - Jouez dans le navigateur, sans installation. Le navigateur doit prendre en charge WebGL2. Le son démarre après votre premier clic.
 - Les sauvegardes restent dans ce navigateur seulement. Si vous effacez les données du navigateur, vous les perdez. Un autre navigateur ou appareil ne les a pas.
 - Pour copier une sauvegarde, choisissez Export save file sur la page de chargement. Pour la remettre, choisissez Import save file.
-- `chutang-0.20.73-web.zip` contient les fichiers de la version web. Placez-les sur un serveur web statique.
+- `chutang-0.20.75-web.zip` contient les fichiers de la version web. Placez-les sur un serveur web statique.
 - Elle a été vérifiée seulement dans Chrome sur un ordinateur. Elle n'est pas testée sur un vrai téléphone, ni dans Safari ou Firefox.
 
 ### Windows
 
-1. Téléchargez `chutang-0.20.73-windows.zip` et décompressez-le.
+1. Téléchargez `chutang-0.20.75-windows.zip` et décompressez-le.
 2. Lancez `chutang.exe`.
 3. Le programme n'est pas signé. Si SmartScreen le bloque, cliquez sur « Informations complémentaires », puis « Exécuter quand même ».
 
@@ -70,7 +70,7 @@ Cette version n'a jamais été lancée sous Windows.
 
 ### macOS
 
-1. Téléchargez `chutang-0.20.73-macos.zip` et décompressez-le.
+1. Téléchargez `chutang-0.20.75-macos.zip` et décompressez-le.
 2. Ouvrez l'application.
 3. L'application n'est ni signée ni notariée. Si macOS la bloque, ouvrez Réglages Système, puis Confidentialité et sécurité, puis « Ouvrir quand même ».
 
@@ -80,7 +80,7 @@ Elle fonctionne sur Intel (macOS 10.13 ou plus) et sur puces Apple (macOS 11 ou 
 
 Choisissez le paquet selon votre processeur.
 
-1. Pour x64 (Intel, AMD), téléchargez `chutang-0.20.73-linux.zip`. Pour ARM64, téléchargez `chutang-0.20.73-linux_arm64.zip`.
+1. Pour x64 (Intel, AMD), téléchargez `chutang-0.20.75-linux.zip`. Pour ARM64, téléchargez `chutang-0.20.75-linux_arm64.zip`.
 2. Décompressez-le.
 3. Lancez `./chutang.x86_64`. Pour ARM64, lancez `./chutang.arm64`.
 4. Le programme n'est pas signé. S'il ne démarre pas, rendez le fichier exécutable avec `chmod +x`.
@@ -89,7 +89,7 @@ Personne n'a joué à cette version sur un bureau Linux. La version ARM64 n'a ja
 
 ### Android
 
-1. Téléchargez `chutang-0.20.73-android.apk`.
+1. Téléchargez `chutang-0.20.75-android.apk`.
 2. Autorisez les sources inconnues quand le système le demande.
 3. Installez l'application.
 
@@ -103,6 +103,9 @@ Cette version a réussi les tests automatiques sur un émulateur Android. Elle n
 - Dans la version web, l'image se fige après le choix de Quit Game (quitter). Rechargez la page pour recommencer.
 
 ## Historique des versions
+
+### 0.20.75 (2027-01-02)
+- Licences et « À propos » réécrits : le code du portage est sous MIT, les ressources d'origine restent à leurs ayants droit.
 
 ### 0.20.73 (2026-12-29)
 - Le jeu ajoute le japonais, le français, le russe, l'espagnol et le chinois traditionnel : il a maintenant sept langues.

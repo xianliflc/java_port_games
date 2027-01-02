@@ -6,7 +6,7 @@ Ceci est un portage non officiel. Il n'a aucun lien avec le développeur ou l'é
 
 Le titre et les noms français sont des traductions. Le titre original est 时空英雄之穿越侠女传.
 
-Version : 0.16.0
+Version : 0.16.1
 
 État du portage : aperçu, portage en cours.
 
@@ -44,6 +44,13 @@ Au début, le jeu demande s'il faut activer le son.
 - La version web n'a été essayée que dans Chrome. Le son n'a pas été écouté.
 
 ## Historique des versions
+
+### 0.16.1 (2027-01-02)
+- Corrigé : version web muette, coupure quand la musique boucle et distorsion aux passages forts.
+- Nouvelle option de texte net, désactivée par défaut.
+- Corrigé des écarts avec l'original : combats, sorties de niveau, pluie et neige.
+- La version à l'écran-titre affiche maintenant le numéro de build.
+- Licences et « À propos » réécrits : le code du portage est sous MIT, les ressources d'origine restent à leurs ayants droit.
 
 ### 0.16.0 (2026-12-31)
 - Le texte du jeu existe aussi en chinois traditionnel, anglais, japonais, français, espagnol et russe, et peut suivre la langue du système.

@@ -11,7 +11,7 @@ Le titre et les noms français sont des traductions. Le titre original est 战�
 | Genre | Action-RPG |
 | Original | Jeu Java pour téléphone, écran 240×320, Dalian Sphinx Software (大连斯芬克斯), distribué par Sohu, 2009 |
 | Langue du jeu | Chinois simplifié, chinois traditionnel, anglais, japonais, français, espagnol, russe |
-| Version décrite | 0.4.2 |
+| Version décrite | 0.4.3 |
 | État d'avancement | Portage terminé. Des tests automatiques ont joué de l'écran titre à la fin. Aucune partie complète à la main n'est enregistrée. |
 
 ## À propos du jeu

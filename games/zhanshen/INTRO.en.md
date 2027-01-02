@@ -11,7 +11,7 @@ The English title and names are translations. The original title is 战神之锤
 | Genre | Action RPG |
 | Original | Java phone game, 240×320 screen, Dalian Sphinx Software (大连斯芬克斯), distributed by Sohu, 2009 |
 | Language in the game | Simplified Chinese, Traditional Chinese, English, Japanese, French, Spanish, Russian |
-| Version described here | 0.4.2 |
+| Version described here | 0.4.3 |
 | Completeness | Port complete. Automated tests played from the title screen to the ending. There is no record of a complete playthrough by hand. |
 
 ## About the game

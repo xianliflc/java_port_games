@@ -11,7 +11,7 @@ Le titre original est 魔界战纪-魔女奇缘.
 | Genre | Action-RPG |
 | Original | Jeu Java pour téléphone, écran 240×320, LEVEL-9, 2010 |
 | Langue du jeu | Chinois simplifié et traditionnel, anglais, japonais, français, russe, espagnol |
-| Version décrite | 0.1.23 |
+| Version décrite | 0.1.24 |
 | État d'avancement | Portage terminé. Le dernier test de jeu n'est pas fait. Un test automatique du projet de portage est allé du titre jusqu'à la fin avec les touches seules. Aucune partie complète jouée par une personne n'est consignée. La vérification pour la publication n'a joué que jusqu'à la première carte après l'ouverture. |
 
 ## À propos du jeu

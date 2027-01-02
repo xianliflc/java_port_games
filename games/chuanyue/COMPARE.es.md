@@ -18,7 +18,7 @@ Este es un port no oficial, sin relación con el desarrollador ni la distribuido
 | Idioma | Chino simplificado | Además chino tradicional, inglés, japonés, francés, español y ruso. Las imágenes de los menús siguen en chino | Nuevo |
 | Pagos y publicidad | Pago por SMS, páginas de publicidad, una página de comprobación de licencia | Se han quitado las páginas de publicidad, la página de comprobación y el pago por SMS. Las mejoras de pago son ahora interruptores gratuitos, desactivados por defecto | Mejorado |
 | Ajustes y menús | Ayuda, ajustes, acerca de, elección de héroe, atributos | Las páginas originales, más ajustes por grupos y cambio de teclas | Mejorado |
-| Contenido jugable | Dos héroes, rutas ramificadas, varios finales | Dos héroes. Según los registros del proyecto, están los niveles de la historia y las arenas. Nadie los ha probado todos jugando | Pendiente |
+| Contenido jugable | Dos héroes, rutas ramificadas, varios finales | Dos héroes. Según los registros del proyecto, están los niveles de la historia y las arenas. Solo una repetición automática ha recorrido la historia | Pendiente |
 | Contenido nuevo | Ninguno | Tres paquetes opcionales, desactivados por defecto. Sin fases nuevas | Nuevo |
 
 ## Funciones añadidas

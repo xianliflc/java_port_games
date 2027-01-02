@@ -18,7 +18,7 @@ This is an unofficial port, with no connection to the original developer or publ
 | Language | Simplified Chinese | Also Traditional Chinese, English, Japanese, French, Spanish and Russian. Words inside menu pictures are Chinese | New |
 | Payment and ads | SMS payment, advertisement pages, a license check page | The advertisement pages, the check page, and SMS payment are removed. The paid boosts are now free switches, off by default | Better |
 | Settings and menus | Help, settings, about, hero choice, hero stats | The original pages, plus grouped settings and key binding | Better |
-| Playable content | Two heroes, branches, several endings | Two heroes. The project records say that the story levels and arenas are in. Nobody has play-tested them all | Not done |
+| Playable content | Two heroes, branches, several endings | Two heroes. The project records say that the story levels and arenas are in. Only an automated replay has covered the story | Not done |
 | New content | None | Three optional content packs, off by default. No new stages | New |
 
 ## Added functions

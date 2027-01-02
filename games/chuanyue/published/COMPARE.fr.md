@@ -18,7 +18,7 @@ Ceci est un portage non officiel, sans lien avec le développeur ou l'éditeur d
 | Langue | Chinois simplifié | Ajout du chinois traditionnel, de l'anglais, du japonais, du français, de l'espagnol et du russe. Les images des menus restent en chinois | Nouveau |
 | Paiement et publicité | Paiement par SMS, pages de publicité, page de vérification | Les pages de publicité, la page de vérification et le paiement par SMS sont retirés. Les bonus payants sont maintenant des interrupteurs gratuits, désactivés par défaut | Amélioré |
 | Réglages et menus | Aide, réglages, à propos, choix du héros, caractéristiques | Les pages d'origine, plus des réglages classés et le choix des touches | Amélioré |
-| Contenu jouable | Deux héros, des embranchements, plusieurs fins | Deux héros. D'après les notes du projet, les niveaux de l'histoire et les arènes sont présents. Personne ne les a tous testés en jouant | Pas fait |
+| Contenu jouable | Deux héros, des embranchements, plusieurs fins | Deux héros. D'après les notes du projet, les niveaux de l'histoire et les arènes sont présents. Seul un rejeu automatique a couvert l'histoire | Pas fait |
 | Nouveau contenu | Aucun | Trois packs facultatifs, désactivés par défaut. Pas de nouveaux niveaux | Nouveau |
 
 ## Fonctions ajoutées

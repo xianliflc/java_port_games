@@ -12,7 +12,7 @@ Le titre et les noms français sont des traductions. Le titre original est 时�
 | Original | Jeu Java pour téléphone, écran 240×320, éditeur indiqué comme BJWX |
 | Langue du texte du jeu | Chinois simplifié, chinois traditionnel, anglais, japonais, français, espagnol, russe. Les mots dans les images des menus sont en chinois |
 | Version décrite | 0.16.0 |
-| Avancement | **Version non terminée.** Selon le projet, tous les niveaux de l'histoire sont reliés. Ils ne sont pas testés en entier. |
+| Avancement | **Version non terminée.** Selon le projet, tous les niveaux de l'histoire sont reliés. Selon le projet, un rejeu automatique va jusqu'à la fin. Aucune partie complète à la main. |
 
 ## À propos du jeu
 
@@ -33,7 +33,7 @@ L'original a des routes multiples et plusieurs fins. Nous ne les avons pas véri
 
 ## Limites de cette version
 
-- Les niveaux de l'histoire ne sont pas testés en entier.
+- L'histoire n'a qu'un rejeu automatique complet, aucune partie complète à la main.
 - Les mots dans les images des menus restent en chinois.
 - Les touches tactiles du jeu n'ont pas de chiffres. Utilisez les touches de la page de jeu.
 - Le son n'a pas été écouté.

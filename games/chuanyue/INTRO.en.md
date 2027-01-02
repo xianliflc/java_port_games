@@ -11,8 +11,8 @@ The English title and names are translations. The original title is 时空英雄
 | Genre | Side-scrolling action |
 | Original | Java phone game, 240×320 screen, publisher recorded as BJWX |
 | Language of the game text | Simplified Chinese, Traditional Chinese, English, Japanese, French, Spanish, Russian. Words inside menu pictures are Chinese |
-| Version described here | 0.16.0 |
-| Completion | **Not complete.** The project records all story stages as connected. They are not fully tested. |
+| Version described here | 0.16.1 |
+| Completion | **Not complete.** The project records all story stages as connected. By the project records, an automated replay reaches the ending. There is no manual full playthrough. |
 
 ## About the game
 
@@ -33,7 +33,7 @@ The original has branching routes and several endings. We did not check each of 
 
 ## Limits of this version
 
-- The story stages are not fully tested.
+- The story stages have only an automated full replay, no manual playthrough.
 - Words inside menu pictures are still in Chinese.
 - The game's touch keys have no number keys. For number attacks, use the keys of the play page.
 - We did not listen to the sound.
