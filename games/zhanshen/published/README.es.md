@@ -6,7 +6,7 @@ Este es un port no oficial. No tiene relación con el desarrollador ni la distri
 
 El juego tiene chino simplificado, chino tradicional, inglés, japonés, francés, ruso y español. El port creó todo el texto salvo el chino simplificado, y ningún hablante nativo lo comprobó.
 
-Versión: 0.4.2
+Versión: 0.4.3
 
 Estado del port: port completo (2027-01-02). La prueba final de juego y la revisión del port no están terminadas.
 
@@ -26,12 +26,12 @@ Descarga un paquete en la parte superior de la página del juego o en la página
 ### Navegador
 
 - Juega en el navegador sin instalar nada. El navegador debe admitir WebGL2.
-- `zhanshen-0.4.2-web.zip` contiene los archivos web. Ponlos en un servidor web estático.
+- `zhanshen-0.4.3-web.zip` contiene los archivos web. Ponlos en un servidor web estático.
 - Solo lo comprobamos en Chrome en un ordenador. No se comprobó en un teléfono real, en Safari ni en Firefox.
 
 ### Windows
 
-1. Descarga `zhanshen-0.4.2-windows.zip` y descomprímelo.
+1. Descarga `zhanshen-0.4.3-windows.zip` y descomprímelo.
 2. Ejecuta `zhanshen.exe`.
 3. El programa no está firmado. Si aparece SmartScreen, haz clic en «More info» y después en «Run anyway».
 
@@ -39,7 +39,7 @@ No lo ejecutamos en un ordenador con Windows antes de esta publicación.
 
 ### macOS
 
-1. Descarga `zhanshen-0.4.2-macos.zip` y descomprímelo.
+1. Descarga `zhanshen-0.4.3-macos.zip` y descomprímelo.
 2. Abre la aplicación.
 3. La aplicación no está firmada ni notarizada. Si macOS la bloquea, abre «Ajustes del Sistema», después «Privacidad y seguridad» y haz clic en «Abrir igualmente».
 
@@ -49,7 +49,7 @@ Admite Intel (macOS 10.13 o posterior) y Apple silicon (macOS 11 o posterior). A
 
 Elige el paquete para tu procesador.
 
-1. Para x64 (Intel, AMD), descarga `zhanshen-0.4.2-linux.zip`. Para ARM64, descarga `zhanshen-0.4.2-linux_arm64.zip`.
+1. Para x64 (Intel, AMD), descarga `zhanshen-0.4.3-linux.zip`. Para ARM64, descarga `zhanshen-0.4.3-linux_arm64.zip`.
 2. Descomprímelo.
 3. Ejecuta `./zhanshen.x86_64`. Para ARM64, ejecuta `./zhanshen.arm64`.
 4. El programa no está firmado. Si no arranca, añade el permiso de ejecución con `chmod +x`.
@@ -58,7 +58,7 @@ No lo jugamos en un escritorio Linux antes de esta publicación.
 
 ### Android
 
-1. Descarga `zhanshen-0.4.2-android.apk`.
+1. Descarga `zhanshen-0.4.3-android.apk`.
 2. Cuando el sistema lo pida, permite las aplicaciones de orígenes desconocidos.
 3. Instálalo.
 
@@ -138,6 +138,11 @@ La dificultad, el modo desafío y los registros están en la categoría del jueg
 - Nadie ha escuchado el sonido.
 
 ## Registro de cambios
+
+### 0.4.3 (2027-01-02)
+- Corregido: un recuadro translúcido sobre la parte superior del título y del menú con gráficos HD.
+- Corregido: el texto de copyright deformado en la imagen del título con gráficos HD.
+- Textos de licencia y «Acerca de» reescritos: el código del port es MIT y los recursos originales son de sus titulares.
 
 ### 0.4.2 (2027-01-02)
 - Los gráficos HD usan un nuevo escalado. 9 ilustraciones y 13 retratos se rehicieron con IA.

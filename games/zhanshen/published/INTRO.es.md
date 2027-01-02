@@ -11,7 +11,7 @@ El título y los nombres en español son traducciones. El título original es �
 | Género | RPG de acción |
 | Original | Juego Java para móvil, pantalla de 240×320, Dalian Sphinx Software (大连斯芬克斯), distribuido por Sohu, 2009 |
 | Idioma del juego | Chino simplificado, chino tradicional, inglés, japonés, francés, español, ruso |
-| Versión descrita aquí | 0.4.2 |
+| Versión descrita aquí | 0.4.3 |
 | Grado de finalización | Port completo. Unas pruebas automatizadas jugaron desde la pantalla de título hasta el final. No hay registro de una partida completa jugada a mano. |
 
 ## Sobre el juego

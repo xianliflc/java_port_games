@@ -6,7 +6,7 @@ This is an unofficial port. It has no connection with the original developer or 
 
 The game has Simplified Chinese, Traditional Chinese, English, Japanese, French, Russian, and Spanish. The port made all the text except Simplified Chinese, and no native speaker checked it.
 
-Version: 0.4.2
+Version: 0.4.3
 
 Port status: port complete (2027-01-02). The porting side has not finished the final play test and review.
 
@@ -26,12 +26,12 @@ Download a package at the top of the game page or from the GitHub release page. 
 ### Browser
 
 - Play in the browser without an installation. The browser must support WebGL2.
-- `zhanshen-0.4.2-web.zip` holds the web files. Put them on a static web server.
+- `zhanshen-0.4.3-web.zip` holds the web files. Put them on a static web server.
 - We checked it only in Chrome on a computer. It was not checked on a real phone, Safari, or Firefox.
 
 ### Windows
 
-1. Download `zhanshen-0.4.2-windows.zip` and unpack it.
+1. Download `zhanshen-0.4.3-windows.zip` and unpack it.
 2. Run `zhanshen.exe`.
 3. The program is not signed. If SmartScreen shows, click "More info", then "Run anyway".
 
@@ -39,7 +39,7 @@ We did not run it on a Windows computer before this release.
 
 ### macOS
 
-1. Download `zhanshen-0.4.2-macos.zip` and unpack it.
+1. Download `zhanshen-0.4.3-macos.zip` and unpack it.
 2. Open the app.
 3. The app is not signed or notarized. If macOS blocks it, open "System Settings", then "Privacy & Security", and click "Open Anyway".
 
@@ -49,7 +49,7 @@ It supports Intel (macOS 10.13 or later) and Apple silicon (macOS 11 or later). 
 
 Select the package for your processor.
 
-1. For x64 (Intel, AMD), download `zhanshen-0.4.2-linux.zip`. For ARM64, download `zhanshen-0.4.2-linux_arm64.zip`.
+1. For x64 (Intel, AMD), download `zhanshen-0.4.3-linux.zip`. For ARM64, download `zhanshen-0.4.3-linux_arm64.zip`.
 2. Unpack it.
 3. Run `./zhanshen.x86_64`. For ARM64, run `./zhanshen.arm64`.
 4. The program is not signed. If it does not start, add the execute permission with `chmod +x`.
@@ -58,7 +58,7 @@ We did not play it on a Linux desktop before this release.
 
 ### Android
 
-1. Download `zhanshen-0.4.2-android.apk`.
+1. Download `zhanshen-0.4.3-android.apk`.
 2. When the system asks, allow apps from unknown sources.
 3. Install it.
 
@@ -138,6 +138,11 @@ Difficulty, challenge mode and records are under "Gameplay". Change the language
 - Nobody has listened to the sound.
 
 ## Changelog
+
+### 0.4.3 (2027-01-02)
+- Fixed a see-through box over the top of the title screen and main menu with HD textures.
+- Fixed the distorted copyright text on the title picture with HD textures.
+- Reworded the license and About pages: the port code is MIT, and the original assets belong to their owners.
 
 ### 0.4.2 (2027-01-02)
 - HD textures use a new upscaling method. AI upscaling redid 9 illustrations and 13 portraits.
