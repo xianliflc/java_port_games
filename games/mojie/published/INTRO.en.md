@@ -11,7 +11,7 @@ This is an unofficial port. It has no connection with the original developer or 
 | Genre | Action RPG |
 | Original | Java phone game, 240×320 screen, LEVEL-9, 2010 |
 | Language in the game | Simplified Chinese, Traditional Chinese, English, Japanese, French, Russian, Spanish |
-| Version described here | 0.1.23 |
+| Version described here | 0.1.24 |
 | Completeness | Port complete. The last play test is not done. An automated test of the porting project went from the title to the ending with key presses only. No record of a full play by a person. The release check played only up to the first field map after the opening. |
 
 ## About the game

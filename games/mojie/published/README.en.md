@@ -6,7 +6,7 @@ This is an unofficial port. It has no connection with the original developer or 
 
 The game has Simplified Chinese, Traditional Chinese, English, Japanese, French, Russian, and Spanish. The port made all the text except Simplified Chinese, and no native speaker checked it. "Netherworld Chronicle: The Witch's Tale" is the title that the English version of the game shows.
 
-Version: 0.1.23
+Version: 0.1.24
 
 Port status: port complete (2026-12-27). The last play test is not done.
 
@@ -26,12 +26,12 @@ Download a package at the top of the game page or from the GitHub release page. 
 ### Browser
 
 - Play in the browser without an installation. The browser must support WebGL2.
-- `mojie-0.1.23-web.zip` holds the web files. Put them on a static web server.
+- `mojie-0.1.24-web.zip` holds the web files. Put them on a static web server.
 - We checked it only in Chrome on a computer. It was not checked on a real phone, Safari, or Firefox.
 
 ### Windows
 
-1. Download `mojie-0.1.23-windows.zip` and unpack it.
+1. Download `mojie-0.1.24-windows.zip` and unpack it.
 2. Run `project-2.exe`.
 3. The program is not signed. If SmartScreen shows, click "More info", then "Run anyway".
 
@@ -39,7 +39,7 @@ We did not run it on a Windows computer before this release.
 
 ### macOS
 
-1. Download `mojie-0.1.23-macos.zip` and unpack it.
+1. Download `mojie-0.1.24-macos.zip` and unpack it.
 2. Open the app.
 3. The app is not signed or notarized. If macOS blocks it, open "System Settings", then "Privacy & Security", and click "Open Anyway".
 
@@ -49,7 +49,7 @@ It supports Intel (macOS 10.13 or later) and Apple silicon (macOS 11 or later). 
 
 Select the package for your processor.
 
-1. For x64 (Intel, AMD), download `mojie-0.1.23-linux.zip`. For ARM64, download `mojie-0.1.23-linux_arm64.zip`.
+1. For x64 (Intel, AMD), download `mojie-0.1.24-linux.zip`. For ARM64, download `mojie-0.1.24-linux_arm64.zip`.
 2. Unpack it.
 3. Run `./project-2.x86_64`. For ARM64, run `./project-2.arm64`.
 4. The program is not signed. If it does not start, add the execute permission with `chmod +x`.
@@ -58,7 +58,7 @@ We did not play it on a Linux desktop before this release.
 
 ### Android
 
-1. Download `mojie-0.1.23-android.apk`.
+1. Download `mojie-0.1.24-android.apk`.
 2. When the system asks, allow apps from unknown sources.
 3. Install it.
 
@@ -137,6 +137,9 @@ These two settings are off by default. Turn them on on the settings page.
 - In some story scenes, the game freezes if a monster blocks the way. The original does this too. Set "Let stuck cutscenes continue" to on in the settings page.
 
 ## Changelog
+
+### 0.1.24 (2027-01-02)
+- Reworded the license and About pages: the port code is MIT, and the original assets belong to their owners.
 
 ### 0.1.23 (2026-12-29)
 - Added Traditional Chinese, Japanese, French, Russian, and Spanish. The game now has seven languages.
