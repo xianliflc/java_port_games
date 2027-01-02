@@ -75,6 +75,7 @@ Unofficial ports of old Java (J2ME) phone games, for the devices that you use to
 - [awesome-wilderness](https://www.wsite.club/explore/works/keypad-era/)：独立网站和网页实验目录。<br>A directory of independent websites and web experiments.
 - [obscuraweb](https://obscuraweb.vercel.app/links.html)：独立网站链接目录，在 curiosities 分类。<br>A directory of links to independent sites, in its curiosities section.
 - [OpenGithubs/weekly](https://github.com/OpenGithubs/weekly)：开源项目推荐清单，在“最新推荐”。<br>A list of recommended open-source projects, in its latest section.
+- [ATBNewsWeekly](https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20270102/)：AI 工具周刊，2027-01-02 一期。<br>A weekly about AI tools, in its 2027-01-02 issue.
 
 ## 中文
 
@@ -108,6 +109,10 @@ Unofficial ports of old Java (J2ME) phone games, for the devices that you use to
 - **存档和统计：** 网页版的存档只保存在你的浏览器里。本站用 GoatCounter 统计访问和游玩次数，它不使用 cookie。
 - **权利人：** 如果你是权利人并且要求下架，请在 GitHub 上提交 issue。我们会移除相关内容。
 
+### 许可证
+
+网站代码（`site` 文件夹）用 [MIT 许可证](LICENSE)。这个许可证不覆盖游戏、游戏素材、截图和商标。第三方组件用各自的许可证。
+
 ## English
 
 Each game page has these items:
@@ -139,3 +144,7 @@ Donations are optional. They pay for the port of more games. See the [donation p
 - **No warranty:** The games and this site are provided as is. A port can have faults and can differ from the original. You can lose saves. You use them at your own risk.
 - **Saves and counting:** The browser version keeps saves only in your browser. The site counts visits and plays with GoatCounter, which uses no cookies.
 - **Rights holders:** If you are a rights holder and want content removed, open an issue on GitHub. We will remove it.
+
+### License
+
+The website source code (the `site` folder) is under the [MIT License](LICENSE). The license does not cover the games, game assets, screenshots or trademarks. Third-party components keep their own licenses.

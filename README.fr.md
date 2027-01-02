@@ -75,6 +75,7 @@ Les jeux n'en sont pas tous à la même étape. La comparaison sur la page de ch
 - [awesome-wilderness](https://www.wsite.club/explore/works/keypad-era/) : un annuaire de sites indépendants et d’expériences web.
 - [obscuraweb](https://obscuraweb.vercel.app/links.html) : un annuaire de liens vers des sites indépendants, section curiosities.
 - [OpenGithubs/weekly](https://github.com/OpenGithubs/weekly) : une liste de projets libres recommandés, section des nouveautés.
+- [ATBNewsWeekly](https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20270102/) : un hebdomadaire sur les outils d'IA, numéro du 2027-01-02.
 
 ## À propos du projet
 
@@ -107,3 +108,7 @@ Les dons sont facultatifs. Ils servent à porter d'autres jeux. Voir la [page de
 - **Aucune garantie:** Les jeux et ce site sont fournis en l'état. Un portage peut avoir des défauts et différer de l'original. Vous pouvez perdre des sauvegardes. Vous les utilisez à vos risques.
 - **Sauvegardes et statistiques:** La version web garde les sauvegardes dans votre navigateur seulement. Le site compte les visites et les parties avec GoatCounter, sans cookies.
 - **Ayants droit:** Si vous êtes ayant droit et voulez un retrait, ouvrez un ticket sur GitHub. Nous retirerons le contenu.
+
+### Licence
+
+Le code du site (dossier `site`) est sous [licence MIT](LICENSE). La licence ne couvre ni les jeux, ni leurs ressources, ni les captures, ni les marques. Les composants tiers gardent leurs licences.

@@ -75,6 +75,7 @@ Cada juego está en una fase distinta. La comparación de la página de cada jue
 - [awesome-wilderness](https://www.wsite.club/explore/works/keypad-era/): directorio de sitios independientes y experimentos web.
 - [obscuraweb](https://obscuraweb.vercel.app/links.html): directorio de enlaces a sitios independientes, sección curiosities.
 - [OpenGithubs/weekly](https://github.com/OpenGithubs/weekly): lista de proyectos abiertos recomendados, en la sección de novedades.
+- [ATBNewsWeekly](https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20270102/): boletín semanal sobre herramientas de IA, número del 2027-01-02.
 
 ## Sobre el proyecto
 
@@ -107,3 +108,7 @@ Las donaciones son opcionales. Sirven para portar más juegos. Consulta la [pág
 - **Sin garantía:** Los juegos y este sitio se ofrecen tal cual. Una adaptación puede tener fallos y diferir del original. Puedes perder partidas guardadas. Los usas bajo tu responsabilidad.
 - **Partidas y estadísticas:** La versión web guarda las partidas solo en tu navegador. El sitio cuenta visitas y partidas con GoatCounter, que no usa cookies.
 - **Titulares de derechos:** Si eres titular de derechos y quieres retirar contenido, abre una incidencia en GitHub. Lo retiraremos.
+
+### Licencia
+
+El código del sitio web (carpeta `site`) tiene la [licencia MIT](LICENSE). La licencia no cubre los juegos, sus recursos, las capturas ni las marcas. Los componentes de terceros conservan sus licencias.

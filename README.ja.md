@@ -73,6 +73,7 @@
 - [awesome-wilderness](https://www.wsite.club/explore/works/keypad-era/)：個人サイトとウェブ実験のディレクトリ。
 - [obscuraweb](https://obscuraweb.vercel.app/links.html)：個人サイトへのリンク集、curiosities の項目。
 - [OpenGithubs/weekly](https://github.com/OpenGithubs/weekly)：おすすめのオープンソースの一覧。最新の項目。
+- [ATBNewsWeekly](https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20270102/)：AIツールの週刊誌。2027-01-02号。
 
 ## ゲームページの内容
 
@@ -105,3 +106,7 @@
 - **無保証：** ゲームと本サイトは現状のまま提供します。移植版には不具合があり、原作と異なる場合があります。セーブが失われることがあります。ご自身の責任で利用してください。
 - **セーブと集計：** ブラウザ版のセーブはお使いのブラウザにだけ保存されます。本サイトは GoatCounter で訪問数とプレイ回数を数えます。cookie は使いません。
 - **権利者の方へ：** 権利者で削除を希望される場合は、GitHub で issue を作成してください。該当する内容を削除します。
+
+### ライセンス
+
+ウェブサイトのコード（`site` フォルダー）は [MIT ライセンス](LICENSE)です。ゲーム、素材、スクリーンショット、商標は対象外です。第三者の部品はそれぞれのライセンスに従います。
