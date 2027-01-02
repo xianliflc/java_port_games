@@ -474,12 +474,21 @@ def warn_missing_glyphs() -> None:
 
 
 def stage(game: dict, version: str) -> str:
-    """"preview" before the port was complete, "complete" for the version that completed it, then "optimized"."""
-    done = game.get("done_version")
-    if not done:
-        return "preview"
-    mine, first = ([int(n) for n in re.findall(r"\d+", v)] for v in (version, done))
-    return "complete" if mine == first else "optimized" if mine > first else "preview"
+    """"complete" for the version that completed the port, "optimized" after it. Before it,
+    "preview" from half of the required items, "dev" below half.
+    """
+    def numbers(v: str) -> list[int]:
+        return [int(n) for n in re.findall(r"\d+", v)]
+
+    mine, done = numbers(version), game.get("done_version")
+    if done and mine >= numbers(done):
+        return "complete" if mine == numbers(done) else "optimized"
+    # A version without a record takes the next recorded one: progress only goes up.
+    for release in game["releases"]:
+        if release.get("progress") and numbers(release["version"]) >= mine:
+            have, total = release["progress"]
+            return "dev" if have * 2 < total else "preview"
+    return "preview"
 
 
 def stage_badge(game: dict, version: str, words: dict) -> str:
@@ -1322,10 +1331,11 @@ def build(preview: bool) -> None:
                 "version_line": html.escape(words["no_release"] if early
                                             else version if preview else f"{version} · {release['date'][5:]}")
                 + (" " + stage_badge(game, version, words) if game["status"] == "done" else ""),
-                "card_status": words["card_porting" if game["status"] == "porting" and not early
-                                     else "status_early" if early else "status_done"],
+                "card_status": words["status_early" if early else "status_done" if game["status"] == "done"
+                                     else "card_dev" if stage(game, version) == "dev" else "card_porting"],
                 "badge_class": badge,
-                "status_label": words["status_early" if early else f"status_{game['status']}"],
+                "status_label": words["status_early" if early else "status_done" if game["status"] == "done"
+                                      else f"status_porting_{stage(game, version)}"],
                 "home_query": f"index{page_suffix}.html?status={game['status']}",
                 "intro": "\n".join("<p>" + " ".join(inline(t) for t in lines) + "</p>" for lines in intro),
                 "intro_text": html.escape(" ".join(plain(t) for lines in intro for t in lines)),
@@ -1375,7 +1385,9 @@ def build(preview: bool) -> None:
                                 f'href="../updates{page_suffix}.html">{RSS_ICON.format(size=13)} '
                                 f'{words["follow_release"]}</a>' if site_url else "")
                             if early else actions(release, offered, sizes, preview, has_play,
-                                                  play_notes(porting, keyboard, web_size, words),
+                                                  play_notes(porting, keyboard, web_size, words
+                                                             | ({"preview_play_note": words["dev_play_note"]}
+                                                                if porting and stage(game, version) == "dev" else {})),
                                                   saved, install, downloads,
                                                   counter(code, f"play-{slug}", words["count_plays"],
                                                           "plays small text-body-secondary mt-2 mb-0", "p"),

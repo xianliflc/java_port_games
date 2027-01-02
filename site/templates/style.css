@@ -737,6 +737,7 @@ body.play { background: #000; }
 /* Version stage: outline only, so that it is quieter than the status badge. */
 .stage { display: inline-block; padding: 0 0.45rem; border: 1px solid currentColor; border-radius: 999px;
   font-size: 0.75rem; font-weight: 500; line-height: 1.4; white-space: nowrap; vertical-align: 0.1em; }
+.stage-dev { color: var(--bs-warning-text-emphasis); }
 .stage-preview { color: var(--bs-secondary-color); }
 .stage-complete { color: var(--bs-success-text-emphasis); }
 .stage-optimized { color: var(--bs-info-text-emphasis); }
