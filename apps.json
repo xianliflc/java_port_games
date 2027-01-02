@@ -1,0 +1,54 @@
+{
+  "$schema": "https://wvw.dev/apps.schema.json",
+  "store": {
+    "name": "Keypad Era",
+    "developer": "xianliflc",
+    "tagline": "Multi-platform HD ports of old Java phone games",
+    "url": "https://xianliflc.github.io/java_port_games/",
+    "github": "https://github.com/xianliflc"
+  },
+  "categories": [
+    { "id": "games", "name": "Games" },
+    { "id": "android", "name": "Android Apps" },
+    { "id": "macos", "name": "macOS Apps" },
+    { "id": "web", "name": "Web Apps" }
+  ],
+  "apps": [
+    {
+      "id": "keypad-era-chutang",
+      "name": "Chronicles of the Early Tang",
+      "subtitle": "Turn-based RPG from the keypad phone era",
+      "description": "Unofficial HD port of a Java phone RPG for Windows, macOS, Linux, Android and the web.",
+      "longDescription": "Two people from the 21st century travel to the Tang dynasty, take quests, forge equipment and fight battles. The port adds HD graphics, fixes original bugs, improves controls and adds 12 optional content packs. Download it or play it online. The port includes the original game assets, and the port source is not published. AI tools (Claude and Grok) wrote most of the port code.",
+      "icon": "https://xianliflc.github.io/java_port_games/assets/icons/icon.svg",
+      "category": ["games", "android", "macos", "web"],
+      "platform": "Windows, macOS, Linux, Android, Web",
+      "price": "Free",
+      "github": "https://github.com/xianliflc/java_port_games",
+      "homepage": "https://xianliflc.github.io/java_port_games/chutang/index.en.html",
+      "downloadUrl": "https://github.com/xianliflc/java_port_games/releases",
+      "screenshots": [
+        "https://raw.githubusercontent.com/xianliflc/java_port_games/master/games/chutang/published/screenshots/en/2-map.png",
+        "https://raw.githubusercontent.com/xianliflc/java_port_games/master/games/chutang/published/screenshots/en/3-battle.png"
+      ]
+    },
+    {
+      "id": "keypad-era-mojie",
+      "name": "Netherworld Chronicle: The Witch's Tale",
+      "subtitle": "Action RPG from the keypad phone era",
+      "description": "Unofficial HD port of a Java phone action RPG for Windows, macOS, Linux, Android and the web.",
+      "longDescription": "An action RPG made for Java feature phones, rebuilt in Godot. The port adds HD graphics, fixes original bugs, improves controls, and adds 4 optional content packs, boss rematches and a bestiary. Download it or play it online. The port includes the original game assets, and the port source is not published. AI tools (Claude and Grok) wrote most of the port code.",
+      "icon": "https://xianliflc.github.io/java_port_games/assets/icons/icon.svg",
+      "category": ["games", "android", "macos", "web"],
+      "platform": "Windows, macOS, Linux, Android, Web",
+      "price": "Free",
+      "github": "https://github.com/xianliflc/java_port_games",
+      "homepage": "https://xianliflc.github.io/java_port_games/mojie/index.en.html",
+      "downloadUrl": "https://github.com/xianliflc/java_port_games/releases",
+      "screenshots": [
+        "https://raw.githubusercontent.com/xianliflc/java_port_games/master/games/mojie/published/screenshots/en/02-map.png",
+        "https://raw.githubusercontent.com/xianliflc/java_port_games/master/games/mojie/published/screenshots/en/03-battle.png"
+      ]
+    }
+  ]
+}
