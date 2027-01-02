@@ -76,6 +76,7 @@ Unofficial ports of old Java (J2ME) phone games, for the devices that you use to
 - [obscuraweb](https://obscuraweb.vercel.app/links.html)：独立网站链接目录，在 curiosities 分类。<br>A directory of links to independent sites, in its curiosities section.
 - [OpenGithubs/weekly](https://github.com/OpenGithubs/weekly)：开源项目推荐清单，在“最新推荐”。<br>A list of recommended open-source projects, in its latest section.
 - [ATBNewsWeekly](https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20270102/)：AI 工具周刊，2027-01-02 一期。<br>A weekly about AI tools, in its 2027-01-02 issue.
+- [favorite-link](https://github.com/guanguans/favorite-link)：开源项目收藏清单。<br>A list of favorite open-source projects.
 
 ## 中文
 

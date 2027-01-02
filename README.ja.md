@@ -74,6 +74,7 @@
 - [obscuraweb](https://obscuraweb.vercel.app/links.html)：個人サイトへのリンク集、curiosities の項目。
 - [OpenGithubs/weekly](https://github.com/OpenGithubs/weekly)：おすすめのオープンソースの一覧。最新の項目。
 - [ATBNewsWeekly](https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20270102/)：AIツールの週刊誌。2027-01-02号。
+- [favorite-link](https://github.com/guanguans/favorite-link)：お気に入りのオープンソースの一覧。
 
 ## ゲームページの内容
 

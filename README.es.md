@@ -76,6 +76,7 @@ Cada juego está en una fase distinta. La comparación de la página de cada jue
 - [obscuraweb](https://obscuraweb.vercel.app/links.html): directorio de enlaces a sitios independientes, sección curiosities.
 - [OpenGithubs/weekly](https://github.com/OpenGithubs/weekly): lista de proyectos abiertos recomendados, en la sección de novedades.
 - [ATBNewsWeekly](https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20270102/): boletín semanal sobre herramientas de IA, número del 2027-01-02.
+- [favorite-link](https://github.com/guanguans/favorite-link): lista de proyectos abiertos favoritos.
 
 ## Sobre el proyecto
 

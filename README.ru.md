@@ -76,6 +76,7 @@
 - [obscuraweb](https://obscuraweb.vercel.app/links.html): каталог ссылок на независимые сайты, раздел curiosities.
 - [OpenGithubs/weekly](https://github.com/OpenGithubs/weekly): список рекомендуемых открытых проектов, раздел новинок.
 - [ATBNewsWeekly](https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20270102/): еженедельник об ИИ-инструментах, выпуск 2027-01-02.
+- [favorite-link](https://github.com/guanguans/favorite-link): список избранных открытых проектов.
 
 ## О проекте
 

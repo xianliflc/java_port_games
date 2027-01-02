@@ -76,6 +76,7 @@ Les jeux n'en sont pas tous à la même étape. La comparaison sur la page de ch
 - [obscuraweb](https://obscuraweb.vercel.app/links.html) : un annuaire de liens vers des sites indépendants, section curiosities.
 - [OpenGithubs/weekly](https://github.com/OpenGithubs/weekly) : une liste de projets libres recommandés, section des nouveautés.
 - [ATBNewsWeekly](https://newsweekly.aitobox.com/AIToBoxWeeklyNews_20270102/) : un hebdomadaire sur les outils d'IA, numéro du 2027-01-02.
+- [favorite-link](https://github.com/guanguans/favorite-link) : une liste de projets libres favoris.
 
 ## À propos du projet
 
