@@ -14,7 +14,7 @@ Portages non officiels d'anciens jeux Java (J2ME) pour téléphone, pour les app
 
 [简体中文](https://xianliflc.github.io/java_port_games/index.zh-Hans.html) · [繁體中文](https://xianliflc.github.io/java_port_games/index.zh-Hant.html) · [English](https://xianliflc.github.io/java_port_games/index.en.html) · [Français](https://xianliflc.github.io/java_port_games/index.fr.html) · [日本語](https://xianliflc.github.io/java_port_games/index.ja.html) · [Español](https://xianliflc.github.io/java_port_games/index.es.html) · [Русский](https://xianliflc.github.io/java_port_games/index.ru.html)
 
-*Chroniques des débuts des Tang* et *Chronique des Enfers* ont des textes en français. Le site et les documents sont en français.
+*Chroniques des débuts des Tang*, *Chronique des Enfers* et *Le Marteau du dieu de la guerre* ont des textes en français. Le site et les documents sont en français.
 
 **Multiplateforme :** Windows · macOS · Linux · Android · Web
 
@@ -48,7 +48,7 @@ Les jeux n'en sont pas tous à la même étape. La comparaison sur la page de ch
 |---|---|---|---|
 | [初唐风云录](https://xianliflc.github.io/java_port_games/chutang/)<br>[Chroniques des débuts des Tang](https://xianliflc.github.io/java_port_games/chutang/index.fr.html) | RPG au tour par tour | Portage terminé | Chinois simplifié et traditionnel, anglais, japonais, français, russe, espagnol |
 | [魔界战纪-魔女奇缘](https://xianliflc.github.io/java_port_games/mojie/)<br>[Chronique des Enfers : le conte de la sorcière](https://xianliflc.github.io/java_port_games/mojie/index.fr.html) | Action-RPG | Portage terminé | Chinois simplifié et traditionnel, anglais, japonais, français, russe, espagnol |
-| [战神之锤-黑暗复苏](https://xianliflc.github.io/java_port_games/zhanshen/)<br>[Le Marteau du dieu de la guerre : le réveil des ténèbres](https://xianliflc.github.io/java_port_games/zhanshen/index.fr.html) | Action-RPG | Préversion, portage en cours | Chinois simplifié et traditionnel, anglais, japonais, français, russe, espagnol |
+| [战神之锤-黑暗复苏](https://xianliflc.github.io/java_port_games/zhanshen/)<br>[Le Marteau du dieu de la guerre : le réveil des ténèbres](https://xianliflc.github.io/java_port_games/zhanshen/index.fr.html) | Action-RPG | Portage terminé | Chinois simplifié et traditionnel, anglais, japonais, français, russe, espagnol |
 | [时空英雄之穿越侠女传](https://xianliflc.github.io/java_port_games/chuanyue/)<br>[Héros du temps et de l'espace : la guerrière venue du futur](https://xianliflc.github.io/java_port_games/chuanyue/index.fr.html) | Action à défilement horizontal | Préversion, portage en cours | Chinois simplifié et traditionnel, anglais, japonais, français, russe, espagnol |
 | [盗梦封神](https://xianliflc.github.io/java_port_games/daomeng/)<br>[Voleur de rêves : l'investiture des dieux](https://xianliflc.github.io/java_port_games/daomeng/index.fr.html) | RPG au tour par tour | Début du travail | Chinois simplifié |
 | [弑血洗剑](https://xianliflc.github.io/java_port_games/xijian/)<br>[L'Épée lavée dans le sang](https://xianliflc.github.io/java_port_games/xijian/index.fr.html) | RPG au tour par tour | Début du travail | Chinois simplifié |
@@ -86,7 +86,7 @@ Chaque page de jeu contient ces éléments :
 
 Chaque jeu qui a une version publiée se joue dans le navigateur.
 
-- Un portage terminé a aussi des téléchargements. *Chroniques des débuts des Tang* et *Chronique des Enfers* existent pour Windows, macOS, Linux (x64 et ARM64) et Android.
+- Un portage terminé a aussi des téléchargements. *Chroniques des débuts des Tang*, *Chronique des Enfers* et *Le Marteau du dieu de la guerre* existent pour Windows, macOS, Linux (x64 et ARM64) et Android.
 - Un portage en cours est une préversion, disponible dans le navigateur seulement. Une nouvelle version peut ne pas lire les anciennes sauvegardes.
 - Un portage au début du travail n'est pas encore jouable. Sa page a seulement une présentation.
 

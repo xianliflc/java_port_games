@@ -11,8 +11,8 @@ Le titre et les noms français sont des traductions. Le titre original est 战�
 | Genre | Action-RPG |
 | Original | Jeu Java pour téléphone, écran 240×320, Dalian Sphinx Software (大连斯芬克斯), distribué par Sohu, 2009 |
 | Langue du jeu | Chinois simplifié, chinois traditionnel, anglais, japonais, français, espagnol, russe |
-| Version décrite | 0.4.0 |
-| État d'avancement | Version en développement. Des tests automatiques ont joué de l'écran titre à la fin. Aucune partie complète à la main n'est enregistrée. |
+| Version décrite | 0.4.2 |
+| État d'avancement | Portage terminé. Des tests automatiques ont joué de l'écran titre à la fin. Aucune partie complète à la main n'est enregistrée. |
 
 ## À propos du jeu
 
@@ -31,11 +31,15 @@ Sur le continent d'Aolun, les humains vivent à la surface et le peuple Yaxin vi
 
 ## Limites de cette version
 
-- Le jeu est encore en développement.
+- Le dernier test de jeu et le bilan ne sont pas finis.
+- Aucun locuteur natif n'a relu les six traductions.
+- Pas d'essai sur de vrais téléphones, manettes ou navigateurs de téléphone.
 - À la sortie est du village de Ross, le héros peut sortir de la carte. Chargez une sauvegarde pour revenir. Voir [Problèmes connus](README.fr.md#problèmes-connus).
 
 ## Plateformes
 
-Ce site ne propose pour l'instant que la version navigateur. Il proposera des paquets quand le portage sera terminé.
-Sur ordinateur, jouez au clavier, à la souris ou à la manette. Sur téléphone ou tablette, jouez avec les boutons à l'écran.
-La version navigateur n'a été essayée que dans Chrome sur ordinateur. Le téléphone était simulé. Aucun essai sur un vrai téléphone ni dans Safari.
+Navigateur, Windows, Linux (x64 et ARM64), macOS et Android.
+
+- Les versions Windows, Linux et Android n'ont pas été jouées avant cette publication.
+- La version navigateur a été vérifiée seulement dans Chrome sur un ordinateur. L'écran du téléphone et le tactile étaient simulés.
+- Il n'y a pas de paquet iOS.

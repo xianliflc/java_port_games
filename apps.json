@@ -8,10 +8,22 @@
     "github": "https://github.com/xianliflc"
   },
   "categories": [
-    { "id": "games", "name": "Games" },
-    { "id": "android", "name": "Android Apps" },
-    { "id": "macos", "name": "macOS Apps" },
-    { "id": "web", "name": "Web Apps" }
+    {
+      "id": "games",
+      "name": "Games"
+    },
+    {
+      "id": "android",
+      "name": "Android Apps"
+    },
+    {
+      "id": "macos",
+      "name": "macOS Apps"
+    },
+    {
+      "id": "web",
+      "name": "Web Apps"
+    }
   ],
   "apps": [
     {
@@ -21,7 +33,12 @@
       "description": "Unofficial HD port of a Java phone RPG for Windows, macOS, Linux, Android and the web.",
       "longDescription": "Two people from the 21st century travel to the Tang dynasty, take quests, forge equipment and fight battles. The port adds HD graphics, fixes original bugs, improves controls and adds 12 optional content packs. Download it or play it online. The port includes the original game assets, and the port source is not published. AI tools (Claude and Grok) wrote most of the port code.",
       "icon": "https://xianliflc.github.io/java_port_games/assets/icons/icon.svg",
-      "category": ["games", "android", "macos", "web"],
+      "category": [
+        "games",
+        "android",
+        "macos",
+        "web"
+      ],
       "platform": "Windows, macOS, Linux, Android, Web",
       "price": "Free",
       "github": "https://github.com/xianliflc/java_port_games",
@@ -39,7 +56,12 @@
       "description": "Unofficial HD port of a Java phone action RPG for Windows, macOS, Linux, Android and the web.",
       "longDescription": "An action RPG made for Java feature phones, rebuilt in Godot. The port adds HD graphics, fixes original bugs, improves controls, and adds 4 optional content packs, boss rematches and a bestiary. Download it or play it online. The port includes the original game assets, and the port source is not published. AI tools (Claude and Grok) wrote most of the port code.",
       "icon": "https://xianliflc.github.io/java_port_games/assets/icons/icon.svg",
-      "category": ["games", "android", "macos", "web"],
+      "category": [
+        "games",
+        "android",
+        "macos",
+        "web"
+      ],
       "platform": "Windows, macOS, Linux, Android, Web",
       "price": "Free",
       "github": "https://github.com/xianliflc/java_port_games",
@@ -48,6 +70,29 @@
       "screenshots": [
         "https://raw.githubusercontent.com/xianliflc/java_port_games/master/games/mojie/published/screenshots/en/02-map.png",
         "https://raw.githubusercontent.com/xianliflc/java_port_games/master/games/mojie/published/screenshots/en/03-battle.png"
+      ]
+    },
+    {
+      "id": "keypad-era-zhanshen",
+      "name": "Hammer of the War God: Darkness Revived",
+      "subtitle": "Action RPG from the keypad phone era",
+      "description": "Unofficial HD port of a Java phone action RPG for Windows, macOS, Linux, Android and the web.",
+      "longDescription": "A top-down action RPG made for Java feature phones, rebuilt in Godot. The port adds HD graphics, fixes original bugs, improves controls, and adds hard difficulty levels, a challenge mode and a bestiary. Download it or play it online. The port includes the original game assets, and the port source is not published. AI tools (Claude and Grok) wrote most of the port code.",
+      "icon": "https://xianliflc.github.io/java_port_games/assets/icons/icon.svg",
+      "category": [
+        "games",
+        "android",
+        "macos",
+        "web"
+      ],
+      "platform": "Windows, macOS, Linux, Android, Web",
+      "price": "Free",
+      "github": "https://github.com/xianliflc/java_port_games",
+      "homepage": "https://xianliflc.github.io/java_port_games/zhanshen/index.en.html",
+      "downloadUrl": "https://github.com/xianliflc/java_port_games/releases",
+      "screenshots": [
+        "https://raw.githubusercontent.com/xianliflc/java_port_games/master/games/zhanshen/published/screenshots/en/2-map.png",
+        "https://raw.githubusercontent.com/xianliflc/java_port_games/master/games/zhanshen/published/screenshots/en/3-battle.png"
       ]
     }
   ]

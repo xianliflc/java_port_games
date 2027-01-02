@@ -14,7 +14,7 @@
 
 [简体中文](https://xianliflc.github.io/java_port_games/index.zh-Hans.html) · [繁體中文](https://xianliflc.github.io/java_port_games/index.zh-Hant.html) · [English](https://xianliflc.github.io/java_port_games/index.en.html) · [Français](https://xianliflc.github.io/java_port_games/index.fr.html) · [日本語](https://xianliflc.github.io/java_port_games/index.ja.html) · [Español](https://xianliflc.github.io/java_port_games/index.es.html) · [Русский](https://xianliflc.github.io/java_port_games/index.ru.html)
 
-Текст на русском есть в играх *Хроники начала эпохи Тан* и *Хроники Преисподней*. Сайт и документы — на русском.
+Текст на русском есть в играх *Хроники начала эпохи Тан*, *Хроники Преисподней* и *Молот бога войны*. Сайт и документы — на русском.
 
 **Мультиплатформенность:** Windows · macOS · Linux · Android · Web
 
@@ -48,7 +48,7 @@
 |---|---|---|---|
 | [初唐风云录](https://xianliflc.github.io/java_port_games/chutang/)<br>[Хроники начала эпохи Тан](https://xianliflc.github.io/java_port_games/chutang/index.ru.html) | Пошаговая RPG | Порт завершён | упрощённый и традиционный китайский, английский, японский, французский, русский, испанский |
 | [魔界战纪-魔女奇缘](https://xianliflc.github.io/java_port_games/mojie/)<br>[Хроники Преисподней: Судьба ведьмы](https://xianliflc.github.io/java_port_games/mojie/index.ru.html) | Экшен-RPG | Порт завершён | упрощённый и традиционный китайский, английский, японский, французский, русский, испанский |
-| [战神之锤-黑暗复苏](https://xianliflc.github.io/java_port_games/zhanshen/)<br>[Молот бога войны: пробуждение тьмы](https://xianliflc.github.io/java_port_games/zhanshen/index.ru.html) | Экшен-RPG | Предварительная версия, порт в разработке | упрощённый и традиционный китайский, английский, японский, французский, русский, испанский |
+| [战神之锤-黑暗复苏](https://xianliflc.github.io/java_port_games/zhanshen/)<br>[Молот бога войны: пробуждение тьмы](https://xianliflc.github.io/java_port_games/zhanshen/index.ru.html) | Экшен-RPG | Порт завершён | упрощённый и традиционный китайский, английский, японский, французский, русский, испанский |
 | [时空英雄之穿越侠女传](https://xianliflc.github.io/java_port_games/chuanyue/)<br>[Герои времени и пространства: путешественница во времени](https://xianliflc.github.io/java_port_games/chuanyue/index.ru.html) | Экшен с боковой прокруткой | Предварительная версия, порт в разработке | упрощённый и традиционный китайский, английский, японский, французский, русский, испанский |
 | [盗梦封神](https://xianliflc.github.io/java_port_games/daomeng/)<br>[Похититель снов: возведение в боги](https://xianliflc.github.io/java_port_games/daomeng/index.ru.html) | Пошаговая RPG | Начальная стадия | упрощённый китайский |
 | [弑血洗剑](https://xianliflc.github.io/java_port_games/xijian/)<br>[Омытый кровью меч](https://xianliflc.github.io/java_port_games/xijian/index.ru.html) | Пошаговая RPG | Начальная стадия | упрощённый китайский |
@@ -86,7 +86,7 @@
 
 Во все игры, у которых есть выпущенная версия, можно играть в браузере.
 
-- У завершённого порта есть и версии для скачивания. *Хроники начала эпохи Тан* и *Хроники Преисподней* доступны для Windows, macOS, Linux (x64 и ARM64) и Android.
+- У завершённого порта есть и версии для скачивания. *Хроники начала эпохи Тан*, *Хроники Преисподней* и *Молот бога войны* доступны для Windows, macOS, Linux (x64 и ARM64) и Android.
 - Порт в разработке — это предварительная версия, доступная только в браузере. Новая версия может не прочитать старые сохранения.
 - В порт на начальной стадии пока нельзя играть. На его странице есть только описание.
 

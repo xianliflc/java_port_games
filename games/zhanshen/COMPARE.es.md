@@ -8,10 +8,10 @@ Este es un port no oficial, sin relación con el desarrollador ni la distribuido
 
 | Aspecto | Original | Port | Cambio |
 |---|---|---|---|
-| Plataformas | Teléfonos Java | Navegadores en ordenadores y teléfonos. Este sitio solo ofrece ahora la versión de navegador. Los navegadores de teléfono no se han probado en dispositivos reales | Nuevo |
+| Plataformas | Teléfonos Java | Web, Windows, Linux (x64 y ARM64), macOS, Android. Las versiones de Windows, Linux y Android no se han probado en dispositivos reales | Nuevo |
 | Modos de imagen | 240×320, vertical | El mismo de forma predeterminada. Puedes activar la vista panorámica y el texto nítido. Pantalla completa en ordenador | Mejorado |
-| Gráficos | Pixel art de baja resolución | Puedes activar texturas de alta definición: un script hace 4× más grandes las imágenes de la interfaz y de los personajes. Desactivado de forma predeterminada | Mejorado |
-| Fluidez | Ritmo fijo, unos 18 fotogramas por segundo | El mismo ritmo | Igual |
+| Imágenes | Pixel art de baja resolución | Gráficos HD opcionales: menús y personajes a 4x, ilustraciones y retratos ampliados con IA. Desactivados por defecto | Mejorado |
+| Fluidez | Ritmo fijo, unos 18 fotogramas por segundo | Mismo ritmo. Movimiento fluido opcional | Mejorado |
 | Sonido | 6 pistas MIDI, sin efectos de sonido | Las mismas 6 pistas con instrumentos generados por ordenador. Silencio y volumen. Sin efectos de sonido | Mejorado |
 | Controles | Teclas del teléfono | Teclado, ratón, mando y control táctil. Puedes cambiar las teclas, ajustar los botones táctiles y tocar para caminar | Nuevo |
 | Partidas guardadas | Un guardado en una estatua de piedra | El guardado en la estatua se mantiene. Además, 3 ranuras manuales, un guardado rápido y un autoguardado opcional. Puedes exportar una partida a un archivo | Mejorado |
@@ -21,7 +21,7 @@ Este es un port no oficial, sin relación con el desarrollador ni la distribuido
 | Dificultad | Revivir, experiencia 4× y magia ilimitada costaban dinero | Estas tres cosas son gratis y siempre están activas, y no puedes desactivarlas. El juego es más fácil que el original. La ayuda del juego sigue diciendo que las habilidades gastan magia. También hay Difícil y Extremo. | Cambiado |
 | Errores originales | El héroe podía quedarse bloqueado en un cambio de mapa. Avanzado el juego, las dos salidas de un mapa podían quedar cerradas | Ambos están corregidos. Puedes desactivar cada corrección en los ajustes | Corregido |
 | Contenido nuevo | Ninguno | Modo desafío, bestiario, logros e historia. Sin monstruos ni objetos nuevos | Nuevo |
-| Estado | Juego completo | En desarrollo. El juego automatizado llegó al final. No hay registro de una partida completa jugada a mano | Pendiente |
+| Estado | Juego completo | Port completo. Unas pruebas automatizadas jugaron desde la pantalla de título hasta el final. No hay registro de una partida completa jugada a mano | Igual |
 
 ## Funciones añadidas
 

@@ -4,18 +4,67 @@
 
 Ceci est un portage non officiel. Il n'a aucun lien avec le développeur ou l'éditeur d'origine. Les droits sur l'original appartiennent à leurs détenteurs.
 
-Le titre et les noms français sont des traductions. Le texte du jeu est uniquement en chinois.
+Le jeu existe en chinois simplifié, chinois traditionnel, anglais, japonais, français, russe et espagnol. Sauf le chinois simplifié, les textes viennent du portage, et aucun locuteur natif ne les a relus.
 
-Version : 0.4.0
+Version : 0.4.2
 
-État du portage : aperçu, portage en cours.
+État du portage : portage terminé (2027-01-02). Le dernier test de jeu et le bilan du portage ne sont pas finis.
 
-## Jouer dans le navigateur
+## Où jouer
 
-- Ce site ne propose pour l'instant que la version navigateur. Il proposera des paquets quand le portage sera terminé.
-- Ordinateur : jouez au clavier ou à la souris.
-- Téléphone et tablette : jouez avec les boutons sous l'image et sur les côtés. Toucher un texte dans l'image n'a aucun effet.
-- La version navigateur n'a été essayée que dans Chrome sur ordinateur. Le téléphone était simulé. Aucun essai sur un vrai téléphone ni dans Safari.
+Jouez dans le navigateur, ou téléchargez la version pour Windows, macOS, Linux ou Android.
+
+- Ordinateur : utilisez un clavier, une manette ou la souris seule.
+- Téléphone et tablette : utilisez les boutons à l'écran. Vous n'avez pas besoin d'un clavier. Nous l'avons essayé seulement dans une simulation de téléphone sur ordinateur.
+- Le navigateur garde vos sauvegardes. Si vous effacez les données du navigateur, vous les perdez.
+- Au premier lancement, le jeu prend la langue du navigateur. Pour la changer, utilisez « Language » sur la page des réglages.
+
+## Téléchargement et installation
+
+Téléchargez un paquet en haut de la page du jeu ou sur la page de la version sur GitHub. Cette page a aussi `SHA256SUMS.txt` pour vérifier le fichier.
+
+### Navigateur
+
+- Jouez dans le navigateur, sans installation. Le navigateur doit prendre en charge WebGL2.
+- `zhanshen-0.4.2-web.zip` contient les fichiers web. Placez-les sur un serveur web statique.
+- Vérifié seulement dans Chrome sur un ordinateur. Pas vérifié sur un vrai téléphone, Safari ou Firefox.
+
+### Windows
+
+1. Téléchargez `zhanshen-0.4.2-windows.zip` et décompressez-le.
+2. Lancez `zhanshen.exe`.
+3. Le programme n'est pas signé. Si SmartScreen s'affiche, cliquez sur « Informations complémentaires », puis sur « Exécuter quand même ».
+
+Nous ne l'avons pas lancé sur un ordinateur Windows avant cette publication.
+
+### macOS
+
+1. Téléchargez `zhanshen-0.4.2-macos.zip` et décompressez-le.
+2. Ouvrez l'application.
+3. L'application n'est ni signée ni notariée. Si macOS la bloque, ouvrez « Réglages Système », puis « Confidentialité et sécurité », et cliquez sur « Ouvrir quand même ».
+
+Elle prend en charge Intel (macOS 10.13 ou plus récent) et les puces Apple (macOS 11 ou plus récent). Elle a démarré sur un Mac lors de la création du paquet. Le premier lancement après téléchargement n'a pas été testé.
+
+### Linux
+
+Choisissez le paquet selon votre processeur.
+
+1. Pour x64 (Intel, AMD), téléchargez `zhanshen-0.4.2-linux.zip`. Pour ARM64, téléchargez `zhanshen-0.4.2-linux_arm64.zip`.
+2. Décompressez-le.
+3. Lancez `./zhanshen.x86_64`. Pour ARM64, lancez `./zhanshen.arm64`.
+4. Le programme n'est pas signé. S'il ne démarre pas, ajoutez le droit d'exécution avec `chmod +x`.
+
+Nous n'y avons pas joué sur un bureau Linux avant cette publication.
+
+### Android
+
+1. Téléchargez `zhanshen-0.4.2-android.apk`.
+2. Quand le système le demande, autorisez les applications de sources inconnues.
+3. Installez-le.
+
+Il faut Android 7.0 ou plus récent. Le paquet est signé avec une clé de débogage. Si la clé change plus tard, vous devrez d'abord supprimer l'ancienne version. Cela supprime les sauvegardes : exportez-les avant.
+
+Cette version n'a pas été testée sur un appareil réel. Il n'y a pas de paquet iOS.
 
 ## Commandes
 
@@ -89,6 +138,13 @@ La difficulté, le mode défi et les registres sont dans la catégorie du jeu. L
 - Personne n'a écouté le son.
 
 ## Historique des versions
+
+### 0.4.2 (2027-01-02)
+- Les textures HD sont refaites. 9 illustrations et 13 portraits sont agrandis par IA.
+- Ajout d'un écran de lancement et d'une politique de confidentialité dans « À propos ».
+- Corrigé : l'espagnol et le russe en grand texte, et le texte qui restait clair pendant les fondus.
+- Corrigé : l'icône de niveau qui tressautait, et les touches à l'écran sans réponse ou bloquées.
+- Ajout des téléchargements pour Windows, macOS, Linux et Android.
 
 ### 0.4.0 (2027-01-01)
 - Le texte du jeu existe aussi en chinois traditionnel, anglais, japonais, français, espagnol et russe. La langue se change dans les réglages.

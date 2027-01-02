@@ -4,18 +4,67 @@
 
 Este es un port no oficial. No tiene relación con el desarrollador ni la distribuidora originales. Los derechos sobre el original pertenecen a sus titulares.
 
-El título y los nombres en español son traducciones. El texto del juego está solo en chino.
+El juego tiene chino simplificado, chino tradicional, inglés, japonés, francés, ruso y español. El port creó todo el texto salvo el chino simplificado, y ningún hablante nativo lo comprobó.
 
-Versión: 0.4.0
+Versión: 0.4.2
 
-Estado del port: versión preliminar, port en curso.
+Estado del port: port completo (2027-01-02). La prueba final de juego y la revisión del port no están terminadas.
 
-## Jugar en el navegador
+## Dónde jugar
 
-- Este sitio solo ofrece ahora la versión de navegador. Ofrecerá paquetes cuando el port esté completo.
-- Ordenador: juega con el teclado o el ratón.
-- Teléfono y tableta: juega con los botones situados debajo y al lado de la imagen. Tocar un texto dentro de la imagen no hace nada.
-- La versión de navegador solo se probó en Chrome en un ordenador. El teléfono fue simulado. No se probó en un teléfono real ni en Safari.
+Juega en el navegador o descarga la versión para Windows, macOS, Linux o Android.
+
+- Ordenador: usa un teclado, un mando o solo el ratón.
+- Teléfono y tableta: usa los botones de la pantalla. No necesitas teclado. Solo lo probamos en una simulación de teléfono en un ordenador.
+- El navegador conserva tus partidas. Si borras los datos del navegador, las pierdes.
+- En el primer inicio, el juego usa el idioma del navegador. Para cambiarlo, usa «Language» en la página de ajustes.
+
+## Descarga e instalación
+
+Descarga un paquete en la parte superior de la página del juego o en la página de la publicación en GitHub. Esa página también tiene `SHA256SUMS.txt` para comprobar tu descarga.
+
+### Navegador
+
+- Juega en el navegador sin instalar nada. El navegador debe admitir WebGL2.
+- `zhanshen-0.4.2-web.zip` contiene los archivos web. Ponlos en un servidor web estático.
+- Solo lo comprobamos en Chrome en un ordenador. No se comprobó en un teléfono real, en Safari ni en Firefox.
+
+### Windows
+
+1. Descarga `zhanshen-0.4.2-windows.zip` y descomprímelo.
+2. Ejecuta `zhanshen.exe`.
+3. El programa no está firmado. Si aparece SmartScreen, haz clic en «More info» y después en «Run anyway».
+
+No lo ejecutamos en un ordenador con Windows antes de esta publicación.
+
+### macOS
+
+1. Descarga `zhanshen-0.4.2-macos.zip` y descomprímelo.
+2. Abre la aplicación.
+3. La aplicación no está firmada ni notarizada. Si macOS la bloquea, abre «Ajustes del Sistema», después «Privacidad y seguridad» y haz clic en «Abrir igualmente».
+
+Admite Intel (macOS 10.13 o posterior) y Apple silicon (macOS 11 o posterior). Arrancó en un Mac cuando se compiló. El primer arranque tras una descarga no se probó.
+
+### Linux
+
+Elige el paquete para tu procesador.
+
+1. Para x64 (Intel, AMD), descarga `zhanshen-0.4.2-linux.zip`. Para ARM64, descarga `zhanshen-0.4.2-linux_arm64.zip`.
+2. Descomprímelo.
+3. Ejecuta `./zhanshen.x86_64`. Para ARM64, ejecuta `./zhanshen.arm64`.
+4. El programa no está firmado. Si no arranca, añade el permiso de ejecución con `chmod +x`.
+
+No lo jugamos en un escritorio Linux antes de esta publicación.
+
+### Android
+
+1. Descarga `zhanshen-0.4.2-android.apk`.
+2. Cuando el sistema lo pida, permite las aplicaciones de orígenes desconocidos.
+3. Instálalo.
+
+Necesitas Android 7.0 o posterior. El paquete está firmado con una clave de depuración. Si la clave cambia más adelante, tendrás que quitar antes la versión anterior. Esto también borra las partidas, así que expórtalas antes.
+
+Esta versión no se probó en un dispositivo real. No hay paquete para iOS.
 
 ## Controles
 
@@ -89,6 +138,13 @@ La dificultad, el modo desafío y los registros están en la categoría del jueg
 - Nadie ha escuchado el sonido.
 
 ## Registro de cambios
+
+### 0.4.2 (2027-01-02)
+- Los gráficos HD usan un nuevo escalado. 9 ilustraciones y 13 retratos se rehicieron con IA.
+- Nueva pantalla de inicio y política de privacidad en «Acerca de».
+- Corregido: español y ruso con texto grande, y texto que no se oscurecía en los fundidos.
+- Corregido: el icono de nivel que saltaba, y botones en pantalla sin respuesta o atascados.
+- Nuevas descargas para Windows, macOS, Linux y Android.
 
 ### 0.4.0 (2027-01-01)
 - El texto del juego también está en chino tradicional, inglés, japonés, francés, español y ruso. Se cambia en los ajustes.

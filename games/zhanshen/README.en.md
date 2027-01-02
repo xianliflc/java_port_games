@@ -4,18 +4,67 @@
 
 This is an unofficial port. It has no connection with the original developer or publisher. The rights to the original belong to their owners.
 
-The English title and names are translations. The text in the game is Chinese only.
+The game has Simplified Chinese, Traditional Chinese, English, Japanese, French, Russian, and Spanish. The port made all the text except Simplified Chinese, and no native speaker checked it.
 
-Version: 0.4.0
+Version: 0.4.2
 
-Port status: preview, porting in progress.
+Port status: port complete (2027-01-02). The porting side has not finished the final play test and review.
 
-## Play in the browser
+## Where to play
 
-- This site offers only the browser version now. It offers packages after the port is complete.
-- Computer: play with the keyboard or the mouse.
-- Phone and tablet: play with the buttons below and beside the picture. A tap on text in the picture does nothing.
-- The browser version was tried only in Chrome on a computer. The phone was simulated. It was not tried on a real phone or in Safari.
+Play in the browser, or download the version for Windows, macOS, Linux, or Android.
+
+- Computer: use a keyboard, a gamepad, or only the mouse.
+- Phone and tablet: use the buttons on the screen. You do not need a keyboard. We tested this only in a phone simulation on a computer.
+- The browser keeps your saves. If you clear the browser data, you lose them.
+- On the first start, the game uses the language of the browser. To change it, use "Language" on the settings page.
+
+## Download and install
+
+Download a package at the top of the game page or from the GitHub release page. The release page also has `SHA256SUMS.txt` to check your download.
+
+### Browser
+
+- Play in the browser without an installation. The browser must support WebGL2.
+- `zhanshen-0.4.2-web.zip` holds the web files. Put them on a static web server.
+- We checked it only in Chrome on a computer. It was not checked on a real phone, Safari, or Firefox.
+
+### Windows
+
+1. Download `zhanshen-0.4.2-windows.zip` and unpack it.
+2. Run `zhanshen.exe`.
+3. The program is not signed. If SmartScreen shows, click "More info", then "Run anyway".
+
+We did not run it on a Windows computer before this release.
+
+### macOS
+
+1. Download `zhanshen-0.4.2-macos.zip` and unpack it.
+2. Open the app.
+3. The app is not signed or notarized. If macOS blocks it, open "System Settings", then "Privacy & Security", and click "Open Anyway".
+
+It supports Intel (macOS 10.13 or later) and Apple silicon (macOS 11 or later). It started on one Mac when it was built. The first launch after a download was not tested.
+
+### Linux
+
+Select the package for your processor.
+
+1. For x64 (Intel, AMD), download `zhanshen-0.4.2-linux.zip`. For ARM64, download `zhanshen-0.4.2-linux_arm64.zip`.
+2. Unpack it.
+3. Run `./zhanshen.x86_64`. For ARM64, run `./zhanshen.arm64`.
+4. The program is not signed. If it does not start, add the execute permission with `chmod +x`.
+
+We did not play it on a Linux desktop before this release.
+
+### Android
+
+1. Download `zhanshen-0.4.2-android.apk`.
+2. When the system asks, allow apps from unknown sources.
+3. Install it.
+
+You need Android 7.0 or later. A debug key signs the package. If the key changes later, you must remove the old version first. This also removes the saves, so export them first.
+
+This version was not tested on a real device. There is no iOS package.
 
 ## Controls
 
@@ -89,6 +138,13 @@ Difficulty, challenge mode and records are under "Gameplay". Change the language
 - Nobody has listened to the sound.
 
 ## Changelog
+
+### 0.4.2 (2027-01-02)
+- HD textures use a new upscaling method. AI upscaling redid 9 illustrations and 13 portraits.
+- Added a launch screen and a privacy policy under About.
+- Fixed Spanish and Russian pages at large text sizes, and text that did not darken in fades.
+- Fixed the level-up icon that jumped with smooth motion, and on-screen keys that missed or stuck.
+- Added downloads for Windows, macOS, Linux, and Android.
 
 ### 0.4.0 (2027-01-01)
 - The game text is now also in Traditional Chinese, English, Japanese, French, Spanish and Russian. Change it on the settings page.
