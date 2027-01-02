@@ -6,7 +6,7 @@ This is an unofficial port. It has no connection with the original developer or 
 
 The English title and names are translations. The original title is 时空英雄之穿越侠女传.
 
-Version: 0.16.0
+Version: 0.16.1
 
 Port status: preview, porting in progress.
 
@@ -44,6 +44,13 @@ The game asks at the start whether to turn on sound.
 - The web version was tried only in Chrome. We did not listen to the sound.
 
 ## Changelog
+
+### 0.16.1 (2027-01-02)
+- Fixed the silent browser version, the gap in looped level music, and distortion at loud points.
+- Added an HD text option, off by default.
+- Fixed combat, stage exits, rain and snow that differed from the original.
+- The title screen version now shows the build number.
+- Reworded the license and About pages: the port code is MIT, and the original assets belong to their owners.
 
 ### 0.16.0 (2026-12-31)
 - The game text is now also in Traditional Chinese, English, Japanese, French, Spanish and Russian, and can follow the system language.

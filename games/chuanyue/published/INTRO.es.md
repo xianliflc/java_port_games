@@ -11,7 +11,7 @@ El título y los nombres en español son traducciones. El título original es �
 | Género | Acción de desplazamiento lateral |
 | Original | Juego Java para móvil, pantalla de 240×320, distribuidora registrada como BJWX |
 | Idioma del texto del juego | Chino simplificado, chino tradicional, inglés, japonés, francés, español, ruso. Las palabras dentro de las imágenes de los menús están en chino |
-| Versión descrita aquí | 0.16.0 |
+| Versión descrita aquí | 0.16.1 |
 | Estado | **Versión sin terminar.** Según el proyecto, todas las fases de la historia están conectadas. Según el proyecto, una repetición automática llega al final. No hay partida completa manual. |
 
 ## Sobre el juego
